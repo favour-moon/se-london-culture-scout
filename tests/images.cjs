@@ -15,7 +15,7 @@ const fs=require('node:fs');fs.mkdirSync('test-results',{recursive:true});
   await page.locator('#editorPicks').screenshot({path:`test-results/${base.startsWith('https')?'live':'local'}-${width}.png`});
   // Date controls must show only matching productions and reset cleanly.
   await page.locator('[data-range="today"]').click();
-  assert(await page.evaluate(()=>selectedDate===today() && matching().every(e=>!e.scheduleUnverified&&runsOn(e,today())) && document.querySelectorAll('#cards article').length===groupProductions(matching()).length && document.getElementById('editorPicks').classList.contains('hidden')));
+  assert(await page.evaluate(()=>selectedDate===today() && matching().every(e=>!e.scheduleUnverified&&runsOn(e,today())) && document.querySelectorAll('#cards article').length===groupProductions(matching()).length && !document.getElementById('editorPicks').classList.contains('hidden') && [...document.querySelectorAll('.pick-item h4')].every(h=>matching().some(e=>e.title===h.textContent))));
   await page.locator('#calendarToggle').click();
   const next=await page.evaluate(()=>{const d=new Date(today()+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+1);return d.toISOString().slice(0,10)});
   await page.locator('[data-day="'+next+'"]').click();
