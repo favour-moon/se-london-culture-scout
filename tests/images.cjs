@@ -13,6 +13,16 @@ const fs=require('node:fs');fs.mkdirSync('test-results',{recursive:true});
   for(const img of await page.locator('#editorPicks img').all()){try{await img.scrollIntoViewIfNeeded()}catch{}}
   await page.waitForFunction(()=>!document.querySelector('#editorPicks .has-photo:not(.photo-loaded)'),{},{timeout:30000});
   await page.locator('#editorPicks').screenshot({path:`test-results/${base.startsWith('https')?'live':'local'}-${width}.png`});
+  // Date controls must show only matching productions and reset cleanly.
+  await page.locator('[data-range="today"]').click();
+  assert(await page.evaluate(()=>selectedDate===today() && matching().every(e=>!e.scheduleUnverified&&runsOn(e,today())) && document.querySelectorAll('#cards article').length===groupProductions(matching()).length && document.getElementById('editorPicks').classList.contains('hidden')));
+  await page.locator('#calendarToggle').click();
+  const next=await page.evaluate(()=>{const d=new Date(today()+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+1);return d.toISOString().slice(0,10)});
+  await page.locator('[data-day="'+next+'"]').click();
+  assert(await page.evaluate(date=>selectedDate===date&&matching().every(e=>!e.scheduleUnverified&&runsOn(e,date))&&document.querySelectorAll('#cards article').length===groupProductions(matching()).length,next));
+  await page.locator('[data-range="all"]').click();
+  assert(await page.evaluate(()=>!selectedDate&&range==='all'&&!document.getElementById('editorPicks').classList.contains('hidden')));
+  await page.locator('#calendarToggle').click();
   await page.getByLabel('Search events',{exact:true}).fill('jazz');assert(await page.locator('#cards .event-media').count()>0);
   await page.getByRole('button',{name:'Clear all filters',exact:true}).click();
   await page.getByRole('button',{name:'Suggest a two-stop culture day'}).click();assert.equal(await page.locator('#planResult .event-media').count(),2);
