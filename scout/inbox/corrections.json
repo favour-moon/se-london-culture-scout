@@ -1,0 +1,278 @@
+{
+  "worker": "live verification",
+  "researchedAt": "2026-12-25",
+  "coverage": [
+    "Greenwich Theatre individual performance dates and Jo Brand/Chef; South London Gallery official holiday hours"
+  ],
+  "events": [
+    {
+      "id": "scout-jack-and-the-beanstalk",
+      "title": "Jack and the Beanstalk",
+      "date": "2026-12-26",
+      "endDate": "2027-01-10",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Theatre",
+      "description": "Greenwich Theatre's 2026 festive pantomime, running into January.",
+      "url": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
+      "price": "Check organiser",
+      "note": "Verified individual performance times; check age guidance and tickets. No show 25 Dec or 1 Jan.",
+      "family": false,
+      "featured": false,
+      "hiddenGem": false,
+      "newThisEdition": false,
+      "verifiedAt": "2026-12-25",
+      "linkStatus": "details",
+      "imageUrl": "https://greenwichtheatre.org.uk/wp-content/uploads/2026/07/jackweb.png",
+      "imageAlt": "Jack and the Beanstalk — organiser’s promotional image",
+      "imageKind": "event",
+      "imageCaption": "Official production artwork",
+      "imageCredit": "Greenwich Theatre",
+      "imageSourceUrl": "https://greenwichtheatre.org.uk/whats-on/",
+      "imageVerifiedAt": "2026-11-18",
+      "linkVerifiedAt": "2026-11-21",
+      "editorRank": null,
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2026-12-26",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2026-12-27",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-27",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "15:30"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "17:00"
+        }
+      ],
+      "origin": "editorial"
+    },
+    {
+      "id": "2026-12-11-kang-seung-lee-weeds-of-cultivation",
+      "date": "2026-12-11",
+      "title": "Kang Seung Lee: Weeds of Cultivation",
+      "venue": "South London Gallery",
+      "area": "Camberwell",
+      "category": "Art",
+      "price": "Free",
+      "url": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/",
+      "sourceUrl": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/",
+      "description": "An installation, drawings, embroideries and archival material exploring memory, identity and belonging.",
+      "note": "Official festive closure 25–29 December; open 30–31 December (31 Dec closes at 4pm). Under-12s must be accompanied; check holiday hours and exhibition themes.",
+      "family": true,
+      "minAge": 12,
+      "featured": true,
+      "hiddenGem": true,
+      "newThisEdition": false,
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-25",
+      "imageKind": "category",
+      "imageAlt": "Art illustration",
+      "imageCaption": "Category illustration · event photo unavailable",
+      "endDate": "2027-03-28",
+      "openDays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "editorRank": 6,
+      "closedDates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "origin": "editorial"
+    },
+    {
+      "title": "An Audience with Jo Brand",
+      "date": "2027-01-11",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Comedy",
+      "url": "https://greenwichtheatre.org.uk/events/an-audience-with-jo-brand/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/an-audience-with-jo-brand/",
+      "description": "A one-off fundraiser with stories, comedy and a live Q&A, supported by Andy Robinson.",
+      "price": "Check organiser",
+      "verifiedAt": "2026-12-25",
+      "origin": "editorial",
+      "linkStatus": "details",
+      "family": false,
+      "featured": true,
+      "hiddenGem": false,
+      "note": "Age guidance not stated; confirm before booking.",
+      "imageKind": "category",
+      "startTime": "19:30"
+    },
+    {
+      "title": "Chef",
+      "date": "2027-01-13",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Theatre",
+      "url": "https://greenwichtheatre.org.uk/events/chef/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/chef/",
+      "description": "A solo drama by poet and playwright Sabrina Mahfouz in the studio, following a cook in a prison kitchen.",
+      "price": "Check organiser",
+      "verifiedAt": "2026-12-25",
+      "origin": "editorial",
+      "linkStatus": "details",
+      "family": false,
+      "featured": true,
+      "hiddenGem": false,
+      "note": "Age guidance not stated; confirm before booking.",
+      "imageKind": "category",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-14",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-19",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-20",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-24",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2027-01-27",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-28",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-30",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2027-02-02",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-02-03",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-02-04",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-02-05",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-02-06",
+          "startTime": "19:00"
+        }
+      ]
+    }
+  ]
+}

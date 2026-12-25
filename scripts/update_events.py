@@ -39,12 +39,12 @@ def check(raw,today,until):
             sessions={}
             for s in e["sessions"]:
                 d=day(s["date"])
-                if today<=d<=until:
+                if d>=today:
                     ss={"date":d.isoformat()}
                     for k in ("startTime","endTime"):
                         if valid_time(s.get(k)): ss[k]=s[k]
                     sessions[session_key(ss)]=ss
-            if not sessions: return None
+            if not sessions or min(s[0] for s in sessions)>until.isoformat(): return None
             e["sessions"]=sorted(sessions.values(),key=session_key)
             e["date"]=e["sessions"][0]["date"]; e["endDate"]=e["sessions"][-1]["date"]
             e.pop("startTime",None)
@@ -91,7 +91,7 @@ def rank(events):
     seen=Counter(); areas=Counter(); cats=Counter(); picks=[]
     remaining=list(events)
     while len(picks)<20:
-        pool=[e for e in remaining if seen[norm(e["venue"])]<2 and not e.get("scheduleUnverified") and e.get("linkStatus")=="details"]
+        pool=[e for e in remaining if seen[norm(e["venue"])]<2 and not e.get("scheduleUnverified") and e.get("linkStatus") in ("details","direct")]
         if not pool: break
         e=max(pool,key=lambda x:(score(x)-5*seen[norm(x["venue"])]-2*areas[x["area"]]-2*cats[x["category"]],x.get("verifiedAt",""),x["id"]))
         picks.append(e); remaining.remove(e); seen[norm(e["venue"])]+=1; areas[e["area"]]+=1; cats[e["category"]]+=1
@@ -248,7 +248,7 @@ def compile_catalogue(today,previous,batches,crawled,coverage):
         e["newThisEdition"]=e.get("addedAt")==today.isoformat()
     quirky=sum(bool(e.get("hiddenGem")) for e in picks)
     status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
-    data={**previous,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat()}
+    data={**previous,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat(),"compiledAt":dt.datetime.now(dt.timezone.utc).isoformat()}
     return data,status
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--date",type=day);parser.add_argument("--offline",action="store_true");args=parser.parse_args()
