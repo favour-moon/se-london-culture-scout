@@ -774,11 +774,17 @@
       "hiddenGem": false,
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
-      "startTime": "19:30",
       "id": "scout-b4a9c8bd15a86905",
       "editorRank": 9,
       "addedAt": "2026-12-25",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-11",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2027-01-11"
     },
     {
       "title": "Print 4 Way – six-week taster course",
@@ -1089,5 +1095,5 @@
     "2026-11-16-charlie-mackesy-the-boy-the-mole-the-fox-the-horse-and-you"
   ],
   "updatedAt": "2026-12-25",
-  "compiledAt": "2026-12-25T23:58:48.606387+00:00"
+  "compiledAt": "2026-12-25T23:59:27.538403+00:00"
 }

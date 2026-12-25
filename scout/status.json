@@ -1,30 +1,29 @@
 {
   "updated": "2026-12-25",
   "windowEnd": "2027-01-14",
-  "catalogueCount": 25,
-  "newCount": 0,
+  "catalogueCount": 27,
+  "newCount": 2,
   "filteredInputRecords": 0,
-  "top20Count": 14,
+  "top20Count": 16,
   "top20HiddenGems": 7,
   "qualityTargetMet": false,
   "areas": {
     "Dulwich": 2,
-    "Greenwich": 3,
+    "Greenwich": 5,
     "Forest Hill": 1,
-    "Peckham": 1,
+    "Camberwell": 2,
     "Sydenham": 2,
     "Lewisham": 4,
     "Brockley": 1,
     "Ladywell": 1,
     "Deptford": 8,
-    "Blackheath": 1,
-    "Camberwell": 1
+    "Blackheath": 1
   },
   "categories": {
     "Art": 13,
     "Oddities": 3,
-    "Comedy": 1,
-    "Theatre": 2,
+    "Comedy": 2,
+    "Theatre": 3,
     "Music": 5,
     "Jazz": 1
   },
@@ -1041,6 +1040,14 @@
     }
   ],
   "editorialBatches": [
+    {
+      "worker": "live verification",
+      "researchedAt": "2026-12-25",
+      "count": 4,
+      "coverage": [
+        "Greenwich Theatre individual performance dates and Jo Brand/Chef; South London Gallery official holiday hours"
+      ]
+    },
     {
       "worker": "initial independent scout",
       "researchedAt": "2026-12-25",
