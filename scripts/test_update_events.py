@@ -1,6 +1,6 @@
 import datetime as dt
 import unittest
-from update_events import check,compile_catalogue,structured,rank
+from update_events import check,compile_catalogue,structured,rank,Page,adapted
 D=dt.date(2026,12,25); E=D+dt.timedelta(days=20)
 def event(date="2027-01-02",**kw):
     return dict(title="Curious show",venue="Local Theatre",area="Brockley",category="Theatre",date=date,url="https://example.com/show",sourceUrl="https://example.com/show",description="An unusual performance.",**kw)
@@ -29,6 +29,11 @@ class TestCompiler(unittest.TestCase):
         self.assertIsNotNone(structured(x,s,x["url"],D,E))
         self.assertIsNone(structured({**x,"endDate":"2027-01-05"},s,x["url"],D,E))
         self.assertIsNone(structured({**x,"offers":{"availability":"https://schema.org/SoldOut"}},s,x["url"],D,E))
+    def test_creekside_adapter(self):
+        p=Page();p.feed("<h1>Creekside Low Tide Walk - Friday 1st January 2027</h1><h4>Friday 1 January | 11:30 - 13:30</h4><p>Explore the river bed in waders with knowledgeable guides and learn about local wildlife.</p>")
+        s=dict(url="https://www.creeksidecentre.org.uk/events/",venue="Creekside Discovery Centre",area="Deptford",category="Oddities")
+        e=adapted(p,s,s["url"]+"walk/",D,E)
+        self.assertEqual(e["date"],"2027-01-01");self.assertEqual(e["startTime"],"11:30")
     def test_cancelled(self):
         self.assertIsNone(check(event(availability="cancelled"),D,E))
 if __name__=="__main__":unittest.main()

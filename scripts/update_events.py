@@ -98,14 +98,18 @@ def rank(events):
     return picks
 
 class Page(HTMLParser):
-    def __init__(self): super().__init__(convert_charrefs=True); self.links=[]; self.objects=[]; self.script=None
+    def __init__(self): super().__init__(convert_charrefs=True); self.links=[]; self.objects=[]; self.script=None; self.blocks=[]; self.block=None
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
         if tag=="a" and attrs.get("href"): self.links.append(attrs["href"])
         if tag=="script" and attrs.get("type","").lower()=="application/ld+json": self.script=[]
+        if tag in ("h1","h2","h3","h4","p","time") and self.block is None: self.block=(tag,[])
     def handle_data(self,data):
         if self.script is not None: self.script.append(data)
+        elif self.block is not None: self.block[1].append(data)
     def handle_endtag(self,tag):
+        if self.block is not None and tag==self.block[0]:
+            self.blocks.append((tag,clean_text(" ".join(self.block[1])))); self.block=None
         if tag=="script" and self.script is not None:
             try: self.objects.append(json.loads("".join(self.script)))
             except (ValueError,TypeError): pass
@@ -146,6 +150,43 @@ def structured(raw,source,page_url,today,until):
         if raw.get("isAccessibleForFree") is True: e["price"]="Free"
         return check(e,today,until)
     except (ValueError,TypeError,KeyError,AttributeError): return None
+def plain_date(value):
+    # Explicit year required, including abbreviated month names.
+    value=re.sub(r"(\d)(?:st|nd|rd|th)\b",r"\1",value)
+    for fmt in ("%d %B %Y","%d %b %Y"):
+        try: return dt.datetime.strptime(value,fmt).date().isoformat()
+        except ValueError: pass
+    raise ValueError("unrecognised date")
+def adapted(page,source,url,today,until):
+    """Only known page patterns, never infer a show from an arbitrary dated paragraph."""
+    host=urlsplit(url).hostname or ""
+    if host not in ("www.creeksidecentre.org.uk","www.blackheathhalls.com"): return None
+    if url.rstrip("/")==source["url"].rstrip("/"): return None
+    headings=[i for i,(tag,value) in enumerate(page.blocks) if tag=="h1" and value]
+    if len(headings)!=1: return None
+    idx=headings[0]; title=page.blocks[idx][1]; surrounding=page.blocks[max(0,idx-5):idx+12]
+    body=" ".join(v for _,v in surrounding)
+    if re.search(r"sold out|cancelled|postponed|voucher",title+" "+body,re.I): return None
+    date_pattern=r"(\d{1,2}(?:st|nd|rd|th)? [A-Za-z]{3,9} 20\d{2})"
+    if host=="www.creeksidecentre.org.uk":
+        m=re.search(r"\s+-\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) "+date_pattern+r"$", title)
+        if not m: return None
+        title=title[:m.start()].strip(); date=plain_date(m.group(1))
+        times=re.search(r"(\d{1,2}:\d{2})\s*[-–]\s*(\d{1,2}:\d{2})",body)
+        start=times.group(1).zfill(5) if times else None
+        finish=times.group(2).zfill(5) if times else None
+    else:
+        matches=list(re.finditer(date_pattern+r",?\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)",body,re.I))
+        if len({m.group(0) for m in matches})!=1: return None
+        m=matches[0]; date=plain_date(m.group(1))
+        hour=int(m.group(2))%12+(12 if m.group(4).lower()=="pm" else 0)
+        start=f"{hour:02}:{int(m.group(3) or 0):02}"; finish=None
+    paragraphs=[v for tag,v in page.blocks[idx+1:idx+12] if tag=="p" and len(v)>70]
+    if not paragraphs: return None
+    e={"title":title,"date":date,"venue":source["venue"],"area":source["area"],"category":source["category"],"description":paragraphs[0][:300],"url":url,"sourceUrl":url,"verifiedAt":today.isoformat(),"origin":"structured","note":"Organiser event page; confirm age guidance, price and booking availability.","price":"Check organiser"}
+    if start: e["startTime"]=start
+    if finish: e["endTime"]=finish
+    return check(e,today,until)
 def crawl(source,today,until):
     report={"name":source["name"],"area":source["area"],"worker":source["worker"],"url":source["url"],"pages":0,"events":0,"status":"manual research"}
     if not source.get("crawl"): return [],report
@@ -164,10 +205,16 @@ def crawl(source,today,until):
                 if urlsplit(r.geturl()).hostname!=domain.hostname: raise ValueError("redirected outside source")
                 data=r.read(2_000_000).decode("utf-8","replace")
             parser=Page(); parser.feed(data); report["pages"]+=1
+            before=len(found)
             for obj in parser.objects:
                 for raw in walk(obj):
                     e=structured(raw,source,url,today,until)
                     if e: found.append(e)
+            if len(found)==before:
+                try:
+                    candidate=adapted(parser,source,url,today,until)
+                    if candidate: found.append(candidate)
+                except (ValueError,TypeError): pass
             return parser
         first=fetch(source["url"])
         links=[]
@@ -197,7 +244,8 @@ def compile_catalogue(today,previous,batches,crawled,coverage):
     picks=rank(events); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
     for e in events:
         e["editorRank"]=pickids.get(e["id"])
-        e["newThisEdition"]=identity(e) not in oldkeys
+        if identity(e) not in oldkeys: e["addedAt"]=today.isoformat()
+        e["newThisEdition"]=e.get("addedAt")==today.isoformat()
     quirky=sum(bool(e.get("hiddenGem")) for e in picks)
     status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
     data={**previous,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat()}
