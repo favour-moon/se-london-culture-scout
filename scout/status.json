@@ -2,8 +2,8 @@
   "updated": "2026-12-25",
   "windowEnd": "2027-01-14",
   "catalogueCount": 25,
-  "newCount": 13,
-  "filteredInputRecords": 23,
+  "newCount": 0,
+  "filteredInputRecords": 0,
   "top20Count": 14,
   "top20HiddenGems": 7,
   "qualityTargetMet": false,
@@ -32,898 +32,1012 @@
     {
       "name": "Creekside Discovery Centre",
       "area": "Deptford",
-      "url": "https://www.creeksidecentre.org.uk/events/",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.creeksidecentre.org.uk/events/",
+      "pages": 12,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed",
+      "detailErrors": 1
     },
     {
       "name": "Horniman Museum and Gardens",
       "area": "Forest Hill",
-      "url": "https://www.horniman.ac.uk/",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.horniman.ac.uk/",
+      "pages": 8,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "South London Gallery",
       "area": "Camberwell",
-      "url": "https://www.southlondongallery.org/whats-on/",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.southlondongallery.org/whats-on/",
+      "pages": 8,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Dulwich Picture Gallery",
       "area": "Dulwich",
-      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/",
+      "pages": 0,
+      "events": 0,
+      "status": "fetch failed: HTTPError"
     },
     {
       "name": "Something Good Workshops",
       "area": "Deptford",
-      "url": "https://www.somethinggoodworkshops.co.uk/workshops",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.somethinggoodworkshops.co.uk/workshops",
+      "pages": 6,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed",
+      "detailErrors": 1
     },
     {
       "name": "Fox & Firkin",
       "area": "Lewisham",
-      "url": "https://foxfirkin.com/venue/the-fox-and-firkin/",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://foxfirkin.com/venue/the-fox-and-firkin/",
+      "pages": 0,
+      "events": 0,
+      "status": "fetch failed: TimeoutError"
     },
     {
       "name": "Blackheath Halls",
       "area": "Blackheath",
-      "url": "https://www.blackheathhalls.com/whats-on/",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.blackheathhalls.com/whats-on/",
+      "pages": 13,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Greenwich Theatre",
       "area": "Greenwich",
-      "url": "https://greenwichtheatre.org.uk/whats-on/all/",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://greenwichtheatre.org.uk/whats-on/all/",
+      "pages": 13,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Sydenham Society",
       "area": "Sydenham",
-      "url": "https://sydenhamsociety.com/events/?page=1&period=future",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://sydenhamsociety.com/events/?page=1&period=future",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham Libraries",
       "area": "Lewisham",
-      "url": "https://lewisham.events.mylibrary.digital/",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://lewisham.events.mylibrary.digital/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Southwark Presents",
       "area": "Peckham",
-      "url": "https://www.southwark.gov.uk/southwark-presents",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.southwark.gov.uk/southwark-presents",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham News",
       "area": "Lewisham",
-      "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beker Studio",
       "area": "Brockley",
-      "url": "https://www.beker-studio.com/Workshops",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.beker-studio.com/Workshops",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "SET Social",
       "area": "Peckham",
-      "url": "https://setspace.uk/",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://setspace.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Bell House",
       "area": "Dulwich",
-      "url": "https://www.bellhouse.co.uk/events",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.bellhouse.co.uk/events",
+      "pages": 13,
+      "events": 0,
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "South London Theatre",
       "area": "West Norwood",
-      "url": "https://www.southlondontheatre.co.uk/",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://www.southlondontheatre.co.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Jack Studio Theatre",
       "area": "Crofton Park",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "London Pub Theatres",
       "area": "Brockley",
-      "url": "https://londonpubtheatres.com/whats-on-jack-studio",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "https://londonpubtheatres.com/whats-on-jack-studio",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Honor Oak Park community noticeboards",
       "area": "Honor Oak",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Blythe Hill Fields Friends",
       "area": "Honor Oak",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Hattush and local cafe noticeboards",
       "area": "Honor Oak",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Honor Oak pub event calendar",
       "area": "Honor Oak",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Forest Hill Society",
       "area": "Forest Hill",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Forest Hill Library",
       "area": "Forest Hill",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Canvas & Cream",
       "area": "Forest Hill",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Dacres Wood Nature Reserve",
       "area": "Forest Hill",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The Signal",
       "area": "Forest Hill",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Broadway Theatre",
       "area": "Catford",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Catford Arts Trail",
       "area": "Catford",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Catford Library",
       "area": "Catford",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Catford Mews community listings",
       "area": "Catford",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Catford local community groups",
       "area": "Catford",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Anna Lovely Gallery",
       "area": "Sydenham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Sydenham Library",
       "area": "Sydenham",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The Dolphin",
       "area": "Sydenham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Sydenham Arts",
       "area": "Sydenham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Sydenham Hill Wood",
       "area": "Sydenham",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Brockley Open Studios",
       "area": "Brockley",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Brockley Society",
       "area": "Brockley",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Brockley Max",
       "area": "Brockley",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Brockley Brewery",
       "area": "Brockley",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Brockley Market",
       "area": "Brockley",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crofton Park Library",
       "area": "Crofton Park",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crofton Park and Honor Oak Park community groups",
       "area": "Crofton Park",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The Rivoli Ballroom",
       "area": "Crofton Park",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Friends of Nunhead Cemetery",
       "area": "Nunhead",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The Ivy House",
       "area": "Nunhead",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Nunhead Library",
       "area": "Nunhead",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Nunhead Art Trail",
       "area": "Nunhead",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Peckhamplex",
       "area": "Peckham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Peckham Levels",
       "area": "Peckham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Peckham Platform",
       "area": "Peckham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Holdrons Arcade",
       "area": "Peckham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Copeland Gallery",
       "area": "Peckham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Peckham Library",
       "area": "Peckham",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Skateboarding and youth workshops",
       "area": "Peckham",
-      "url": "",
       "worker": "teen",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The CLF Art Lounge",
       "area": "Peckham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "East Dulwich Picturehouse",
       "area": "East Dulwich",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "East Dulwich Forum",
       "area": "East Dulwich",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "East Dulwich Library",
       "area": "East Dulwich",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Dulwich Art Group and School",
       "area": "East Dulwich",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lordship Lane independent shops and studios",
       "area": "East Dulwich",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Dulwich Society",
       "area": "Dulwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Dulwich Festival",
       "area": "Dulwich",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Dulwich Park Friends",
       "area": "Dulwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Jazzlive at the Crypt",
       "area": "Camberwell",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Camberwell Arts",
       "area": "Camberwell",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Camberwell Library",
       "area": "Camberwell",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Camberwell Society",
       "area": "Camberwell",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Camberwell College of Arts public events",
       "area": "Camberwell",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "The Albany",
       "area": "Deptford",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Deptford Lounge",
       "area": "Deptford",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Home Deptford",
       "area": "Deptford",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "APT Gallery",
       "area": "Deptford",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Cockpit Deptford",
       "area": "Deptford",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Deptford X",
       "area": "Deptford",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Matchstick Piehouse community programme",
       "area": "Deptford",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Deptford Cinema community screenings",
       "area": "Deptford",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham Local",
       "area": "Lewisham",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham Arthouse",
       "area": "Lewisham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Ladywell Tavern",
       "area": "Lewisham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham borough youth arts and workshops",
       "area": "Lewisham",
-      "url": "",
       "worker": "teen",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Lewisham History Society",
       "area": "Lewisham",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Royal Museums Greenwich",
       "area": "Greenwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Cutty Sark",
       "area": "Greenwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Old Royal Naval College",
       "area": "Greenwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Up the Creek",
       "area": "Greenwich",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Greenwich Market",
       "area": "Greenwich",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Greenwich Historical Society",
       "area": "Greenwich",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Greenwich Peninsula The Tide",
       "area": "Greenwich",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Blackheath Society",
       "area": "Blackheath",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Blackheath Library",
       "area": "Blackheath",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Blackheath Art Society",
       "area": "Blackheath",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Trinity Laban",
       "area": "Blackheath",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crystal Palace Museum",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crystal Palace Park Trust",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Friends of Crystal Palace Dinosaurs",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crystal Palace Subway",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crystal Palace Artists' Open House",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Bridge House Theatre",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Crystal Palace Food Market",
       "area": "Crystal Palace",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beckenham Place Mansion",
       "area": "Beckenham",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beckenham Place Park",
       "area": "Beckenham",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beckenham Library",
       "area": "Beckenham",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beckenham Theatre Centre",
       "area": "Beckenham",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Beckenham Society",
       "area": "Beckenham",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Friends of West Norwood Cemetery",
       "area": "West Norwood",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Norwood Society",
       "area": "West Norwood",
-      "url": "",
       "worker": "heritage",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "South London Makerspace",
       "area": "West Norwood",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "West Norwood Picturehouse",
       "area": "West Norwood",
-      "url": "",
       "worker": "performance",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "West Norwood Feast",
       "area": "West Norwood",
-      "url": "",
       "worker": "hyperlocal",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     },
     {
       "name": "Portico Gallery",
       "area": "West Norwood",
-      "url": "",
       "worker": "makers",
-      "status": "not fetched (offline)",
-      "events": 0
+      "url": "",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [

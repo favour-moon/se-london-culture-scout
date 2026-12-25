@@ -195,7 +195,7 @@
       "scheduleUnverified": true,
       "id": "scout-d72c157095b0c68e",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "id": "2026-12-11-kang-seung-lee-weeds-of-cultivation",
@@ -252,7 +252,7 @@
       "scheduleUnverified": true,
       "id": "scout-b65f5aa2b23d1f5f",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "id": "2026-12-26-juno-reactor-friends",
@@ -422,11 +422,17 @@
       "note": "Age 12+. Arrive 15 minutes early; waders provided. Advance booking required.",
       "imageKind": "category",
       "minAge": 12,
-      "startTime": "11:30",
-      "endTime": "13:30",
       "id": "scout-82c13a455460b04f",
       "editorRank": 5,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "startTime": "11:30",
+          "endTime": "13:30"
+        }
+      ],
+      "endDate": "2027-01-01"
     },
     {
       "id": "needlefelt-mushroom",
@@ -477,11 +483,17 @@
       "linkStatus": "details",
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
-      "startTime": "19:00",
-      "endTime": "22:00",
       "id": "scout-7108ca558d9cd470",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "startTime": "19:00",
+          "endTime": "22:00"
+        }
+      ],
+      "endDate": "2027-01-05"
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -503,7 +515,13 @@
       "imageKind": "category",
       "id": "scout-9698eae64ee2763e",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-07"
+        }
+      ],
+      "endDate": "2027-01-07"
     },
     {
       "title": "Trinity Laban Symphony Orchestra: Side-by-Side",
@@ -523,10 +541,16 @@
       "linkStatus": "details",
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
-      "startTime": "18:00",
       "id": "scout-67afdbbaf7cc35e4",
       "editorRank": 13,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "18:00"
+        }
+      ],
+      "endDate": "2027-01-08"
     },
     {
       "title": "Create Your Own Collage Journal",
@@ -546,11 +570,17 @@
       "linkStatus": "details",
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
-      "startTime": "10:30",
-      "endTime": "12:30",
       "id": "scout-89f75286693eac5a",
       "editorRank": 2,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "10:30",
+          "endTime": "12:30"
+        }
+      ],
+      "endDate": "2027-01-09"
     },
     {
       "title": "Lino Block Printing Workshop",
@@ -570,11 +600,17 @@
       "linkStatus": "details",
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
-      "startTime": "14:00",
-      "endTime": "17:00",
       "id": "scout-b5f131e8afc598bf",
       "editorRank": 4,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      ],
+      "endDate": "2027-01-09"
     },
     {
       "title": "BSL Tour: Kang Seung Lee",
@@ -594,11 +630,17 @@
       "linkStatus": "details",
       "note": "Tour conducted in BSL; check access and booking requirements.",
       "imageKind": "category",
-      "startTime": "13:00",
-      "endTime": "14:00",
       "id": "scout-3d6b45ea6cdbff18",
       "editorRank": 3,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "startTime": "13:00",
+          "endTime": "14:00"
+        }
+      ],
+      "endDate": "2027-01-10"
     },
     {
       "title": "Paper Flower Making Workshop",
@@ -620,7 +662,13 @@
       "imageKind": "category",
       "id": "scout-2568fec6365142a6",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-10"
+        }
+      ],
+      "endDate": "2027-01-10"
     },
     {
       "title": "Print 4 Way – six-week taster course",
@@ -640,11 +688,17 @@
       "linkStatus": "details",
       "note": "Six-week course, not a one-off workshop; confirm current price and age with organiser.",
       "imageKind": "category",
-      "startTime": "18:30",
-      "endTime": "21:30",
       "id": "scout-a87500069f232ffe",
       "editorRank": 7,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-11",
+          "startTime": "18:30",
+          "endTime": "21:30"
+        }
+      ],
+      "endDate": "2027-01-11"
     },
     {
       "title": "Wild Tide: River Health Survey",
@@ -665,11 +719,17 @@
       "note": "Age 12+. Children 15 and under must be accompanied by a parent or guardian. Booking essential.",
       "imageKind": "category",
       "minAge": 12,
-      "startTime": "10:00",
-      "endTime": "12:30",
       "id": "scout-9a6efe0a198b9e09",
       "editorRank": 1,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "10:00",
+          "endTime": "12:30"
+        }
+      ],
+      "endDate": "2027-01-13"
     },
     {
       "title": "Open Decks",
@@ -689,10 +749,16 @@
       "linkStatus": "details",
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
-      "startTime": "19:00",
       "id": "scout-1c44726666408951",
       "editorRank": null,
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "19:00"
+        }
+      ],
+      "endDate": "2027-01-14"
     }
   ],
   "venues": {
