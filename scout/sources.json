@@ -1,0 +1,1013 @@
+{
+  "notes": "Direct programme URLs above are seed sources; named leads without URLs require independent lookup. Crawl status is not event verification. No source is counted as successfully checked unless reported.",
+  "sources": [
+    {
+      "name": "Creekside Discovery Centre",
+      "area": "Deptford",
+      "worker": "heritage",
+      "category": "Oddities",
+      "url": "https://www.creeksidecentre.org.uk/events/",
+      "crawl": true,
+      "venue": "Creekside Discovery Centre"
+    },
+    {
+      "name": "Horniman Museum and Gardens",
+      "area": "Forest Hill",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "https://www.horniman.ac.uk/",
+      "crawl": true,
+      "venue": "Horniman Museum and Gardens"
+    },
+    {
+      "name": "South London Gallery",
+      "area": "Camberwell",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://www.southlondongallery.org/whats-on/",
+      "crawl": true,
+      "venue": "South London Gallery"
+    },
+    {
+      "name": "Dulwich Picture Gallery",
+      "area": "Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/",
+      "crawl": true,
+      "venue": "Dulwich Picture Gallery"
+    },
+    {
+      "name": "Something Good Workshops",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://www.somethinggoodworkshops.co.uk/workshops",
+      "crawl": true,
+      "venue": "Something Good Workshops"
+    },
+    {
+      "name": "Fox & Firkin",
+      "area": "Lewisham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "https://foxfirkin.com/venue/the-fox-and-firkin/",
+      "crawl": true,
+      "venue": "Fox & Firkin"
+    },
+    {
+      "name": "Blackheath Halls",
+      "area": "Blackheath",
+      "worker": "performance",
+      "category": "Music",
+      "url": "https://www.blackheathhalls.com/whats-on/",
+      "crawl": true,
+      "venue": "Blackheath Halls"
+    },
+    {
+      "name": "Greenwich Theatre",
+      "area": "Greenwich",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://greenwichtheatre.org.uk/whats-on/all/",
+      "crawl": true,
+      "venue": "Greenwich Theatre"
+    },
+    {
+      "name": "Sydenham Society",
+      "area": "Sydenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "https://sydenhamsociety.com/events/?page=1&period=future",
+      "crawl": false,
+      "venue": "Sydenham Society"
+    },
+    {
+      "name": "Lewisham Libraries",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "url": "https://lewisham.events.mylibrary.digital/",
+      "crawl": false,
+      "venue": "Lewisham Libraries"
+    },
+    {
+      "name": "Southwark Presents",
+      "area": "Peckham",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "url": "https://www.southwark.gov.uk/southwark-presents",
+      "crawl": false,
+      "venue": "Southwark Presents"
+    },
+    {
+      "name": "Lewisham News",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/",
+      "crawl": false,
+      "venue": "Lewisham News"
+    },
+    {
+      "name": "Beker Studio",
+      "area": "Brockley",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://www.beker-studio.com/Workshops",
+      "crawl": false,
+      "venue": "Beker Studio"
+    },
+    {
+      "name": "SET Social",
+      "area": "Peckham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://setspace.uk/",
+      "crawl": false,
+      "venue": "SET Social"
+    },
+    {
+      "name": "Bell House",
+      "area": "Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "https://www.bellhouse.co.uk/events",
+      "crawl": true,
+      "venue": "Bell House"
+    },
+    {
+      "name": "South London Theatre",
+      "area": "West Norwood",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://www.southlondontheatre.co.uk/",
+      "crawl": false,
+      "venue": "South London Theatre"
+    },
+    {
+      "name": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "",
+      "crawl": false,
+      "venue": "Jack Studio Theatre"
+    },
+    {
+      "name": "London Pub Theatres",
+      "area": "Brockley",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://londonpubtheatres.com/whats-on-jack-studio",
+      "crawl": false,
+      "venue": "London Pub Theatres"
+    },
+    {
+      "name": "Honor Oak Park community noticeboards",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Honor Oak Park community noticeboards"
+    },
+    {
+      "name": "Blythe Hill Fields Friends",
+      "area": "Honor Oak",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Blythe Hill Fields Friends"
+    },
+    {
+      "name": "Hattush and local cafe noticeboards",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Hattush and local cafe noticeboards"
+    },
+    {
+      "name": "Honor Oak pub event calendar",
+      "area": "Honor Oak",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Honor Oak pub event calendar"
+    },
+    {
+      "name": "Forest Hill Society",
+      "area": "Forest Hill",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Forest Hill Society"
+    },
+    {
+      "name": "Forest Hill Library",
+      "area": "Forest Hill",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Forest Hill Library"
+    },
+    {
+      "name": "Canvas & Cream",
+      "area": "Forest Hill",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Canvas & Cream"
+    },
+    {
+      "name": "Dacres Wood Nature Reserve",
+      "area": "Forest Hill",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Dacres Wood Nature Reserve"
+    },
+    {
+      "name": "The Signal",
+      "area": "Forest Hill",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The Signal"
+    },
+    {
+      "name": "Broadway Theatre",
+      "area": "Catford",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Broadway Theatre"
+    },
+    {
+      "name": "Catford Arts Trail",
+      "area": "Catford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Catford Arts Trail"
+    },
+    {
+      "name": "Catford Library",
+      "area": "Catford",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Catford Library"
+    },
+    {
+      "name": "Catford Mews community listings",
+      "area": "Catford",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Catford Mews community listings"
+    },
+    {
+      "name": "Catford local community groups",
+      "area": "Catford",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Catford local community groups"
+    },
+    {
+      "name": "Anna Lovely Gallery",
+      "area": "Sydenham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Anna Lovely Gallery"
+    },
+    {
+      "name": "Sydenham Library",
+      "area": "Sydenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Sydenham Library"
+    },
+    {
+      "name": "The Dolphin",
+      "area": "Sydenham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The Dolphin"
+    },
+    {
+      "name": "Sydenham Arts",
+      "area": "Sydenham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Sydenham Arts"
+    },
+    {
+      "name": "Sydenham Hill Wood",
+      "area": "Sydenham",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Sydenham Hill Wood"
+    },
+    {
+      "name": "Brockley Open Studios",
+      "area": "Brockley",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Brockley Open Studios"
+    },
+    {
+      "name": "Brockley Society",
+      "area": "Brockley",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Brockley Society"
+    },
+    {
+      "name": "Brockley Max",
+      "area": "Brockley",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Brockley Max"
+    },
+    {
+      "name": "Brockley Brewery",
+      "area": "Brockley",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Brockley Brewery"
+    },
+    {
+      "name": "Brockley Market",
+      "area": "Brockley",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Brockley Market"
+    },
+    {
+      "name": "Crofton Park Library",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Crofton Park Library"
+    },
+    {
+      "name": "Crofton Park and Honor Oak Park community groups",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Crofton Park and Honor Oak Park community groups"
+    },
+    {
+      "name": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The Rivoli Ballroom"
+    },
+    {
+      "name": "Friends of Nunhead Cemetery",
+      "area": "Nunhead",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Friends of Nunhead Cemetery"
+    },
+    {
+      "name": "The Ivy House",
+      "area": "Nunhead",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The Ivy House"
+    },
+    {
+      "name": "Nunhead Library",
+      "area": "Nunhead",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Nunhead Library"
+    },
+    {
+      "name": "Nunhead Art Trail",
+      "area": "Nunhead",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Nunhead Art Trail"
+    },
+    {
+      "name": "Peckhamplex",
+      "area": "Peckham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Peckhamplex"
+    },
+    {
+      "name": "Peckham Levels",
+      "area": "Peckham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Peckham Levels"
+    },
+    {
+      "name": "Peckham Platform",
+      "area": "Peckham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Peckham Platform"
+    },
+    {
+      "name": "Holdrons Arcade",
+      "area": "Peckham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Holdrons Arcade"
+    },
+    {
+      "name": "Copeland Gallery",
+      "area": "Peckham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Copeland Gallery"
+    },
+    {
+      "name": "Peckham Library",
+      "area": "Peckham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Peckham Library"
+    },
+    {
+      "name": "Skateboarding and youth workshops",
+      "area": "Peckham",
+      "worker": "teen",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Skateboarding and youth workshops"
+    },
+    {
+      "name": "The CLF Art Lounge",
+      "area": "Peckham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The CLF Art Lounge"
+    },
+    {
+      "name": "East Dulwich Picturehouse",
+      "area": "East Dulwich",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "East Dulwich Picturehouse"
+    },
+    {
+      "name": "East Dulwich Forum",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "East Dulwich Forum"
+    },
+    {
+      "name": "East Dulwich Library",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "East Dulwich Library"
+    },
+    {
+      "name": "Dulwich Art Group and School",
+      "area": "East Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Dulwich Art Group and School"
+    },
+    {
+      "name": "Lordship Lane independent shops and studios",
+      "area": "East Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Lordship Lane independent shops and studios"
+    },
+    {
+      "name": "Dulwich Society",
+      "area": "Dulwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Dulwich Society"
+    },
+    {
+      "name": "Dulwich Festival",
+      "area": "Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Dulwich Festival"
+    },
+    {
+      "name": "Dulwich Park Friends",
+      "area": "Dulwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Dulwich Park Friends"
+    },
+    {
+      "name": "Jazzlive at the Crypt",
+      "area": "Camberwell",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Jazzlive at the Crypt"
+    },
+    {
+      "name": "Camberwell Arts",
+      "area": "Camberwell",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Camberwell Arts"
+    },
+    {
+      "name": "Camberwell Library",
+      "area": "Camberwell",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Camberwell Library"
+    },
+    {
+      "name": "Camberwell Society",
+      "area": "Camberwell",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Camberwell Society"
+    },
+    {
+      "name": "Camberwell College of Arts public events",
+      "area": "Camberwell",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Camberwell College of Arts public events"
+    },
+    {
+      "name": "The Albany",
+      "area": "Deptford",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "The Albany"
+    },
+    {
+      "name": "Deptford Lounge",
+      "area": "Deptford",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Deptford Lounge"
+    },
+    {
+      "name": "Home Deptford",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Home Deptford"
+    },
+    {
+      "name": "APT Gallery",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "APT Gallery"
+    },
+    {
+      "name": "Cockpit Deptford",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Cockpit Deptford"
+    },
+    {
+      "name": "Deptford X",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Deptford X"
+    },
+    {
+      "name": "Matchstick Piehouse community programme",
+      "area": "Deptford",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Matchstick Piehouse community programme"
+    },
+    {
+      "name": "Deptford Cinema community screenings",
+      "area": "Deptford",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Deptford Cinema community screenings"
+    },
+    {
+      "name": "Lewisham Local",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Lewisham Local"
+    },
+    {
+      "name": "Lewisham Arthouse",
+      "area": "Lewisham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Lewisham Arthouse"
+    },
+    {
+      "name": "Ladywell Tavern",
+      "area": "Lewisham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Ladywell Tavern"
+    },
+    {
+      "name": "Lewisham borough youth arts and workshops",
+      "area": "Lewisham",
+      "worker": "teen",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Lewisham borough youth arts and workshops"
+    },
+    {
+      "name": "Lewisham History Society",
+      "area": "Lewisham",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Lewisham History Society"
+    },
+    {
+      "name": "Royal Museums Greenwich",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Royal Museums Greenwich"
+    },
+    {
+      "name": "Cutty Sark",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Cutty Sark"
+    },
+    {
+      "name": "Old Royal Naval College",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Old Royal Naval College"
+    },
+    {
+      "name": "Up the Creek",
+      "area": "Greenwich",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Up the Creek"
+    },
+    {
+      "name": "Greenwich Market",
+      "area": "Greenwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Greenwich Market"
+    },
+    {
+      "name": "Greenwich Historical Society",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Greenwich Historical Society"
+    },
+    {
+      "name": "Greenwich Peninsula The Tide",
+      "area": "Greenwich",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Greenwich Peninsula The Tide"
+    },
+    {
+      "name": "Blackheath Society",
+      "area": "Blackheath",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Blackheath Society"
+    },
+    {
+      "name": "Blackheath Library",
+      "area": "Blackheath",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Blackheath Library"
+    },
+    {
+      "name": "Blackheath Art Society",
+      "area": "Blackheath",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Blackheath Art Society"
+    },
+    {
+      "name": "Trinity Laban",
+      "area": "Blackheath",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Trinity Laban"
+    },
+    {
+      "name": "Crystal Palace Museum",
+      "area": "Crystal Palace",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Crystal Palace Museum"
+    },
+    {
+      "name": "Crystal Palace Park Trust",
+      "area": "Crystal Palace",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Crystal Palace Park Trust"
+    },
+    {
+      "name": "Friends of Crystal Palace Dinosaurs",
+      "area": "Crystal Palace",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Friends of Crystal Palace Dinosaurs"
+    },
+    {
+      "name": "Crystal Palace Subway",
+      "area": "Crystal Palace",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Crystal Palace Subway"
+    },
+    {
+      "name": "Crystal Palace Artists' Open House",
+      "area": "Crystal Palace",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Crystal Palace Artists' Open House"
+    },
+    {
+      "name": "Bridge House Theatre",
+      "area": "Crystal Palace",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Bridge House Theatre"
+    },
+    {
+      "name": "Crystal Palace Food Market",
+      "area": "Crystal Palace",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Crystal Palace Food Market"
+    },
+    {
+      "name": "Beckenham Place Mansion",
+      "area": "Beckenham",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Beckenham Place Mansion"
+    },
+    {
+      "name": "Beckenham Place Park",
+      "area": "Beckenham",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Beckenham Place Park"
+    },
+    {
+      "name": "Beckenham Library",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "Beckenham Library"
+    },
+    {
+      "name": "Beckenham Theatre Centre",
+      "area": "Beckenham",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "Beckenham Theatre Centre"
+    },
+    {
+      "name": "Beckenham Society",
+      "area": "Beckenham",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Beckenham Society"
+    },
+    {
+      "name": "Friends of West Norwood Cemetery",
+      "area": "West Norwood",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Friends of West Norwood Cemetery"
+    },
+    {
+      "name": "Norwood Society",
+      "area": "West Norwood",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "",
+      "crawl": false,
+      "venue": "Norwood Society"
+    },
+    {
+      "name": "South London Makerspace",
+      "area": "West Norwood",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "South London Makerspace"
+    },
+    {
+      "name": "West Norwood Picturehouse",
+      "area": "West Norwood",
+      "worker": "performance",
+      "category": "Music",
+      "url": "",
+      "crawl": false,
+      "venue": "West Norwood Picturehouse"
+    },
+    {
+      "name": "West Norwood Feast",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "",
+      "crawl": false,
+      "venue": "West Norwood Feast"
+    },
+    {
+      "name": "Portico Gallery",
+      "area": "West Norwood",
+      "worker": "makers",
+      "category": "Art",
+      "url": "",
+      "crawl": false,
+      "venue": "Portico Gallery"
+    }
+  ]
+}

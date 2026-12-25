@@ -1,68 +1,226 @@
 #!/usr/bin/env python3
-"""Weekly Culture Scout publisher. Requires OPENAI_API_KEY GitHub Actions secret."""
-import datetime as dt
-import json
-import os
-import re
-import sys
-import urllib.request
+"""Key-free, deterministic Culture Scout catalogue compiler and structured web crawler."""
+import argparse, concurrent.futures, datetime as dt, hashlib, html, json, re, urllib.request, urllib.error, urllib.robotparser
+from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlsplit, urlunsplit
+from zoneinfo import ZoneInfo
 
-today=dt.datetime.now(dt.timezone.utc).date()
-end=today+dt.timedelta(days=21)
-prompt=f"""Today is {today.isoformat()}. Research the next 21 days, through {end.isoformat()}, for real, distinctive cultural events around Honor Oak Park, SE23, southeast London (Forest Hill, Sydenham, Brockley, Peckham, Dulwich, Crystal Palace, Deptford, Lewisham, Greenwich, Blackheath). Include theatre, intelligent standup/comedy (especially Radio 4 comedians, The Horne Section, Romesh Ranganathan, Alan Carr, Bill Bailey when genuinely listed), jazz, music, history, heritage, oddities and strong family events appropriate for a 12-year-old (not overly childish). Prefer 10-15 distinctive events, prioritise official organiser sources, and DO NOT invent events, prices, age suitability, or booking URLs. Each event must have a real accessible official event or venue URL, source URL, YYYY-MM-DD start date, venue and area. For uncertain prices use 'Check organiser'. family=true only when age guidance is confirmed suitable for 12-year-olds; otherwise false and state unknown. Include a few editor's picks (featured=true). Exclude events that have finished or start outside the period. Output ONLY a JSON object with 'events' array, no Markdown. Each event object has EXACTLY: title,date,venue,area,category,price,url,description,note,family,featured,sourceUrl. Categories one of Comedy, Theatre, Music, Art, Heritage, Oddities, Film. Include a brief honest note about age guidance and urgency. Verify facts using web search before inclusion."""
-payload={"model":os.getenv("OPENAI_MODEL","gpt-4.1-mini"),"tools":[{"type":"web_search_preview"}],"input":[{"role":"user","content":prompt}],"max_output_tokens":6000}
-key=os.environ.get("OPENAI_API_KEY")
-if not key:
-    sys.exit("OPENAI_API_KEY is missing; keeping the existing edition unchanged.")
-req=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"},method="POST")
-with urllib.request.urlopen(req,timeout=180) as res:
-    response=json.load(res)
-parts=[]
-for block in response.get("output",[]):
-    for item in block.get("content",[]):
-        if item.get("type")=="output_text":
-            parts.append(item.get("text",""))
-raw="\n".join(parts).strip()
-if raw.startswith("```"):
-    raw=re.sub(r"^\x60{3}(?:json)?\s*|\s*\x60{3}$","",raw).strip()
-obj=json.loads(raw)
-assert isinstance(obj.get("events"),list),"Missing events array"
-valid=[]
-seen=set()
-allowed={"Comedy","Theatre","Music","Art","Heritage","Oddities","Film"}
-for e in obj["events"]:
-    if not isinstance(e,dict):
-        continue
+ROOT = Path(__file__).resolve().parents[1]
+LONDON = ZoneInfo("Europe/London")
+CATEGORIES = {"Art","Comedy","Theatre","Music","Jazz","Heritage","Oddities","Film"}
+AGENT = "CultureScout/2.0 (+https://favour-moon.github.io/se-london-culture-scout/)"
+NEIGHBOURHOODS = ["Honor Oak","Forest Hill","Catford","Sydenham","Brockley","Crofton Park","Nunhead","Peckham","East Dulwich","Dulwich","Camberwell","Deptford","Lewisham","Greenwich","Blackheath","Crystal Palace","Beckenham","West Norwood"]
+def read(path): return json.loads(path.read_text(encoding="utf-8"))
+def write(path, data):
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(path)
+def norm(s): return re.sub(r"[^\w]+"," ",str(s).casefold()).strip()
+def identity(e): return (norm(e["title"]),norm(e["venue"]))
+def day(s): return dt.date.fromisoformat(s)
+def valid_url(s):
+    try: return urlsplit(s).scheme=="https" and bool(urlsplit(s).hostname)
+    except (TypeError,ValueError): return False
+def clean_text(s): return re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]*>"," ",str(s or "")))).strip()
+def session_key(s): return s["date"],s.get("startTime","")
+def valid_time(s): return isinstance(s,str) and bool(re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d",s))
+def check(raw,today,until):
+    if not isinstance(raw,dict): return None
+    e=dict(raw)
+    if not all(isinstance(e.get(k),str) and e[k].strip() for k in ("title","venue","area","description","date","url","sourceUrl")): return None
+    if e.get("category") not in CATEGORIES or not valid_url(e["url"]) or not valid_url(e["sourceUrl"]): return None
+    if e.get("availability") in ("sold_out","cancelled","postponed") or e.get("linkStatus")=="unverified": return None
     try:
-        d=dt.date.fromisoformat(e["date"])
-        link=e["url"]
-        source=e.get("sourceUrl",link)
-        if not (today<=d<=end and urlparse(link).scheme=="https" and urlparse(source).scheme=="https"):
-            continue
-        if e.get("category") not in allowed or not all(e.get(k) for k in ("title","venue","area","description")):
-            continue
-        identity=(e["title"].casefold(),e["date"])
-        if identity in seen:
-            continue
-        seen.add(identity)
-        valid.append({k:e.get(k) for k in ("title","date","venue","area","category","price","url","description","note","family","featured","sourceUrl")})
-    except (ValueError,KeyError,TypeError):
-        continue
-if len(valid)<5:
-    sys.exit(f"Only {len(valid)} valid events; refusing to replace last edition.")
-# Retain manually checked imagery only for the same event and venue. New
-# discoveries receive the shared category illustration until editorial review.
-previous = json.loads(Path("events.json").read_text(encoding="utf-8")) if Path("events.json").exists() else {}
-images = {(e.get("title"), e.get("venue")): e for e in previous.get("events", [])}
-for event in valid:
-    reviewed = images.get((event["title"], event["venue"]), {})
-    for field in ("imageUrl", "imageAlt", "imageKind", "imageCaption", "imageCredit", "imageSourceUrl", "imageVerifiedAt"):
-        if field in reviewed:
-            event[field] = reviewed[field]
-    event.setdefault("imageKind", "category")
-valid.sort(key=lambda x:x["date"])
-edition={"issue":"CULTURE SCOUT / "+today.strftime("%d %B %Y").upper(),"range":f"THREE WEEKS · {today.strftime('%d %b').upper()} – {end.strftime('%d %b %Y').upper()}","notice":"Research-generated weekly listings; check organiser pages for prices, ages and ticket availability before booking. Updated "+today.isoformat()+".","events":valid[:20]}
-Path("events.json").write_text(json.dumps(edition,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print("Wrote",len(edition["events"]),"events for",today)
+        start,end=day(e["date"]),day(e.get("endDate",e["date"]))
+        if end<start: return None
+        if e.get("sessions"):
+            sessions={}
+            for s in e["sessions"]:
+                d=day(s["date"])
+                if today<=d<=until:
+                    ss={"date":d.isoformat()}
+                    for k in ("startTime","endTime"):
+                        if valid_time(s.get(k)): ss[k]=s[k]
+                    sessions[session_key(ss)]=ss
+            if not sessions: return None
+            e["sessions"]=sorted(sessions.values(),key=session_key)
+            e["date"]=e["sessions"][0]["date"]; e["endDate"]=e["sessions"][-1]["date"]
+            e.pop("startTime",None)
+            e.pop("endTime",None)
+            e.pop("openDays",None)
+            e.pop("scheduleUnverified",None)
+        elif end<today or start>until: return None
+    except (TypeError,ValueError,KeyError): return None
+    e.setdefault("id","scout-"+hashlib.sha256("|".join(identity(e)).encode()).hexdigest()[:16])
+    e.setdefault("price","Check organiser")
+    e.setdefault("note","Check organiser for age guidance and ticket availability.")
+    e.setdefault("imageKind","category")
+    e.setdefault("family",False)
+    e.setdefault("hiddenGem",False)
+    e.setdefault("linkStatus","details")
+    return e
+def explicit(e):
+    if e.get("sessions"): return e["sessions"]
+    if e["date"]==e.get("endDate",e["date"]):
+        return [{k:e[k] for k in ("date","startTime","endTime") if k in e}]
+    return None
+def merge(old,new):
+    # Preserve stable IDs (saved events), reviewed imagery and precise editorial metadata.
+    a,b=explicit(old),explicit(new)
+    oldstamp=old.get("verifiedAt",""); newstamp=new.get("verifiedAt","")
+    prefer_new = newstamp>=oldstamp and (new.get("origin")!="structured" or old.get("origin")=="structured")
+    result={**old,**new} if prefer_new else {**new,**old}
+    result["id"]=old["id"]
+    for k in ("imageUrl","imageAlt","imageKind","imageCaption","imageCredit","imageSourceUrl","imageVerifiedAt"):
+        if old.get("imageKind") in ("event","venue") and new.get("imageKind") not in ("event","venue") and k in old: result[k]=old[k]
+    if a is not None and b is not None:
+        sessions={session_key(s):s for s in a+b}
+        # If a date has a timed listing, discard the less precise duplicate.
+        timed={s["date"] for s in sessions.values() if s.get("startTime")}
+        result["sessions"]=sorted((s for s in sessions.values() if s.get("startTime") or s["date"] not in timed),key=session_key)
+        result["date"]=result["sessions"][0]["date"]; result["endDate"]=result["sessions"][-1]["date"]
+        for k in ("startTime","endTime","openDays","scheduleUnverified"): result.pop(k,None)
+    elif a is None and b is None and not prefer_new:
+        result["date"]=old["date"]; result["endDate"]=old.get("endDate",old["date"])
+    return result
+def rank(events):
+    # Editorial evidence, not keyword inflation. Venue cap is a hard constraint on picks.
+    def score(e): return (40*bool(e.get("hiddenGem"))+15*bool(e.get("featured"))+5*(e.get("origin")!="structured")+3*bool(e.get("family")))
+    seen=Counter(); areas=Counter(); cats=Counter(); picks=[]
+    remaining=list(events)
+    while len(picks)<20:
+        pool=[e for e in remaining if seen[norm(e["venue"])]<2 and not e.get("scheduleUnverified") and e.get("linkStatus")=="details"]
+        if not pool: break
+        e=max(pool,key=lambda x:(score(x)-5*seen[norm(x["venue"])]-2*areas[x["area"]]-2*cats[x["category"]],x.get("verifiedAt",""),x["id"]))
+        picks.append(e); remaining.remove(e); seen[norm(e["venue"])]+=1; areas[e["area"]]+=1; cats[e["category"]]+=1
+    return picks
+
+class Page(HTMLParser):
+    def __init__(self): super().__init__(convert_charrefs=True); self.links=[]; self.objects=[]; self.script=None
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=="a" and attrs.get("href"): self.links.append(attrs["href"])
+        if tag=="script" and attrs.get("type","").lower()=="application/ld+json": self.script=[]
+    def handle_data(self,data):
+        if self.script is not None: self.script.append(data)
+    def handle_endtag(self,tag):
+        if tag=="script" and self.script is not None:
+            try: self.objects.append(json.loads("".join(self.script)))
+            except (ValueError,TypeError): pass
+            self.script=None
+def walk(x):
+    if isinstance(x,list):
+        for v in x: yield from walk(v)
+    elif isinstance(x,dict):
+        types=x.get("@type",[]); types=[types] if isinstance(types,str) else types
+        if any(isinstance(t,str) and t.split("/")[-1].endswith("Event") and t.split("/")[-1] not in ("EventSeries","BroadcastEvent") for t in types): yield x
+        for v in x.values():
+            if isinstance(v,(dict,list)): yield from walk(v)
+def parse_stamp(x):
+    if not isinstance(x,str): raise ValueError("Missing timestamp")
+    if len(x)==10: return day(x).isoformat(),None
+    d=dt.datetime.fromisoformat(x.replace("Z","+00:00"))
+    if d.tzinfo: d=d.astimezone(LONDON)
+    return d.date().isoformat(),d.strftime("%H:%M")
+def structured(raw,source,page_url,today,until):
+    # Never infer dates from page text, nor admission or age from category.
+    try:
+        status=str(raw.get("eventStatus",""))
+        if any(s in status for s in ("Cancelled","Postponed","Rescheduled","MovedOnline")): return None
+        location=raw.get("location")
+        if not isinstance(location,dict) or str(location.get("@type"))=="VirtualLocation": return None
+        date,time=parse_stamp(raw.get("startDate"))
+        end,finish=parse_stamp(raw.get("endDate") or raw["startDate"])
+        if end!=date: return None # a date range is not evidence of individual sessions
+        link=urljoin(page_url,raw.get("url") or page_url)
+        if urlsplit(link).hostname!=urlsplit(page_url).hostname: return None
+        if link.rstrip("/")==source["url"].rstrip("/"): return None # index isn't a detail page
+        offers=raw.get("offers",[]); offers=[offers] if isinstance(offers,dict) else offers
+        if offers and all(isinstance(o,dict) and str(o.get("availability","")).endswith("SoldOut") for o in offers): return None
+        if not raw.get("name") or not raw.get("description"): return None
+        e={"title":clean_text(raw["name"]),"date":date,"venue":source["venue"],"area":source["area"],"category":source["category"],"description":clean_text(raw["description"])[:360],"url":link,"sourceUrl":link,"verifiedAt":today.isoformat(),"origin":"structured","note":"Organiser event metadata; check age guidance and availability.","price":"Check organiser"}
+        if time: e["startTime"]=time
+        if finish and finish>str(time): e["endTime"]=finish
+        if raw.get("isAccessibleForFree") is True: e["price"]="Free"
+        return check(e,today,until)
+    except (ValueError,TypeError,KeyError,AttributeError): return None
+def crawl(source,today,until):
+    report={"name":source["name"],"area":source["area"],"worker":source["worker"],"url":source["url"],"pages":0,"events":0,"status":"manual research"}
+    if not source.get("crawl"): return [],report
+    found=[]
+    try:
+        domain=urlsplit(source["url"]); robot=urllib.robotparser.RobotFileParser()
+        req=urllib.request.Request(urlunsplit((domain.scheme,domain.netloc,"/robots.txt","","")),headers={"User-Agent":AGENT})
+        try:
+            with urllib.request.urlopen(req,timeout=8) as r: robot.parse(r.read(200000).decode("utf-8","replace").splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code!=404: raise
+            robot.parse([])
+        def fetch(url):
+            if not robot.can_fetch(AGENT,url): raise ValueError("robots denied")
+            with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":AGENT}),timeout=10) as r:
+                if urlsplit(r.geturl()).hostname!=domain.hostname: raise ValueError("redirected outside source")
+                data=r.read(2_000_000).decode("utf-8","replace")
+            parser=Page(); parser.feed(data); report["pages"]+=1
+            for obj in parser.objects:
+                for raw in walk(obj):
+                    e=structured(raw,source,url,today,until)
+                    if e: found.append(e)
+            return parser
+        first=fetch(source["url"])
+        links=[]
+        for href in first.links:
+            u=urljoin(source["url"],href); p=urlsplit(u)
+            if p.scheme=="https" and p.hostname==domain.hostname and re.search(r"/(?:events?|whats-on|exhibitions|shows|performances)/[^/]+",p.path) and not re.search(r"\.(?:jpg|pdf|png|svg)$",p.path,re.I):
+                u=urlunsplit((p.scheme,p.netloc,p.path,p.query,""))
+                if u not in links and u.rstrip("/")!=source["url"].rstrip("/"): links.append(u)
+        for link in links[:12]:
+            try: fetch(link)
+            except Exception: report["detailErrors"]=report.get("detailErrors",0)+1
+        report["status"]="parsed" if found else "no eligible structured events; editorial search needed"
+    except Exception as e: report["status"]="fetch failed: "+type(e).__name__
+    report["events"]=len(found); return found,report
+def compile_catalogue(today,previous,batches,crawled,coverage):
+    until=today+dt.timedelta(days=20); records={}; rejected=0
+    inputs=[("existing",previous.get("events",[]))]+[(b.get("worker","editorial"),b.get("events",[])) for b in batches]+[("crawler",crawled)]
+    for label,items in inputs:
+        for raw in items:
+            e=check(raw,today,until)
+            if not e: rejected+=1; continue
+            k=identity(e)
+            if k in records: records[k]=merge(records[k],e)
+            else: records[k]=e
+    events=sorted(records.values(),key=lambda e:(e["date"],e["title"]))
+    oldkeys={identity(e) for e in previous.get("events",[]) if isinstance(e,dict) and "title" in e and "venue" in e}
+    picks=rank(events); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
+    for e in events:
+        e["editorRank"]=pickids.get(e["id"])
+        e["newThisEdition"]=identity(e) not in oldkeys
+    quirky=sum(bool(e.get("hiddenGem")) for e in picks)
+    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
+    data={**previous,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat()}
+    return data,status
+def main():
+    parser=argparse.ArgumentParser(); parser.add_argument("--date",type=day);parser.add_argument("--offline",action="store_true");args=parser.parse_args()
+    today=args.date or dt.datetime.now(LONDON).date(); until=today+dt.timedelta(days=20)
+    previous=read(ROOT/"events.json"); batches=[read(p) for p in sorted((ROOT/"scout/inbox").glob("*.json"))]
+    sources=read(ROOT/"scout/sources.json")["sources"]; found=[]; coverage=[]
+    if not args.offline:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+            for items,report in pool.map(lambda s:crawl(s,today,until),sources):
+                found.extend(items);coverage.append(report)
+    else: coverage=[{"name":s["name"],"area":s["area"],"url":s["url"],"worker":s["worker"],"status":"not fetched (offline)","events":0} for s in sources]
+    output,status=compile_catalogue(today,previous,batches,found,coverage)
+    archive_path=ROOT/"research-archive.json"
+    archive=read(archive_path) if archive_path.exists() else {"pastEvents":[]}
+    archive_entries={(norm(e.get("title","")),norm(e.get("venue","")),e.get("date")):e for e in archive.get("pastEvents",[])}
+    for e in previous.get("events",[]):
+        if e.get("date") and e.get("endDate",e["date"])<today.isoformat():
+            archive_entries[(norm(e.get("title","")),norm(e.get("venue","")),e.get("date"))]=e
+    archive["pastEvents"]=sorted(archive_entries.values(),key=lambda e:e.get("date",""),reverse=True)
+    write(archive_path,archive)
+    write(ROOT/"events.json",output);write(ROOT/"scout/status.json",status)
+    print(json.dumps({k:v for k,v in status.items() if k not in ("sources","editorialBatches")},indent=2))
+if __name__=="__main__": main()

@@ -1,37 +1,33 @@
 # SE London Culture Scout
 
-An independent cultural field guide for Honor Oak Park and southeast London.
+Live guide: https://favour-moon.github.io/se-london-culture-scout/
 
-## Current status
-- Responsive website: `index.html`
-- Sourced launch edition: `events.json`
-- Sunday publishing workflow: `.github/workflows/refresh-events.yml`
-- Research script: `scripts/update_events.py`
-- Original poster artwork: **not yet uploaded**; the website currently displays its custom illustrated SVG skyline.
+## Key-free refresh architecture
 
-## Make the website public
-In **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, and save. Expected URL:
-https://favour-moon.github.io/se-london-culture-scout/
+**No OpenAI API key, API credits or separate AI billing.** GitHub Actions uses only its built-in repository token. Editorial discovery uses the existing ChatGPT scheduled research tasks. The previous paid-API script and secret dependency have been removed.
 
-## Enable automatic weekly research and publishing
-1. Create an OpenAI API key in your own OpenAI API account. This is a separate billed service from ChatGPT subscriptions. Set a spending limit.
-2. In this repository, go to **Settings → Secrets and variables → Actions → New repository secret**.
-3. Name the secret **OPENAI_API_KEY** and paste the key. Never put keys in code, README or `events.json`.
-4. In **Settings → Actions → General → Workflow permissions**, allow **Read and write permissions** for GitHub Actions.
-5. Open **Actions → Refresh Culture Scout events → Run workflow** for a test.
-6. Check the job output and confirm the site updates. The job is scheduled for **09:15 UTC each Sunday**, and can be delayed by GitHub Actions.
+- `scout/sources.json`: persistent source register; named leads without URLs require editorial resolution. Machine-readable venue programmes are opt-in. A successful fetch does not imply good coverage; missing structured data is logged.
+- `scout/inbox/*.json`: independent editorial batches. Each task writes its own file, with worker, researchedAt, coverage and events. Keep exact official dates, source links, prices and restrictions; no invented sessions, age or image. Do not write site HTML or overwrite another worker's batch.
+- `scripts/update_events.py`: crawls eligible sources concurrently using standard Python, obeying robots rules, then merges with inbox and previous catalogue. Validates URLs and dates, excludes expired records, groups explicit performances into one production, preserves reviewed image metadata and saved IDs, and archives finished productions. Unknown multi-day event schedules are not inferred from structured metadata.
+- `scout/status.json`: daily source-by-source results, worker coverage, area/category counts, and quality target (20 picks, at least 10 genuine hidden gems, at most two per venue). Shortfalls remain visible. HTTP errors or inaccessible sources never justify inventing listings.
+- `.github/workflows/refresh-events.yml`: daily 06:17 UTC, manual trigger, and on inbox/source/compiler changes; tests and publishes with up to three non-force attempts. GitHub may delay scheduled jobs. No secrets required.
+- The Pages site reads the public main-branch feed directly with a local fallback. This avoids dependence on a new Pages build for each bot commit (GitHub's built-in token does not trigger branch-based Pages rebuilds). Direct human/connector changes to site assets still deploy through existing Pages settings.
 
-The script researches using OpenAI's Responses API with web search, validates fields and dates, and refuses to replace the existing edition if fewer than five valid entries are returned. **This is a separate GitHub-based research job, not a direct export of the ChatGPT Sunday 8am automation.** Both can operate, but their results are not automatically merged.
+## Research batch format
 
-## Editorial caution
-The launch edition includes source links and organiser pages but is **not a live ticket inventory**. Dates and ages should be checked before booking. AI-assisted research can make mistakes, even when sourced.
+```json
+{"worker":"makers","researchedAt":"YYYY-MM-DD","coverage":[{"area":"Deptford","source":"official site","result":"checked, two eligible events"}],"events":[]}
+```
 
-## Data structure
-The site fetches `events.json`. Each event contains `date`, `title`, `venue`, `area`, `category`, `price`, `url`, `description`, `note`, `family`, `featured`, and `sourceUrl`.
+Events use the existing events.json schema: title, date, optional endDate or explicit sessions array of date/startTime/endTime, venue, area, category, price, URL/sourceUrl, description, note, verifiedAt, family, optional minAge, featured, hiddenGem, linkStatus and optional reviewed image fields. Use details for a direct event page, programme for a programme-only source. Never mark sold-out or cancelled events as bookable. Use scheduleUnverified for long-running events with unconfirmed opening days.
 
-## Event images
-All event surfaces use `event-media.js` and `event-media.css`: listings, weekly Top Ten, map listings/popups, After Dark, outing suggestions and archive. `node scripts/build-static.js` refreshes the saved cards and Top Ten, including when JavaScript or the feed is unavailable. The weekly workflow rebuilds that snapshot.
+## Testing
 
-Reviewed photos use `imageUrl`, `imageAlt`, `imageKind` (`event` or `venue`), `imageCaption`, `imageCredit`, `imageSourceUrl`, and `imageVerifiedAt`. Only select artwork linked to the exact event on the organiser page; never use a programme page’s default social image or an unrelated stock photo. Captions distinguish archive photography. Preserve photographer credits supplied by the organiser. External images remain hosted by their publishers.
+```sh
+python -m unittest discover -s scripts -p 'test_update_events.py'
+python scripts/update_events.py --offline
+node --check scout.js
+node scripts/build-static.js
+```
 
-Missing, rejected or failed photos reveal a labelled, inline category illustration. It has no external dependency and also works in the saved HTML without JavaScript. Newly researched events receive that illustration until imagery has been checked; weekly refreshes preserve reviewed images for matching event titles and venues.
+Offline mode runs the compiler without crawling and explicitly records that sources were not fetched. The website is an editorial guide, not live ticket inventory; confirm availability, dates and age guidance with organisers.
