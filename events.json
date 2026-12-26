@@ -754,11 +754,17 @@
       "origin": "editorial",
       "imageKind": "category",
       "minAge": 16,
-      "startTime": "19:30",
       "id": "scout-f05b7800061e9f94",
       "editorRank": 18,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2027-01-09"
     },
     {
       "title": "Lino Block Printing Workshop",
@@ -1241,12 +1247,18 @@
       "origin": "editorial",
       "imageKind": "category",
       "minAge": 16,
-      "startTime": "14:00",
-      "endTime": "16:30",
       "id": "scout-332cb936af6c6c60",
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "14:00",
+          "endTime": "16:30"
+        }
+      ],
+      "endDate": "2027-01-13"
     },
     {
       "title": "Jarman",
@@ -1404,12 +1416,18 @@
       "origin": "editorial",
       "imageKind": "category",
       "minAge": 16,
-      "startTime": "19:00",
-      "endTime": "21:00",
       "id": "scout-074bb9f538684fd0",
       "editorRank": 19,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Hokusai and the Art of Transformation",
@@ -1429,12 +1447,18 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "12:30",
-      "endTime": "13:30",
       "id": "scout-bf53a5cfaf70a233",
       "editorRank": 20,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "12:30",
+          "endTime": "13:30"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Open Decks",
@@ -1736,5 +1760,5 @@
     "scout-bf53a5cfaf70a233"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:38:17.630321+00:00"
+  "compiledAt": "2026-12-26T08:40:51.820564+00:00"
 }
