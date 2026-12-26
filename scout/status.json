@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 53,
-  "newCount": 28,
-  "filteredInputRecords": 24,
+  "catalogueCount": 59,
+  "newCount": 34,
+  "filteredInputRecords": 28,
   "top20Count": 20,
-  "top20HiddenGems": 10,
+  "top20HiddenGems": 11,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 53,
-    "quirkyPicks": 10,
+    "checkedEvents": 59,
+    "quirkyPicks": 11,
     "establishedPicks": 5,
     "areasCovered": 14,
     "emptyAreas": [
@@ -18,13 +18,15 @@
       "East Dulwich",
       "Beckenham"
     ],
-    "venues": 26,
-    "biggestVenueShare": 0.11,
+    "venues": 30,
+    "biggestVenueShare": 0.14,
     "categories": 7,
-    "foundByDiscovery": 1.0,
-    "newSourcesThisWeek": 1,
+    "foundByDiscovery": 0.76,
+    "newSourcesThisWeek": 2,
     "possibleDuplicates": 0,
     "notScored": [
+      "Blackheath Morris Men: Boxing Day Tour",
+      "Don't & Distant Planet: Warehouse Rave",
       "Peter and the Test Tube Babies",
       "Ska Vinyl Social",
       "Traditional Irish Music",
@@ -39,18 +41,18 @@
   "areas": {
     "Dulwich": 8,
     "Greenwich": 6,
-    "Forest Hill": 1,
+    "Forest Hill": 2,
     "Camberwell": 2,
     "Sydenham": 2,
-    "Lewisham": 6,
+    "Blackheath": 2,
+    "New Cross": 2,
+    "Lewisham": 8,
     "Nunhead": 4,
     "Brockley": 1,
     "Peckham": 5,
-    "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
-    "Crystal Palace": 1,
-    "Blackheath": 1,
+    "Crystal Palace": 2,
     "Crofton Park": 2,
     "Bankside": 1,
     "West Norwood": 1,
@@ -58,10 +60,10 @@
   },
   "categories": {
     "Art": 18,
-    "Oddities": 11,
+    "Oddities": 13,
+    "Heritage": 3,
+    "Music": 14,
     "Theatre": 7,
-    "Music": 11,
-    "Heritage": 2,
     "Jazz": 2,
     "Comedy": 2
   },
@@ -885,7 +887,7 @@
       "name": "Greenwich Historical Society",
       "area": "Greenwich",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.ghsoc.co.uk/programme/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -903,7 +905,7 @@
       "name": "Blackheath Society",
       "area": "Blackheath",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.blackheath.org/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1047,7 +1049,7 @@
       "name": "Friends of West Norwood Cemetery",
       "area": "West Norwood",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.fownc.org.uk/tours/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1285,6 +1287,15 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "Calico Projects",
+      "area": "Forest Hill",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/calico/2348518",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
@@ -1442,104 +1453,92 @@
     {
       "worker": "claude-requests",
       "researchedAt": "2026-12-26",
-      "count": 14,
-      "report": "Quick update for the next ten days: five events added in Lewisham, Nunhead and New Cross, and two ageing listings re-checked.",
+      "count": 27,
+      "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed.",
       "coverage": [
-        {
-          "area": "Peckham",
-          "source": "SET Social",
-          "outcome": "found",
-          "result": "six events in its own calendar, which an earlier run had passed over"
-        },
-        {
-          "area": "Peckham",
-          "source": "Theatre Peckham",
-          "outcome": "found",
-          "result": "one distinctive club night; price not on the page"
-        },
-        {
-          "area": "Peckham",
-          "source": "Flat Time House",
-          "outcome": "nothing",
-          "result": "closed over the winter break, no reopening date"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Place Mansion",
-          "outcome": "nothing",
-          "result": "children's theatre classes and a wellness workshop only"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Sydenham Film Club",
-          "outcome": "nothing",
-          "result": "January film not announced; last Thursday of the month"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Community Cinema",
-          "outcome": "nothing",
-          "result": "no screenings listed"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Local History Group, Southwark Pensioners' Centre",
-          "outcome": "nothing",
-          "result": "spring programme not announced yet"
-        },
-        {
-          "area": "Dulwich",
-          "source": "Dulwich Society",
-          "outcome": "nothing",
-          "result": "no January events yet"
-        },
         {
           "area": "Lewisham",
           "source": "Fox & Firkin",
           "outcome": "found",
-          "result": "two added; its existing listings are still on sale; two New Year parties sold out and left out"
+          "result": "three added; three ageing listings refreshed; two parties sold out and left out"
         },
         {
-          "area": "Nunhead",
-          "source": "The Ivy House",
+          "area": "Ladywell",
+          "source": "Ladywell Tavern",
           "outcome": "found",
-          "result": "two added"
+          "result": "New Year listing refreshed; monthly gypsy jazz not confirmed for January"
         },
         {
-          "area": "New Cross",
-          "source": "New Cross Inn",
+          "area": "Deptford",
+          "source": "Something Good Workshops",
           "outcome": "found",
-          "result": "one added"
-        },
-        {
-          "area": "Brockley",
-          "source": "Jack Studio Theatre",
-          "outcome": "found",
-          "result": "A Christmas Carol and Jarman re-checked"
+          "result": "mushroom workshop confirmed"
         },
         {
           "area": "Greenwich",
-          "source": "Royal Museums Greenwich",
+          "source": "Greenwich Historical Society",
           "outcome": "found",
-          "result": "ice rink re-checked, price no longer shown; another site lists a 2 January collections tour but the museum does not, so left out"
+          "result": "magic lantern evening on 27 January"
         },
         {
-          "area": "Catford",
-          "source": "Broadway Theatre",
+          "area": "Blackheath",
+          "source": "Blackheath Society",
           "outcome": "nothing",
-          "result": "pantomime only"
+          "result": "January talk is online only"
+        },
+        {
+          "area": "West Norwood",
+          "source": "Friends of West Norwood Cemetery",
+          "outcome": "found",
+          "result": "monthly tour added; start times are not on the page"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Calico Projects",
+          "outcome": "found",
+          "result": "free teenage writing club"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Comedy Cabaret",
+          "outcome": "found",
+          "result": "January date on sale, acts not announced"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Subway",
+          "outcome": "nothing",
+          "result": "no January open day announced yet"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "The Signal",
+          "outcome": "nothing",
+          "result": "no confirmed January dates for its monthly life drawing"
+        },
+        {
+          "area": "Honor Oak",
+          "source": "The Honor Oak comedy nights",
+          "outcome": "nothing",
+          "result": "no 2027 dates listed"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Sydenham Arts",
+          "outcome": "nothing",
+          "result": "no upcoming events on the page opened"
         },
         {
           "area": "Sydenham",
           "source": "Lewisham Libraries",
           "outcome": "failed",
-          "result": "page would not load; collage journal workshop not re-checked"
+          "result": "page would not load again; collage journal workshop not re-checked"
         },
         {
           "area": "All areas",
           "source": "Current top ten",
           "outcome": "found",
-          "result": "nine of ten re-checked with no changes found"
+          "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
         }
       ]
     },

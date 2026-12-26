@@ -171,14 +171,14 @@
     "xmas26-queen-s-house-ice-rink": {
       "source": "Royal Museums Greenwich programme",
       "firstSeen": "2026-11-17",
-      "checked": "",
+      "checked": "2026-12-26",
       "distinctive": false,
       "foundBy": null
     },
     "scout-d72c157095b0c68e": {
       "source": "Horniman Museum and Gardens",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "distinctive": false,
       "foundBy": null
     },
@@ -206,9 +206,9 @@
     "2026-12-26-juno-reactor-friends": {
       "source": "Fox & Firkin",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-13",
+      "checked": "2026-12-26",
       "distinctive": false,
-      "foundBy": null
+      "foundBy": "harvest"
     },
     "scout-5ea8046d4338c173": {
       "source": "Friends of Nunhead Cemetery",
@@ -220,23 +220,23 @@
     "2026-12-27-the-john-holt-tribute-show": {
       "source": "Fox & Firkin",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-13",
+      "checked": "2026-12-26",
       "distinctive": false,
-      "foundBy": null
+      "foundBy": "harvest"
     },
     "2026-12-08-a-christmas-carol": {
       "source": "Jack Studio Theatre",
       "firstSeen": "2026-12-26",
-      "checked": "2026-11-15",
+      "checked": "2026-12-26",
       "distinctive": false,
       "foundBy": null
     },
     "2026-12-29-the-filthy-six-a-filthy-soul-christmas": {
       "source": "Fox & Firkin",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-13",
+      "checked": "2026-12-26",
       "distinctive": false,
-      "foundBy": null
+      "foundBy": "harvest"
     },
     "scout-1998282db5720289": {
       "source": "SET Social",
@@ -248,9 +248,9 @@
     "2026-12-31-the-band-who-fell-to-earth": {
       "source": "Ladywell Tavern",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-16",
+      "checked": "2026-12-26",
       "distinctive": false,
-      "foundBy": null
+      "foundBy": "harvest"
     },
     "scout-82c13a455460b04f": {
       "source": "Creekside Discovery Centre",
@@ -262,9 +262,9 @@
     "needlefelt-mushroom": {
       "source": "Something Good Workshops",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-13",
+      "checked": "2026-12-26",
       "distinctive": false,
-      "foundBy": null
+      "foundBy": "harvest"
     },
     "scout-aae7d0dcd1a81dab": {
       "source": "SET Social",
@@ -496,6 +496,83 @@
       "checked": "2026-12-25",
       "distinctive": false,
       "foundBy": null
+    },
+    "scout-d5061d8539bee6a1": {
+      "source": "Blackheath Morris Men",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-2626e44927b57835": {
+      "source": null,
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-fbfebb21710dbb27": {
+      "source": "New Cross Inn",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-da31a0ed50388e88": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-f754e367eb2c40c1": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-22",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-aff480410051ba21": {
+      "source": "The Ivy House",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-6502e6bb8b27f2c6": {
+      "source": "The Ivy House",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-d2e64637bc80efb8": {
+      "source": null,
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-2c789128299b2d9b": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-19424cc170c947e5": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-28430742a2b6c337": {
+      "source": "Forest Hill Library",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
     }
   },
   "sources": {
@@ -517,7 +594,7 @@
       "specialism": "Heritage",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-25",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -555,8 +632,8 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-25",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 6,
       "distinctive": 2,
@@ -568,11 +645,11 @@
       "area": "Lewisham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-25",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 10,
-      "distinctive": 0,
+      "verified": 14,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -595,7 +672,7 @@
       "specialism": "Theatre",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-25",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -620,9 +697,9 @@
       "area": "Lewisham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-26",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -803,9 +880,9 @@
       "specialism": "Oddities",
       "firstSeen": null,
       "lastSearched": null,
-      "lastSuccess": null,
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -841,7 +918,7 @@
       "area": "Forest Hill",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -958,7 +1035,7 @@
       "area": "Sydenham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1101,10 +1178,10 @@
       "area": "Nunhead",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 2,
+      "verified": 4,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1543,8 +1620,8 @@
       "area": "Lewisham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-16",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 2,
       "distinctive": 0,
@@ -1582,8 +1659,8 @@
       "area": "Greenwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1647,8 +1724,8 @@
       "area": "Greenwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1673,7 +1750,7 @@
       "area": "Blackheath",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1764,7 +1841,7 @@
       "area": "Crystal Palace",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1881,8 +1958,8 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1999,7 +2076,7 @@
       "specialism": "Heritage",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-25",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 2,
@@ -2102,8 +2179,8 @@
       "area": "Beckenham",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2214,6 +2291,32 @@
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
+    },
+    "New Cross Inn": {
+      "area": "New Cross",
+      "specialism": "punk and hardcore gigs",
+      "firstSeen": "2026-12-26",
+      "lastSearched": null,
+      "lastSuccess": "2026-12-26",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Calico Projects": {
+      "area": "Forest Hill",
+      "specialism": "teenage creative writing",
+      "firstSeen": "2026-12-26",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
     }
   },
   "searches": {
@@ -2282,6 +2385,138 @@
       "area": "Beckenham",
       "last": "2026-12-26",
       "found": 0
+    },
+    "boxing day live music pub peckham nunhead deptford new cross lewisham": {
+      "query": "Boxing Day live music pub Peckham Nunhead Deptford New Cross Lewisham",
+      "area": "Deptford",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "boxing day guided walk morris mummers greenwich blackheath dulwich": {
+      "query": "Boxing Day guided walk morris mummers Greenwich Blackheath Dulwich",
+      "area": "Blackheath",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "boxing day pub live jazz folk vinyl crystal palace west norwood forest hill brockley": {
+      "query": "Boxing Day pub live jazz folk vinyl Crystal Palace West Norwood Forest Hill Brockley",
+      "area": "Crystal Palace",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "boxing day repertory film peckhamplex catford mews everyman crystal palace": {
+      "query": "Boxing Day repertory film Peckhamplex Catford Mews Everyman Crystal Palace",
+      "area": "Peckham",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "deptford boxing day gig matchstick piehouse bunker club buster mantis bird s nest": {
+      "query": "Deptford Boxing Day gig Matchstick Piehouse Bunker Club Buster Mantis Bird's Nest",
+      "area": "Deptford",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "crystal palace boxing day jazz comedy market walk se19": {
+      "query": "Crystal Palace Boxing Day jazz comedy market walk SE19",
+      "area": "Crystal Palace",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "dulwich peckham camberwell boxing day swim carols folk session open studio": {
+      "query": "Dulwich Peckham Camberwell Boxing Day swim carols folk session open studio",
+      "area": "Dulwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "west norwood streatham herne hill boxing day live jazz blues pub": {
+      "query": "West Norwood Streatham Herne Hill Boxing Day live jazz blues pub",
+      "area": "West Norwood",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "basement archive access new cross learning": {
+      "query": "Basement Archive access New Cross Learning",
+      "area": "Deptford",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "crystal palace folk club storytelling supper talk subway tour": {
+      "query": "Crystal Palace folk club storytelling supper talk subway tour",
+      "area": "Crystal Palace",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "friends of west norwood cemetery tour january": {
+      "query": "Friends of West Norwood Cemetery tour January",
+      "area": "West Norwood",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "forest hill se23 comedy night pub january": {
+      "query": "Forest Hill SE23 comedy night pub January",
+      "area": "Forest Hill",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "brockley jazz night choir film screening wassail hilly fields": {
+      "query": "Brockley jazz night choir film screening wassail Hilly Fields",
+      "area": "Brockley",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "blackheath and greenwich history society talk january": {
+      "query": "Blackheath and Greenwich history society talk January",
+      "area": "Blackheath",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "good ship comedy the honor oak": {
+      "query": "Good Ship Comedy The Honor Oak",
+      "area": "Honor Oak",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "catford bridge tavern blythe hill tavern folk jazz comedy": {
+      "query": "Catford Bridge Tavern Blythe Hill Tavern folk jazz comedy",
+      "area": "Catford",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "east dulwich tavern christ church workshop talk gig": {
+      "query": "East Dulwich Tavern Christ Church workshop talk gig",
+      "area": "East Dulwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "portico gallery south london makerspace west norwood": {
+      "query": "Portico Gallery South London Makerspace West Norwood",
+      "area": "West Norwood",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "new year s day guided local history walk dulwich sydenham hill": {
+      "query": "New Year's Day guided local history walk Dulwich Sydenham Hill",
+      "area": "Dulwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "st hilda s crofton park concert january": {
+      "query": "St Hilda's Crofton Park concert January",
+      "area": "Crofton Park",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "forest hill pottery printmaking ukulele shape note ceilidh": {
+      "query": "Forest Hill pottery printmaking ukulele shape-note ceilidh",
+      "area": "Forest Hill",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "stanley arts south norwood jazz club cabaret film": {
+      "query": "Stanley Arts South Norwood jazz club cabaret film",
+      "area": "Crystal Palace",
+      "last": "2026-12-26",
+      "found": 0
     }
   },
   "areas": {
@@ -2289,7 +2524,15 @@
     "Catford": "2026-12-26",
     "Peckham": "2026-12-26",
     "East Dulwich": "2026-12-26",
-    "Beckenham": "2026-12-26"
+    "Beckenham": "2026-12-26",
+    "Deptford": "2026-12-26",
+    "Blackheath": "2026-12-26",
+    "Crystal Palace": "2026-12-26",
+    "Dulwich": "2026-12-26",
+    "West Norwood": "2026-12-26",
+    "Forest Hill": "2026-12-26",
+    "Brockley": "2026-12-26",
+    "Crofton Park": "2026-12-26"
   },
   "audits": {},
   "lessons": {
@@ -2340,15 +2583,15 @@
   },
   "history": {
     "2026-12-26": {
-      "checkedEvents": 46,
-      "quirkyPicks": 10,
+      "checkedEvents": 59,
+      "quirkyPicks": 11,
       "establishedPicks": 5,
       "areasCovered": 14,
-      "venues": 25,
-      "biggestVenueShare": 0.12,
+      "venues": 30,
+      "biggestVenueShare": 0.14,
       "categories": 7,
-      "foundByDiscovery": 1.0,
-      "newSourcesThisWeek": 0,
+      "foundByDiscovery": 0.76,
+      "newSourcesThisWeek": 2,
       "possibleDuplicates": 0,
       "estimatedRecall": null,
       "auditErrorRate": null,

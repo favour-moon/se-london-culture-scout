@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 53 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 59 unique productions; 11 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -47,7 +47,14 @@
         "local": 1,
         "teens": 3,
         "why": ""
-      }
+      },
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01"
+      ]
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -101,10 +108,10 @@
       "hiddenGem": false,
       "featured": true,
       "family": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "origin": "editorial",
       "linkStatus": "details",
-      "note": "Exhibition welcomes everyone; check museum opening days and holiday closures.",
+      "note": "Museum closed 24 to 26 December; only the gardens open on 26 December.",
       "imageKind": "category",
       "minAge": 0,
       "endDate": "2027-11-25",
@@ -119,7 +126,12 @@
         "local": 3,
         "teens": 2,
         "why": ""
-      }
+      },
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ]
     },
     {
       "id": "2026-12-11-kang-seung-lee-weeds-of-cultivation",
@@ -200,6 +212,69 @@
         "teens": 1,
         "why": ""
       }
+    },
+    {
+      "title": "Blackheath Morris Men: Boxing Day Tour",
+      "category": "Heritage",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "Price not stated",
+      "url": "https://www.blackheathmorris.com/",
+      "sourceUrl": "https://www.blackheathmorris.com/",
+      "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
+      "venue": "The Princess of Wales",
+      "area": "Blackheath",
+      "linkStatus": "programme",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": true,
+      "featured": true,
+      "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated.",
+      "endDate": "2026-12-26",
+      "id": "scout-d5061d8539bee6a1",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Don't & Distant Planet: Warehouse Rave",
+      "category": "Music",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "23:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£8–£20",
+      "url": "https://ra.co/events/2607156",
+      "sourceUrl": "https://ra.co/events/2607156",
+      "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
+      "venue": "Venue MOT",
+      "area": "New Cross",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "featured": false,
+      "minAge": 18,
+      "note": "18+. Runs until 6am. Check remaining tickets before travelling.",
+      "endDate": "2026-12-26",
+      "id": "scout-2626e44927b57835",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "id": "scout-jack-and-the-beanstalk",
@@ -324,19 +399,18 @@
       "venue": "Fox & Firkin",
       "area": "Lewisham",
       "category": "Music",
-      "price": "£15–£22",
-      "url": "https://foxfirkin.com/events/",
-      "sourceUrl": "https://foxfirkin.com/events/",
-      "description": "Electronic music performance.",
-      "startTime": "20:00",
-      "note": "Age admission not confirmed; check organiser before booking.",
+      "price": "£15–£22 plus booking fee",
+      "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "description": "A 90-minute live set spanning three decades of electronic music, plus an outdoor chill-out garden.",
+      "note": "Runs until 4am. £15 tickets have sold out. Age guidance not stated. Check with the venue before bringing under-18s.",
       "family": false,
       "minAge": null,
       "featured": true,
       "hiddenGem": false,
       "newThisEdition": false,
       "linkStatus": "details",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-26",
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
@@ -348,7 +422,17 @@
         "local": 1,
         "teens": 0,
         "why": ""
-      }
+      },
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "20:00",
+          "endTime": "04:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2026-12-26",
+      "foundBy": "harvest"
     },
     {
       "title": "Nunhead Cemetery General Tour",
@@ -381,7 +465,7 @@
       "sessionsComplete": true,
       "endDate": "2027-01-31",
       "id": "scout-5ea8046d4338c173",
-      "editorRank": 11,
+      "editorRank": 12,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "editorial": {
@@ -400,19 +484,18 @@
       "venue": "Fox & Firkin",
       "area": "Lewisham",
       "category": "Music",
-      "price": "£12–£15",
-      "url": "https://foxfirkin.com/events/",
-      "sourceUrl": "https://foxfirkin.com/events/",
-      "description": "Live tribute to the Jamaican reggae singer.",
-      "startTime": "19:00",
-      "note": "Age admission not confirmed; check organiser before booking.",
+      "price": "£15 plus booking fee",
+      "url": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
+      "description": "Michael Mendez sings John Holt, from The Paragons to the solo hits.",
+      "note": "Over-14s admitted with an adult. Early tickets have sold out.",
       "family": false,
-      "minAge": null,
+      "minAge": 14,
       "featured": true,
       "hiddenGem": false,
       "newThisEdition": false,
       "linkStatus": "details",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-26",
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
@@ -424,7 +507,16 @@
         "local": 1,
         "teens": 0,
         "why": ""
-      }
+      },
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "startTime": "19:00",
+          "endTime": "00:00"
+        }
+      ],
+      "foundBy": "harvest",
+      "endDate": "2026-12-27"
     },
     {
       "date": "2026-12-28",
@@ -493,19 +585,18 @@
       "venue": "Fox & Firkin",
       "area": "Lewisham",
       "category": "Jazz",
-      "price": "£10",
-      "url": "https://foxfirkin.com/events/",
-      "sourceUrl": "https://foxfirkin.com/events/",
-      "description": "Soul-jazz ensemble festive show.",
-      "startTime": "19:00",
-      "note": "Age admission not confirmed; check organiser before booking.",
+      "price": "£10 plus booking fee",
+      "url": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+      "description": "Horn-led soul jazz with organ, funk, blues and Latin boogaloo, plus a DJ playing soul 45s.",
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
       "family": false,
       "minAge": null,
       "featured": true,
       "hiddenGem": false,
       "newThisEdition": false,
       "linkStatus": "details",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-26",
       "imageKind": "category",
       "imageAlt": "Jazz illustration",
       "imageCaption": "Category illustration · event photo unavailable",
@@ -517,7 +608,16 @@
         "local": 2,
         "teens": 0,
         "why": ""
-      }
+      },
+      "sessions": [
+        {
+          "date": "2026-12-29",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        }
+      ],
+      "foundBy": "harvest",
+      "endDate": "2026-12-29"
     },
     {
       "title": "Peckham Chess Club",
@@ -596,18 +696,18 @@
       "area": "Ladywell",
       "category": "Music",
       "price": "Free",
-      "description": "New Year's Eve Bowie tribute, music from 9pm.",
-      "url": "https://www.ladywell.pub/whatson",
-      "sourceUrl": "https://www.ladywell.pub/whatson",
-      "linkStatus": "programme",
-      "note": "Age guidance and availability not confirmed; check organiser.",
+      "description": "A David Bowie tribute sees in the New Year at a local pub.",
+      "url": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+      "sourceUrl": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+      "linkStatus": "details",
+      "note": "Open until 2am. Tables can be booked. Age guidance not stated. Check with the venue before bringing under-18s.",
       "family": false,
       "minAge": null,
       "hiddenGem": false,
       "featured": false,
       "newThisEdition": false,
-      "verifiedAt": "2026-12-16",
-      "imageKind": "illustration",
+      "verifiedAt": "2026-12-26",
+      "imageKind": "category",
       "editorRank": null,
       "editorial": {
         "originality": 1,
@@ -616,7 +716,14 @@
         "local": 3,
         "teens": 0,
         "why": ""
-      }
+      },
+      "sessions": [
+        {
+          "date": "2026-12-31",
+          "startTime": "21:00"
+        }
+      ],
+      "foundBy": "harvest"
     },
     {
       "title": "Creekside Low Tide Walk",
@@ -638,7 +745,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-82c13a455460b04f",
-      "editorRank": 16,
+      "editorRank": 18,
       "newThisEdition": false,
       "sessions": [
         {
@@ -658,6 +765,45 @@
       }
     },
     {
+      "title": "New Year's Day Open Mic Special",
+      "category": "Music",
+      "date": "2027-01-01",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "startTime": "18:00",
+          "endTime": "23:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://www.designmynight.com/london/pubs/crystal-palace/the-white-hart-crystal-palace/new-years-day-open-mic-special",
+      "sourceUrl": "https://www.designmynight.com/london/pubs/crystal-palace/the-white-hart-crystal-palace/new-years-day-open-mic-special",
+      "description": "A relaxed pub open mic to start the year. Musicians, singers and listeners of any experience are welcome.",
+      "venue": "The White Hart",
+      "area": "Crystal Palace",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "18+.",
+      "minAge": 18,
+      "endDate": "2027-01-01",
+      "id": "scout-d2e64637bc80efb8",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 4,
+        "local": 3,
+        "teens": 0,
+        "why": "An open mic for all comers on New Year's Day."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "id": "needlefelt-mushroom",
       "date": "2027-01-02",
       "title": "Needlefelt a Mushroom",
@@ -665,16 +811,16 @@
       "area": "Deptford",
       "category": "Art",
       "price": "£35",
-      "description": "Create a soft sculptural mushroom from loose fibres.",
+      "description": "Create a soft sculptural mushroom from loose fibres. No experience needed.",
       "url": "https://learn.london/class/make-a-needlefelt-mushroom-something-good-workshops?session=veO0Jn5FQP6tQ0cDQq9E",
-      "sourceUrl": "https://www.somethinggoodworkshops.co.uk/workshops/christmas-workshops",
+      "sourceUrl": "https://learn.london/class/make-a-needlefelt-mushroom-something-good-workshops?session=veO0Jn5FQP6tQ0cDQq9E",
       "minAge": null,
       "family": false,
       "featured": true,
       "hiddenGem": false,
       "newThisEdition": false,
-      "verifiedAt": "2026-12-13",
-      "note": "Minimum age unconfirmed; additional session 2 January at 14:00.",
+      "verifiedAt": "2026-12-26",
+      "note": "Age guidance and remaining places not stated.",
       "linkStatus": "details",
       "imageKind": "category",
       "imageAlt": "Art illustration",
@@ -683,7 +829,8 @@
       "sessions": [
         {
           "date": "2027-01-02",
-          "startTime": "14:00"
+          "startTime": "14:00",
+          "endTime": "16:30"
         }
       ],
       "editorRank": null,
@@ -694,7 +841,8 @@
         "local": 3,
         "teens": 3,
         "why": ""
-      }
+      },
+      "foundBy": "harvest"
     },
     {
       "title": "Ska Vinyl Social",
@@ -853,7 +1001,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-7108ca558d9cd470",
-      "editorRank": 12,
+      "editorRank": 13,
       "newThisEdition": false,
       "sessions": [
         {
@@ -891,7 +1039,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-87d0ccffbe58d833",
-      "editorRank": 13,
+      "editorRank": 14,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1086,6 +1234,45 @@
       }
     },
     {
+      "title": "Our Latin Thing with Orquesta Mambarito",
+      "category": "Music",
+      "date": "2027-01-08",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "20:00",
+          "endTime": "03:00"
+        }
+      ],
+      "price": "£10–£15 plus booking fee",
+      "url": "https://foxfirkin.com/event/our-latin-thing-w-orquesta-mambarito-live-8th-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/our-latin-thing-w-orquesta-mambarito-live-8th-january-2027/",
+      "description": "A 13-piece salsa band plays 1970s tracks from New York, Colombia and Puerto Rico, with DJs into the early hours.",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "18+. The £5 and £8 early tickets have sold out.",
+      "minAge": 18,
+      "endDate": "2027-01-08",
+      "id": "scout-2c789128299b2d9b",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 3,
+        "local": 2,
+        "teens": 0,
+        "why": "A 13-piece band playing 1970s salsa in a Lewisham pub."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "The Fae, The Weird and the Inside",
       "date": "2027-01-08",
       "venue": "Bell House",
@@ -1191,7 +1378,7 @@
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
       "id": "scout-89f75286693eac5a",
-      "editorRank": 10,
+      "editorRank": 11,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1345,7 +1532,7 @@
       "note": "Tour conducted in BSL; check access and booking requirements.",
       "imageKind": "category",
       "id": "scout-3d6b45ea6cdbff18",
-      "editorRank": 15,
+      "editorRank": 16,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1383,7 +1570,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-6df84fdeac6aa5bc",
-      "editorRank": 7,
+      "editorRank": 10,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1478,6 +1665,46 @@
       }
     },
     {
+      "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+      "category": "Oddities",
+      "date": "2027-01-10",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "startTime": "19:00",
+          "endTime": "01:00"
+        }
+      ],
+      "price": "£8–£20 plus booking fee",
+      "url": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+      "sourceUrl": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+      "description": "DJs and serious dressing up to help save Prangsta, the New Cross costume studio, which may close without the money. All ticket sales go to the appeal.",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "18+. Runs until 1am. Prangsta also hires out costumes.",
+      "minAge": 18,
+      "featured": true,
+      "endDate": "2027-01-10",
+      "id": "scout-19424cc170c947e5",
+      "imageKind": "category",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 3,
+        "rarity": 5,
+        "local": 5,
+        "teens": 0,
+        "why": "A one-night dress-up party to save a New Cross costume studio that may close."
+      },
+      "editorRank": 7,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "An Audience with Jo Brand",
       "date": "2027-01-11",
       "venue": "Greenwich Theatre",
@@ -1496,7 +1723,7 @@
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
       "id": "scout-b4a9c8bd15a86905",
-      "editorRank": 19,
+      "editorRank": 20,
       "addedAt": "2026-12-25",
       "newThisEdition": false,
       "sessions": [
@@ -1613,7 +1840,7 @@
       "startTime": "20:00",
       "endTime": "22:15",
       "id": "scout-372021cb645223c5",
-      "editorRank": 18,
+      "editorRank": 19,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "editorial": {
@@ -2083,7 +2310,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-074bb9f538684fd0",
-      "editorRank": 14,
+      "editorRank": 15,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -2161,7 +2388,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-1c44726666408951",
-      "editorRank": 20,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -2178,6 +2405,47 @@
         "teens": 0,
         "why": ""
       }
+    },
+    {
+      "title": "Teens Creative Writing Club",
+      "category": "Oddities",
+      "date": "2027-01-14",
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "17:00",
+          "endTime": "19:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://www.tickettailor.com/events/calico/2348518",
+      "sourceUrl": "https://www.tickettailor.com/events/calico/2348518",
+      "description": "A free monthly club for young writers: warm-ups, techniques, writing time and friendly feedback, with snacks. Last year's members were published in a pamphlet.",
+      "venue": "Forest Hill Library",
+      "area": "Forest Hill",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": true,
+      "note": "For ages 14 to 18, any experience. Held on the second Thursday of each month; confirm the January date when booking.",
+      "minAge": 14,
+      "recurring": true,
+      "featured": true,
+      "endDate": "2027-01-14",
+      "id": "scout-28430742a2b6c337",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 1,
+        "local": 4,
+        "teens": 5,
+        "why": "A free library writing club run for 14 to 18-year-olds, whose members have been published in a pamphlet."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     }
   ],
   "venues": {
@@ -2453,6 +2721,55 @@
         -0.03715
       ],
       "address": "323 New Cross Road, London SE14 6AS"
+    },
+    "The Princess of Wales": {
+      "coordinates": [
+        51.46935,
+        0.01042
+      ],
+      "address": "1a Montpelier Row, Blackheath, London SE3 0RL"
+    },
+    "Venue MOT": {
+      "coordinates": [
+        51.48492,
+        -0.04842
+      ],
+      "address": "Orion Business Centre, Surrey Canal Road, London SE14 5RT"
+    },
+    "The Trafalgar Tavern": {
+      "coordinates": [
+        51.48459,
+        -0.00417
+      ],
+      "address": "Park Row, Greenwich, London SE10 9NW"
+    },
+    "St George's Church Hall": {
+      "coordinates": [
+        51.41042,
+        -0.02286
+      ],
+      "address": "25-27 Albemarle Road, Beckenham BR3 5HZ"
+    },
+    "Forest Hill Library": {
+      "coordinates": [
+        51.43576,
+        -0.05605
+      ],
+      "address": "Forest Hill Library, London SE23 3HZ"
+    },
+    "West Norwood Cemetery": {
+      "coordinates": [
+        51.43281,
+        -0.09796
+      ],
+      "address": "West Norwood Cemetery, London"
+    },
+    "The White Hart": {
+      "coordinates": [
+        51.4172,
+        -0.08133
+      ],
+      "address": "96 Church Road, London SE19 2EZ"
     }
   },
   "editorPicks": [
@@ -2462,21 +2779,21 @@
     "scout-b8cc0cd46e6cf133",
     "scout-0b5e7749fbe60ed6",
     "scout-3934332f968c9a17",
-    "scout-6df84fdeac6aa5bc",
+    "scout-19424cc170c947e5",
     "scout-0ff98b6bbac92eed",
     "scout-f05b7800061e9f94",
+    "scout-6df84fdeac6aa5bc",
     "scout-89f75286693eac5a",
     "scout-5ea8046d4338c173",
     "scout-7108ca558d9cd470",
     "scout-87d0ccffbe58d833",
     "scout-074bb9f538684fd0",
     "scout-3d6b45ea6cdbff18",
-    "scout-82c13a455460b04f",
     "scout-67afdbbaf7cc35e4",
+    "scout-82c13a455460b04f",
     "scout-372021cb645223c5",
-    "scout-b4a9c8bd15a86905",
-    "scout-1c44726666408951"
+    "scout-b4a9c8bd15a86905"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:57:01.118942+00:00"
+  "compiledAt": "2026-12-26T11:40:28.712137+00:00"
 }
