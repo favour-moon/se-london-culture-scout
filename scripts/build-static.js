@@ -23,5 +23,5 @@ if(old){
  const markup='<div id="editorPicks" class="pick"><div class="eyebrow">THE EDITOR’S TOP TEN</div><h3>Recommended outings this week · through '+esc(end)+'</h3><div class="pick-list">'+picks.slice(0,10).map(e=>'<article class="pick-item">'+media.html(e)+'<div><h4>'+esc(e.title)+'</h4><p>'+esc(dates(e))+'</p><p>📍 '+esc(e.location||e.venue+', '+e.area)+'</p><a href="'+link(e)+'" target="_blank" rel="noopener noreferrer">Event details ↗</a></div></article>').join('')+'</div></div><section id="specials">';
  html=html.replace(old[0],markup);
 }
-html=html.replace(/\d+ DISCOVERIES · FILTERS LOADING…/,current.length+' DISCOVERIES · FILTERS LOADING…');
+html=html.replace(/\d+ CURRENT DISCOVERIES/,current.length+' CURRENT DISCOVERIES').replace(/\d+ DISCOVERIES · FILTERS LOADING…/,current.length+' DISCOVERIES · FILTERS LOADING…');
 fs.writeFileSync('index.html',html);console.log('Saved HTML:',current.length,'cards with images');

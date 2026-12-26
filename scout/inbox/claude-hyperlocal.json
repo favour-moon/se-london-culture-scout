@@ -1,0 +1,298 @@
+{
+  "worker": "claude-hyperlocal",
+  "researchedAt": "2026-12-26",
+  "coverage": [
+    {
+      "area": "Nunhead",
+      "source": "nunheadcemetery.org.uk guided tours",
+      "result": "three January-window tours"
+    },
+    {
+      "area": "Dulwich",
+      "source": "bellhouse.co.uk/upcoming-events",
+      "result": "19 January listings read, in-person public ones checked individually"
+    },
+    {
+      "area": "Dulwich",
+      "source": "wildlondon.org.uk winter events",
+      "result": "Wassail confirmed; 31 January folklore walk excluded because it is only for residents of named streets"
+    },
+    {
+      "area": "Greenwich",
+      "source": "sitp.online/sitp/greenwich",
+      "result": "January talk confirmed"
+    },
+    {
+      "area": "Greenwich",
+      "source": "rmg.co.uk Maritime Collections Centre",
+      "result": "14 January tour confirmed"
+    },
+    {
+      "area": "West Norwood",
+      "source": "norwoodsociety.co.uk",
+      "result": "21 January talk has no title or venue on the page; not published"
+    },
+    {
+      "area": "Lewisham",
+      "source": "libraries.lewisham.gov.uk",
+      "result": "page could not be read; retry"
+    },
+    {
+      "area": "Forest Hill",
+      "source": "horniman.ac.uk/whats-on",
+      "result": "only an old stored copy was readable; nothing used"
+    }
+  ],
+  "events": [
+    {
+      "title": "Nunhead Cemetery General Tour",
+      "date": "2026-12-27",
+      "venue": "Nunhead Cemetery",
+      "area": "Nunhead",
+      "category": "Heritage",
+      "description": "Volunteer-led wander through one of London's great overgrown Victorian cemeteries, with its monuments and stories.",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "price": "Free (donation suggested)",
+      "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "14:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Nunhead Cemetery: Cemetery Symbols Tour",
+      "date": "2027-01-17",
+      "venue": "Nunhead Cemetery",
+      "area": "Nunhead",
+      "category": "Heritage",
+      "description": "A themed tour decoding the symbols carved on Nunhead's Victorian graves.",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "price": "Free (donation suggested)",
+      "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "14:00"
+    },
+    {
+      "title": "Wassail Day at the Village Orchard Dulwich",
+      "date": "2027-01-09",
+      "venue": "Dulwich Village Orchard",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "Wake the apple trees with a traditional wassail: toast pinned to branches, bird feeders and live folk from Larkin' the Woods.",
+      "url": "https://www.wildlondon.org.uk/events/2027-01-09-wassail-day-village-orchard-dulwich",
+      "sourceUrl": "https://www.wildlondon.org.uk/events/2027-01-09-wassail-day-village-orchard-dulwich",
+      "price": "Free (donations welcome)",
+      "note": "Folk band 1.30pm to 2.30pm. Under-18s with an adult. The orchard can be very muddy.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:00",
+      "endTime": "15:30"
+    },
+    {
+      "title": "Bankside Twelfth Night with The Lions Part",
+      "date": "2027-01-10",
+      "venue": "Shakespeare's Globe, Bankside",
+      "area": "Bankside",
+      "category": "Oddities",
+      "description": "The Holly Man arrives over the Thames, mummers wassail the river and a St George folk combat play follows, before dancing at Borough Yards. Worth the trip beyond SE London.",
+      "url": "https://thelionspart.co.uk/twelfthnight/",
+      "sourceUrl": "https://thelionspart.co.uk/twelfthnight/",
+      "price": "Free",
+      "note": "Starts at midday outside Shakespeare's Globe. Age guidance not stated. Voluntary donations welcome.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:00"
+    },
+    {
+      "title": "Doodles in the Dark: An Artist's Guide to Lucid Dreaming",
+      "date": "2027-01-11",
+      "venue": "The Plume of Feathers",
+      "area": "Greenwich",
+      "category": "Oddities",
+      "description": "Artist Dave Green on drawing inside lucid dreams, at Greenwich Skeptics in the Pub.",
+      "url": "https://sitp.online/sitp/greenwich/",
+      "sourceUrl": "https://sitp.online/sitp/greenwich/",
+      "price": "Free (£4 donation suggested)",
+      "note": "Held in a pub; age guidance not stated, so check before bringing teenagers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:30"
+    },
+    {
+      "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
+      "date": "2027-01-14",
+      "venue": "Prince Philip Maritime Collections Centre",
+      "area": "Kidbrooke",
+      "category": "Heritage",
+      "description": "Go inside the store that holds much of Royal Museums Greenwich's 2.5 million objects and meet the conservation team.",
+      "url": "https://www.rmg.co.uk/whats-on/prince-philip-maritime-collections-centre/behind-scenes-tours-conservation-collections",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/prince-philip-maritime-collections-centre/behind-scenes-tours-conservation-collections",
+      "price": "£16 / £12 members",
+      "note": "Designed for adults, but younger enthusiasts are welcome. Two hours including tea or coffee.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "13:30",
+      "endTime": "15:30"
+    },
+    {
+      "title": "Repair Hub: Electrics and Electronics",
+      "date": "2027-01-16",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "Bring something broken with a plug or battery and learn to test and mend it with volunteers.",
+      "url": "https://www.bellhouse.co.uk/events/2027/01/16/repair-hub",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/16/repair-hub",
+      "price": "Free",
+      "note": "Registration for a slot requested. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "13:00",
+      "endTime": "16:00"
+    },
+    {
+      "title": "\"What the hell is humanism?\"",
+      "date": "2027-01-14",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "Two former humanist celebrants introduce a natural, ethical way of looking at the world.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
+      "price": "From £5 (£5.60 online)",
+      "note": "Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:00",
+      "endTime": "20:30"
+    }
+  ],
+  "venues": {
+    "Nunhead Cemetery": {
+      "coordinates": [
+        51.46465,
+        -0.05266
+      ],
+      "address": "Nunhead Cemetery, Linden Grove, London SE15 3LP"
+    },
+    "Dulwich Village Orchard": {
+      "coordinates": [
+        51.44438,
+        -0.08779
+      ],
+      "address": "Dulwich Village Orchard, Gallery Road, London SE21 7AE"
+    },
+    "Shakespeare's Globe, Bankside": {
+      "coordinates": [
+        51.50812,
+        -0.09719
+      ],
+      "address": "Shakespeare's Globe, 21 New Globe Walk, London SE1 9DT"
+    },
+    "The Plume of Feathers": {
+      "coordinates": [
+        51.48185,
+        -0.00113
+      ],
+      "address": "The Plume of Feathers, 19 Park Vista, London SE10 9LZ"
+    },
+    "Prince Philip Maritime Collections Centre": {
+      "coordinates": [
+        51.46262,
+        0.03201
+      ],
+      "address": "Prince Philip Maritime Collections Centre, Nelson Mandela Road, London SE3 9QS"
+    }
+  },
+  "newSources": [
+    {
+      "name": "Friends of Nunhead Cemetery",
+      "area": "Nunhead",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours"
+    },
+    {
+      "name": "London Wildlife Trust",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "https://www.wildlondon.org.uk/events/winter"
+    },
+    {
+      "name": "Greenwich Skeptics in the Pub",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "https://sitp.online/sitp/greenwich/"
+    },
+    {
+      "name": "Bell House upcoming events",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "url": "https://www.bellhouse.co.uk/upcoming-events"
+    },
+    {
+      "name": "Norwood Society talks",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "url": "https://www.norwoodsociety.co.uk/walks-and-talks"
+    }
+  ],
+  "withdraw": [],
+  "report": "First Claude hyperlocal run."
+}

@@ -1,0 +1,72 @@
+{
+  "Fox & Firkin": {
+    "coordinates": [
+      51.45685,
+      -0.01424
+    ],
+    "address": "Fox & Firkin, 316 Lewisham High Street, London SE13 6JZ"
+  },
+  "Greenwich Theatre": {
+    "coordinates": [
+      51.47945,
+      -0.00764
+    ],
+    "address": "Greenwich Theatre, Crooms Hill, London SE10 8ES"
+  },
+  "Creekside Discovery Centre": {
+    "coordinates": [
+      51.47796,
+      -0.02026
+    ],
+    "address": "Creekside Discovery Centre, 14 Creekside, London SE8 4SA"
+  },
+  "Sydenham Library": {
+    "coordinates": [
+      51.42692,
+      -0.04065
+    ],
+    "address": "Sydenham Library, Sydenham Road, London SE26 5EW"
+  },
+  "Horniman Museum and Gardens": {
+    "coordinates": [
+      51.44102,
+      -0.061
+    ],
+    "address": "Horniman Museum, 100 London Road, London SE23 3PQ"
+  },
+  "Queen's House": {
+    "coordinates": [
+      51.48119,
+      -0.00386
+    ],
+    "address": "Queen's House, Romney Road, London SE10 9NF"
+  },
+  "Anna Lovely Gallery": {
+    "coordinates": [
+      51.42558,
+      -0.04556
+    ],
+    "address": "Anna Lovely Gallery, 140 Sydenham Road, London SE26 5JZ"
+  },
+  "Up the Creek": {
+    "coordinates": [
+      51.48127,
+      -0.01162
+    ],
+    "address": "Up the Creek, 302 Creek Road, London SE10 9SW"
+  },
+  "Ladywell Tavern": {
+    "coordinates": [
+      51.45631,
+      -0.02144
+    ],
+    "address": "Ladywell Tavern, 80 Ladywell Road, London SE13 7HS"
+  },
+  "Blackheath Halls": {
+    "coordinates": [
+      51.46446,
+      0.00971
+    ],
+    "address": "Blackheath Halls, 23 Lee Road, London SE3 9RQ"
+  }
+}

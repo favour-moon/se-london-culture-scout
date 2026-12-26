@@ -1,0 +1,46 @@
+name: Publish Claude research
+# Claude's scheduled researchers push one inbox file to their own claude/ branch. This checks it, compiles the
+# catalogue and publishes to main. Only scout/inbox/claude-*.json is ever taken from the branch.
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['scout/inbox/claude-*.json']
+permissions:
+  contents: write
+concurrency:
+  group: culture-scout-research-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check, compile and publish
+        env:
+          RESEARCH: ${{ github.sha }}
+        run: |
+          # Until the publisher itself is on main, branches publish nothing.
+          if [ ! -f scripts/publish_inbox.py ]; then echo "Publisher not on main yet; nothing published."; exit 0; fi
+          git config user.name "culture-scout-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/publish_inbox.py "$RESEARCH"
+            python -m unittest discover -s scripts -p 'test_*.py'
+            python scripts/update_events.py
+            node scripts/build-static.js
+            git add scout/inbox events.json index.html research-archive.json scout/status.json
+            if git diff --cached --quiet; then echo "No change to publish."; exit 0; fi
+            git commit -m "Publish Claude research and compile catalogue"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          echo "Publishing failed after three attempts" >&2
+          exit 1
