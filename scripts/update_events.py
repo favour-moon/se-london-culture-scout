@@ -20,6 +20,16 @@ def write(path, data):
 def norm(s): return re.sub(r"[^\w]+"," ",str(s).casefold()).strip()
 def identity(e): return (norm(e["title"]),norm(e["venue"]))
 def day(s): return dt.date.fromisoformat(s)
+def load_batches(folder):
+    """One unreadable or malformed research file must never stop everyone else's work being published."""
+    batches,problems=[],[]
+    for path in sorted(folder.glob("*.json")):
+        try:
+            batch=read(path)
+            if not isinstance(batch,dict) or not isinstance(batch.get("events",[]),list): raise ValueError("not a research batch")
+            batches.append(batch)
+        except (ValueError,OSError) as error: problems.append({"file":path.name,"problem":str(error)[:200]})
+    return batches,problems
 def valid_url(s):
     try: return urlsplit(s).scheme=="https" and bool(urlsplit(s).hostname)
     except (TypeError,ValueError): return False
@@ -75,7 +85,12 @@ def merge(old,new):
     result["id"]=old["id"]
     for k in ("imageUrl","imageAlt","imageKind","imageCaption","imageCredit","imageSourceUrl","imageVerifiedAt"):
         if old.get("imageKind") in ("event","venue") and new.get("imageKind") not in ("event","venue") and k in old: result[k]=old[k]
-    if a is not None and b is not None:
+    complete=(b if prefer_new and new.get("sessionsComplete") else a if not prefer_new and old.get("sessionsComplete") else None)
+    if complete is not None:
+        # The newest check lists every date, so dates the organiser has dropped must go.
+        result["sessions"]=complete
+        result["date"]=complete[0]["date"]; result["endDate"]=complete[-1]["date"]
+    elif a is not None and b is not None:
         sessions={session_key(s):s for s in a+b}
         # If a date has a timed listing, discard the less precise duplicate.
         timed={s["date"] for s in sessions.values() if s.get("startTime")}
@@ -85,13 +100,13 @@ def merge(old,new):
     elif a is None and b is None and not prefer_new:
         result["date"]=old["date"]; result["endDate"]=old.get("endDate",old["date"])
     return result
-def rank(events):
+def rank(events,broken=()):
     # Editorial evidence, not keyword inflation. Venue cap is a hard constraint on picks.
     def score(e): return (40*bool(e.get("hiddenGem"))+15*bool(e.get("featured"))+5*(e.get("origin")!="structured")+3*bool(e.get("family")))
     seen=Counter(); areas=Counter(); cats=Counter(); picks=[]
     remaining=list(events)
     while len(picks)<20:
-        pool=[e for e in remaining if seen[norm(e["venue"])]<2 and not e.get("scheduleUnverified") and e.get("linkStatus") in ("details","direct")]
+        pool=[e for e in remaining if seen[norm(e["venue"])]<2 and not e.get("scheduleUnverified") and e.get("linkStatus") in ("details","direct") and e["id"] not in broken]
         if not pool: break
         e=max(pool,key=lambda x:(score(x)-5*seen[norm(x["venue"])]-2*areas[x["area"]]-2*cats[x["category"]],x.get("verifiedAt",""),x["id"]))
         picks.append(e); remaining.remove(e); seen[norm(e["venue"])]+=1; areas[e["area"]]+=1; cats[e["category"]]+=1
@@ -229,7 +244,45 @@ def crawl(source,today,until):
         report["status"]="parsed" if found else "no eligible structured events; editorial search needed"
     except Exception as e: report["status"]="fetch failed: "+type(e).__name__
     report["events"]=len(found); return found,report
-def compile_catalogue(today,previous,batches,crawled,coverage):
+WORKERS={"claude-hyperlocal":2,"claude-arts":2,"claude-auditor":8} # days before a missing run is reported
+def withdrawn(batches):
+    """Listings a researcher has found cancelled, wrong or sold out: {identity: date of that check}."""
+    found={}
+    for b in batches:
+        for w in b.get("withdraw") or []:
+            if isinstance(w,dict) and w.get("title") and w.get("venue") and w.get("reason"): found[identity(w)]=max(str(b.get("researchedAt","")),found.get(identity(w),""))
+    return found
+def research_health(batches,today):
+    last={}
+    for b in batches:
+        try: last[b.get("worker")]=max(day(b["researchedAt"]),last.get(b.get("worker"),dt.date.min))
+        except (KeyError,TypeError,ValueError): pass
+    return [{"worker":w,"lastRun":last[w].isoformat() if w in last else None,"overdue":w not in last or (today-last[w]).days>limit} for w,limit in WORKERS.items()]
+def all_sources(register,batches):
+    """The register plus sources researchers have discovered. New ones are never crawled until reviewed."""
+    sources=list(register); known={norm(s["name"]) for s in register}
+    for b in batches:
+        for s in b.get("newSources") or []:
+            if isinstance(s,dict) and s.get("name") and valid_url(s.get("url")) and s.get("area") and s.get("category") in CATEGORIES and norm(s["name"]) not in known:
+                known.add(norm(s["name"]))
+                sources.append({"name":s["name"],"area":s["area"],"worker":s.get("worker","claude"),"category":s["category"],"url":s["url"],"crawl":False,"venue":s.get("venue",s["name"])})
+    return sources
+def all_venues(previous,fixed,batches):
+    venues={**previous,**fixed}
+    for b in batches:
+        for name,v in (b.get("venues") or {}).items():
+            c=v.get("coordinates") if isinstance(v,dict) else None
+            if name not in venues and isinstance(c,list) and len(c)==2 and all(isinstance(x,(int,float)) for x in c) and 51.2<c[0]<51.8 and -0.6<c[1]<0.4 and v.get("address"): venues[name]={"coordinates":c,"address":v["address"]}
+    return venues
+def broken_links(events):
+    """Only a definite 'gone' counts: many venues block automated checks."""
+    def gone(e):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(e["url"],headers={"User-Agent":AGENT}),timeout=10): return None
+        except urllib.error.HTTPError as error: return e if error.code in (404,410) else None
+        except Exception: return None
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: return [e for e in pool.map(gone,events) if e]
+def compile_catalogue(today,previous,batches,crawled,coverage,fixed_venues=None,problems=(),check_links=False):
     until=today+dt.timedelta(days=20); records={}; rejected=0
     inputs=[("existing",previous.get("events",[]))]+[(b.get("worker","editorial"),b.get("events",[])) for b in batches]+[("crawler",crawled)]
     for label,items in inputs:
@@ -239,28 +292,31 @@ def compile_catalogue(today,previous,batches,crawled,coverage):
             k=identity(e)
             if k in records: records[k]=merge(records[k],e)
             else: records[k]=e
+    gone=withdrawn(batches)
+    records={k:e for k,e in records.items() if not (k in gone and gone[k]>=e.get("verifiedAt",""))}
     events=sorted(records.values(),key=lambda e:(e["date"],e["title"]))
+    broken=broken_links(events) if check_links else []
     oldkeys={identity(e) for e in previous.get("events",[]) if isinstance(e,dict) and "title" in e and "venue" in e}
-    picks=rank(events); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
+    picks=rank(events,{e["id"] for e in broken}); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
     for e in events:
         e["editorRank"]=pickids.get(e["id"])
         if identity(e) not in oldkeys: e["addedAt"]=today.isoformat()
         e["newThisEdition"]=e.get("addedAt")==today.isoformat()
     quirky=sum(bool(e.get("hiddenGem")) for e in picks)
-    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
-    data={**previous,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat(),"compiledAt":dt.datetime.now(dt.timezone.utc).isoformat()}
+    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"health":research_health(batches,today),"batchProblems":list(problems),"brokenLinks":[{"title":e["title"],"url":e["url"]} for e in broken],"staleListings":[{"title":e["title"],"verifiedAt":e.get("verifiedAt")} for e in events if (e.get("verifiedAt") or "")<(today-dt.timedelta(days=21)).isoformat()],"withdrawn":len(gone),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
+    data={**previous,"venues":all_venues(previous.get("venues",{}),fixed_venues or {},batches),"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat(),"compiledAt":dt.datetime.now(dt.timezone.utc).isoformat()}
     return data,status
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--date",type=day);parser.add_argument("--offline",action="store_true");args=parser.parse_args()
     today=args.date or dt.datetime.now(LONDON).date(); until=today+dt.timedelta(days=20)
-    previous=read(ROOT/"events.json"); batches=[read(p) for p in sorted((ROOT/"scout/inbox").glob("*.json"))]
-    sources=read(ROOT/"scout/sources.json")["sources"]; found=[]; coverage=[]
+    previous=read(ROOT/"events.json"); batches,problems=load_batches(ROOT/"scout/inbox")
+    sources=all_sources(read(ROOT/"scout/sources.json")["sources"],batches); venue_file=ROOT/"scout/venues.json"; fixed=read(venue_file) if venue_file.exists() else {}; found=[]; coverage=[]
     if not args.offline:
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             for items,report in pool.map(lambda s:crawl(s,today,until),sources):
                 found.extend(items);coverage.append(report)
     else: coverage=[{"name":s["name"],"area":s["area"],"url":s["url"],"worker":s["worker"],"status":"not fetched (offline)","events":0} for s in sources]
-    output,status=compile_catalogue(today,previous,batches,found,coverage)
+    output,status=compile_catalogue(today,previous,batches,found,coverage,fixed,problems,check_links=not args.offline)
     archive_path=ROOT/"research-archive.json"
     archive=read(archive_path) if archive_path.exists() else {"pastEvents":[]}
     archive_entries={(norm(e.get("title","")),norm(e.get("venue","")),e.get("date")):e for e in archive.get("pastEvents",[])}

@@ -1,0 +1,471 @@
+{
+  "worker": "claude-arts",
+  "researchedAt": "2026-12-26",
+  "coverage": [
+    {
+      "area": "Crofton Park",
+      "source": "brockleyjack.co.uk",
+      "result": "three January productions confirmed on their own pages"
+    },
+    {
+      "area": "Dulwich",
+      "source": "bellhouse.co.uk",
+      "result": "exhibition, concert and workshops confirmed"
+    },
+    {
+      "area": "Nunhead",
+      "source": "ivyhousenunhead.com/whats-on",
+      "result": "programme read; no individual pages, so shown as programme listings"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "ma.to listing for Crystal Palace Jazz Club",
+      "result": "5 January confirmed on the ticket page"
+    },
+    {
+      "area": "Greenwich",
+      "source": "rmg.co.uk and ornc.org",
+      "result": "Flamsteed talk and dome tour checked; dome dates are not listed, so not published"
+    },
+    {
+      "area": "Camberwell",
+      "source": "Jazzlive at the Crypt on WeGotTickets",
+      "result": "only January 2026 pages found; nothing used"
+    },
+    {
+      "area": "Catford",
+      "source": "broadwaytheatre.org.uk/whats-on",
+      "result": "only the pantomime falls in the window"
+    },
+    {
+      "area": "Peckham",
+      "source": "theatrepeckham.co.uk",
+      "result": "no January 2027 dates found"
+    }
+  ],
+  "events": [
+    {
+      "title": "The Fae, The Weird and the Inside",
+      "date": "2027-01-08",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "A three-day exhibition of human-animal hybrids and uncanny nature, inspired by a Richard Dadd show. Curator's talk on Saturday at 1pm.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+      "price": "Free",
+      "note": "Drop in. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "11:00",
+          "endTime": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "11:00",
+          "endTime": "16:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Japanese stab binding workshop",
+      "date": "2027-01-08",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Make three soft-backed books and a hard cover, then perhaps a bookplate on a vintage letterpress.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+      "price": "£80.60",
+      "note": "Not suitable for under-16s. Only four places. Basement studio without wheelchair access.",
+      "verifiedAt": "2026-12-23",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 16,
+      "startTime": "10:00",
+      "endTime": "16:30"
+    },
+    {
+      "title": "Collage Mood Boards",
+      "date": "2027-01-13",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "An evening in the print room turning old magazines and painted papers into a picture of the year ahead.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+      "price": "£20.60",
+      "note": "Age guidance not stated. All levels of experience welcome.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "18:00",
+      "endTime": "20:30"
+    },
+    {
+      "title": "Make a card that pops: pop-up paper design",
+      "date": "2027-01-17",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Learn one paper-engineering mechanism, the wheel, and take home a moving pop-up card.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+      "price": "£20.60",
+      "note": "Six to eight people. Age guidance not stated, so ask about teenagers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "13:00",
+      "endTime": "15:00"
+    },
+    {
+      "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
+      "date": "2027-01-17",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Music",
+      "description": "Beethoven's Serioso beside Caroline Shaw and Gabriella Smith's Carrot Revolution, in a Georgian house.",
+      "url": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+      "price": "£22.60",
+      "note": "Concert 4pm to 5pm, then meet the players. Age guidance not stated.",
+      "verifiedAt": "2026-12-23",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "16:00",
+      "endTime": "17:30"
+    },
+    {
+      "title": "A Series of Fortunate Events, with potter Chris Keenan",
+      "date": "2027-01-29",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "How meeting Edmund de Waal turned an actor into a potter, with pots to handle.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
+      "price": "£10.60",
+      "note": "Age guidance not stated.",
+      "verifiedAt": "2026-12-23",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:00",
+      "endTime": "20:30"
+    },
+    {
+      "title": "Jarman",
+      "date": "2027-01-13",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "Mark Farrelly's acclaimed solo play about film-maker, painter and Dungeness gardener Derek Jarman.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+      "price": "£17 / £15 concessions",
+      "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-14",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "19:30"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Ghost Light",
+      "date": "2027-01-19",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "An 1865 ghost story lit almost entirely by hand-held lanterns.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+      "price": "£17 / £15 concessions",
+      "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
+      "verifiedAt": "2026-10-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-20",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "19:30"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Third Class: A Titanic Story",
+      "date": "2027-01-26",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "A one-man show about Titanic survivor Edward Dorking and his later life in American vaudeville.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+      "price": "£17 / £15 (27 January £18 / £16)",
+      "note": "14+. Adult themes. Q&A after the 27 January show. Box office opens 7.15pm; no latecomers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-26",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-27",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-28",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-30",
+          "startTime": "19:30"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Crystal Palace Jazz Club: Georgia Mancio",
+      "date": "2027-01-05",
+      "venue": "Hopscotch Taprooms",
+      "area": "Crystal Palace",
+      "category": "Jazz",
+      "description": "Vocalist Georgia Mancio with Dave Ohm, Tom Ollendorff and Sam Burgess in a small whisky bar.",
+      "url": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+      "sourceUrl": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+      "price": "£25",
+      "note": "Doors 7pm. Bar venue; age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "20:00"
+    },
+    {
+      "title": "Tuning in to the music of the cosmos",
+      "date": "2027-01-12",
+      "venue": "National Maritime Museum",
+      "area": "Greenwich",
+      "category": "Music",
+      "description": "Milton Mermikides on music and astronomy, with new music made from John Flamsteed's observations.",
+      "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+      "price": "£15 guests / £12 RMG members",
+      "note": "Flamsteed members' event: other prices are for their guests and Royal Museums Greenwich members. Age guidance not stated.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:15"
+    },
+    {
+      "title": "New Lands: Frank Lloyd Wleft + minesafe",
+      "date": "2027-01-12",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "category": "Music",
+      "description": "Experimental double bill in the community-owned pub's panelled ballroom.",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+      "price": "£7",
+      "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:30"
+    },
+    {
+      "title": "London Short Film Festival: Strange Beasts and Unwanted Visitors",
+      "date": "2027-01-25",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "category": "Film",
+      "description": "A festival programme of strange short films in a community pub.",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+      "price": "£11.50",
+      "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:00"
+    },
+    {
+      "title": "The Ivy House Book Fair",
+      "date": "2027-01-23",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "category": "Oddities",
+      "description": "A free book fair inside London's first community-owned pub.",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+      "price": "Free",
+      "note": "Listed on the venue programme; no separate event page found.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:00"
+    }
+  ],
+  "venues": {
+    "Bell House": {
+      "coordinates": [
+        51.44454,
+        -0.08455
+      ],
+      "address": "Bell House, 27 College Road, London SE21 7BG"
+    },
+    "Hopscotch Taprooms": {
+      "coordinates": [
+        51.41957,
+        -0.08072
+      ],
+      "address": "Hopscotch Taprooms, 54 Westow Hill, London SE19 1RX"
+    }
+  },
+  "newSources": [
+    {
+      "name": "Jack Studio Theatre official pages",
+      "area": "Crofton Park",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://brockleyjack.co.uk/"
+    },
+    {
+      "name": "The Ivy House programme",
+      "area": "Nunhead",
+      "worker": "performance",
+      "category": "Music",
+      "url": "https://www.ivyhousenunhead.com/whats-on"
+    },
+    {
+      "name": "Broadway Theatre Catford",
+      "area": "Catford",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://www.broadwaytheatre.org.uk/whats-on"
+    },
+    {
+      "name": "Royal Museums Greenwich programme",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "category": "Heritage",
+      "url": "https://www.rmg.co.uk/whats-on"
+    },
+    {
+      "name": "Theatre Peckham",
+      "area": "Peckham",
+      "worker": "performance",
+      "category": "Theatre",
+      "url": "https://www.theatrepeckham.co.uk/"
+    }
+  ],
+  "withdraw": [],
+  "report": "First Claude arts run."
+}
