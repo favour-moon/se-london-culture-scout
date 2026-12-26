@@ -4,7 +4,7 @@ import json, re, subprocess, sys
 from pathlib import Path
 from update_events import ROOT, day, valid_url
 
-ALLOWED = re.compile(r"scout/inbox/claude-(hyperlocal|arts|auditor)\.json")
+ALLOWED = re.compile(r"scout/inbox/claude-(hyperlocal|arts|auditor|requests)\.json")
 MAX_BYTES, MAX_EVENTS = 300_000, 150
 
 def problem(name, text):

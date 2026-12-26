@@ -100,9 +100,19 @@ def merge(old,new):
     elif a is None and b is None and not prefer_new:
         result["date"]=old["date"]; result["endDate"]=old.get("endDate",old["date"])
     return result
-def rank(events,broken=()):
+def read_tuning(batches):
+    """Andy's lasting changes to how picks are chosen. Small, bounded nudges: they can't override the venue limit or checks."""
+    for b in batches:
+        if b.get("worker")!="claude-requests" or not isinstance(b.get("tuning"),dict): continue
+        t=b["tuning"]
+        nudge=lambda v: max(-20,min(20,v)) if isinstance(v,(int,float)) and not isinstance(v,bool) else 0
+        table=lambda name: {str(k):nudge(v) for k,v in t[name].items()} if isinstance(t.get(name),dict) else {}
+        return {"categories":table("categories"),"areas":table("areas"),"free":nudge(t.get("free")),"family":nudge(t.get("family"))}
+    return {"categories":{},"areas":{},"free":0,"family":0}
+def rank(events,broken=(),tuning=None):
+    t=tuning or read_tuning([])
     # Editorial evidence, not keyword inflation. Venue cap is a hard constraint on picks.
-    def score(e): return (40*bool(e.get("hiddenGem"))+15*bool(e.get("featured"))+5*(e.get("origin")!="structured")+3*bool(e.get("family")))
+    def score(e): return (40*bool(e.get("hiddenGem"))+15*bool(e.get("featured"))+5*(e.get("origin")!="structured")+3*bool(e.get("family"))+t["categories"].get(e["category"],0)+t["areas"].get(e["area"],0)+t["free"]*str(e.get("price","")).lower().startswith("free")+t["family"]*bool(e.get("family")))
     seen=Counter(); areas=Counter(); cats=Counter(); picks=[]
     remaining=list(events)
     while len(picks)<20:
@@ -297,13 +307,13 @@ def compile_catalogue(today,previous,batches,crawled,coverage,fixed_venues=None,
     events=sorted(records.values(),key=lambda e:(e["date"],e["title"]))
     broken=broken_links(events) if check_links else []
     oldkeys={identity(e) for e in previous.get("events",[]) if isinstance(e,dict) and "title" in e and "venue" in e}
-    picks=rank(events,{e["id"] for e in broken}); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
+    picks=rank(events,{e["id"] for e in broken},read_tuning(batches)); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
     for e in events:
         e["editorRank"]=pickids.get(e["id"])
         if identity(e) not in oldkeys: e["addedAt"]=today.isoformat()
         e["newThisEdition"]=e.get("addedAt")==today.isoformat()
     quirky=sum(bool(e.get("hiddenGem")) for e in picks)
-    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"health":research_health(batches,today),"batchProblems":list(problems),"brokenLinks":[{"title":e["title"],"url":e["url"]} for e in broken],"staleListings":[{"title":e["title"],"verifiedAt":e.get("verifiedAt")} for e in events if (e.get("verifiedAt") or "")<(today-dt.timedelta(days=21)).isoformat()],"withdrawn":len(gone),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"coverage":b.get("coverage",[])} for b in batches]}
+    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"health":research_health(batches,today),"batchProblems":list(problems),"brokenLinks":[{"title":e["title"],"url":e["url"]} for e in broken],"staleListings":[{"title":e["title"],"verifiedAt":e.get("verifiedAt")} for e in events if (e.get("verifiedAt") or "")<(today-dt.timedelta(days=21)).isoformat()],"withdrawn":len(gone),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"report":str(b.get("report") or "")[:600],"coverage":b.get("coverage",[])} for b in batches]}
     data={**previous,"venues":all_venues(previous.get("venues",{}),fixed_venues or {},batches),"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat(),"compiledAt":dt.datetime.now(dt.timezone.utc).isoformat()}
     return data,status
 def main():

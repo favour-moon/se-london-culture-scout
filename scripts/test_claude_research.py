@@ -1,7 +1,7 @@
 import datetime as dt, json, tempfile, unittest
 from pathlib import Path
 from publish_inbox import problem
-from update_events import all_sources, all_venues, compile_catalogue, load_batches, rank, research_health
+from update_events import all_sources, all_venues, compile_catalogue, load_batches, rank, read_tuning, research_health
 from test_update_events import D, event
 NAME="scout/inbox/claude-arts.json"
 def batch(**kw): return {"worker":"claude-arts","researchedAt":"2026-12-26","coverage":["x"],"events":[],**kw}
@@ -35,6 +35,14 @@ class TestClaudeResearch(unittest.TestCase):
     def test_broken_link_not_picked(self):
         e={**event(),"id":"x","linkStatus":"details"}
         self.assertEqual((len(rank([e])),len(rank([e],{"x"}))),(1,0))
+    def test_tuning_nudges_within_limits(self):
+        art={**event(),"id":"a","category":"Art","linkStatus":"details"}
+        comedy={**event(),"id":"c","category":"Comedy","venue":"Upstairs","linkStatus":"details"}
+        self.assertEqual(rank([art,comedy])[0]["id"],"c")
+        t=read_tuning([{"worker":"claude-requests","tuning":{"categories":{"Art":999},"free":"lots"}}])
+        self.assertEqual((t["categories"]["Art"],t["free"]),(20,0))
+        self.assertEqual(rank([art,comedy],(),t)[0]["id"],"a")
+        self.assertEqual(read_tuning([batch(tuning={"free":9})])["free"],0)
     def test_publisher_refuses(self):
         self.assertIsNone(problem(NAME,json.dumps(batch())))
         self.assertTrue(problem("scout/inbox/seed.json",json.dumps(batch())))
