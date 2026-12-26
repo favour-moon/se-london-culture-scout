@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 48 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 53 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -56,11 +56,11 @@
       "venue": "Queen's House",
       "area": "Greenwich",
       "category": "Oddities",
-      "price": "From £19 adult",
-      "description": "Skate in the UNESCO-listed Greenwich setting. Closed Christmas Day; check individual sessions.",
+      "price": "Ticketed; check organiser",
+      "description": "Skate in front of the Queen's House in its UNESCO-listed Greenwich setting. Last day is 3 January.",
       "url": "https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink",
       "sourceUrl": "https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink",
-      "note": "Check organiser for specific opening days, ticket availability and age suitability.",
+      "note": "Listed as 10am to 9pm. Check session times, prices and availability when booking. Age guidance not stated.",
       "featured": false,
       "family": true,
       "linkStatus": "details",
@@ -85,7 +85,8 @@
         "local": 2,
         "teens": 4,
         "why": ""
-      }
+      },
+      "verifiedAt": "2026-12-26"
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -431,16 +432,16 @@
       "venue": "Jack Studio Theatre",
       "area": "Brockley",
       "category": "Theatre",
-      "price": "£18 / £16 concessions; £13 on 8–9 Dec",
+      "price": "£18 / £16 concessions",
       "url": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
-      "description": "Dickens in an intimate local theatre, running through December.",
-      "note": "No shows 13–14, 20 or 23–27 Dec. 30 Dec matinee at 15:00. Confirm exact performance date.",
+      "description": "Dickens in an intimate local theatre. Final three days of the run.",
+      "note": "10+. Haze, loud sounds and occasional flashing lights. Availability not stated.",
       "family": true,
       "featured": true,
       "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
       "id": "2026-12-08-a-christmas-carol",
       "endDate": "2026-12-30",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-26",
       "newThisEdition": false,
       "hiddenGem": false,
       "minAge": 10,
@@ -482,7 +483,8 @@
         "local": 3,
         "teens": 3,
         "why": ""
-      }
+      },
+      "sessionsComplete": true
     },
     {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
@@ -555,6 +557,35 @@
         "teens": 3,
         "why": ""
       }
+    },
+    {
+      "title": "Peter and the Test Tube Babies",
+      "category": "Music",
+      "date": "2026-12-30",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "18:00"
+        }
+      ],
+      "price": "£15 plus £1.50 booking fee",
+      "url": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+      "sourceUrl": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+      "description": "A between-the-years night with the long-running English punk band, in a pub venue known for punk and hardcore.",
+      "venue": "New Cross Inn",
+      "area": "New Cross",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s. Support acts not named.",
+      "endDate": "2026-12-30",
+      "id": "scout-fbfebb21710dbb27",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -664,6 +695,66 @@
         "teens": 3,
         "why": ""
       }
+    },
+    {
+      "title": "Ska Vinyl Social",
+      "category": "Music",
+      "date": "2027-01-02",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "startTime": "21:10"
+        }
+      ],
+      "price": "£5 to £8 plus booking fee",
+      "url": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
+      "description": "DJ Lessons, co-founder of the Crates R Us record shop, marks 20 years behind the decks with a night of vinyl.",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "endDate": "2027-01-02",
+      "id": "scout-da31a0ed50388e88",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Traditional Irish Music",
+      "category": "Music",
+      "date": "2027-01-03",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00",
+          "endTime": "17:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://foxfirkin.com/event/traditional-irish-music-3rd-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/traditional-irish-music-3rd-january-2027/",
+      "description": "Local players gather for an afternoon session of traditional Irish music, held on the first Sunday of every month.",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-22",
+      "foundBy": "discovery",
+      "family": true,
+      "note": "All ages welcome. Free tickets are limited.",
+      "recurring": true,
+      "endDate": "2027-01-03",
+      "id": "scout-f754e367eb2c40c1",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Page of Wands Writers' Collective",
@@ -859,6 +950,37 @@
       }
     },
     {
+      "title": "Wax Carving Jewellery Workshop",
+      "category": "Art",
+      "date": "2027-01-06",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        }
+      ],
+      "price": "£33",
+      "url": "https://www.eventbrite.co.uk/e/wax-carving-jewellery-workshop-tickets-2005509290274",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/wax-carving-jewellery-workshop-tickets-2005509290274",
+      "description": "Carve a ring or pendant from jeweller's wax in a community pub, with guidance from Kate Robinson. Beginners welcome.",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Casting your piece in silver is optional and costs about £40 to £70 extra.",
+      "featured": true,
+      "endDate": "2027-01-06",
+      "id": "scout-aff480410051ba21",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Kawandi Quilt Workshop",
       "date": "2027-01-07",
       "venue": "Something Good Workshops",
@@ -893,6 +1015,35 @@
         "teens": 2,
         "why": "A slow, hand-stitched way of making patchwork quilts, far from the usual sewing class."
       }
+    },
+    {
+      "title": "The Classic Album Band: Bowie",
+      "category": "Music",
+      "date": "2027-01-07",
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "startTime": "20:00"
+        }
+      ],
+      "price": "£16.96",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+      "description": "London session musicians, some of whom play with Bowie's former bandmates, mark what would have been his 80th birthday.",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "linkStatus": "programme",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "endDate": "2027-01-07",
+      "id": "scout-6502e6bb8b27f2c6",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Japanese stab binding workshop",
@@ -2295,6 +2446,13 @@
         -0.08271
       ],
       "address": "221 Havil Street, London SE5 7SB"
+    },
+    "New Cross Inn": {
+      "coordinates": [
+        51.47579,
+        -0.03715
+      ],
+      "address": "323 New Cross Road, London SE14 6AS"
     }
   },
   "editorPicks": [
@@ -2320,5 +2478,5 @@
     "scout-1c44726666408951"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:54:47.139058+00:00"
+  "compiledAt": "2026-12-26T08:57:01.118942+00:00"
 }

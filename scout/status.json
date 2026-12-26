@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 48,
-  "newCount": 23,
+  "catalogueCount": 53,
+  "newCount": 28,
   "filteredInputRecords": 24,
   "top20Count": 20,
   "top20HiddenGems": 10,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 46,
+    "checkedEvents": 53,
     "quirkyPicks": 10,
     "establishedPicks": 5,
     "areasCovered": 14,
@@ -18,13 +18,19 @@
       "East Dulwich",
       "Beckenham"
     ],
-    "venues": 25,
-    "biggestVenueShare": 0.12,
+    "venues": 26,
+    "biggestVenueShare": 0.11,
     "categories": 7,
     "foundByDiscovery": 1.0,
-    "newSourcesThisWeek": 0,
+    "newSourcesThisWeek": 1,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Peter and the Test Tube Babies",
+      "Ska Vinyl Social",
+      "Traditional Irish Music",
+      "Wax Carving Jewellery Workshop",
+      "The Classic Album Band: Bowie"
+    ],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
@@ -36,10 +42,11 @@
     "Forest Hill": 1,
     "Camberwell": 2,
     "Sydenham": 2,
-    "Lewisham": 4,
-    "Nunhead": 2,
+    "Lewisham": 6,
+    "Nunhead": 4,
     "Brockley": 1,
     "Peckham": 5,
+    "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 1,
@@ -50,10 +57,10 @@
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 17,
+    "Art": 18,
     "Oddities": 11,
     "Theatre": 7,
-    "Music": 7,
+    "Music": 11,
     "Heritage": 2,
     "Jazz": 2,
     "Comedy": 2
@@ -77,16 +84,7 @@
   ],
   "batchProblems": [],
   "brokenLinks": [],
-  "staleListings": [
-    {
-      "title": "Queen's House Ice Rink",
-      "verifiedAt": null
-    },
-    {
-      "title": "A Christmas Carol",
-      "verifiedAt": "2026-11-15"
-    }
-  ],
+  "staleListings": [],
   "withdrawn": 2,
   "sources": [
     {
@@ -1278,6 +1276,15 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "New Cross Inn",
+      "area": "New Cross",
+      "worker": "claude",
+      "url": "https://www.newcrossinn.com/gigs/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
@@ -1435,8 +1442,8 @@
     {
       "worker": "claude-requests",
       "researchedAt": "2026-12-26",
-      "count": 7,
-      "report": "Trial of the discovery-first method in neighbourhoods with nothing listed. Seven events found in Peckham; Catford, Honor Oak, East Dulwich and Beckenham still have nothing.",
+      "count": 14,
+      "report": "Quick update for the next ten days: five events added in Lewisham, Nunhead and New Cross, and two ageing listings re-checked.",
       "coverage": [
         {
           "area": "Peckham",
@@ -1485,6 +1492,54 @@
           "source": "Dulwich Society",
           "outcome": "nothing",
           "result": "no January events yet"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Fox & Firkin",
+          "outcome": "found",
+          "result": "two added; its existing listings are still on sale; two New Year parties sold out and left out"
+        },
+        {
+          "area": "Nunhead",
+          "source": "The Ivy House",
+          "outcome": "found",
+          "result": "two added"
+        },
+        {
+          "area": "New Cross",
+          "source": "New Cross Inn",
+          "outcome": "found",
+          "result": "one added"
+        },
+        {
+          "area": "Brockley",
+          "source": "Jack Studio Theatre",
+          "outcome": "found",
+          "result": "A Christmas Carol and Jarman re-checked"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Royal Museums Greenwich",
+          "outcome": "found",
+          "result": "ice rink re-checked, price no longer shown; another site lists a 2 January collections tour but the museum does not, so left out"
+        },
+        {
+          "area": "Catford",
+          "source": "Broadway Theatre",
+          "outcome": "nothing",
+          "result": "pantomime only"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Lewisham Libraries",
+          "outcome": "failed",
+          "result": "page would not load; collage journal workshop not re-checked"
+        },
+        {
+          "area": "All areas",
+          "source": "Current top ten",
+          "outcome": "found",
+          "result": "nine of ten re-checked with no changes found"
         }
       ]
     },
