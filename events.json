@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 48 unique productions; 20 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 48 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -39,7 +39,15 @@
       "imageAlt": "Art illustration for Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
       "imageCaption": "Art illustration · event photo unavailable",
       "editorRank": null,
-      "origin": "editorial"
+      "origin": "editorial",
+      "editorial": {
+        "originality": 1,
+        "culture": 3,
+        "rarity": 1,
+        "local": 1,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -69,7 +77,15 @@
       "imageVerifiedAt": "2026-11-18",
       "newThisEdition": false,
       "hiddenGem": false,
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 1,
+        "rarity": 2,
+        "local": 2,
+        "teens": 4,
+        "why": ""
+      }
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -81,7 +97,7 @@
       "sourceUrl": "https://www.horniman.ac.uk/event/un-collectable/",
       "description": "Community commissions and museum belongings examine who gets to interpret South-West Asian and North African heritage.",
       "price": "Free",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": true,
       "verifiedAt": "2026-12-25",
@@ -94,7 +110,15 @@
       "scheduleUnverified": true,
       "id": "scout-d72c157095b0c68e",
       "editorRank": null,
-      "newThisEdition": false
+      "newThisEdition": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 5,
+        "rarity": 1,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-11-kang-seung-lee-weeds-of-cultivation",
@@ -111,7 +135,7 @@
       "family": true,
       "minAge": 12,
       "featured": true,
-      "hiddenGem": true,
+      "hiddenGem": false,
       "newThisEdition": false,
       "linkStatus": "details",
       "verifiedAt": "2026-12-25",
@@ -126,7 +150,7 @@
         5,
         6
       ],
-      "editorRank": 3,
+      "editorRank": null,
       "closedDates": [
         "2026-12-25",
         "2026-12-26",
@@ -134,7 +158,15 @@
         "2026-12-28",
         "2026-12-29"
       ],
-      "origin": "editorial"
+      "origin": "editorial",
+      "editorial": {
+        "originality": 3,
+        "culture": 5,
+        "rarity": 2,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Anna Lovely Gallery Winter Show",
@@ -146,7 +178,7 @@
       "sourceUrl": "https://sydenhamsociety.com/events/ana-lovely-gallery-winter-show/",
       "description": "A local winter group show featuring work across painting, sculpture, printmaking, ceramics and textiles.",
       "price": "Check organiser",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -158,7 +190,15 @@
       "scheduleUnverified": true,
       "id": "scout-b65f5aa2b23d1f5f",
       "editorRank": null,
-      "newThisEdition": false
+      "newThisEdition": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 2,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "id": "scout-jack-and-the-beanstalk",
@@ -266,7 +306,15 @@
           "startTime": "17:00"
         }
       ],
-      "origin": "editorial"
+      "origin": "editorial",
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 1,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-26-juno-reactor-friends",
@@ -291,7 +339,15 @@
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 4,
+        "local": 1,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "title": "Nunhead Cemetery General Tour",
@@ -305,7 +361,7 @@
       "price": "Free (donation suggested)",
       "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
       "verifiedAt": "2026-12-25",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": true,
       "linkStatus": "details",
@@ -324,9 +380,17 @@
       "sessionsComplete": true,
       "endDate": "2027-01-31",
       "id": "scout-5ea8046d4338c173",
-      "editorRank": 2,
+      "editorRank": 11,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 2,
+        "local": 5,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-27-the-john-holt-tribute-show",
@@ -351,7 +415,15 @@
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 3,
+        "local": 1,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "date": "2026-12-28",
@@ -402,7 +474,15 @@
       "imageCredit": "Jack Studio Theatre",
       "imageSourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
       "imageVerifiedAt": "2026-11-18",
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 3,
+        "rarity": 2,
+        "local": 3,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
@@ -427,7 +507,15 @@
       "imageKind": "category",
       "imageAlt": "Jazz illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 3,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "title": "Peckham Chess Club",
@@ -458,7 +546,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 1,
+        "local": 4,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -481,7 +577,15 @@
       "newThisEdition": false,
       "verifiedAt": "2026-12-16",
       "imageKind": "illustration",
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "title": "Creekside Low Tide Walk",
@@ -503,7 +607,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-82c13a455460b04f",
-      "editorRank": 12,
+      "editorRank": 16,
       "newThisEdition": false,
       "sessions": [
         {
@@ -512,7 +616,15 @@
           "endTime": "13:30"
         }
       ],
-      "endDate": "2027-01-01"
+      "endDate": "2027-01-01",
+      "editorial": {
+        "originality": 5,
+        "culture": 4,
+        "rarity": 3,
+        "local": 5,
+        "teens": 5,
+        "why": "Wade along the bed of Deptford Creek at low tide in borrowed waders, with a naturalist guide."
+      }
     },
     {
       "id": "needlefelt-mushroom",
@@ -528,7 +640,7 @@
       "minAge": null,
       "family": false,
       "featured": true,
-      "hiddenGem": true,
+      "hiddenGem": false,
       "newThisEdition": false,
       "verifiedAt": "2026-12-13",
       "note": "Minimum age unconfirmed; additional session 2 January at 14:00.",
@@ -543,7 +655,15 @@
           "startTime": "14:00"
         }
       ],
-      "editorRank": null
+      "editorRank": null,
+      "editorial": {
+        "originality": 3,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "title": "Page of Wands Writers' Collective",
@@ -574,7 +694,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 1,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Permacomputing Club",
@@ -602,10 +730,18 @@
       "endDate": "2027-01-04",
       "id": "scout-540e527cff3100ea",
       "imageKind": "category",
-      "hiddenGem": false,
+      "hiddenGem": true,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 5,
+        "culture": 4,
+        "rarity": 1,
+        "local": 4,
+        "teens": 3,
+        "why": "A repair club for people who want to compute slowly, with old kit and no big tech."
+      }
     },
     {
       "title": "Bobbin Lace Taster Class with The Lace Up",
@@ -626,7 +762,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-7108ca558d9cd470",
-      "editorRank": null,
+      "editorRank": 12,
       "newThisEdition": false,
       "sessions": [
         {
@@ -635,7 +771,15 @@
           "endTime": "22:00"
         }
       ],
-      "endDate": "2027-01-05"
+      "endDate": "2027-01-05",
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 4,
+        "local": 3,
+        "teens": 3,
+        "why": "Learn a slow, exacting old craft with bobbins and a lace pillow, and take your first piece home."
+      }
     },
     {
       "title": "Crystal Palace Jazz Club: Georgia Mancio",
@@ -649,7 +793,7 @@
       "price": "£25",
       "note": "Doors 7pm. Bar venue; age guidance not stated.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -665,7 +809,15 @@
           "startTime": "20:00"
         }
       ],
-      "endDate": "2027-01-05"
+      "endDate": "2027-01-05",
+      "editorial": {
+        "originality": 2,
+        "culture": 4,
+        "rarity": 3,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Resonance Open Mic Poetry Night",
@@ -696,7 +848,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 2,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -724,7 +884,15 @@
           "date": "2027-01-07"
         }
       ],
-      "endDate": "2027-01-07"
+      "endDate": "2027-01-07",
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 4,
+        "local": 3,
+        "teens": 2,
+        "why": "A slow, hand-stitched way of making patchwork quilts, far from the usual sewing class."
+      }
     },
     {
       "title": "Japanese stab binding workshop",
@@ -738,7 +906,7 @@
       "price": "£80.60",
       "note": "Not suitable for under-16s. Only four places. Basement studio without wheelchair access.",
       "verifiedAt": "2026-12-23",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -756,7 +924,15 @@
           "endTime": "16:30"
         }
       ],
-      "endDate": "2027-01-08"
+      "endDate": "2027-01-08",
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 4,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "The Fae, The Weird and the Inside",
@@ -796,9 +972,17 @@
       "sessionsComplete": true,
       "endDate": "2027-01-10",
       "id": "scout-4df8d7b66884b688",
-      "editorRank": 9,
+      "editorRank": 3,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 4,
+        "teens": 3,
+        "why": "Three days only: animal-human hybrids and uncanny nature in an old Dulwich house, after Richard Dadd."
+      }
     },
     {
       "title": "Trinity Laban Symphony Orchestra: Side-by-Side",
@@ -819,7 +1003,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-67afdbbaf7cc35e4",
-      "editorRank": null,
+      "editorRank": 17,
       "newThisEdition": false,
       "sessions": [
         {
@@ -827,7 +1011,15 @@
           "startTime": "18:00"
         }
       ],
-      "endDate": "2027-01-08"
+      "endDate": "2027-01-08",
+      "editorial": {
+        "originality": 2,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Create Your Own Collage Journal",
@@ -839,7 +1031,7 @@
       "sourceUrl": "https://lewisham.events.mylibrary.digital/event?id=394922",
       "description": "Make a mixed-media journal using accordion binding, inspired by Dada artist Hannah Höch.",
       "price": "Free",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -848,7 +1040,7 @@
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
       "id": "scout-89f75286693eac5a",
-      "editorRank": 7,
+      "editorRank": 10,
       "newThisEdition": false,
       "sessions": [
         {
@@ -857,7 +1049,15 @@
           "endTime": "12:30"
         }
       ],
-      "endDate": "2027-01-09"
+      "endDate": "2027-01-09",
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 4,
+        "local": 4,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "title": "January Jumpstart",
@@ -871,7 +1071,7 @@
       "price": "£8",
       "note": "16+. Strong language and adult themes. Box office opens 7.20pm; no latecomers.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -879,7 +1079,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-f05b7800061e9f94",
-      "editorRank": 18,
+      "editorRank": 9,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -888,7 +1088,15 @@
           "startTime": "19:30"
         }
       ],
-      "endDate": "2027-01-09"
+      "endDate": "2027-01-09",
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 4,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Lino Block Printing Workshop",
@@ -900,7 +1108,7 @@
       "sourceUrl": "https://ruby-sheep-5mfk.squarespace.com/events/lino-block-printing-workshop-london-jan9",
       "description": "Carve and print an original design in a beginner-friendly printmaking session.",
       "price": "£45",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -909,7 +1117,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-b5f131e8afc598bf",
-      "editorRank": 11,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -918,7 +1126,15 @@
           "endTime": "17:00"
         }
       ],
-      "endDate": "2027-01-09"
+      "endDate": "2027-01-09",
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 2,
+        "local": 3,
+        "teens": 3,
+        "why": ""
+      }
     },
     {
       "title": "Wassail Day at the Village Orchard Dulwich",
@@ -939,7 +1155,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-d60c392dc9b983c0",
-      "editorRank": 1,
+      "editorRank": 2,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -949,7 +1165,15 @@
           "endTime": "15:30"
         }
       ],
-      "endDate": "2027-01-09"
+      "endDate": "2027-01-09",
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 5,
+        "teens": 3,
+        "why": "A once-a-year orchard wassail with toast in the branches and live folk, held in a community orchard."
+      }
     },
     {
       "title": "BSL Tour: Kang Seung Lee",
@@ -961,7 +1185,7 @@
       "sourceUrl": "https://www.southlondongallery.org/events/bsl-tour-kang-seung-lee/",
       "description": "A guided exploration of Kang Seung Lee’s exhibition conducted in British Sign Language.",
       "price": "Free",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -970,7 +1194,7 @@
       "note": "Tour conducted in BSL; check access and booking requirements.",
       "imageKind": "category",
       "id": "scout-3d6b45ea6cdbff18",
-      "editorRank": 14,
+      "editorRank": 15,
       "newThisEdition": false,
       "sessions": [
         {
@@ -979,7 +1203,15 @@
           "endTime": "14:00"
         }
       ],
-      "endDate": "2027-01-10"
+      "endDate": "2027-01-10",
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 4,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Bankside Twelfth Night with The Lions Part",
@@ -1000,7 +1232,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-6df84fdeac6aa5bc",
-      "editorRank": 4,
+      "editorRank": 7,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1009,7 +1241,15 @@
           "startTime": "12:00"
         }
       ],
-      "endDate": "2027-01-10"
+      "endDate": "2027-01-10",
+      "editorial": {
+        "originality": 5,
+        "culture": 4,
+        "rarity": 5,
+        "local": 2,
+        "teens": 4,
+        "why": "The Holly Man arrives by river and mummers wassail the Thames: a free folk ritual held once a year."
+      }
     },
     {
       "title": "Late Late Late Show Matinée",
@@ -1037,10 +1277,18 @@
       "endDate": "2027-01-10",
       "id": "scout-0ff98b6bbac92eed",
       "imageKind": "category",
-      "hiddenGem": false,
-      "editorRank": null,
+      "hiddenGem": true,
+      "editorRank": 8,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 3,
+        "rarity": 4,
+        "local": 3,
+        "teens": 0,
+        "why": "A one-night mix of character comedy, sketch and drag in a Peckham community arts space, only its second edition."
+      }
     },
     {
       "title": "Paper Flower Making Workshop",
@@ -1052,7 +1300,7 @@
       "sourceUrl": "https://ruby-sheep-5mfk.squarespace.com/events/paper-flower-workshop-london-jan10",
       "description": "Make a paper bouquet and learn how to construct individual flowers.",
       "price": "Check organiser",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -1068,7 +1316,15 @@
           "date": "2027-01-10"
         }
       ],
-      "endDate": "2027-01-10"
+      "endDate": "2027-01-10",
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "An Audience with Jo Brand",
@@ -1089,7 +1345,7 @@
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
       "id": "scout-b4a9c8bd15a86905",
-      "editorRank": null,
+      "editorRank": 19,
       "addedAt": "2026-12-25",
       "newThisEdition": false,
       "sessions": [
@@ -1098,7 +1354,15 @@
           "startTime": "19:30"
         }
       ],
-      "endDate": "2027-01-11"
+      "endDate": "2027-01-11",
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 5,
+        "local": 2,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Doodles in the Dark: An Artist's Guide to Lucid Dreaming",
@@ -1119,7 +1383,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-3934332f968c9a17",
-      "editorRank": 10,
+      "editorRank": 6,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1128,7 +1392,15 @@
           "startTime": "19:30"
         }
       ],
-      "endDate": "2027-01-11"
+      "endDate": "2027-01-11",
+      "editorial": {
+        "originality": 5,
+        "culture": 4,
+        "rarity": 5,
+        "local": 3,
+        "teens": 2,
+        "why": "An artist explains how to draw while asleep, in the back room of a Greenwich pub."
+      }
     },
     {
       "title": "Print 4 Way – six-week taster course",
@@ -1140,7 +1412,7 @@
       "sourceUrl": "https://ruby-sheep-5mfk.squarespace.com/events/beginners-printmaking-workshop-craft-course-london-janafternoon-bwml3",
       "description": "A course introducing gelli, tetrapak, lino and cyanotype printmaking, then developing a personal project.",
       "price": "Check organiser",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "verifiedAt": "2026-12-25",
@@ -1149,7 +1421,7 @@
       "note": "Six-week course, not a one-off workshop; confirm current price and age with organiser.",
       "imageKind": "category",
       "id": "scout-a87500069f232ffe",
-      "editorRank": 17,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1158,7 +1430,15 @@
           "endTime": "21:30"
         }
       ],
-      "endDate": "2027-01-11"
+      "endDate": "2027-01-11",
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 3,
+        "local": 3,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Till the Stars Come Down",
@@ -1172,7 +1452,7 @@
       "price": "Check organiser",
       "note": "Listed as 11 to 16 January at 8pm; confirm your date when booking. Age guidance not stated.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1182,9 +1462,17 @@
       "startTime": "20:00",
       "endTime": "22:15",
       "id": "scout-372021cb645223c5",
-      "editorRank": 15,
+      "editorRank": 18,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "New Lands: Frank Lloyd Wleft + minesafe",
@@ -1214,7 +1502,15 @@
           "startTime": "19:30"
         }
       ],
-      "endDate": "2027-01-12"
+      "endDate": "2027-01-12",
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 4,
+        "teens": 0,
+        "why": "A one-night experimental double bill in the panelled ballroom of a pub its neighbours own."
+      }
     },
     {
       "title": "Tuning in to the music of the cosmos",
@@ -1235,7 +1531,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-b8cc0cd46e6cf133",
-      "editorRank": 16,
+      "editorRank": 4,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1244,7 +1540,15 @@
           "startTime": "19:15"
         }
       ],
-      "endDate": "2027-01-12"
+      "endDate": "2027-01-12",
+      "editorial": {
+        "originality": 4,
+        "culture": 5,
+        "rarity": 5,
+        "local": 3,
+        "teens": 3,
+        "why": "A composer turns John Flamsteed's Greenwich star observations into new music, for one evening."
+      }
     },
     {
       "title": "Chef",
@@ -1350,7 +1654,15 @@
       "id": "scout-e81e34c7b8ab840a",
       "editorRank": null,
       "addedAt": "2026-12-25",
-      "newThisEdition": false
+      "newThisEdition": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 2,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "title": "Collage Mood Boards",
@@ -1364,7 +1676,7 @@
       "price": "£20.60",
       "note": "Age guidance not stated. All levels of experience welcome.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1381,7 +1693,15 @@
           "endTime": "20:30"
         }
       ],
-      "endDate": "2027-01-13"
+      "endDate": "2027-01-13",
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 4,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Introductory Lino workshop",
@@ -1395,7 +1715,7 @@
       "price": "£50.60",
       "note": "Not suitable for under-16s. Also listed for 20 and 27 January.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1413,7 +1733,15 @@
           "endTime": "16:30"
         }
       ],
-      "endDate": "2027-01-13"
+      "endDate": "2027-01-13",
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 3,
+        "local": 4,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Jarman",
@@ -1427,7 +1755,7 @@
       "price": "£17 / £15 concessions",
       "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "linkStatus": "details",
@@ -1455,9 +1783,17 @@
       "sessionsComplete": true,
       "endDate": "2027-01-16",
       "id": "scout-b2df72ad2a63577c",
-      "editorRank": 5,
+      "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": ""
+      }
     },
     {
       "title": "Wild Tide: River Health Survey",
@@ -1479,7 +1815,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-9a6efe0a198b9e09",
-      "editorRank": 6,
+      "editorRank": 1,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1488,7 +1824,15 @@
           "endTime": "12:30"
         }
       ],
-      "endDate": "2027-01-13"
+      "endDate": "2027-01-13",
+      "editorial": {
+        "originality": 5,
+        "culture": 4,
+        "rarity": 4,
+        "local": 5,
+        "teens": 4,
+        "why": "You take the water samples yourself in Deptford Creek, as part of a real community science survey."
+      }
     },
     {
       "title": "\"What the hell is humanism?\"",
@@ -1502,7 +1846,7 @@
       "price": "From £5 (£5.60 online)",
       "note": "Age guidance not stated.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1519,7 +1863,15 @@
           "endTime": "20:30"
         }
       ],
-      "endDate": "2027-01-14"
+      "endDate": "2027-01-14",
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 5,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
@@ -1540,7 +1892,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-0b5e7749fbe60ed6",
-      "editorRank": 8,
+      "editorRank": 5,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1550,7 +1902,15 @@
           "endTime": "15:30"
         }
       ],
-      "endDate": "2027-01-14"
+      "endDate": "2027-01-14",
+      "editorial": {
+        "originality": 4,
+        "culture": 5,
+        "rarity": 4,
+        "local": 3,
+        "teens": 3,
+        "why": "Access to a working museum store that is normally closed, with the conservators who look after it."
+      }
     },
     {
       "title": "Deptford Scratch: In Conversation",
@@ -1564,7 +1924,7 @@
       "price": "Pay what you decide",
       "note": "16+. Two hours.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1572,7 +1932,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-074bb9f538684fd0",
-      "editorRank": 19,
+      "editorRank": 14,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1582,7 +1942,15 @@
           "endTime": "21:00"
         }
       ],
-      "endDate": "2027-01-14"
+      "endDate": "2027-01-14",
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 4,
+        "local": 4,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Hokusai and the Art of Transformation",
@@ -1596,14 +1964,14 @@
       "price": "£35 / £30 concessions",
       "note": "Lunchtime lecture. Age guidance not stated. The Hokusai exhibition itself is marked sold out.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-bf53a5cfaf70a233",
-      "editorRank": 20,
+      "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -1613,7 +1981,15 @@
           "endTime": "13:30"
         }
       ],
-      "endDate": "2027-01-14"
+      "endDate": "2027-01-14",
+      "editorial": {
+        "originality": 2,
+        "culture": 5,
+        "rarity": 4,
+        "local": 1,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Open Decks",
@@ -1634,7 +2010,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-1c44726666408951",
-      "editorRank": null,
+      "editorRank": 20,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1642,7 +2018,15 @@
           "startTime": "19:00"
         }
       ],
-      "endDate": "2027-01-14"
+      "endDate": "2027-01-14",
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": ""
+      }
     }
   ],
   "venues": {
@@ -1914,27 +2298,27 @@
     }
   },
   "editorPicks": [
-    "scout-d60c392dc9b983c0",
-    "scout-5ea8046d4338c173",
-    "2026-12-11-kang-seung-lee-weeds-of-cultivation",
-    "scout-6df84fdeac6aa5bc",
-    "scout-b2df72ad2a63577c",
     "scout-9a6efe0a198b9e09",
-    "scout-89f75286693eac5a",
-    "scout-0b5e7749fbe60ed6",
+    "scout-d60c392dc9b983c0",
     "scout-4df8d7b66884b688",
-    "scout-3934332f968c9a17",
-    "scout-b5f131e8afc598bf",
-    "scout-82c13a455460b04f",
-    "scout-87d0ccffbe58d833",
-    "scout-3d6b45ea6cdbff18",
-    "scout-372021cb645223c5",
     "scout-b8cc0cd46e6cf133",
-    "scout-a87500069f232ffe",
+    "scout-0b5e7749fbe60ed6",
+    "scout-3934332f968c9a17",
+    "scout-6df84fdeac6aa5bc",
+    "scout-0ff98b6bbac92eed",
     "scout-f05b7800061e9f94",
+    "scout-89f75286693eac5a",
+    "scout-5ea8046d4338c173",
+    "scout-7108ca558d9cd470",
+    "scout-87d0ccffbe58d833",
     "scout-074bb9f538684fd0",
-    "scout-bf53a5cfaf70a233"
+    "scout-3d6b45ea6cdbff18",
+    "scout-82c13a455460b04f",
+    "scout-67afdbbaf7cc35e4",
+    "scout-372021cb645223c5",
+    "scout-b4a9c8bd15a86905",
+    "scout-1c44726666408951"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:52:38.137260+00:00"
+  "compiledAt": "2026-12-26T08:54:47.139058+00:00"
 }

@@ -5,8 +5,31 @@
   "newCount": 23,
   "filteredInputRecords": 24,
   "top20Count": 20,
-  "top20HiddenGems": 20,
+  "top20HiddenGems": 10,
   "qualityTargetMet": true,
+  "measures": {
+    "checkedEvents": 46,
+    "quirkyPicks": 10,
+    "establishedPicks": 5,
+    "areasCovered": 14,
+    "emptyAreas": [
+      "Honor Oak",
+      "Catford",
+      "East Dulwich",
+      "Beckenham"
+    ],
+    "venues": 25,
+    "biggestVenueShare": 0.12,
+    "categories": 7,
+    "foundByDiscovery": 1.0,
+    "newSourcesThisWeek": 0,
+    "possibleDuplicates": 0,
+    "notScored": [],
+    "estimatedRecall": null,
+    "auditErrorRate": null,
+    "lastAudit": null,
+    "updateDaysThisWeek": 1
+  },
   "areas": {
     "Dulwich": 8,
     "Greenwich": 6,
@@ -477,7 +500,7 @@
       "name": "Friends of Nunhead Cemetery",
       "area": "Nunhead",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -630,7 +653,7 @@
       "name": "Dulwich Society",
       "area": "Dulwich",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.dulwichsociety.com/news",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -963,7 +986,7 @@
       "name": "Bridge House Theatre",
       "area": "Crystal Palace",
       "worker": "performance",
-      "url": "",
+      "url": "https://thebridgehousetheatre.co.uk/current-shows/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -981,7 +1004,7 @@
       "name": "Beckenham Place Mansion",
       "area": "Beckenham",
       "worker": "makers",
-      "url": "",
+      "url": "https://www.beckenhamplace.org/venue/beckenham-place-mansion/page/3/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1472,6 +1495,15 @@
       "report": "",
       "coverage": [
         "Greenwich Theatre individual performance dates and Jo Brand/Chef; South London Gallery official holiday hours"
+      ]
+    },
+    {
+      "worker": "editorial",
+      "researchedAt": "2026-12-26",
+      "count": 0,
+      "report": "",
+      "coverage": [
+        "Starting scores and lessons, 26 December 2026"
       ]
     },
     {
