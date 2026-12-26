@@ -3,70 +3,22 @@
  "researchedAt": "2026-12-26",
  "coverage": [
   {
-   "area": "Lewisham",
-   "source": "Fox & Firkin",
-   "outcome": "found",
-   "result": "three added; three ageing listings refreshed; two parties sold out and left out"
-  },
-  {
-   "area": "Ladywell",
-   "source": "Ladywell Tavern",
-   "outcome": "found",
-   "result": "New Year listing refreshed; monthly gypsy jazz not confirmed for January"
-  },
-  {
-   "area": "Deptford",
-   "source": "Something Good Workshops",
-   "outcome": "found",
-   "result": "mushroom workshop confirmed"
-  },
-  {
    "area": "Greenwich",
-   "source": "Greenwich Historical Society",
+   "source": "Old Royal Naval College",
    "outcome": "found",
-   "result": "magic lantern evening on 27 January"
+   "result": "full calendar read: dome tour, Peace Doves and a film tour added; its Sunday spy film tour has no dated confirmation; concerts and murder mystery have no January dates"
   },
   {
-   "area": "Blackheath",
-   "source": "Blackheath Society",
-   "outcome": "nothing",
-   "result": "January talk is online only"
-  },
-  {
-   "area": "West Norwood",
-   "source": "Friends of West Norwood Cemetery",
+   "area": "Catford",
+   "source": "Broadway Theatre",
    "outcome": "found",
-   "result": "monthly tour added; start times are not on the page"
+   "result": "last week of the pantomime; nothing else until February"
   },
   {
-   "area": "Forest Hill",
+   "area": "Sydenham",
    "source": "Calico Projects",
    "outcome": "found",
-   "result": "free teenage writing club"
-  },
-  {
-   "area": "Beckenham",
-   "source": "Beckenham Comedy Cabaret",
-   "outcome": "found",
-   "result": "January date on sale, acts not announced"
-  },
-  {
-   "area": "Crystal Palace",
-   "source": "Crystal Palace Subway",
-   "outcome": "nothing",
-   "result": "no January open day announced yet"
-  },
-  {
-   "area": "Forest Hill",
-   "source": "The Signal",
-   "outcome": "nothing",
-   "result": "no confirmed January dates for its monthly life drawing"
-  },
-  {
-   "area": "Honor Oak",
-   "source": "The Honor Oak comedy nights",
-   "outcome": "nothing",
-   "result": "no 2027 dates listed"
+   "result": "free art course for secondary pupils"
   },
   {
    "area": "Sydenham",
@@ -78,178 +30,138 @@
    "area": "Sydenham",
    "source": "Lewisham Libraries",
    "outcome": "failed",
-   "result": "page would not load again; collage journal workshop not re-checked"
+   "result": "collage journal page would not load; kept from the earlier check"
   },
   {
-   "area": "All areas",
-   "source": "Current top ten",
-   "outcome": "found",
-   "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
+   "area": "Sydenham",
+   "source": "Anna Lovely Gallery",
+   "outcome": "nothing",
+   "result": "opening days still not stated"
   },
   {
-   "area": "Blackheath",
-   "source": "Blackheath Morris Men",
-   "outcome": "found",
-   "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
-  },
-  {
-   "area": "New Cross",
-   "source": "Venue MOT",
-   "outcome": "found",
-   "result": "one late-night event"
+   "area": "Dulwich",
+   "source": "London Wildlife Trust",
+   "outcome": "nothing",
+   "result": "wassail already listed; 31 January folklore walk is for nearby residents only"
   },
   {
    "area": "Greenwich",
-   "source": "Greenwich Theatre",
-   "outcome": "found",
-   "result": "pantomime at 2pm and 7pm re-checked"
+   "source": "Greenwich Morris",
+   "outcome": "nothing",
+   "result": "a New Year's Day tour from the Cutty Sark is on The Morris Ring's page but without a year, and not on the side's own site"
+  },
+  {
+   "area": "Greenwich",
+   "source": "East Greenwich Pleasaunce",
+   "outcome": "nothing",
+   "result": "wassail page has no date"
   },
   {
    "area": "Greenwich",
    "source": "Royal Museums Greenwich",
    "outcome": "found",
-   "result": "ice rink listed as open 10am to 9pm"
+   "result": "ice rink hours unchanged, holiday closures not stated; collections tour and Flamsteed talk re-checked"
   },
   {
-   "area": "Dulwich",
-   "source": "Dulwich Picture Gallery",
-   "outcome": "nothing",
-   "result": "closed today; holiday closures added to its exhibition"
+   "area": "Deptford",
+   "source": "Creekside Discovery Centre",
+   "outcome": "found",
+   "result": "New Year's Day low tide walk and river survey re-checked"
   },
   {
-   "area": "Forest Hill",
-   "source": "Horniman Museum and Gardens",
+   "area": "Deptford",
+   "source": "Deptford Cinema",
    "outcome": "nothing",
-   "result": "museum closed today, gardens open; closure added to its exhibition"
-  },
-  {
-   "area": "Nunhead",
-   "source": "The Ivy House",
-   "outcome": "nothing",
-   "result": "nothing listed today"
+   "result": "no January screening announced"
   },
   {
    "area": "New Cross",
-   "source": "New Cross Learning",
+   "source": "Telegraph Hill Centre",
    "outcome": "nothing",
-   "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+   "result": "no January events listed"
   },
   {
-   "area": "Greenwich",
-   "source": "Heritage Guides",
+   "area": "Camberwell",
+   "source": "Camberwell Life Drawing",
    "outcome": "nothing",
-   "result": "morning walk had ended ticket sales"
+   "result": "stored page stops at early December"
+  },
+  {
+   "area": "All areas",
+   "source": "Current top ten",
+   "outcome": "found",
+   "result": "five opened again, no changes; the others were checked earlier today"
   }
  ],
  "searches": [
   {
-   "query": "Crystal Palace folk club storytelling supper talk subway tour",
-   "area": "Crystal Palace",
-   "found": 1
-  },
-  {
-   "query": "Friends of West Norwood Cemetery tour January",
-   "area": "West Norwood",
-   "found": 1
-  },
-  {
-   "query": "Forest Hill SE23 comedy night pub January",
-   "area": "Forest Hill",
-   "found": 1
-  },
-  {
-   "query": "Brockley jazz night choir film screening wassail Hilly Fields",
-   "area": "Brockley",
+   "query": "Twelfth Night wassail mummers Nunhead Camberwell Lewisham",
+   "area": "Nunhead",
    "found": 0
   },
   {
-   "query": "Blackheath and Greenwich history society talk January",
-   "area": "Blackheath",
-   "found": 1
-  },
-  {
-   "query": "Good Ship Comedy The Honor Oak",
-   "area": "Honor Oak",
-   "found": 0
-  },
-  {
-   "query": "Catford Bridge Tavern Blythe Hill Tavern folk jazz comedy",
+   "query": "Catford comedy film jazz between Christmas and New Year",
    "area": "Catford",
+   "found": 1
+  },
+  {
+   "query": "Camberwell life drawing improvised music film club January",
+   "area": "Camberwell",
    "found": 0
   },
   {
-   "query": "East Dulwich Tavern Christ Church workshop talk gig",
+   "query": "Sydenham SE26 community concert talk craft film January",
+   "area": "Sydenham",
+   "found": 1
+  },
+  {
+   "query": "Greenwich organ recital Tudor foreshore walk New Year",
+   "area": "Greenwich",
+   "found": 3
+  },
+  {
+   "query": "bird lichen walk Beckenham Place Park Sydenham Hill Wood January",
+   "area": "Beckenham",
+   "found": 0
+  },
+  {
+   "query": "East Dulwich Honor Oak repair cafe choir ceilidh board games",
    "area": "East Dulwich",
    "found": 0
   },
   {
-   "query": "Portico Gallery South London Makerspace West Norwood",
-   "area": "West Norwood",
+   "query": "Hither Green Lee folk session storytelling astronomy model railway",
+   "area": "Lewisham",
    "found": 0
   },
   {
-   "query": "New Year's Day guided local history walk Dulwich Sydenham Hill",
+   "query": "New Year's Day guided history walk south London",
    "area": "Dulwich",
    "found": 0
   },
   {
-   "query": "St Hilda's Crofton Park concert January",
-   "area": "Crofton Park",
-   "found": 0
-  },
-  {
-   "query": "Forest Hill pottery printmaking ukulele shape-note ceilidh",
-   "area": "Forest Hill",
-   "found": 1
-  },
-  {
-   "query": "Stanley Arts South Norwood jazz club cabaret film",
-   "area": "Crystal Palace",
-   "found": 0
-  },
-  {
-   "query": "Boxing Day live music pub Peckham Nunhead Deptford New Cross Lewisham",
-   "area": "New Cross",
-   "found": 0
-  },
-  {
-   "query": "Boxing Day guided walk morris mummers Greenwich Blackheath Dulwich",
-   "area": "Blackheath",
-   "found": 1
-  },
-  {
-   "query": "Boxing Day pub live jazz folk vinyl Crystal Palace West Norwood Forest Hill Brockley",
-   "area": "Crystal Palace",
-   "found": 1
-  },
-  {
-   "query": "Boxing Day repertory film Peckhamplex Catford Mews Everyman Crystal Palace",
+   "query": "Peckham Deptford experimental film screening jazz jam early January",
    "area": "Peckham",
    "found": 0
   },
   {
-   "query": "Deptford Boxing Day gig Matchstick Piehouse Bunker Club Buster Mantis Bird's Nest",
-   "area": "Deptford",
+   "query": "Greenwich Morris New Year's Day tour Cutty Sark",
+   "area": "Greenwich",
    "found": 0
   },
   {
-   "query": "Crystal Palace Boxing Day jazz comedy market walk SE19",
+   "query": "Peckhamplex Catford Mews Sydenham Film Club Crystal Palace Community Cinema special screening",
    "area": "Crystal Palace",
    "found": 0
   },
   {
-   "query": "Dulwich Peckham Camberwell Boxing Day swim carols folk session open studio",
-   "area": "Dulwich",
+   "query": "Telegraph Hill Brockley folk dance quiz film craft evening",
+   "area": "Brockley",
    "found": 0
   },
   {
-   "query": "West Norwood Streatham Herne Hill Boxing Day live jazz blues pub",
-   "area": "West Norwood",
-   "found": 0
-  },
-  {
-   "query": "Basement Archive access New Cross Learning",
-   "area": "New Cross",
+   "query": "Camberwell pubs The Sun The Cambria Joiners Arms January",
+   "area": "Camberwell",
    "found": 0
   }
  ],
@@ -1007,6 +919,366 @@
     "2026-12-25",
     "2026-12-26"
    ]
+  },
+  {
+   "title": "Behind the Scenes: Secret Dome Tour",
+   "category": "Heritage",
+   "date": "2026-12-28",
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2026-12-28",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-01",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-01",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-03",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-03",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-04",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-04",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-08",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-08",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-11",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-11",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-15",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-15",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-18",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-18",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-22",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-22",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-25",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-25",
+     "startTime": "13:30"
+    },
+    {
+     "date": "2027-01-29",
+     "startTime": "11:30"
+    },
+    {
+     "date": "2027-01-29",
+     "startTime": "13:30"
+    }
+   ],
+   "price": "£48 / £32 students / £11 Universal Credit",
+   "url": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+   "description": "Climb a narrow winding staircase inside the chapel dome to see its turret clock, relics of its wartime use and a 360-degree view over London.",
+   "venue": "Old Royal Naval College",
+   "area": "Greenwich",
+   "family": true,
+   "minAge": 14,
+   "recurring": true,
+   "note": "14+; ages 14 to 18 with an adult. 125 steps, climbed unaided. Advance booking essential; check availability. Ticket includes the Painted Hall.",
+   "sourceUrl": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Peace Doves by Peter Walker",
+   "category": "Art",
+   "date": "2026-11-21",
+   "endDate": "2027-02-07",
+   "openDays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "closedDates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "price": "£19 / £9.50 concessions; under-17s free with an adult",
+   "url": "https://ornc.org/whats-on/peace-doves-by-peter-walker/",
+   "description": "More than 8,000 handmade paper doves, each carrying a visitor's or schoolchild's handwritten message, hang together in the Painted Hall.",
+   "venue": "Painted Hall, Old Royal Naval College",
+   "area": "Greenwich",
+   "family": true,
+   "note": "Listed daily, 10am to 5pm, last entry 4.30pm. Included with Painted Hall admission. Check New Year's Day hours before travelling. Age guidance not stated.",
+   "sourceUrl": "https://ornc.org/whats-on/peace-doves-by-peter-walker/",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Film Tour: Wigs, Weddings, Powder and Palaces",
+   "category": "Film",
+   "date": "2027-01-02",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "11:30"
+    }
+   ],
+   "price": "£25 / £19 concessions / £10 children",
+   "url": "https://ornc.org/whats-on/wigs-weddings-powder-and-palaces-film-tour/",
+   "description": "Walk the courtyards that stood in for Bridgerton, The Crown and Les Misérables, with set photographs and a short lesson in the language of the hand fan.",
+   "venue": "Old Royal Naval College",
+   "area": "Greenwich",
+   "family": true,
+   "recurring": true,
+   "note": "75 minutes. Check in at the Visitor Centre 15 minutes before. Age guidance not stated. Usually on Saturdays; check other dates with the organiser.",
+   "sourceUrl": "https://ornc.org/whats-on/wigs-weddings-powder-and-palaces-film-tour/",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Cinderella",
+   "category": "Theatre",
+   "date": "2026-12-26",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "15:00"
+    },
+    {
+     "date": "2026-12-27",
+     "startTime": "13:00"
+    },
+    {
+     "date": "2026-12-27",
+     "startTime": "17:00"
+    },
+    {
+     "date": "2026-12-28",
+     "startTime": "13:00"
+    },
+    {
+     "date": "2026-12-28",
+     "startTime": "17:00"
+    },
+    {
+     "date": "2026-12-29",
+     "startTime": "13:00"
+    },
+    {
+     "date": "2026-12-29",
+     "startTime": "17:00"
+    },
+    {
+     "date": "2026-12-30",
+     "startTime": "13:00"
+    },
+    {
+     "date": "2026-12-31",
+     "startTime": "13:00"
+    }
+   ],
+   "sessionsComplete": true,
+   "price": "£17 to £45.50",
+   "url": "https://www.broadwaytheatre.org.uk/events/cinderella",
+   "description": "The last week of Catford's own pantomime, with Amelle Berrabah of Sugababes.",
+   "venue": "Broadway Theatre",
+   "area": "Catford",
+   "family": true,
+   "note": "Final show 31 December. A signed and relaxed performance is listed on 30 December. Age guidance not stated.",
+   "sourceUrl": "https://www.broadwaytheatre.org.uk/events/cinderella",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Art Studies with Anna: Abstraction, Experimentation and the Avant-Garde",
+   "category": "Art",
+   "date": "2027-01-11",
+   "sessions": [
+    {
+     "date": "2027-01-11",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-18",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-25",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-02-01",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-02-08",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-02-22",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-03-01",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-03-08",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-03-15",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-03-22",
+     "startTime": "16:00",
+     "endTime": "17:00"
+    }
+   ],
+   "sessionsComplete": true,
+   "price": "Free",
+   "url": "https://www.tickettailor.com/events/calico/2553315",
+   "description": "A free after-school art course for secondary pupils, led by the library's artist in residence and starting from the abstract world of Kandinsky.",
+   "venue": "Sydenham Library",
+   "area": "Sydenham",
+   "family": true,
+   "recurring": true,
+   "verifiedAt": "2026-12-24",
+   "note": "For KS3 and GCSE students. Ten Mondays, none on 15 February. Book once for the term; students should be able to attend most sessions.",
+   "sourceUrl": "https://www.tickettailor.com/events/calico/2553315",
+   "linkStatus": "details",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Creekside Low Tide Walk",
+   "category": "Oddities",
+   "date": "2027-01-01",
+   "endDate": "2027-01-01",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "11:30",
+     "endTime": "13:30"
+    }
+   ],
+   "price": "£15 adult / £10 child",
+   "url": "https://www.creeksidecentre.org.uk/events/creekside-low-tide-walk-~646/",
+   "sourceUrl": "https://www.creeksidecentre.org.uk/events/creekside-low-tide-walk-~646/",
+   "description": "Pull on provided waders and explore the creek bed with guides, looking at urban wildlife and local history.",
+   "venue": "Creekside Discovery Centre",
+   "area": "Deptford",
+   "linkStatus": "details",
+   "family": true,
+   "minAge": 12,
+   "featured": true,
+   "note": "Age 12+. Arrive 15 minutes early; waders provided. Advance booking required.",
+   "verifiedAt": "2026-12-26"
+  },
+  {
+   "title": "Wild Tide: River Health Survey",
+   "category": "Oddities",
+   "date": "2027-01-13",
+   "endDate": "2027-01-13",
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "startTime": "10:00",
+     "endTime": "12:30"
+    }
+   ],
+   "price": "Free",
+   "url": "https://www.creeksidecentre.org.uk/events/wild-tide-river-health-survey-~640/",
+   "sourceUrl": "https://www.creeksidecentre.org.uk/events/wild-tide-river-health-survey-~640/",
+   "description": "Take water samples and identify aquatic wildlife as part of a community science survey.",
+   "venue": "Creekside Discovery Centre",
+   "area": "Deptford",
+   "linkStatus": "details",
+   "family": true,
+   "minAge": 12,
+   "featured": true,
+   "note": "Age 12+. Children 15 and under must be accompanied by a parent or guardian. Booking essential.",
+   "verifiedAt": "2026-12-26"
+  },
+  {
+   "title": "Tuning in to the music of the cosmos",
+   "category": "Music",
+   "date": "2027-01-12",
+   "endDate": "2027-01-12",
+   "sessions": [
+    {
+     "date": "2027-01-12",
+     "startTime": "19:15"
+    }
+   ],
+   "price": "£15 guests / £12 RMG members",
+   "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+   "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+   "description": "Milton Mermikides on music and astronomy, with new music made from John Flamsteed's observations.",
+   "venue": "National Maritime Museum",
+   "area": "Greenwich",
+   "linkStatus": "details",
+   "family": false,
+   "featured": false,
+   "note": "Flamsteed members' event: the prices are for their guests and for Royal Museums Greenwich members. Others must join first. Age guidance not stated.",
+   "verifiedAt": "2026-12-26"
   }
  ],
  "scores": [
@@ -1196,6 +1468,116 @@
    "teens": 0,
    "why": "",
    "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Behind the Scenes: Secret Dome Tour",
+   "venue": "Old Royal Naval College",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 1,
+   "local": 4,
+   "teens": 4,
+   "why": "A guided climb inside Wren's chapel dome to its turret clock and wartime relics, normally out of sight.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Peace Doves by Peter Walker",
+   "venue": "Painted Hall, Old Royal Naval College",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 2,
+   "local": 3,
+   "teens": 2,
+   "why": "Thousands of paper doves carry handwritten messages from visitors, schools and community groups.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Film Tour: Wigs, Weddings, Powder and Palaces",
+   "venue": "Old Royal Naval College",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 1,
+   "local": 3,
+   "teens": 3,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Cinderella",
+   "venue": "Broadway Theatre",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 2,
+   "local": 3,
+   "teens": 2,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Art Studies with Anna: Abstraction, Experimentation and the Avant-Garde",
+   "venue": "Sydenham Library",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 2,
+   "local": 4,
+   "teens": 5,
+   "why": "A free term of abstract art for secondary pupils with the library's own artist in residence.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Peter and the Test Tube Babies",
+   "venue": "New Cross Inn",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 3,
+   "local": 2,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Ska Vinyl Social",
+   "venue": "Fox & Firkin",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Traditional Irish Music",
+   "venue": "Fox & Firkin",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 1,
+   "local": 3,
+   "teens": 2,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Wax Carving Jewellery Workshop",
+   "venue": "The Ivy House",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 3,
+   "local": 2,
+   "teens": 2,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "The Classic Album Band: Bowie",
+   "venue": "The Ivy House",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 3,
+   "local": 2,
+   "teens": 2,
+   "why": "",
+   "scoredAt": "2026-12-26"
   }
  ],
  "newSources": [
@@ -1303,6 +1685,20 @@
    "category": "Heritage",
    "specialism": "community library and archive",
    "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/new-cross-learning"
+  },
+  {
+   "name": "Old Royal Naval College",
+   "area": "Greenwich",
+   "category": "Heritage",
+   "specialism": "unusual access tours and installations",
+   "url": "https://ornc.org/whats-on/"
+  },
+  {
+   "name": "Broadway Theatre",
+   "area": "Catford",
+   "category": "Music",
+   "specialism": "theatre, comedy and concerts",
+   "url": "https://www.broadwaytheatre.org.uk/whats-on"
   }
  ],
  "venues": {
@@ -1375,6 +1771,27 @@
     -0.04842
    ],
    "address": "Orion Business Centre, Surrey Canal Road, London SE14 5RT"
+  },
+  "Old Royal Naval College": {
+   "coordinates": [
+    51.48178,
+    -0.00663
+   ],
+   "address": "Old Royal Naval College, King William Walk, Greenwich, London SE10 9NN"
+  },
+  "Painted Hall, Old Royal Naval College": {
+   "coordinates": [
+    51.48178,
+    -0.00663
+   ],
+   "address": "Painted Hall, Old Royal Naval College, King William Walk, Greenwich, London SE10 9NN"
+  },
+  "Broadway Theatre": {
+   "coordinates": [
+    51.44527,
+    -0.02031
+   ],
+   "address": "Broadway Theatre, Catford Road, London SE6 4RU"
   }
  },
  "lessons": [
@@ -1389,5 +1806,5 @@
    "status": "trying"
   }
  ],
- "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed. Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed."
+ "report": "Quick update: five events added in Greenwich, Catford and Sydenham, including a dome climb at the Old Royal Naval College and a free art course for secondary pupils. Three upcoming listings refreshed. Camberwell and Nunhead searches found nothing new."
 }
