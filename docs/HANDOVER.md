@@ -19,6 +19,17 @@ Record started 26 December 2026. Andy asked Claude to take over operating Cultur
 - Lasting preferences and limited ranking changes from Andy, in `scout/inbox/claude-requests.json`.
 - The website's design, search, filters, calendar, map, saved events and archive weren't changed.
 
+## Method change, later on 26 December
+
+Andy's lessons from the first version led to a review. All 20 picks were marked hidden gems, because whoever found an event also
+gave it the badge. Five of the 18 neighbourhoods had nothing. So:
+
+- Seven specialisms take turns inside the two daily runs, and checking stays with the weekly audit. No extra runs.
+- Discovery takes about two thirds of each run, aimed at the weakest neighbourhoods.
+- Badges and ranking come from scores with a written reason. Under this test the same Top 20 target gave 9 gems, not 20.
+- A ledger records what each source, search and audit produces, and decides what to visit next.
+- The audit reports what share of its own finds were already listed.
+
 ## Acceptance checks
 
 | Check | Result |
