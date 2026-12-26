@@ -49,6 +49,54 @@
    "source": "Dulwich Society",
    "outcome": "nothing",
    "result": "no January events yet"
+  },
+  {
+   "area": "Lewisham",
+   "source": "Fox & Firkin",
+   "outcome": "found",
+   "result": "two added; its existing listings are still on sale; two New Year parties sold out and left out"
+  },
+  {
+   "area": "Nunhead",
+   "source": "The Ivy House",
+   "outcome": "found",
+   "result": "two added"
+  },
+  {
+   "area": "New Cross",
+   "source": "New Cross Inn",
+   "outcome": "found",
+   "result": "one added"
+  },
+  {
+   "area": "Brockley",
+   "source": "Jack Studio Theatre",
+   "outcome": "found",
+   "result": "A Christmas Carol and Jarman re-checked"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Royal Museums Greenwich",
+   "outcome": "found",
+   "result": "ice rink re-checked, price no longer shown; another site lists a 2 January collections tour but the museum does not, so left out"
+  },
+  {
+   "area": "Catford",
+   "source": "Broadway Theatre",
+   "outcome": "nothing",
+   "result": "pantomime only"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Lewisham Libraries",
+   "outcome": "failed",
+   "result": "page would not load; collage journal workshop not re-checked"
+  },
+  {
+   "area": "All areas",
+   "source": "Current top ten",
+   "outcome": "found",
+   "result": "nine of ten re-checked with no changes found"
   }
  ],
  "searches": [
@@ -276,6 +324,174 @@
    "family": false,
    "note": "18+. Haze may be used.",
    "minAge": 18
+  },
+  {
+   "title": "Peter and the Test Tube Babies",
+   "category": "Music",
+   "date": "2026-12-30",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "18:00"
+    }
+   ],
+   "price": "£15 plus £1.50 booking fee",
+   "url": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+   "sourceUrl": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+   "description": "A between-the-years night with the long-running English punk band, in a pub venue known for punk and hardcore.",
+   "venue": "New Cross Inn",
+   "area": "New Cross",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s. Support acts not named."
+  },
+  {
+   "title": "Ska Vinyl Social",
+   "category": "Music",
+   "date": "2027-01-02",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "21:10"
+    }
+   ],
+   "price": "£5 to £8 plus booking fee",
+   "url": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
+   "sourceUrl": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
+   "description": "DJ Lessons, co-founder of the Crates R Us record shop, marks 20 years behind the decks with a night of vinyl.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s."
+  },
+  {
+   "title": "Traditional Irish Music",
+   "category": "Music",
+   "date": "2027-01-03",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "14:00",
+     "endTime": "17:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://foxfirkin.com/event/traditional-irish-music-3rd-january-2027/",
+   "sourceUrl": "https://foxfirkin.com/event/traditional-irish-music-3rd-january-2027/",
+   "description": "Local players gather for an afternoon session of traditional Irish music, held on the first Sunday of every month.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-22",
+   "foundBy": "discovery",
+   "family": true,
+   "note": "All ages welcome. Free tickets are limited.",
+   "recurring": true
+  },
+  {
+   "title": "Wax Carving Jewellery Workshop",
+   "category": "Art",
+   "date": "2027-01-06",
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "startTime": "19:00",
+     "endTime": "21:00"
+    }
+   ],
+   "price": "£33",
+   "url": "https://www.eventbrite.co.uk/e/wax-carving-jewellery-workshop-tickets-2005509290274",
+   "sourceUrl": "https://www.eventbrite.co.uk/e/wax-carving-jewellery-workshop-tickets-2005509290274",
+   "description": "Carve a ring or pendant from jeweller's wax in a community pub, with guidance from Kate Robinson. Beginners welcome.",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Casting your piece in silver is optional and costs about £40 to £70 extra.",
+   "featured": true
+  },
+  {
+   "title": "The Classic Album Band: Bowie",
+   "category": "Music",
+   "date": "2027-01-07",
+   "sessions": [
+    {
+     "date": "2027-01-07",
+     "startTime": "20:00"
+    }
+   ],
+   "price": "£16.96",
+   "url": "https://www.ivyhousenunhead.com/whats-on",
+   "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+   "description": "London session musicians, some of whom play with Bowie's former bandmates, mark what would have been his 80th birthday.",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "linkStatus": "programme",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s."
+  },
+  {
+   "title": "A Christmas Carol",
+   "category": "Theatre",
+   "date": "2026-12-28",
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2026-12-29",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2026-12-30",
+     "startTime": "15:00"
+    },
+    {
+     "date": "2026-12-30",
+     "startTime": "19:30"
+    }
+   ],
+   "sessionsComplete": true,
+   "price": "£18 / £16 concessions",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+   "description": "Dickens in an intimate local theatre. Final three days of the run.",
+   "venue": "Jack Studio Theatre",
+   "area": "Brockley",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "family": true,
+   "featured": true,
+   "minAge": 10,
+   "note": "10+. Haze, loud sounds and occasional flashing lights. Availability not stated."
+  },
+  {
+   "title": "Queen's House Ice Rink",
+   "category": "Oddities",
+   "date": "2026-11-18",
+   "endDate": "2027-01-03",
+   "price": "Ticketed; check organiser",
+   "url": "https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink",
+   "sourceUrl": "https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink",
+   "description": "Skate in front of the Queen's House in its UNESCO-listed Greenwich setting. Last day is 3 January.",
+   "venue": "Queen's House",
+   "area": "Greenwich",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "family": true,
+   "featured": false,
+   "scheduleUnverified": true,
+   "note": "Listed as 10am to 9pm. Check session times, prices and availability when booking. Age guidance not stated."
   }
  ],
  "scores": [
@@ -406,6 +622,13 @@
    "category": "Art",
    "url": "https://www.beckenhamplace.org/venue/beckenham-place-mansion/page/3/",
    "specialism": "community arts"
+  },
+  {
+   "name": "New Cross Inn",
+   "area": "New Cross",
+   "category": "Music",
+   "url": "https://www.newcrossinn.com/gigs/",
+   "specialism": "punk and hardcore gigs"
   }
  ],
  "venues": {
@@ -422,6 +645,13 @@
     -0.08271
    ],
    "address": "221 Havil Street, London SE5 7SB"
+  },
+  "New Cross Inn": {
+   "coordinates": [
+    51.47579,
+    -0.03715
+   ],
+   "address": "323 New Cross Road, London SE14 6AS"
   }
  },
  "lessons": [
@@ -436,5 +666,5 @@
    "status": "trying"
   }
  ],
- "report": "Trial of the discovery-first method in neighbourhoods with nothing listed. Seven events found in Peckham; Catford, Honor Oak, East Dulwich and Beckenham still have nothing."
+ "report": "Quick update for the next ten days: five events added in Lewisham, Nunhead and New Cross, and two ageing listings re-checked."
 }
