@@ -1,32 +1,80 @@
 {
-  "updated": "2026-12-25",
-  "windowEnd": "2027-01-14",
-  "catalogueCount": 27,
-  "newCount": 2,
-  "filteredInputRecords": 0,
-  "top20Count": 16,
-  "top20HiddenGems": 7,
-  "qualityTargetMet": false,
+  "updated": "2026-12-26",
+  "windowEnd": "2027-01-15",
+  "catalogueCount": 40,
+  "newCount": 13,
+  "filteredInputRecords": 9,
+  "top20Count": 20,
+  "top20HiddenGems": 17,
+  "qualityTargetMet": true,
   "areas": {
-    "Dulwich": 2,
-    "Greenwich": 5,
+    "Dulwich": 7,
+    "Greenwich": 7,
     "Forest Hill": 1,
     "Camberwell": 2,
     "Sydenham": 2,
     "Lewisham": 4,
+    "Nunhead": 2,
     "Brockley": 1,
     "Ladywell": 1,
     "Deptford": 8,
-    "Blackheath": 1
+    "Crystal Palace": 1,
+    "Blackheath": 1,
+    "Bankside": 1,
+    "Crofton Park": 1,
+    "Kidbrooke": 1
   },
   "categories": {
-    "Art": 13,
-    "Oddities": 3,
+    "Art": 16,
+    "Oddities": 7,
     "Comedy": 2,
-    "Theatre": 3,
-    "Music": 5,
-    "Jazz": 1
+    "Theatre": 4,
+    "Music": 7,
+    "Heritage": 2,
+    "Jazz": 2
   },
+  "health": [
+    {
+      "worker": "claude-hyperlocal",
+      "lastRun": "2026-12-26",
+      "overdue": false
+    },
+    {
+      "worker": "claude-arts",
+      "lastRun": "2026-12-26",
+      "overdue": false
+    },
+    {
+      "worker": "claude-auditor",
+      "lastRun": null,
+      "overdue": true
+    }
+  ],
+  "batchProblems": [],
+  "brokenLinks": [],
+  "staleListings": [
+    {
+      "title": "Hokusai: Thirty-six Views of Mount Fuji",
+      "verifiedAt": "2026-11-15"
+    },
+    {
+      "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
+      "verifiedAt": "2026-11-15"
+    },
+    {
+      "title": "Queen's House Ice Rink",
+      "verifiedAt": null
+    },
+    {
+      "title": "Saturday Night Comedy",
+      "verifiedAt": "2026-11-15"
+    },
+    {
+      "title": "A Christmas Carol",
+      "verifiedAt": "2026-11-15"
+    }
+  ],
+  "withdrawn": 0,
   "sources": [
     {
       "name": "Creekside Discovery Centre",
@@ -1037,9 +1085,184 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "Jack Studio Theatre official pages",
+      "area": "Crofton Park",
+      "worker": "performance",
+      "url": "https://brockleyjack.co.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "The Ivy House programme",
+      "area": "Nunhead",
+      "worker": "performance",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Broadway Theatre Catford",
+      "area": "Catford",
+      "worker": "performance",
+      "url": "https://www.broadwaytheatre.org.uk/whats-on",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Royal Museums Greenwich programme",
+      "area": "Greenwich",
+      "worker": "heritage",
+      "url": "https://www.rmg.co.uk/whats-on",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Theatre Peckham",
+      "area": "Peckham",
+      "worker": "performance",
+      "url": "https://www.theatrepeckham.co.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "London Wildlife Trust",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.wildlondon.org.uk/events/winter",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Greenwich Skeptics in the Pub",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "url": "https://sitp.online/sitp/greenwich/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Bell House upcoming events",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.bellhouse.co.uk/upcoming-events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Norwood Society talks",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "url": "https://www.norwoodsociety.co.uk/walks-and-talks",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
+    {
+      "worker": "claude-arts",
+      "researchedAt": "2026-12-26",
+      "count": 14,
+      "coverage": [
+        {
+          "area": "Crofton Park",
+          "source": "brockleyjack.co.uk",
+          "result": "three January productions confirmed on their own pages"
+        },
+        {
+          "area": "Dulwich",
+          "source": "bellhouse.co.uk",
+          "result": "exhibition, concert and workshops confirmed"
+        },
+        {
+          "area": "Nunhead",
+          "source": "ivyhousenunhead.com/whats-on",
+          "result": "programme read; no individual pages, so shown as programme listings"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "ma.to listing for Crystal Palace Jazz Club",
+          "result": "5 January confirmed on the ticket page"
+        },
+        {
+          "area": "Greenwich",
+          "source": "rmg.co.uk and ornc.org",
+          "result": "Flamsteed talk and dome tour checked; dome dates are not listed, so not published"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Jazzlive at the Crypt on WeGotTickets",
+          "result": "only January 2026 pages found; nothing used"
+        },
+        {
+          "area": "Catford",
+          "source": "broadwaytheatre.org.uk/whats-on",
+          "result": "only the pantomime falls in the window"
+        },
+        {
+          "area": "Peckham",
+          "source": "theatrepeckham.co.uk",
+          "result": "no January 2027 dates found"
+        }
+      ]
+    },
+    {
+      "worker": "claude-hyperlocal",
+      "researchedAt": "2026-12-26",
+      "count": 8,
+      "coverage": [
+        {
+          "area": "Nunhead",
+          "source": "nunheadcemetery.org.uk guided tours",
+          "result": "three January-window tours"
+        },
+        {
+          "area": "Dulwich",
+          "source": "bellhouse.co.uk/upcoming-events",
+          "result": "19 January listings read, in-person public ones checked individually"
+        },
+        {
+          "area": "Dulwich",
+          "source": "wildlondon.org.uk winter events",
+          "result": "Wassail confirmed; 31 January folklore walk excluded because it is only for residents of named streets"
+        },
+        {
+          "area": "Greenwich",
+          "source": "sitp.online/sitp/greenwich",
+          "result": "January talk confirmed"
+        },
+        {
+          "area": "Greenwich",
+          "source": "rmg.co.uk Maritime Collections Centre",
+          "result": "14 January tour confirmed"
+        },
+        {
+          "area": "West Norwood",
+          "source": "norwoodsociety.co.uk",
+          "result": "21 January talk has no title or venue on the page; not published"
+        },
+        {
+          "area": "Lewisham",
+          "source": "libraries.lewisham.gov.uk",
+          "result": "page could not be read; retry"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "horniman.ac.uk/whats-on",
+          "result": "only an old stored copy was readable; nothing used"
+        }
+      ]
+    },
     {
       "worker": "live verification",
       "researchedAt": "2026-12-25",

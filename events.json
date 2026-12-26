@@ -1,7 +1,7 @@
 {
-  "issue": "25 December 2026 · SE London Culture Scout",
-  "range": "25 December 2026 – 14 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 25 December. 27 unique productions; 7 hidden gems among 16 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "issue": "26 December 2026 · SE London Culture Scout",
+  "range": "26 December 2026 – 15 January 2027",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 40 unique productions; 17 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-10-20",
@@ -44,7 +44,7 @@
       "imageCredit": "Dulwich Picture Gallery",
       "imageSourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/",
       "imageVerifiedAt": "2026-11-18",
-      "editorRank": 12
+      "editorRank": null
     },
     {
       "date": "2026-11-03",
@@ -82,7 +82,7 @@
       "imageKind": "category",
       "imageAlt": "Art illustration for Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
       "imageCaption": "Art illustration · event photo unavailable",
-      "editorRank": 16
+      "editorRank": null
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -141,7 +141,7 @@
       "imageKind": "category",
       "imageAlt": "Comedy illustration for Saturday Night Comedy",
       "imageCaption": "Comedy illustration · event photo unavailable",
-      "editorRank": 15
+      "editorRank": null
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -198,7 +198,7 @@
         5,
         6
       ],
-      "editorRank": 2,
+      "editorRank": 3,
       "closedDates": [
         "2026-12-25",
         "2026-12-26",
@@ -366,6 +366,41 @@
       "editorRank": null
     },
     {
+      "title": "Nunhead Cemetery General Tour",
+      "date": "2026-12-27",
+      "venue": "Nunhead Cemetery",
+      "area": "Nunhead",
+      "category": "Heritage",
+      "description": "Volunteer-led wander through one of London's great overgrown Victorian cemeteries, with its monuments and stories.",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "price": "Free (donation suggested)",
+      "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "14:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2027-01-31",
+      "id": "scout-5ea8046d4338c173",
+      "editorRank": 2,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "id": "2026-12-27-the-john-holt-tribute-show",
       "date": "2026-12-27",
       "title": "The John Holt Tribute Show",
@@ -388,7 +423,7 @@
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": 11
+      "editorRank": null
     },
     {
       "date": "2026-12-28",
@@ -439,7 +474,7 @@
       "imageCredit": "Jack Studio Theatre",
       "imageSourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
       "imageVerifiedAt": "2026-11-18",
-      "editorRank": 8
+      "editorRank": 20
     },
     {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
@@ -464,7 +499,7 @@
       "imageKind": "category",
       "imageAlt": "Jazz illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": 10
+      "editorRank": 18
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -509,7 +544,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-82c13a455460b04f",
-      "editorRank": 5,
+      "editorRank": 12,
       "newThisEdition": false,
       "sessions": [
         {
@@ -582,6 +617,30 @@
       "endDate": "2027-01-05"
     },
     {
+      "title": "Crystal Palace Jazz Club: Georgia Mancio",
+      "date": "2027-01-05",
+      "venue": "Hopscotch Taprooms",
+      "area": "Crystal Palace",
+      "category": "Jazz",
+      "description": "Vocalist Georgia Mancio with Dave Ohm, Tom Ollendorff and Sam Burgess in a small whisky bar.",
+      "url": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+      "sourceUrl": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+      "price": "£25",
+      "note": "Doors 7pm. Bar venue; age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "20:00",
+      "id": "scout-87d0ccffbe58d833",
+      "editorRank": 13,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Kawandi Quilt Workshop",
       "date": "2027-01-07",
       "venue": "Something Good Workshops",
@@ -610,6 +669,74 @@
       "endDate": "2027-01-07"
     },
     {
+      "title": "Japanese stab binding workshop",
+      "date": "2027-01-08",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Make three soft-backed books and a hard cover, then perhaps a bookplate on a vintage letterpress.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+      "price": "£80.60",
+      "note": "Not suitable for under-16s. Only four places. Basement studio without wheelchair access.",
+      "verifiedAt": "2026-12-23",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 16,
+      "startTime": "10:00",
+      "endTime": "16:30",
+      "id": "scout-79194dae76c77bbf",
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "The Fae, The Weird and the Inside",
+      "date": "2027-01-08",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "A three-day exhibition of human-animal hybrids and uncanny nature, inspired by a Richard Dadd show. Curator's talk on Saturday at 1pm.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+      "price": "Free",
+      "note": "Drop in. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "11:00",
+          "endTime": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "11:00",
+          "endTime": "16:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2027-01-10",
+      "id": "scout-4df8d7b66884b688",
+      "editorRank": 9,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Trinity Laban Symphony Orchestra: Side-by-Side",
       "date": "2027-01-08",
       "venue": "Blackheath Halls",
@@ -628,7 +755,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-67afdbbaf7cc35e4",
-      "editorRank": 14,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -657,7 +784,7 @@
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
       "id": "scout-89f75286693eac5a",
-      "editorRank": 3,
+      "editorRank": 7,
       "newThisEdition": false,
       "sessions": [
         {
@@ -687,7 +814,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-b5f131e8afc598bf",
-      "editorRank": 4,
+      "editorRank": 11,
       "newThisEdition": false,
       "sessions": [
         {
@@ -697,6 +824,31 @@
         }
       ],
       "endDate": "2027-01-09"
+    },
+    {
+      "title": "Wassail Day at the Village Orchard Dulwich",
+      "date": "2027-01-09",
+      "venue": "Dulwich Village Orchard",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "Wake the apple trees with a traditional wassail: toast pinned to branches, bird feeders and live folk from Larkin' the Woods.",
+      "url": "https://www.wildlondon.org.uk/events/2027-01-09-wassail-day-village-orchard-dulwich",
+      "sourceUrl": "https://www.wildlondon.org.uk/events/2027-01-09-wassail-day-village-orchard-dulwich",
+      "price": "Free (donations welcome)",
+      "note": "Folk band 1.30pm to 2.30pm. Under-18s with an adult. The orchard can be very muddy.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:00",
+      "endTime": "15:30",
+      "id": "scout-d60c392dc9b983c0",
+      "editorRank": 1,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "BSL Tour: Kang Seung Lee",
@@ -717,7 +869,7 @@
       "note": "Tour conducted in BSL; check access and booking requirements.",
       "imageKind": "category",
       "id": "scout-3d6b45ea6cdbff18",
-      "editorRank": 6,
+      "editorRank": 14,
       "newThisEdition": false,
       "sessions": [
         {
@@ -727,6 +879,30 @@
         }
       ],
       "endDate": "2027-01-10"
+    },
+    {
+      "title": "Bankside Twelfth Night with The Lions Part",
+      "date": "2027-01-10",
+      "venue": "Shakespeare's Globe, Bankside",
+      "area": "Bankside",
+      "category": "Oddities",
+      "description": "The Holly Man arrives over the Thames, mummers wassail the river and a St George folk combat play follows, before dancing at Borough Yards. Worth the trip beyond SE London.",
+      "url": "https://thelionspart.co.uk/twelfthnight/",
+      "sourceUrl": "https://thelionspart.co.uk/twelfthnight/",
+      "price": "Free",
+      "note": "Starts at midday outside Shakespeare's Globe. Age guidance not stated. Voluntary donations welcome.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:00",
+      "id": "scout-6df84fdeac6aa5bc",
+      "editorRank": 4,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Paper Flower Making Workshop",
@@ -775,9 +951,9 @@
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
       "id": "scout-b4a9c8bd15a86905",
-      "editorRank": 9,
+      "editorRank": 19,
       "addedAt": "2026-12-25",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-11",
@@ -785,6 +961,30 @@
         }
       ],
       "endDate": "2027-01-11"
+    },
+    {
+      "title": "Doodles in the Dark: An Artist's Guide to Lucid Dreaming",
+      "date": "2027-01-11",
+      "venue": "The Plume of Feathers",
+      "area": "Greenwich",
+      "category": "Oddities",
+      "description": "Artist Dave Green on drawing inside lucid dreams, at Greenwich Skeptics in the Pub.",
+      "url": "https://sitp.online/sitp/greenwich/",
+      "sourceUrl": "https://sitp.online/sitp/greenwich/",
+      "price": "Free (£4 donation suggested)",
+      "note": "Held in a pub; age guidance not stated, so check before bringing teenagers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:30",
+      "id": "scout-3934332f968c9a17",
+      "editorRank": 10,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Print 4 Way – six-week taster course",
@@ -805,7 +1005,7 @@
       "note": "Six-week course, not a one-off workshop; confirm current price and age with organiser.",
       "imageKind": "category",
       "id": "scout-a87500069f232ffe",
-      "editorRank": 7,
+      "editorRank": 16,
       "newThisEdition": false,
       "sessions": [
         {
@@ -815,6 +1015,54 @@
         }
       ],
       "endDate": "2027-01-11"
+    },
+    {
+      "title": "New Lands: Frank Lloyd Wleft + minesafe",
+      "date": "2027-01-12",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "category": "Music",
+      "description": "Experimental double bill in the community-owned pub's panelled ballroom.",
+      "url": "https://www.ivyhousenunhead.com/whats-on",
+      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+      "price": "£7",
+      "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:30",
+      "id": "scout-cf85b788aca40aa2",
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Tuning in to the music of the cosmos",
+      "date": "2027-01-12",
+      "venue": "National Maritime Museum",
+      "area": "Greenwich",
+      "category": "Music",
+      "description": "Milton Mermikides on music and astronomy, with new music made from John Flamsteed's observations.",
+      "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+      "price": "£15 guests / £12 RMG members",
+      "note": "Flamsteed members' event: other prices are for their guests and Royal Museums Greenwich members. Age guidance not stated.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:15",
+      "id": "scout-b8cc0cd46e6cf133",
+      "editorRank": 15,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Chef",
@@ -918,8 +1166,77 @@
       ],
       "endDate": "2027-02-06",
       "id": "scout-e81e34c7b8ab840a",
-      "editorRank": 13,
+      "editorRank": null,
       "addedAt": "2026-12-25",
+      "newThisEdition": false
+    },
+    {
+      "title": "Collage Mood Boards",
+      "date": "2027-01-13",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "An evening in the print room turning old magazines and painted papers into a picture of the year ahead.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+      "price": "£20.60",
+      "note": "Age guidance not stated. All levels of experience welcome.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "id": "scout-35bb5b1aa82d50ed",
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Jarman",
+      "date": "2027-01-13",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "Mark Farrelly's acclaimed solo play about film-maker, painter and Dungeness gardener Derek Jarman.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+      "price": "£17 / £15 concessions",
+      "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-14",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "19:30"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2027-01-16",
+      "id": "scout-b2df72ad2a63577c",
+      "editorRank": 5,
+      "addedAt": "2026-12-26",
       "newThisEdition": true
     },
     {
@@ -942,7 +1259,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-9a6efe0a198b9e09",
-      "editorRank": 1,
+      "editorRank": 6,
       "newThisEdition": false,
       "sessions": [
         {
@@ -952,6 +1269,56 @@
         }
       ],
       "endDate": "2027-01-13"
+    },
+    {
+      "title": "\"What the hell is humanism?\"",
+      "date": "2027-01-14",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "Two former humanist celebrants introduce a natural, ethical way of looking at the world.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
+      "price": "From £5 (£5.60 online)",
+      "note": "Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "id": "scout-c17eccfac319aeb7",
+      "editorRank": 17,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
+      "date": "2027-01-14",
+      "venue": "Prince Philip Maritime Collections Centre",
+      "area": "Kidbrooke",
+      "category": "Heritage",
+      "description": "Go inside the store that holds much of Royal Museums Greenwich's 2.5 million objects and meet the conservation team.",
+      "url": "https://www.rmg.co.uk/whats-on/prince-philip-maritime-collections-centre/behind-scenes-tours-conservation-collections",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/prince-philip-maritime-collections-centre/behind-scenes-tours-conservation-collections",
+      "price": "£16 / £12 members",
+      "note": "Designed for adults, but younger enthusiasts are welcome. Two hours including tea or coffee.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": true,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "13:30",
+      "endTime": "15:30",
+      "id": "scout-0b5e7749fbe60ed6",
+      "editorRank": 8,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Open Decks",
@@ -1074,26 +1441,149 @@
         -0.03663
       ],
       "address": "Jack Studio Theatre, 410 Brockley Road SE4 2DH, London"
+    },
+    "Fox & Firkin": {
+      "coordinates": [
+        51.45685,
+        -0.01424
+      ],
+      "address": "Fox & Firkin, 316 Lewisham High Street, London SE13 6JZ"
+    },
+    "Greenwich Theatre": {
+      "coordinates": [
+        51.47945,
+        -0.00764
+      ],
+      "address": "Greenwich Theatre, Crooms Hill, London SE10 8ES"
+    },
+    "Creekside Discovery Centre": {
+      "coordinates": [
+        51.47796,
+        -0.02026
+      ],
+      "address": "Creekside Discovery Centre, 14 Creekside, London SE8 4SA"
+    },
+    "Sydenham Library": {
+      "coordinates": [
+        51.42692,
+        -0.04065
+      ],
+      "address": "Sydenham Library, Sydenham Road, London SE26 5EW"
+    },
+    "Horniman Museum and Gardens": {
+      "coordinates": [
+        51.44102,
+        -0.061
+      ],
+      "address": "Horniman Museum, 100 London Road, London SE23 3PQ"
+    },
+    "Queen's House": {
+      "coordinates": [
+        51.48119,
+        -0.00386
+      ],
+      "address": "Queen's House, Romney Road, London SE10 9NF"
+    },
+    "Anna Lovely Gallery": {
+      "coordinates": [
+        51.42558,
+        -0.04556
+      ],
+      "address": "Anna Lovely Gallery, 140 Sydenham Road, London SE26 5JZ"
+    },
+    "Up the Creek": {
+      "coordinates": [
+        51.48127,
+        -0.01162
+      ],
+      "address": "Up the Creek, 302 Creek Road, London SE10 9SW"
+    },
+    "Ladywell Tavern": {
+      "coordinates": [
+        51.45631,
+        -0.02144
+      ],
+      "address": "Ladywell Tavern, 80 Ladywell Road, London SE13 7HS"
+    },
+    "Blackheath Halls": {
+      "coordinates": [
+        51.46446,
+        0.00971
+      ],
+      "address": "Blackheath Halls, 23 Lee Road, London SE3 9RQ"
+    },
+    "Bell House": {
+      "coordinates": [
+        51.44454,
+        -0.08455
+      ],
+      "address": "Bell House, 27 College Road, London SE21 7BG"
+    },
+    "Hopscotch Taprooms": {
+      "coordinates": [
+        51.41957,
+        -0.08072
+      ],
+      "address": "Hopscotch Taprooms, 54 Westow Hill, London SE19 1RX"
+    },
+    "Nunhead Cemetery": {
+      "coordinates": [
+        51.46465,
+        -0.05266
+      ],
+      "address": "Nunhead Cemetery, Linden Grove, London SE15 3LP"
+    },
+    "Dulwich Village Orchard": {
+      "coordinates": [
+        51.44438,
+        -0.08779
+      ],
+      "address": "Dulwich Village Orchard, Gallery Road, London SE21 7AE"
+    },
+    "Shakespeare's Globe, Bankside": {
+      "coordinates": [
+        51.50812,
+        -0.09719
+      ],
+      "address": "Shakespeare's Globe, 21 New Globe Walk, London SE1 9DT"
+    },
+    "The Plume of Feathers": {
+      "coordinates": [
+        51.48185,
+        -0.00113
+      ],
+      "address": "The Plume of Feathers, 19 Park Vista, London SE10 9LZ"
+    },
+    "Prince Philip Maritime Collections Centre": {
+      "coordinates": [
+        51.46262,
+        0.03201
+      ],
+      "address": "Prince Philip Maritime Collections Centre, Nelson Mandela Road, London SE3 9QS"
     }
   },
   "editorPicks": [
-    "scout-9a6efe0a198b9e09",
+    "scout-d60c392dc9b983c0",
+    "scout-5ea8046d4338c173",
     "2026-12-11-kang-seung-lee-weeds-of-cultivation",
+    "scout-6df84fdeac6aa5bc",
+    "scout-b2df72ad2a63577c",
+    "scout-9a6efe0a198b9e09",
     "scout-89f75286693eac5a",
+    "scout-0b5e7749fbe60ed6",
+    "scout-4df8d7b66884b688",
+    "scout-3934332f968c9a17",
     "scout-b5f131e8afc598bf",
     "scout-82c13a455460b04f",
+    "scout-87d0ccffbe58d833",
     "scout-3d6b45ea6cdbff18",
+    "scout-b8cc0cd46e6cf133",
     "scout-a87500069f232ffe",
-    "2026-12-08-a-christmas-carol",
-    "scout-b4a9c8bd15a86905",
+    "scout-c17eccfac319aeb7",
     "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
-    "2026-12-27-the-john-holt-tribute-show",
-    "2026-11-15-hokusai-thirty-six-views-of-mount-fuji",
-    "scout-e81e34c7b8ab840a",
-    "scout-67afdbbaf7cc35e4",
-    "scout-saturday-night-comedy",
-    "2026-11-16-charlie-mackesy-the-boy-the-mole-the-fox-the-horse-and-you"
+    "scout-b4a9c8bd15a86905",
+    "2026-12-08-a-christmas-carol"
   ],
-  "updatedAt": "2026-12-25",
-  "compiledAt": "2026-12-25T23:59:27.538403+00:00"
+  "updatedAt": "2026-12-26",
+  "compiledAt": "2026-12-26T08:20:12.185461+00:00"
 }
