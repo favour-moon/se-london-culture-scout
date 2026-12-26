@@ -1,0 +1,480 @@
+{
+ "worker": "editorial",
+ "researchedAt": "2026-12-26",
+ "coverage": [
+  "Starting scores and lessons, 26 December 2026"
+ ],
+ "events": [],
+ "scores": [
+  {
+   "title": "Wassail Day at the Village Orchard Dulwich",
+   "venue": "Dulwich Village Orchard",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 5,
+   "teens": 3,
+   "scoredAt": "2026-12-26",
+   "why": "A once-a-year orchard wassail with toast in the branches and live folk, held in a community orchard."
+  },
+  {
+   "title": "Nunhead Cemetery General Tour",
+   "venue": "Nunhead Cemetery",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 2,
+   "local": 5,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Kang Seung Lee: Weeds of Cultivation",
+   "venue": "South London Gallery",
+   "originality": 3,
+   "culture": 5,
+   "rarity": 2,
+   "local": 2,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Bankside Twelfth Night with The Lions Part",
+   "venue": "Shakespeare's Globe, Bankside",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 5,
+   "local": 2,
+   "teens": 4,
+   "scoredAt": "2026-12-26",
+   "why": "The Holly Man arrives by river and mummers wassail the Thames: a free folk ritual held once a year."
+  },
+  {
+   "title": "Jarman",
+   "venue": "Jack Studio Theatre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Wild Tide: River Health Survey",
+   "venue": "Creekside Discovery Centre",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 4,
+   "local": 5,
+   "teens": 4,
+   "scoredAt": "2026-12-26",
+   "why": "You take the water samples yourself in Deptford Creek, as part of a real community science survey."
+  },
+  {
+   "title": "Create Your Own Collage Journal",
+   "venue": "Sydenham Library",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 4,
+   "local": 4,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
+   "venue": "Prince Philip Maritime Collections Centre",
+   "originality": 4,
+   "culture": 5,
+   "rarity": 4,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26",
+   "why": "Access to a working museum store that is normally closed, with the conservators who look after it."
+  },
+  {
+   "title": "The Fae, The Weird and the Inside",
+   "venue": "Bell House",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 4,
+   "teens": 3,
+   "scoredAt": "2026-12-26",
+   "why": "Three days only: animal-human hybrids and uncanny nature in an old Dulwich house, after Richard Dadd."
+  },
+  {
+   "title": "Doodles in the Dark: An Artist's Guide to Lucid Dreaming",
+   "venue": "The Plume of Feathers",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 5,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26",
+   "why": "An artist explains how to draw while asleep, in the back room of a Greenwich pub."
+  },
+  {
+   "title": "Lino Block Printing Workshop",
+   "venue": "Something Good Workshops",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 2,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Creekside Low Tide Walk",
+   "venue": "Creekside Discovery Centre",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 3,
+   "local": 5,
+   "teens": 5,
+   "scoredAt": "2026-12-26",
+   "why": "Wade along the bed of Deptford Creek at low tide in borrowed waders, with a naturalist guide."
+  },
+  {
+   "title": "Crystal Palace Jazz Club: Georgia Mancio",
+   "venue": "Hopscotch Taprooms",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 3,
+   "local": 4,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "BSL Tour: Kang Seung Lee",
+   "venue": "South London Gallery",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 2,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Till the Stars Come Down",
+   "venue": "South London Theatre",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Tuning in to the music of the cosmos",
+   "venue": "National Maritime Museum",
+   "originality": 4,
+   "culture": 5,
+   "rarity": 5,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26",
+   "why": "A composer turns John Flamsteed's Greenwich star observations into new music, for one evening."
+  },
+  {
+   "title": "Print 4 Way – six-week taster course",
+   "venue": "Something Good Workshops",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "January Jumpstart",
+   "venue": "Jack Studio Theatre",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 4,
+   "local": 4,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Deptford Scratch: In Conversation",
+   "venue": "Deptford Lounge",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 4,
+   "local": 4,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Hokusai and the Art of Transformation",
+   "venue": "Dulwich Picture Gallery",
+   "originality": 2,
+   "culture": 5,
+   "rarity": 4,
+   "local": 1,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
+   "venue": "Dulwich Picture Gallery",
+   "originality": 1,
+   "culture": 3,
+   "rarity": 1,
+   "local": 1,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Queen's House Ice Rink",
+   "venue": "Queen's House",
+   "originality": 1,
+   "culture": 1,
+   "rarity": 2,
+   "local": 2,
+   "teens": 4,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Un-Collectable / منّا وفينا",
+   "venue": "Horniman Museum and Gardens",
+   "originality": 3,
+   "culture": 5,
+   "rarity": 1,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Anna Lovely Gallery Winter Show",
+   "venue": "Anna Lovely Gallery",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Jack and the Beanstalk",
+   "venue": "Greenwich Theatre",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 1,
+   "local": 2,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Juno Reactor & Friends",
+   "venue": "Fox & Firkin",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 4,
+   "local": 1,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "The John Holt Tribute Show",
+   "venue": "Fox & Firkin",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 3,
+   "local": 1,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "A Christmas Carol",
+   "venue": "Jack Studio Theatre",
+   "originality": 1,
+   "culture": 3,
+   "rarity": 2,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "The Filthy Six — A Filthy Soul Christmas",
+   "venue": "Fox & Firkin",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 3,
+   "local": 2,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "The Band Who Fell To Earth",
+   "venue": "Ladywell Tavern",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Needlefelt a Mushroom",
+   "venue": "Something Good Workshops",
+   "originality": 3,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Bobbin Lace Taster Class with The Lace Up",
+   "venue": "Something Good Workshops",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2026-12-26",
+   "why": "Learn a slow, exacting old craft with bobbins and a lace pillow, and take your first piece home."
+  },
+  {
+   "title": "Kawandi Quilt Workshop",
+   "venue": "Something Good Workshops",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26",
+   "why": "A slow, hand-stitched way of making patchwork quilts, far from the usual sewing class."
+  },
+  {
+   "title": "Paper Flower Making Workshop",
+   "venue": "Something Good Workshops",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Japanese stab binding workshop",
+   "venue": "Bell House",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Trinity Laban Symphony Orchestra: Side-by-Side",
+   "venue": "Blackheath Halls",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "An Audience with Jo Brand",
+   "venue": "Greenwich Theatre",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 5,
+   "local": 2,
+   "teens": 1,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "New Lands: Frank Lloyd Wleft + minesafe",
+   "venue": "The Ivy House",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 4,
+   "teens": 0,
+   "scoredAt": "2026-12-26",
+   "why": "A one-night experimental double bill in the panelled ballroom of a pub its neighbours own."
+  },
+  {
+   "title": "Chef",
+   "venue": "Greenwich Theatre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 2,
+   "local": 2,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Collage Mood Boards",
+   "venue": "Bell House",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 4,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Introductory Lino workshop",
+   "venue": "Bell House",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 3,
+   "local": 4,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "\"What the hell is humanism?\"",
+   "venue": "Bell House",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 5,
+   "local": 3,
+   "teens": 2,
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Open Decks",
+   "venue": "Fox & Firkin",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "scoredAt": "2026-12-26"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "false-hidden-gems",
+   "date": "2026-12-26",
+   "missed": "All 20 picks were marked hidden gems",
+   "why": "The researcher who found an event also awarded the badge, and it was worth more than everything else together",
+   "change": "The badge is now worked out from scores and needs a written reason",
+   "status": "trying",
+   "foundBy": "Review of the 26 December catalogue"
+  },
+  {
+   "id": "empty-neighbourhoods",
+   "date": "2026-12-26",
+   "missed": "Honor Oak, Catford, Peckham, East Dulwich and Beckenham had nothing listed",
+   "why": "Runs followed sources that already had good web pages",
+   "change": "Each run is given the five weakest neighbourhoods",
+   "status": "trying",
+   "foundBy": "Review of the 26 December catalogue"
+  },
+  {
+   "id": "generic-searches",
+   "date": "2026-12-26",
+   "missed": "Unusual workshops, talks and film nights",
+   "why": "What's-on searches return the same well-indexed venues",
+   "change": "Search by technique, community or place, and record each search so it isn't repeated",
+   "status": "trying",
+   "foundBy": "Andy's lessons from the first version"
+  }
+ ]
+}

@@ -7,6 +7,8 @@ on:
       - 'scout/inbox/**'
       - 'scout/sources.json'
       - 'scripts/update_events.py'
+      - 'scripts/editorial.py'
+      - 'scripts/learning.py'
       - 'scripts/test_*.py'
       - 'scout/venues.json'
 permissions:
@@ -38,7 +40,7 @@ jobs:
             git reset --hard origin/main
             python scripts/update_events.py
             node scripts/build-static.js
-            git add events.json index.html research-archive.json scout/status.json
+            git add events.json index.html research-archive.json scout/status.json scout/ledger.json
             if git diff --cached --quiet; then
               echo "No change to publish."
               exit 0
