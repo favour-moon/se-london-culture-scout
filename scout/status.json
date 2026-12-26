@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 53,
-  "newCount": 28,
+  "catalogueCount": 55,
+  "newCount": 30,
   "filteredInputRecords": 24,
   "top20Count": 20,
   "top20HiddenGems": 10,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 53,
+    "checkedEvents": 55,
     "quirkyPicks": 10,
     "establishedPicks": 5,
     "areasCovered": 14,
@@ -18,11 +18,11 @@
       "East Dulwich",
       "Beckenham"
     ],
-    "venues": 26,
+    "venues": 28,
     "biggestVenueShare": 0.11,
     "categories": 7,
     "foundByDiscovery": 1.0,
-    "newSourcesThisWeek": 1,
+    "newSourcesThisWeek": 3,
     "possibleDuplicates": 0,
     "notScored": [
       "Peter and the Test Tube Babies",
@@ -42,15 +42,15 @@
     "Forest Hill": 1,
     "Camberwell": 2,
     "Sydenham": 2,
+    "Blackheath": 2,
+    "New Cross": 2,
     "Lewisham": 6,
     "Nunhead": 4,
     "Brockley": 1,
     "Peckham": 5,
-    "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 1,
-    "Blackheath": 1,
     "Crofton Park": 2,
     "Bankside": 1,
     "West Norwood": 1,
@@ -59,9 +59,9 @@
   "categories": {
     "Art": 18,
     "Oddities": 11,
+    "Heritage": 3,
+    "Music": 12,
     "Theatre": 7,
-    "Music": 11,
-    "Heritage": 2,
     "Jazz": 2,
     "Comedy": 2
   },
@@ -1285,6 +1285,24 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "Blackheath Morris Men",
+      "area": "Blackheath",
+      "worker": "claude",
+      "url": "https://www.blackheathmorris.com/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "New Cross Learning",
+      "area": "New Cross",
+      "worker": "claude",
+      "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/new-cross-learning",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
@@ -1442,104 +1460,68 @@
     {
       "worker": "claude-requests",
       "researchedAt": "2026-12-26",
-      "count": 14,
-      "report": "Quick update for the next ten days: five events added in Lewisham, Nunhead and New Cross, and two ageing listings re-checked.",
+      "count": 19,
+      "report": "Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed.",
       "coverage": [
         {
-          "area": "Peckham",
-          "source": "SET Social",
+          "area": "Blackheath",
+          "source": "Blackheath Morris Men",
           "outcome": "found",
-          "result": "six events in its own calendar, which an earlier run had passed over"
+          "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
         },
         {
-          "area": "Peckham",
-          "source": "Theatre Peckham",
+          "area": "New Cross",
+          "source": "Venue MOT",
           "outcome": "found",
-          "result": "one distinctive club night; price not on the page"
-        },
-        {
-          "area": "Peckham",
-          "source": "Flat Time House",
-          "outcome": "nothing",
-          "result": "closed over the winter break, no reopening date"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Place Mansion",
-          "outcome": "nothing",
-          "result": "children's theatre classes and a wellness workshop only"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Sydenham Film Club",
-          "outcome": "nothing",
-          "result": "January film not announced; last Thursday of the month"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Community Cinema",
-          "outcome": "nothing",
-          "result": "no screenings listed"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Local History Group, Southwark Pensioners' Centre",
-          "outcome": "nothing",
-          "result": "spring programme not announced yet"
-        },
-        {
-          "area": "Dulwich",
-          "source": "Dulwich Society",
-          "outcome": "nothing",
-          "result": "no January events yet"
+          "result": "one late-night event"
         },
         {
           "area": "Lewisham",
           "source": "Fox & Firkin",
           "outcome": "found",
-          "result": "two added; its existing listings are still on sale; two New Year parties sold out and left out"
+          "result": "tonight's listing re-checked; cheapest tickets sold out"
         },
         {
-          "area": "Nunhead",
-          "source": "The Ivy House",
+          "area": "Greenwich",
+          "source": "Greenwich Theatre",
           "outcome": "found",
-          "result": "two added"
-        },
-        {
-          "area": "New Cross",
-          "source": "New Cross Inn",
-          "outcome": "found",
-          "result": "one added"
-        },
-        {
-          "area": "Brockley",
-          "source": "Jack Studio Theatre",
-          "outcome": "found",
-          "result": "A Christmas Carol and Jarman re-checked"
+          "result": "pantomime at 2pm and 7pm re-checked"
         },
         {
           "area": "Greenwich",
           "source": "Royal Museums Greenwich",
           "outcome": "found",
-          "result": "ice rink re-checked, price no longer shown; another site lists a 2 January collections tour but the museum does not, so left out"
+          "result": "ice rink listed as open 10am to 9pm"
         },
         {
-          "area": "Catford",
-          "source": "Broadway Theatre",
+          "area": "Dulwich",
+          "source": "Dulwich Picture Gallery",
           "outcome": "nothing",
-          "result": "pantomime only"
+          "result": "closed today; holiday closures added to its exhibition"
         },
         {
-          "area": "Sydenham",
-          "source": "Lewisham Libraries",
-          "outcome": "failed",
-          "result": "page would not load; collage journal workshop not re-checked"
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
+          "outcome": "nothing",
+          "result": "museum closed today, gardens open; closure added to its exhibition"
         },
         {
-          "area": "All areas",
-          "source": "Current top ten",
-          "outcome": "found",
-          "result": "nine of ten re-checked with no changes found"
+          "area": "Nunhead",
+          "source": "The Ivy House",
+          "outcome": "nothing",
+          "result": "nothing listed today"
+        },
+        {
+          "area": "New Cross",
+          "source": "New Cross Learning",
+          "outcome": "nothing",
+          "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Heritage Guides",
+          "outcome": "nothing",
+          "result": "morning walk had ended ticket sales"
         }
       ]
     },

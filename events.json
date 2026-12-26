@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 53 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 55 unique productions; 10 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -12,7 +12,7 @@
       "price": "Included with gallery admission",
       "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
       "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
-      "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January.",
+      "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January. Closed 24, 25, 26 and 31 December and 1 January; open 27 and 28 December.",
       "family": true,
       "featured": false,
       "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
@@ -32,6 +32,7 @@
         6
       ],
       "extraOpenDates": [
+        "2026-12-28",
         "2027-01-04",
         "2027-01-11"
       ],
@@ -47,7 +48,14 @@
         "local": 1,
         "teens": 3,
         "why": ""
-      }
+      },
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01"
+      ]
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -101,10 +109,10 @@
       "hiddenGem": false,
       "featured": true,
       "family": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "origin": "editorial",
       "linkStatus": "details",
-      "note": "Exhibition welcomes everyone; check museum opening days and holiday closures.",
+      "note": "Museum closed 24 to 26 December; only the gardens open on 26 December.",
       "imageKind": "category",
       "minAge": 0,
       "endDate": "2027-11-25",
@@ -119,7 +127,12 @@
         "local": 3,
         "teens": 2,
         "why": ""
-      }
+      },
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ]
     },
     {
       "id": "2026-12-11-kang-seung-lee-weeds-of-cultivation",
@@ -200,6 +213,85 @@
         "teens": 1,
         "why": ""
       }
+    },
+    {
+      "title": "Blackheath Morris Men: Boxing Day Tour",
+      "category": "Heritage",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "Price not stated",
+      "url": "https://www.blackheathmorris.com/",
+      "sourceUrl": "https://www.blackheathmorris.com/",
+      "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
+      "venue": "The Princess of Wales",
+      "area": "Blackheath",
+      "linkStatus": "programme",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": true,
+      "featured": true,
+      "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated.",
+      "endDate": "2026-12-26",
+      "id": "scout-d5061d8539bee6a1",
+      "imageKind": "category",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 5,
+        "teens": 3,
+        "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Don't & Distant Planet: Warehouse Rave",
+      "category": "Music",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "23:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£8–£20",
+      "url": "https://ra.co/events/2607156",
+      "sourceUrl": "https://ra.co/events/2607156",
+      "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
+      "venue": "Venue MOT",
+      "area": "New Cross",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "featured": false,
+      "minAge": 18,
+      "note": "18+. Runs until 6am. Check remaining tickets before travelling.",
+      "endDate": "2026-12-26",
+      "id": "scout-2626e44927b57835",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 4,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "id": "scout-jack-and-the-beanstalk",
@@ -324,23 +416,23 @@
       "venue": "Fox & Firkin",
       "area": "Lewisham",
       "category": "Music",
-      "price": "£15–£22",
-      "url": "https://foxfirkin.com/events/",
-      "sourceUrl": "https://foxfirkin.com/events/",
-      "description": "Electronic music performance.",
+      "price": "£18–£22 plus booking fee",
+      "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "description": "A 90-minute set covering three decades of Juno Reactor, including unreleased music, within an eight-hour night of electronic dance music.",
       "startTime": "20:00",
-      "note": "Age admission not confirmed; check organiser before booking.",
+      "note": "8pm to 4am. The £15 tickets have sold out. Age guidance not stated; check before booking.",
       "family": false,
       "minAge": null,
       "featured": true,
       "hiddenGem": false,
       "newThisEdition": false,
       "linkStatus": "details",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-26",
       "imageKind": "category",
       "imageAlt": "Music illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null,
+      "editorRank": 20,
       "editorial": {
         "originality": 2,
         "culture": 3,
@@ -348,7 +440,15 @@
         "local": 1,
         "teens": 0,
         "why": ""
-      }
+      },
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "20:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2026-12-26"
     },
     {
       "title": "Nunhead Cemetery General Tour",
@@ -2161,7 +2261,7 @@
       "note": "Check organiser for booking availability; age guidance unknown.",
       "imageKind": "category",
       "id": "scout-1c44726666408951",
-      "editorRank": 20,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -2453,6 +2553,20 @@
         -0.03715
       ],
       "address": "323 New Cross Road, London SE14 6AS"
+    },
+    "The Princess of Wales": {
+      "coordinates": [
+        51.46935,
+        0.01042
+      ],
+      "address": "1a Montpelier Row, Blackheath, London SE3 0RL"
+    },
+    "Venue MOT": {
+      "coordinates": [
+        51.48492,
+        -0.04842
+      ],
+      "address": "Orion Business Centre, Surrey Canal Road, London SE14 5RT"
     }
   },
   "editorPicks": [
@@ -2475,8 +2589,8 @@
     "scout-67afdbbaf7cc35e4",
     "scout-372021cb645223c5",
     "scout-b4a9c8bd15a86905",
-    "scout-1c44726666408951"
+    "2026-12-26-juno-reactor-friends"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:57:01.118942+00:00"
+  "compiledAt": "2026-12-26T11:39:43.694037+00:00"
 }
