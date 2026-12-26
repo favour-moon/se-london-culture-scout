@@ -1,7 +1,5 @@
 name: Refresh Culture Scout events
 on:
-  schedule:
-    - cron: '17 6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,7 +9,6 @@ on:
       - 'scripts/update_events.py'
       - 'scripts/test_*.py'
       - 'scout/venues.json'
-      - '.github/workflows/refresh-events.yml'
 permissions:
   contents: write
 concurrency:
