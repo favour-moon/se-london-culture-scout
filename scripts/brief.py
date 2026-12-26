@@ -65,6 +65,7 @@ def brief(worker, today, events, status, ledger, sources, batches):
     out["missing"] = {"emptyAreas": m.get("emptyAreas"), "categories": [c for c in ("Film", "Comedy", "Jazz", "Heritage", "Music", "Theatre", "Oddities", "Art") if sum(e["category"] == c for e in events) < 3]}
     out["scoreThese"] = m.get("notScored", [])[:15]
     out["recheck"] = [x["title"] for x in status.get("brokenLinks", []) + status.get("staleListings", [])][:5]
+    out["checkOpeningDays"] = status.get("hoursToCheck", [])[:5]
     out["preferences"] = [p for b in batches if b.get("worker") == "claude-requests" for p in b.get("preferences") or []]
     return out
 

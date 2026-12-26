@@ -1,6 +1,7 @@
 name: Publish Claude research
 # Claude's scheduled researchers push one inbox file to their own claude/ branch. This checks it, compiles the
 # catalogue and publishes to main. Only scout/inbox/claude-*.json is ever taken from the branch.
+# Runs can overlap: each attempt starts from the newest main, and publish_inbox.py combines changes to the same file.
 on:
   push:
     branches: ['claude/**']
@@ -30,7 +31,7 @@ jobs:
           if [ ! -f scripts/publish_inbox.py ]; then echo "Publisher not on main yet; nothing published."; exit 0; fi
           git config user.name "culture-scout-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
             python scripts/publish_inbox.py "$RESEARCH"
@@ -39,8 +40,8 @@ jobs:
             node scripts/build-static.js
             git add scout/inbox events.json index.html research-archive.json scout/status.json scout/ledger.json
             if git diff --cached --quiet; then echo "No change to publish."; exit 0; fi
-            git commit -m "Publish Claude research and compile catalogue"
+            git commit -m "Publish Claude research and compile catalogue" -m "Research-Commit: $RESEARCH"
             if git push origin HEAD:main; then exit 0; fi
           done
-          echo "Publishing failed after three attempts" >&2
+          echo "Publishing failed after five attempts" >&2
           exit 1

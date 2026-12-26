@@ -13,7 +13,7 @@ Live guide: https://favour-moon.github.io/se-london-culture-scout/
 - `scout/ledger.json`: what each source, search and audit has produced, lessons, and measures day by day. Written by the compiler (`scripts/learning.py`).
 - `scripts/editorial.py`: how events are scored, ranked and given the hidden gem badge. `scripts/brief.py`: the daily research brief.
 - `scout/inbox/editorial-scores.json`: starting scores and lessons.
-- `scout/venues.json`: map positions. Researchers can add venues in their own file.
+- `scout/venues.json`: map positions and opening `hours`, which apply to every long run at that venue. Researchers can add venues in their own file.
 - `scout/status.json`: also records when each Claude researcher last ran (`health`), links that are gone (`brokenLinks`), listings not checked for 21 days (`staleListings`) and unreadable research files (`batchProblems`).
 - `scout/status.json`: daily source-by-source results, worker coverage, area/category counts, and quality target (20 picks, at least 10 genuine hidden gems, at most two per venue) and `measures`, the success measures. Shortfalls remain visible. HTTP errors or inaccessible sources never justify inventing listings.
 - `.github/workflows/refresh-events.yml`: daily 06:17 UTC, manual trigger, and on inbox/source/compiler changes; tests and publishes with up to three non-force attempts. GitHub may delay scheduled jobs. No secrets required.
