@@ -1,0 +1,440 @@
+{
+ "worker": "claude-requests",
+ "researchedAt": "2026-12-26",
+ "coverage": [
+  {
+   "area": "Peckham",
+   "source": "SET Social",
+   "outcome": "found",
+   "result": "six events in its own calendar, which an earlier run had passed over"
+  },
+  {
+   "area": "Peckham",
+   "source": "Theatre Peckham",
+   "outcome": "found",
+   "result": "one distinctive club night; price not on the page"
+  },
+  {
+   "area": "Peckham",
+   "source": "Flat Time House",
+   "outcome": "nothing",
+   "result": "closed over the winter break, no reopening date"
+  },
+  {
+   "area": "Beckenham",
+   "source": "Beckenham Place Mansion",
+   "outcome": "nothing",
+   "result": "children's theatre classes and a wellness workshop only"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Sydenham Film Club",
+   "outcome": "nothing",
+   "result": "January film not announced; last Thursday of the month"
+  },
+  {
+   "area": "Crystal Palace",
+   "source": "Crystal Palace Community Cinema",
+   "outcome": "nothing",
+   "result": "no screenings listed"
+  },
+  {
+   "area": "Camberwell",
+   "source": "Local History Group, Southwark Pensioners' Centre",
+   "outcome": "nothing",
+   "result": "spring programme not announced yet"
+  },
+  {
+   "area": "Dulwich",
+   "source": "Dulwich Society",
+   "outcome": "nothing",
+   "result": "no January events yet"
+  }
+ ],
+ "searches": [
+  {
+   "query": "community cinema screening Honor Oak Forest Hill Brockley",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "live score silent film screening Catford",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Peckham listening session sound art improvised music",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "The Goose Is Out comedy East Dulwich work in progress",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Beckenham Place Park mansion workshop walk talk",
+   "area": "Beckenham",
+   "found": 0
+  },
+  {
+   "query": "Peckham darkroom cyanotype bookbinding silversmithing neon workshop",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "Catford folk session storytelling zine life drawing",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Dulwich Peckham Lewisham local history society talk",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Peckham independent space workshop talk screening SE15",
+   "area": "Peckham",
+   "found": 6
+  },
+  {
+   "query": "Honor Oak SE23 wassail talk workshop craft music church hall",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "Beckenham talk society theatre centre history lecture",
+   "area": "Beckenham",
+   "found": 0
+  }
+ ],
+ "events": [
+  {
+   "title": "Late Late Late Show Matinée",
+   "category": "Comedy",
+   "date": "2027-01-10",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "19:30",
+     "endTime": "22:30"
+    }
+   ],
+   "price": "£10.50",
+   "url": "https://setspace.uk/event/late-late-late-show-matinee-january-2027-set-social-peckham/",
+   "sourceUrl": "https://setspace.uk/event/late-late-late-show-matinee-january-2027-set-social-peckham/",
+   "description": "Alternative and queer character comedy, sketch, stand-up and drag, hosted by Chuck 'n' Jeck, with Eve Delaney, Jonathan Oldfield and more.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "18+. Doors 7pm, show 7.30pm prompt.",
+   "minAge": 18
+  },
+  {
+   "title": "Permacomputing Club",
+   "category": "Oddities",
+   "date": "2027-01-04",
+   "sessions": [
+    {
+     "date": "2027-01-04",
+     "startTime": "18:30",
+     "endTime": "19:30"
+    }
+   ],
+   "price": "Free",
+   "url": "https://setspace.uk/event/permacomputing-club-set-social/2027-01-04/",
+   "sourceUrl": "https://setspace.uk/event/permacomputing-club-set-social/2027-01-04/",
+   "description": "Keep old devices alive: a weekly meet-up on low-tech, sustainable computing, with discussion, skill-sharing and hands-on repair. Bring a device.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+   "recurring": true
+  },
+  {
+   "title": "Page of Wands Writers' Collective",
+   "category": "Oddities",
+   "date": "2027-01-04",
+   "sessions": [
+    {
+     "date": "2027-01-04",
+     "startTime": "19:30",
+     "endTime": "21:30"
+    }
+   ],
+   "price": "Free",
+   "url": "https://setspace.uk/event/page-of-wands/2027-01-04/",
+   "sourceUrl": "https://setspace.uk/event/page-of-wands/2027-01-04/",
+   "description": "A weekly writing group that alternates between writing together, swapping feedback and group experiments. All levels of experience.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+   "recurring": true
+  },
+  {
+   "title": "Resonance Open Mic Poetry Night",
+   "category": "Oddities",
+   "date": "2027-01-06",
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "startTime": "19:00",
+     "endTime": "21:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://setspace.uk/event/resonance-open-mic-poetry-night/2027-01-06/",
+   "sourceUrl": "https://setspace.uk/event/resonance-open-mic-poetry-night/2027-01-06/",
+   "description": "Fifteen readers, one poem each, at a monthly open mic run by a queer volunteer poetry collective. Listeners welcome.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Sign-up at the door from 6.30pm.",
+   "recurring": true
+  },
+  {
+   "title": "Peckham Chess Club",
+   "category": "Oddities",
+   "date": "2026-12-30",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "18:00",
+     "endTime": "23:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+   "sourceUrl": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+   "description": "A free, casual weekly chess night for complete beginners and tougher players alike. Drop in, get a drink and find a board.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+   "recurring": true
+  },
+  {
+   "title": "Zine Making and Collage Club",
+   "category": "Art",
+   "date": "2027-01-27",
+   "sessions": [
+    {
+     "date": "2027-01-27",
+     "startTime": "19:00",
+     "endTime": "21:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://setspace.uk/event/zine-making-and-collage-club-set-social/2027-01-27/",
+   "sourceUrl": "https://setspace.uk/event/zine-making-and-collage-club-set-social/2027-01-27/",
+   "description": "A free monthly drop-in to cut, paste and make zines, with magazines, glue and paper provided.",
+   "venue": "SET Social",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-11-29",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+   "recurring": true
+  },
+  {
+   "title": "Disco Neurotico",
+   "category": "Music",
+   "date": "2027-01-23",
+   "sessions": [
+    {
+     "date": "2027-01-23",
+     "startTime": "19:30",
+     "endTime": "22:30"
+    }
+   ],
+   "price": "Check organiser",
+   "url": "https://theatrepeckham.co.uk/show/disco-neurotico/",
+   "sourceUrl": "https://theatrepeckham.co.uk/show/disco-neurotico/",
+   "description": "A club night designed for anxious clubbers and for neurodivergent and disabled people: silent disco, crafting, gaming, a quiet space and no strobes.",
+   "venue": "Theatre Peckham",
+   "area": "Peckham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "18+. Haze may be used.",
+   "minAge": 18
+  }
+ ],
+ "scores": [
+  {
+   "title": "Late Late Late Show Matinée",
+   "venue": "SET Social",
+   "originality": 4,
+   "culture": 3,
+   "rarity": 4,
+   "local": 3,
+   "teens": 0,
+   "why": "A one-night mix of character comedy, sketch and drag in a Peckham community arts space, only its second edition.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Permacomputing Club",
+   "venue": "SET Social",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 1,
+   "local": 4,
+   "teens": 3,
+   "why": "A repair club for people who want to compute slowly, with old kit and no big tech.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Page of Wands Writers' Collective",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 1,
+   "local": 4,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Resonance Open Mic Poetry Night",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Peckham Chess Club",
+   "venue": "SET Social",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 1,
+   "local": 4,
+   "teens": 3,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Zine Making and Collage Club",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 3,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Disco Neurotico",
+   "venue": "Theatre Peckham",
+   "originality": 5,
+   "culture": 3,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "why": "A disco designed for people who find clubs overwhelming, with crafting, games and a quiet room.",
+   "scoredAt": "2026-12-26"
+  }
+ ],
+ "newSources": [
+  {
+   "name": "SET Social",
+   "area": "Peckham",
+   "category": "Oddities",
+   "url": "https://setspace.uk/events/",
+   "specialism": "community arts calendar"
+  },
+  {
+   "name": "Flat Time House",
+   "area": "Peckham",
+   "category": "Art",
+   "url": "https://flattimeho.org.uk/",
+   "specialism": "experimental and conceptual art"
+  },
+  {
+   "name": "Sydenham Film Club",
+   "area": "Sydenham",
+   "category": "Film",
+   "url": "https://www.sydenhamfilmclub.org/",
+   "specialism": "community cinema"
+  },
+  {
+   "name": "Crystal Palace Community Cinema",
+   "area": "Crystal Palace",
+   "category": "Film",
+   "url": "https://www.tickettailor.com/events/crystalpalacecommunitycinema1",
+   "specialism": "community cinema"
+  },
+  {
+   "name": "Local History Group, Southwark Pensioners' Centre",
+   "area": "Camberwell",
+   "category": "Heritage",
+   "url": "https://buttondown.com/localhistorygroup/archive",
+   "specialism": "local history talks"
+  },
+  {
+   "name": "Dulwich Society",
+   "area": "Dulwich",
+   "category": "Heritage",
+   "url": "https://www.dulwichsociety.com/news",
+   "specialism": "local history talks and walks"
+  },
+  {
+   "name": "Beckenham Place Mansion",
+   "area": "Beckenham",
+   "category": "Art",
+   "url": "https://www.beckenhamplace.org/venue/beckenham-place-mansion/page/3/",
+   "specialism": "community arts"
+  }
+ ],
+ "venues": {
+  "SET Social": {
+   "coordinates": [
+    51.46619,
+    -0.06748
+   ],
+   "address": "55a Nigel Road, Peckham, London SE15 4NP"
+  },
+  "Theatre Peckham": {
+   "coordinates": [
+    51.47448,
+    -0.08271
+   ],
+   "address": "221 Havil Street, London SE5 7SB"
+  }
+ },
+ "lessons": [
+  {
+   "id": "open-the-calendar",
+   "date": "2026-12-26",
+   "missed": "Six January events at SET Social in Peckham",
+   "why": "The source was known, but its calendar was dismissed because the headline show was elsewhere",
+   "foundBy": "Searching for independent spaces in SE15, then reading the whole calendar",
+   "newSource": "SET Social",
+   "change": "Open each community venue's full calendar and read the small regular gatherings too",
+   "status": "trying"
+  }
+ ],
+ "report": "Trial of the discovery-first method in neighbourhoods with nothing listed. Seven events found in Peckham; Catford, Honor Oak, East Dulwich and Beckenham still have nothing."
+}

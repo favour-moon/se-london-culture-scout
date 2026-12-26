@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 43 unique productions; 20 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 48 unique productions; 20 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -430,6 +430,37 @@
       "editorRank": null
     },
     {
+      "title": "Peckham Chess Club",
+      "category": "Oddities",
+      "date": "2026-12-30",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "18:00",
+          "endTime": "23:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+      "sourceUrl": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+      "description": "A free, casual weekly chess night for complete beginners and tougher players alike. Drop in, get a drink and find a board.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "recurring": true,
+      "endDate": "2026-12-30",
+      "id": "scout-1998282db5720289",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "id": "2026-12-31-the-band-who-fell-to-earth",
       "date": "2026-12-31",
       "endDate": "2026-12-31",
@@ -515,6 +546,68 @@
       "editorRank": null
     },
     {
+      "title": "Page of Wands Writers' Collective",
+      "category": "Oddities",
+      "date": "2027-01-04",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "startTime": "19:30",
+          "endTime": "21:30"
+        }
+      ],
+      "price": "Free",
+      "url": "https://setspace.uk/event/page-of-wands/2027-01-04/",
+      "sourceUrl": "https://setspace.uk/event/page-of-wands/2027-01-04/",
+      "description": "A weekly writing group that alternates between writing together, swapping feedback and group experiments. All levels of experience.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "recurring": true,
+      "endDate": "2027-01-04",
+      "id": "scout-aae7d0dcd1a81dab",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Permacomputing Club",
+      "category": "Oddities",
+      "date": "2027-01-04",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "startTime": "18:30",
+          "endTime": "19:30"
+        }
+      ],
+      "price": "Free",
+      "url": "https://setspace.uk/event/permacomputing-club-set-social/2027-01-04/",
+      "sourceUrl": "https://setspace.uk/event/permacomputing-club-set-social/2027-01-04/",
+      "description": "Keep old devices alive: a weekly meet-up on low-tech, sustainable computing, with discussion, skill-sharing and hands-on repair. Bring a device.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "recurring": true,
+      "endDate": "2027-01-04",
+      "id": "scout-540e527cff3100ea",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Bobbin Lace Taster Class with The Lace Up",
       "date": "2027-01-05",
       "venue": "Something Good Workshops",
@@ -573,6 +666,37 @@
         }
       ],
       "endDate": "2027-01-05"
+    },
+    {
+      "title": "Resonance Open Mic Poetry Night",
+      "category": "Oddities",
+      "date": "2027-01-06",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://setspace.uk/event/resonance-open-mic-poetry-night/2027-01-06/",
+      "sourceUrl": "https://setspace.uk/event/resonance-open-mic-poetry-night/2027-01-06/",
+      "description": "Fifteen readers, one poem each, at a monthly open mic run by a queer volunteer poetry collective. Listeners welcome.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Sign-up at the door from 6.30pm.",
+      "recurring": true,
+      "endDate": "2027-01-06",
+      "id": "scout-774945d4c12909ac",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -886,6 +1010,37 @@
         }
       ],
       "endDate": "2027-01-10"
+    },
+    {
+      "title": "Late Late Late Show Matinée",
+      "category": "Comedy",
+      "date": "2027-01-10",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "startTime": "19:30",
+          "endTime": "22:30"
+        }
+      ],
+      "price": "£10.50",
+      "url": "https://setspace.uk/event/late-late-late-show-matinee-january-2027-set-social-peckham/",
+      "sourceUrl": "https://setspace.uk/event/late-late-late-show-matinee-january-2027-set-social-peckham/",
+      "description": "Alternative and queer character comedy, sketch, stand-up and drag, hosted by Chuck 'n' Jeck, with Eve Delaney, Jonathan Oldfield and more.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "18+. Doors 7pm, show 7.30pm prompt.",
+      "minAge": 18,
+      "endDate": "2027-01-10",
+      "id": "scout-0ff98b6bbac92eed",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Paper Flower Making Workshop",
@@ -1742,6 +1897,20 @@
         -0.00386
       ],
       "address": "Queen's House, Romney Road, London SE10 9NF"
+    },
+    "SET Social": {
+      "coordinates": [
+        51.46619,
+        -0.06748
+      ],
+      "address": "55a Nigel Road, Peckham, London SE15 4NP"
+    },
+    "Theatre Peckham": {
+      "coordinates": [
+        51.47448,
+        -0.08271
+      ],
+      "address": "221 Havil Street, London SE5 7SB"
     }
   },
   "editorPicks": [
@@ -1767,5 +1936,5 @@
     "scout-bf53a5cfaf70a233"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:44:43.163396+00:00"
+  "compiledAt": "2026-12-26T08:52:38.137260+00:00"
 }
