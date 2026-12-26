@@ -2317,6 +2317,32 @@
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
+    },
+    "Blackheath Morris Men": {
+      "area": "Blackheath",
+      "specialism": "folk dance",
+      "firstSeen": "2026-12-26",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "New Cross Learning": {
+      "area": "New Cross",
+      "specialism": "community library and archive",
+      "firstSeen": "2026-12-26",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
     }
   },
   "searches": {
@@ -2591,7 +2617,7 @@
       "biggestVenueShare": 0.14,
       "categories": 7,
       "foundByDiscovery": 0.76,
-      "newSourcesThisWeek": 2,
+      "newSourcesThisWeek": 4,
       "possibleDuplicates": 0,
       "estimatedRecall": null,
       "auditErrorRate": null,

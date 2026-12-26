@@ -22,11 +22,9 @@
     "biggestVenueShare": 0.14,
     "categories": 7,
     "foundByDiscovery": 0.76,
-    "newSourcesThisWeek": 2,
+    "newSourcesThisWeek": 4,
     "possibleDuplicates": 0,
     "notScored": [
-      "Blackheath Morris Men: Boxing Day Tour",
-      "Don't & Distant Planet: Warehouse Rave",
       "Peter and the Test Tube Babies",
       "Ska Vinyl Social",
       "Traditional Irish Music",
@@ -1296,6 +1294,24 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "Blackheath Morris Men",
+      "area": "Blackheath",
+      "worker": "claude",
+      "url": "https://www.blackheathmorris.com/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "New Cross Learning",
+      "area": "New Cross",
+      "worker": "claude",
+      "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/new-cross-learning",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
@@ -1453,8 +1469,8 @@
     {
       "worker": "claude-requests",
       "researchedAt": "2026-12-26",
-      "count": 27,
-      "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed.",
+      "count": 31,
+      "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed. Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed.",
       "coverage": [
         {
           "area": "Lewisham",
@@ -1539,6 +1555,60 @@
           "source": "Current top ten",
           "outcome": "found",
           "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
+        },
+        {
+          "area": "Blackheath",
+          "source": "Blackheath Morris Men",
+          "outcome": "found",
+          "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
+        },
+        {
+          "area": "New Cross",
+          "source": "Venue MOT",
+          "outcome": "found",
+          "result": "one late-night event"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Greenwich Theatre",
+          "outcome": "found",
+          "result": "pantomime at 2pm and 7pm re-checked"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Royal Museums Greenwich",
+          "outcome": "found",
+          "result": "ice rink listed as open 10am to 9pm"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Dulwich Picture Gallery",
+          "outcome": "nothing",
+          "result": "closed today; holiday closures added to its exhibition"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
+          "outcome": "nothing",
+          "result": "museum closed today, gardens open; closure added to its exhibition"
+        },
+        {
+          "area": "Nunhead",
+          "source": "The Ivy House",
+          "outcome": "nothing",
+          "result": "nothing listed today"
+        },
+        {
+          "area": "New Cross",
+          "source": "New Cross Learning",
+          "outcome": "nothing",
+          "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Heritage Guides",
+          "outcome": "nothing",
+          "result": "morning walk had ended ticket sales"
         }
       ]
     },

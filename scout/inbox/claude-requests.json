@@ -85,6 +85,60 @@
    "source": "Current top ten",
    "outcome": "found",
    "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
+  },
+  {
+   "area": "Blackheath",
+   "source": "Blackheath Morris Men",
+   "outcome": "found",
+   "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
+  },
+  {
+   "area": "New Cross",
+   "source": "Venue MOT",
+   "outcome": "found",
+   "result": "one late-night event"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Greenwich Theatre",
+   "outcome": "found",
+   "result": "pantomime at 2pm and 7pm re-checked"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Royal Museums Greenwich",
+   "outcome": "found",
+   "result": "ice rink listed as open 10am to 9pm"
+  },
+  {
+   "area": "Dulwich",
+   "source": "Dulwich Picture Gallery",
+   "outcome": "nothing",
+   "result": "closed today; holiday closures added to its exhibition"
+  },
+  {
+   "area": "Forest Hill",
+   "source": "Horniman Museum and Gardens",
+   "outcome": "nothing",
+   "result": "museum closed today, gardens open; closure added to its exhibition"
+  },
+  {
+   "area": "Nunhead",
+   "source": "The Ivy House",
+   "outcome": "nothing",
+   "result": "nothing listed today"
+  },
+  {
+   "area": "New Cross",
+   "source": "New Cross Learning",
+   "outcome": "nothing",
+   "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Heritage Guides",
+   "outcome": "nothing",
+   "result": "morning walk had ended ticket sales"
   }
  ],
  "searches": [
@@ -151,6 +205,51 @@
   {
    "query": "Stanley Arts South Norwood jazz club cabaret film",
    "area": "Crystal Palace",
+   "found": 0
+  },
+  {
+   "query": "Boxing Day live music pub Peckham Nunhead Deptford New Cross Lewisham",
+   "area": "New Cross",
+   "found": 0
+  },
+  {
+   "query": "Boxing Day guided walk morris mummers Greenwich Blackheath Dulwich",
+   "area": "Blackheath",
+   "found": 1
+  },
+  {
+   "query": "Boxing Day pub live jazz folk vinyl Crystal Palace West Norwood Forest Hill Brockley",
+   "area": "Crystal Palace",
+   "found": 1
+  },
+  {
+   "query": "Boxing Day repertory film Peckhamplex Catford Mews Everyman Crystal Palace",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "Deptford Boxing Day gig Matchstick Piehouse Bunker Club Buster Mantis Bird's Nest",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "Crystal Palace Boxing Day jazz comedy market walk SE19",
+   "area": "Crystal Palace",
+   "found": 0
+  },
+  {
+   "query": "Dulwich Peckham Camberwell Boxing Day swim carols folk session open studio",
+   "area": "Dulwich",
+   "found": 0
+  },
+  {
+   "query": "West Norwood Streatham Herne Hill Boxing Day live jazz blues pub",
+   "area": "West Norwood",
+   "found": 0
+  },
+  {
+   "query": "Basement Archive access New Cross Learning",
+   "area": "New Cross",
    "found": 0
   }
  ],
@@ -797,6 +896,117 @@
    "foundBy": "harvest",
    "family": false,
    "note": "Age guidance and remaining places not stated."
+  },
+  {
+   "title": "Blackheath Morris Men: Boxing Day Tour",
+   "category": "Heritage",
+   "date": "2026-12-26",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "13:00"
+    }
+   ],
+   "sessionsComplete": true,
+   "price": "Price not stated",
+   "url": "https://www.blackheathmorris.com/",
+   "sourceUrl": "https://www.blackheathmorris.com/",
+   "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
+   "venue": "The Princess of Wales",
+   "area": "Blackheath",
+   "linkStatus": "programme",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": true,
+   "featured": true,
+   "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated."
+  },
+  {
+   "title": "Don't & Distant Planet: Warehouse Rave",
+   "category": "Music",
+   "date": "2026-12-26",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "23:00"
+    }
+   ],
+   "sessionsComplete": true,
+   "price": "£8–£20",
+   "url": "https://ra.co/events/2607156",
+   "sourceUrl": "https://ra.co/events/2607156",
+   "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
+   "venue": "Venue MOT",
+   "area": "New Cross",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "featured": false,
+   "minAge": 18,
+   "note": "18+. Runs until 6am. Check remaining tickets before travelling."
+  },
+  {
+   "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
+   "category": "Art",
+   "date": "2026-11-03",
+   "endDate": "2027-02-07",
+   "price": "Included with gallery admission",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
+   "venue": "Dulwich Picture Gallery",
+   "area": "Dulwich",
+   "linkStatus": "details",
+   "family": true,
+   "featured": false,
+   "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January. Closed 24, 25, 26 and 31 December and 1 January; open 27 and 28 December.",
+   "minAge": 12,
+   "openDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "extraOpenDates": [
+    "2026-12-28",
+    "2027-01-04",
+    "2027-01-11"
+   ],
+   "verifiedAt": "2026-12-26",
+   "closedDates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  {
+   "title": "Un-Collectable / منّا وفينا",
+   "category": "Art",
+   "date": "2026-12-04",
+   "endDate": "2027-11-25",
+   "price": "Free",
+   "url": "https://www.horniman.ac.uk/event/un-collectable/",
+   "sourceUrl": "https://www.horniman.ac.uk/event/un-collectable/",
+   "description": "Community commissions and museum belongings examine who gets to interpret South-West Asian and North African heritage.",
+   "venue": "Horniman Museum and Gardens",
+   "area": "Forest Hill",
+   "linkStatus": "details",
+   "family": true,
+   "featured": true,
+   "note": "Museum closed 24 to 26 December; only the gardens open on 26 December.",
+   "minAge": 0,
+   "scheduleUnverified": true,
+   "verifiedAt": "2026-12-26",
+   "closedDates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
   }
  ],
  "scores": [
@@ -964,6 +1174,28 @@
    "teens": 3,
    "why": "A tour of Victorian funeral customs, from hired mutes to ostrich plumes, in the cemetery itself.",
    "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Blackheath Morris Men: Boxing Day Tour",
+   "venue": "The Princess of Wales",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 5,
+   "teens": 3,
+   "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Don't & Distant Planet: Warehouse Rave",
+   "venue": "Venue MOT",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 4,
+   "local": 2,
+   "teens": 0,
+   "why": "",
+   "scoredAt": "2026-12-26"
   }
  ],
  "newSources": [
@@ -1057,6 +1289,20 @@
    "category": "Oddities",
    "specialism": "teenage creative writing",
    "url": "https://www.tickettailor.com/events/calico/2348518"
+  },
+  {
+   "name": "Blackheath Morris Men",
+   "area": "Blackheath",
+   "category": "Heritage",
+   "specialism": "folk dance",
+   "url": "https://www.blackheathmorris.com/"
+  },
+  {
+   "name": "New Cross Learning",
+   "area": "New Cross",
+   "category": "Heritage",
+   "specialism": "community library and archive",
+   "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/new-cross-learning"
   }
  ],
  "venues": {
@@ -1115,6 +1361,20 @@
     -0.08133
    ],
    "address": "96 Church Road, London SE19 2EZ"
+  },
+  "The Princess of Wales": {
+   "coordinates": [
+    51.46935,
+    0.01042
+   ],
+   "address": "1a Montpelier Row, Blackheath, London SE3 0RL"
+  },
+  "Venue MOT": {
+   "coordinates": [
+    51.48492,
+    -0.04842
+   ],
+   "address": "Orion Business Centre, Surrey Canal Road, London SE14 5RT"
   }
  },
  "lessons": [
@@ -1129,5 +1389,5 @@
    "status": "trying"
   }
  ],
- "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed."
+ "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed. Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed."
 }
