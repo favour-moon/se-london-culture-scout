@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 43,
-  "newCount": 18,
-  "filteredInputRecords": 22,
+  "catalogueCount": 48,
+  "newCount": 23,
+  "filteredInputRecords": 24,
   "top20Count": 20,
   "top20HiddenGems": 20,
   "qualityTargetMet": true,
@@ -16,6 +16,7 @@
     "Lewisham": 4,
     "Nunhead": 2,
     "Brockley": 1,
+    "Peckham": 5,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 1,
@@ -27,12 +28,12 @@
   },
   "categories": {
     "Art": 17,
-    "Oddities": 7,
+    "Oddities": 11,
     "Theatre": 7,
     "Music": 7,
     "Heritage": 2,
     "Jazz": 2,
-    "Comedy": 1
+    "Comedy": 2
   },
   "health": [
     {
@@ -1218,6 +1219,42 @@
       "pages": 0,
       "events": 0,
       "status": "manual research"
+    },
+    {
+      "name": "Flat Time House",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://flattimeho.org.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Sydenham Film Club",
+      "area": "Sydenham",
+      "worker": "claude",
+      "url": "https://www.sydenhamfilmclub.org/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Crystal Palace Community Cinema",
+      "area": "Crystal Palace",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/crystalpalacecommunitycinema1",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Local History Group, Southwark Pensioners' Centre",
+      "area": "Camberwell",
+      "worker": "claude",
+      "url": "https://buttondown.com/localhistorygroup/archive",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
     }
   ],
   "editorialBatches": [
@@ -1369,6 +1406,62 @@
           "area": "Forest Hill",
           "source": "horniman.ac.uk/whats-on",
           "result": "only an old stored copy was readable; nothing used"
+        }
+      ]
+    },
+    {
+      "worker": "claude-requests",
+      "researchedAt": "2026-12-26",
+      "count": 7,
+      "report": "Trial of the discovery-first method in neighbourhoods with nothing listed. Seven events found in Peckham; Catford, Honor Oak, East Dulwich and Beckenham still have nothing.",
+      "coverage": [
+        {
+          "area": "Peckham",
+          "source": "SET Social",
+          "outcome": "found",
+          "result": "six events in its own calendar, which an earlier run had passed over"
+        },
+        {
+          "area": "Peckham",
+          "source": "Theatre Peckham",
+          "outcome": "found",
+          "result": "one distinctive club night; price not on the page"
+        },
+        {
+          "area": "Peckham",
+          "source": "Flat Time House",
+          "outcome": "nothing",
+          "result": "closed over the winter break, no reopening date"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Place Mansion",
+          "outcome": "nothing",
+          "result": "children's theatre classes and a wellness workshop only"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Sydenham Film Club",
+          "outcome": "nothing",
+          "result": "January film not announced; last Thursday of the month"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Community Cinema",
+          "outcome": "nothing",
+          "result": "no screenings listed"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Local History Group, Southwark Pensioners' Centre",
+          "outcome": "nothing",
+          "result": "spring programme not announced yet"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Dulwich Society",
+          "outcome": "nothing",
+          "result": "no January events yet"
         }
       ]
     },
