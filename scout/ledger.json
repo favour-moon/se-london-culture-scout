@@ -255,7 +255,7 @@
     "scout-82c13a455460b04f": {
       "source": "Creekside Discovery Centre",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "distinctive": true,
       "foundBy": null
     },
@@ -423,7 +423,7 @@
     "scout-b8cc0cd46e6cf133": {
       "source": "Royal Museums Greenwich programme",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "distinctive": true,
       "foundBy": null
     },
@@ -458,7 +458,7 @@
     "scout-9a6efe0a198b9e09": {
       "source": "Creekside Discovery Centre",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "distinctive": true,
       "foundBy": null
     },
@@ -573,6 +573,41 @@
       "checked": "2026-12-26",
       "distinctive": false,
       "foundBy": "discovery"
+    },
+    "scout-33524ed66d7f3feb": {
+      "source": "Old Royal Naval College",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-f66bb8935fcda970": {
+      "source": "Broadway Theatre",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-97f573abecf787b9": {
+      "source": "Old Royal Naval College",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-8398293fa854a835": {
+      "source": "Old Royal Naval College",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-4720a58c6806b149": {
+      "source": "Sydenham Library",
+      "firstSeen": "2026-12-26",
+      "checked": "2026-12-24",
+      "distinctive": false,
+      "foundBy": "discovery"
     }
   },
   "sources": {
@@ -580,8 +615,8 @@
       "area": "Deptford",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-25",
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 2,
       "distinctive": 2,
@@ -931,10 +966,10 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -996,7 +1031,7 @@
       "area": "Sydenham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-25",
       "lastFailed": null,
       "verified": 1,
@@ -1012,7 +1047,7 @@
       "lastSearched": null,
       "lastSuccess": "2026-12-25",
       "lastFailed": null,
-      "verified": 1,
+      "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1685,11 +1720,11 @@
       "area": "Greenwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 0,
-      "distinctive": 0,
+      "verified": 3,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2543,6 +2578,90 @@
       "area": "Crystal Palace",
       "last": "2026-12-26",
       "found": 0
+    },
+    "twelfth night wassail mummers nunhead camberwell lewisham": {
+      "query": "Twelfth Night wassail mummers Nunhead Camberwell Lewisham",
+      "area": "Nunhead",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "catford comedy film jazz between christmas and new year": {
+      "query": "Catford comedy film jazz between Christmas and New Year",
+      "area": "Catford",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "camberwell life drawing improvised music film club january": {
+      "query": "Camberwell life drawing improvised music film club January",
+      "area": "Camberwell",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "sydenham se26 community concert talk craft film january": {
+      "query": "Sydenham SE26 community concert talk craft film January",
+      "area": "Sydenham",
+      "last": "2026-12-26",
+      "found": 1
+    },
+    "greenwich organ recital tudor foreshore walk new year": {
+      "query": "Greenwich organ recital Tudor foreshore walk New Year",
+      "area": "Greenwich",
+      "last": "2026-12-26",
+      "found": 3
+    },
+    "bird lichen walk beckenham place park sydenham hill wood january": {
+      "query": "bird lichen walk Beckenham Place Park Sydenham Hill Wood January",
+      "area": "Beckenham",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "east dulwich honor oak repair cafe choir ceilidh board games": {
+      "query": "East Dulwich Honor Oak repair cafe choir ceilidh board games",
+      "area": "East Dulwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "hither green lee folk session storytelling astronomy model railway": {
+      "query": "Hither Green Lee folk session storytelling astronomy model railway",
+      "area": "Lewisham",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "new year s day guided history walk south london": {
+      "query": "New Year's Day guided history walk south London",
+      "area": "Dulwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "peckham deptford experimental film screening jazz jam early january": {
+      "query": "Peckham Deptford experimental film screening jazz jam early January",
+      "area": "Peckham",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "greenwich morris new year s day tour cutty sark": {
+      "query": "Greenwich Morris New Year's Day tour Cutty Sark",
+      "area": "Greenwich",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "peckhamplex catford mews sydenham film club crystal palace community cinema special screening": {
+      "query": "Peckhamplex Catford Mews Sydenham Film Club Crystal Palace Community Cinema special screening",
+      "area": "Crystal Palace",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "telegraph hill brockley folk dance quiz film craft evening": {
+      "query": "Telegraph Hill Brockley folk dance quiz film craft evening",
+      "area": "Brockley",
+      "last": "2026-12-26",
+      "found": 0
+    },
+    "camberwell pubs the sun the cambria joiners arms january": {
+      "query": "Camberwell pubs The Sun The Cambria Joiners Arms January",
+      "area": "Camberwell",
+      "last": "2026-12-26",
+      "found": 0
     }
   },
   "areas": {
@@ -2558,7 +2677,12 @@
     "West Norwood": "2026-12-26",
     "Forest Hill": "2026-12-26",
     "Brockley": "2026-12-26",
-    "Crofton Park": "2026-12-26"
+    "Crofton Park": "2026-12-26",
+    "Nunhead": "2026-12-26",
+    "Camberwell": "2026-12-26",
+    "Sydenham": "2026-12-26",
+    "Greenwich": "2026-12-26",
+    "Lewisham": "2026-12-26"
   },
   "audits": {},
   "lessons": {
@@ -2609,14 +2733,14 @@
   },
   "history": {
     "2026-12-26": {
-      "checkedEvents": 59,
-      "quirkyPicks": 11,
-      "establishedPicks": 5,
-      "areasCovered": 14,
-      "venues": 30,
-      "biggestVenueShare": 0.14,
-      "categories": 7,
-      "foundByDiscovery": 0.76,
+      "checkedEvents": 64,
+      "quirkyPicks": 12,
+      "establishedPicks": 6,
+      "areasCovered": 15,
+      "venues": 33,
+      "biggestVenueShare": 0.12,
+      "categories": 8,
+      "foundByDiscovery": 0.81,
       "newSourcesThisWeek": 4,
       "possibleDuplicates": 0,
       "estimatedRecall": null,

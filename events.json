@@ -1,7 +1,7 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 59 unique productions; 11 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 64 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -23,19 +23,6 @@
       "hiddenGem": false,
       "minAge": 12,
       "linkStatus": "details",
-      "openDays": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "extraOpenDates": [
-        "2026-12-28",
-        "2027-01-04",
-        "2027-01-11"
-      ],
       "imageKind": "category",
       "imageAlt": "Art illustration for Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
       "imageCaption": "Art illustration · event photo unavailable",
@@ -49,12 +36,25 @@
         "teens": 3,
         "why": ""
       },
+      "openDays": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
       "closedDates": [
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-31",
         "2027-01-01"
+      ],
+      "extraOpenDates": [
+        "2026-12-28",
+        "2027-01-04",
+        "2027-01-11"
       ],
       "ownHours": {
         "openDays": [
@@ -96,7 +96,6 @@
       "linkStatus": "details",
       "addedAt": "2026-11-17",
       "endDate": "2027-01-03",
-      "scheduleUnverified": true,
       "location": "Queen's House Grounds, Romney Road, Greenwich, London SE10 9NF",
       "imageUrl": "https://www.rmg.co.uk/sites/default/files/styles/full_width_1440/public/2025-12/TheQueensHouseIceRink_Overs_1219_0.JPG.webp?itok=rvPGQKN0",
       "imageAlt": "Queen's House Ice Rink — organiser’s promotional image",
@@ -117,12 +116,74 @@
         "why": ""
       },
       "verifiedAt": "2026-12-26",
+      "scheduleUnverified": true,
       "ownHours": {
         "scheduleUnverified": true
       },
       "closedDates": [
         "2026-12-25"
       ]
+    },
+    {
+      "title": "Peace Doves by Peter Walker",
+      "category": "Art",
+      "date": "2026-11-21",
+      "endDate": "2027-02-07",
+      "openDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "price": "£19 / £9.50 concessions; under-17s free with an adult",
+      "url": "https://ornc.org/whats-on/peace-doves-by-peter-walker/",
+      "description": "More than 8,000 handmade paper doves, each carrying a visitor's or schoolchild's handwritten message, hang together in the Painted Hall.",
+      "venue": "Painted Hall, Old Royal Naval College",
+      "area": "Greenwich",
+      "family": true,
+      "note": "Listed daily, 10am to 5pm, last entry 4.30pm. Included with Painted Hall admission. Check New Year's Day hours before travelling. Age guidance not stated.",
+      "sourceUrl": "https://ornc.org/whats-on/peace-doves-by-peter-walker/",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "id": "scout-33524ed66d7f3feb",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 4,
+        "rarity": 2,
+        "local": 3,
+        "teens": 2,
+        "why": "Thousands of paper doves carry handwritten messages from visitors, schools and community groups."
+      },
+      "ownHours": {
+        "openDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26"
+        ]
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -201,21 +262,7 @@
       "imageAlt": "Art illustration",
       "imageCaption": "Category illustration · event photo unavailable",
       "endDate": "2027-03-28",
-      "openDays": [
-        0,
-        3,
-        4,
-        5,
-        6
-      ],
       "editorRank": null,
-      "closedDates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29"
-      ],
       "origin": "editorial",
       "editorial": {
         "originality": 3,
@@ -225,6 +272,20 @@
         "teens": 2,
         "why": ""
       },
+      "openDays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
       "ownHours": {
         "openDays": [
           0,
@@ -261,7 +322,6 @@
       "note": "Listed by Sydenham Society; confirm gallery opening hours and admission.",
       "imageKind": "category",
       "endDate": "2027-01-17",
-      "scheduleUnverified": true,
       "id": "scout-b65f5aa2b23d1f5f",
       "editorRank": null,
       "newThisEdition": false,
@@ -273,6 +333,7 @@
         "teens": 1,
         "why": ""
       },
+      "scheduleUnverified": true,
       "ownHours": {
         "scheduleUnverified": true
       },
@@ -318,6 +379,76 @@
         "teens": 3,
         "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes."
       }
+    },
+    {
+      "title": "Cinderella",
+      "category": "Theatre",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "15:00"
+        },
+        {
+          "date": "2026-12-27",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-27",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-28",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-28",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£17 to £45.50",
+      "url": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "description": "The last week of Catford's own pantomime, with Amelle Berrabah of Sugababes.",
+      "venue": "Broadway Theatre",
+      "area": "Catford",
+      "family": true,
+      "note": "Final show 31 December. A signed and relaxed performance is listed on 30 December. Age guidance not stated.",
+      "sourceUrl": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2026-12-31",
+      "id": "scout-f66bb8935fcda970",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 2,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "Don't & Distant Planet: Warehouse Rave",
@@ -662,6 +793,129 @@
       "sessionsComplete": true
     },
     {
+      "title": "Behind the Scenes: Secret Dome Tour",
+      "category": "Heritage",
+      "date": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2026-12-28",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-01",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-01",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-04",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-04",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-11",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-11",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-18",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-18",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-25",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-25",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "13:30"
+        }
+      ],
+      "price": "£48 / £32 students / £11 Universal Credit",
+      "url": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+      "description": "Climb a narrow winding staircase inside the chapel dome to see its turret clock, relics of its wartime use and a 360-degree view over London.",
+      "venue": "Old Royal Naval College",
+      "area": "Greenwich",
+      "family": true,
+      "minAge": 14,
+      "recurring": true,
+      "note": "14+; ages 14 to 18 with an adult. 125 steps, climbed unaided. Advance booking essential; check availability. Ticket includes the Painted Hall.",
+      "sourceUrl": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2027-01-29",
+      "id": "scout-97f573abecf787b9",
+      "imageKind": "category",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 1,
+        "local": 4,
+        "teens": 4,
+        "why": "A guided climb inside Wren's chapel dome to its turret clock and wartime relics, normally out of sight."
+      },
+      "editorRank": 20,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
       "date": "2026-12-29",
       "title": "The Filthy Six — A Filthy Soul Christmas",
@@ -768,7 +1022,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 2,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -821,7 +1083,7 @@
       "hiddenGem": true,
       "featured": true,
       "family": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "origin": "editorial",
       "linkStatus": "details",
       "note": "Age 12+. Arrive 15 minutes early; waders provided. Advance booking required.",
@@ -881,6 +1143,44 @@
         "local": 3,
         "teens": 0,
         "why": "An open mic for all comers on New Year's Day."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Film Tour: Wigs, Weddings, Powder and Palaces",
+      "category": "Film",
+      "date": "2027-01-02",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "startTime": "11:30"
+        }
+      ],
+      "price": "£25 / £19 concessions / £10 children",
+      "url": "https://ornc.org/whats-on/wigs-weddings-powder-and-palaces-film-tour/",
+      "description": "Walk the courtyards that stood in for Bridgerton, The Crown and Les Misérables, with set photographs and a short lesson in the language of the hand fan.",
+      "venue": "Old Royal Naval College",
+      "area": "Greenwich",
+      "family": true,
+      "recurring": true,
+      "note": "75 minutes. Check in at the Visitor Centre 15 minutes before. Age guidance not stated. Usually on Saturdays; check other dates with the organiser.",
+      "sourceUrl": "https://ornc.org/whats-on/wigs-weddings-powder-and-palaces-film-tour/",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2027-01-02",
+      "id": "scout-8398293fa854a835",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 1,
+        "local": 3,
+        "teens": 3,
+        "why": ""
       },
       "editorRank": null,
       "addedAt": "2026-12-26",
@@ -954,7 +1254,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 1,
+        "why": ""
+      }
     },
     {
       "title": "Traditional Irish Music",
@@ -985,7 +1293,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 1,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Page of Wands Writers' Collective",
@@ -1209,7 +1525,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 3,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -1274,7 +1598,15 @@
       "hiddenGem": false,
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 3,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
     },
     {
       "title": "Japanese stab binding workshop",
@@ -1393,7 +1725,7 @@
       "sessionsComplete": true,
       "endDate": "2027-01-10",
       "id": "scout-4df8d7b66884b688",
-      "editorRank": 3,
+      "editorRank": 4,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "editorial": {
@@ -1826,6 +2158,91 @@
       }
     },
     {
+      "title": "Art Studies with Anna: Abstraction, Experimentation and the Avant-Garde",
+      "category": "Art",
+      "date": "2027-01-11",
+      "sessions": [
+        {
+          "date": "2027-01-11",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-18",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-25",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-02-01",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-02-08",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-02-22",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-03-01",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-03-08",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-03-15",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-03-22",
+          "startTime": "16:00",
+          "endTime": "17:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "Free",
+      "url": "https://www.tickettailor.com/events/calico/2553315",
+      "description": "A free after-school art course for secondary pupils, led by the library's artist in residence and starting from the abstract world of Kandinsky.",
+      "venue": "Sydenham Library",
+      "area": "Sydenham",
+      "family": true,
+      "recurring": true,
+      "verifiedAt": "2026-12-24",
+      "note": "For KS3 and GCSE students. Ten Mondays, none on 15 February. Book once for the term; students should be able to attend most sessions.",
+      "sourceUrl": "https://www.tickettailor.com/events/calico/2553315",
+      "linkStatus": "details",
+      "foundBy": "discovery",
+      "endDate": "2027-03-22",
+      "id": "scout-4720a58c6806b149",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 2,
+        "local": 4,
+        "teens": 5,
+        "why": "A free term of abstract art for secondary pupils with the library's own artist in residence."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Doodles in the Dark: An Artist's Guide to Lucid Dreaming",
       "date": "2027-01-11",
       "venue": "The Plume of Feathers",
@@ -1923,7 +2340,7 @@
       "startTime": "20:00",
       "endTime": "22:15",
       "id": "scout-372021cb645223c5",
-      "editorRank": 20,
+      "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "editorial": {
@@ -1985,8 +2402,8 @@
       "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
       "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
       "price": "£15 guests / £12 RMG members",
-      "note": "Flamsteed members' event: other prices are for their guests and Royal Museums Greenwich members. Age guidance not stated.",
-      "verifiedAt": "2026-12-25",
+      "note": "Flamsteed members' event: the prices are for their guests and for Royal Museums Greenwich members. Others must join first. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -1994,7 +2411,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-b8cc0cd46e6cf133",
-      "editorRank": 4,
+      "editorRank": 3,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "sessions": [
@@ -2271,7 +2688,7 @@
       "hiddenGem": true,
       "featured": true,
       "family": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "origin": "editorial",
       "linkStatus": "details",
       "note": "Age 12+. Children 15 and under must be accompanied by a parent or guardian. Booking essential.",
@@ -2914,13 +3331,34 @@
         -0.08133
       ],
       "address": "96 Church Road, London SE19 2EZ"
+    },
+    "Old Royal Naval College": {
+      "coordinates": [
+        51.48178,
+        -0.00663
+      ],
+      "address": "Old Royal Naval College, King William Walk, Greenwich, London SE10 9NN"
+    },
+    "Painted Hall, Old Royal Naval College": {
+      "coordinates": [
+        51.48178,
+        -0.00663
+      ],
+      "address": "Painted Hall, Old Royal Naval College, King William Walk, Greenwich, London SE10 9NN"
+    },
+    "Broadway Theatre": {
+      "coordinates": [
+        51.44527,
+        -0.02031
+      ],
+      "address": "Broadway Theatre, Catford Road, London SE6 4RU"
     }
   },
   "editorPicks": [
     "scout-9a6efe0a198b9e09",
     "scout-d60c392dc9b983c0",
-    "scout-4df8d7b66884b688",
     "scout-b8cc0cd46e6cf133",
+    "scout-4df8d7b66884b688",
     "scout-0b5e7749fbe60ed6",
     "scout-3934332f968c9a17",
     "scout-19424cc170c947e5",
@@ -2936,8 +3374,8 @@
     "scout-67afdbbaf7cc35e4",
     "scout-82c13a455460b04f",
     "scout-d72c157095b0c68e",
-    "scout-372021cb645223c5"
+    "scout-97f573abecf787b9"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T11:49:19.993976+00:00"
+  "compiledAt": "2026-12-26T12:27:21.609412+00:00"
 }

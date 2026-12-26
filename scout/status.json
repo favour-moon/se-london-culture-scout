@@ -1,36 +1,29 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 59,
-  "newCount": 34,
+  "catalogueCount": 64,
+  "newCount": 39,
   "filteredInputRecords": 28,
   "top20Count": 20,
-  "top20HiddenGems": 11,
+  "top20HiddenGems": 12,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 59,
-    "quirkyPicks": 11,
-    "establishedPicks": 5,
-    "areasCovered": 14,
+    "checkedEvents": 64,
+    "quirkyPicks": 12,
+    "establishedPicks": 6,
+    "areasCovered": 15,
     "emptyAreas": [
       "Honor Oak",
-      "Catford",
       "East Dulwich",
       "Beckenham"
     ],
-    "venues": 30,
-    "biggestVenueShare": 0.14,
-    "categories": 7,
-    "foundByDiscovery": 0.76,
+    "venues": 33,
+    "biggestVenueShare": 0.12,
+    "categories": 8,
+    "foundByDiscovery": 0.81,
     "newSourcesThisWeek": 4,
     "possibleDuplicates": 0,
-    "notScored": [
-      "Peter and the Test Tube Babies",
-      "Ska Vinyl Social",
-      "Traditional Irish Music",
-      "Wax Carving Jewellery Workshop",
-      "The Classic Album Band: Bowie"
-    ],
+    "notScored": [],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
@@ -38,11 +31,12 @@
   },
   "areas": {
     "Dulwich": 8,
-    "Greenwich": 6,
+    "Greenwich": 9,
     "Forest Hill": 2,
     "Camberwell": 2,
-    "Sydenham": 2,
+    "Sydenham": 3,
     "Blackheath": 2,
+    "Catford": 1,
     "New Cross": 2,
     "Lewisham": 8,
     "Nunhead": 4,
@@ -57,12 +51,13 @@
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 18,
+    "Art": 20,
     "Oddities": 13,
-    "Heritage": 3,
+    "Heritage": 4,
+    "Theatre": 8,
     "Music": 14,
-    "Theatre": 7,
     "Jazz": 2,
+    "Film": 1,
     "Comedy": 2
   },
   "health": [
@@ -346,7 +341,7 @@
       "name": "Broadway Theatre",
       "area": "Catford",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.broadwaytheatre.org.uk/whats-on",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -868,7 +863,7 @@
       "name": "Old Royal Naval College",
       "area": "Greenwich",
       "worker": "heritage",
-      "url": "",
+      "url": "https://ornc.org/whats-on/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1479,74 +1474,26 @@
     {
       "worker": "claude-requests",
       "researchedAt": "2026-12-26",
-      "count": 31,
-      "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed. Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed.",
+      "count": 39,
+      "report": "Quick update: five events added in Greenwich, Catford and Sydenham, including a dome climb at the Old Royal Naval College and a free art course for secondary pupils. Three upcoming listings refreshed. Camberwell and Nunhead searches found nothing new.",
       "coverage": [
         {
-          "area": "Lewisham",
-          "source": "Fox & Firkin",
-          "outcome": "found",
-          "result": "three added; three ageing listings refreshed; two parties sold out and left out"
-        },
-        {
-          "area": "Ladywell",
-          "source": "Ladywell Tavern",
-          "outcome": "found",
-          "result": "New Year listing refreshed; monthly gypsy jazz not confirmed for January"
-        },
-        {
-          "area": "Deptford",
-          "source": "Something Good Workshops",
-          "outcome": "found",
-          "result": "mushroom workshop confirmed"
-        },
-        {
           "area": "Greenwich",
-          "source": "Greenwich Historical Society",
+          "source": "Old Royal Naval College",
           "outcome": "found",
-          "result": "magic lantern evening on 27 January"
+          "result": "full calendar read: dome tour, Peace Doves and a film tour added; its Sunday spy film tour has no dated confirmation; concerts and murder mystery have no January dates"
         },
         {
-          "area": "Blackheath",
-          "source": "Blackheath Society",
-          "outcome": "nothing",
-          "result": "January talk is online only"
-        },
-        {
-          "area": "West Norwood",
-          "source": "Friends of West Norwood Cemetery",
+          "area": "Catford",
+          "source": "Broadway Theatre",
           "outcome": "found",
-          "result": "monthly tour added; start times are not on the page"
+          "result": "last week of the pantomime; nothing else until February"
         },
         {
-          "area": "Forest Hill",
+          "area": "Sydenham",
           "source": "Calico Projects",
           "outcome": "found",
-          "result": "free teenage writing club"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Comedy Cabaret",
-          "outcome": "found",
-          "result": "January date on sale, acts not announced"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Subway",
-          "outcome": "nothing",
-          "result": "no January open day announced yet"
-        },
-        {
-          "area": "Forest Hill",
-          "source": "The Signal",
-          "outcome": "nothing",
-          "result": "no confirmed January dates for its monthly life drawing"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "The Honor Oak comedy nights",
-          "outcome": "nothing",
-          "result": "no 2027 dates listed"
+          "result": "free art course for secondary pupils"
         },
         {
           "area": "Sydenham",
@@ -1558,67 +1505,67 @@
           "area": "Sydenham",
           "source": "Lewisham Libraries",
           "outcome": "failed",
-          "result": "page would not load again; collage journal workshop not re-checked"
+          "result": "collage journal page would not load; kept from the earlier check"
         },
         {
-          "area": "All areas",
-          "source": "Current top ten",
-          "outcome": "found",
-          "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
+          "area": "Sydenham",
+          "source": "Anna Lovely Gallery",
+          "outcome": "nothing",
+          "result": "opening days still not stated"
         },
         {
-          "area": "Blackheath",
-          "source": "Blackheath Morris Men",
-          "outcome": "found",
-          "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
-        },
-        {
-          "area": "New Cross",
-          "source": "Venue MOT",
-          "outcome": "found",
-          "result": "one late-night event"
+          "area": "Dulwich",
+          "source": "London Wildlife Trust",
+          "outcome": "nothing",
+          "result": "wassail already listed; 31 January folklore walk is for nearby residents only"
         },
         {
           "area": "Greenwich",
-          "source": "Greenwich Theatre",
-          "outcome": "found",
-          "result": "pantomime at 2pm and 7pm re-checked"
+          "source": "Greenwich Morris",
+          "outcome": "nothing",
+          "result": "a New Year's Day tour from the Cutty Sark is on The Morris Ring's page but without a year, and not on the side's own site"
+        },
+        {
+          "area": "Greenwich",
+          "source": "East Greenwich Pleasaunce",
+          "outcome": "nothing",
+          "result": "wassail page has no date"
         },
         {
           "area": "Greenwich",
           "source": "Royal Museums Greenwich",
           "outcome": "found",
-          "result": "ice rink listed as open 10am to 9pm"
+          "result": "ice rink hours unchanged, holiday closures not stated; collections tour and Flamsteed talk re-checked"
         },
         {
-          "area": "Dulwich",
-          "source": "Dulwich Picture Gallery",
-          "outcome": "nothing",
-          "result": "closed today; holiday closures added to its exhibition"
+          "area": "Deptford",
+          "source": "Creekside Discovery Centre",
+          "outcome": "found",
+          "result": "New Year's Day low tide walk and river survey re-checked"
         },
         {
-          "area": "Forest Hill",
-          "source": "Horniman Museum and Gardens",
+          "area": "Deptford",
+          "source": "Deptford Cinema",
           "outcome": "nothing",
-          "result": "museum closed today, gardens open; closure added to its exhibition"
-        },
-        {
-          "area": "Nunhead",
-          "source": "The Ivy House",
-          "outcome": "nothing",
-          "result": "nothing listed today"
+          "result": "no January screening announced"
         },
         {
           "area": "New Cross",
-          "source": "New Cross Learning",
+          "source": "Telegraph Hill Centre",
           "outcome": "nothing",
-          "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+          "result": "no January events listed"
         },
         {
-          "area": "Greenwich",
-          "source": "Heritage Guides",
+          "area": "Camberwell",
+          "source": "Camberwell Life Drawing",
           "outcome": "nothing",
-          "result": "morning walk had ended ticket sales"
+          "result": "stored page stops at early December"
+        },
+        {
+          "area": "All areas",
+          "source": "Current top ten",
+          "outcome": "found",
+          "result": "five opened again, no changes; the others were checked earlier today"
         }
       ]
     },
