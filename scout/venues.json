@@ -32,7 +32,25 @@
       51.44102,
       -0.061
     ],
-    "address": "Horniman Museum, 100 London Road, London SE23 3PQ"
+    "address": "Horniman Museum, 100 London Road, London SE23 3PQ",
+    "hours": {
+      "openDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "extraOpenDates": [],
+      "checkedAt": "2026-12-26"
+    }
   },
   "Queen's House": {
     "coordinates": [
@@ -75,5 +93,60 @@
       -0.00386
     ],
     "address": "Queen's House, Romney Road, London SE10 9NF"
+  },
+  "Dulwich Picture Gallery": {
+    "coordinates": [
+      51.44675,
+      -0.08678
+    ],
+    "address": "Dulwich Picture Gallery, 14 Gallery Road SE21 7AD, London",
+    "hours": {
+      "openDays": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "extraOpenDates": [
+        "2026-12-28",
+        "2027-01-04",
+        "2027-01-11"
+      ],
+      "checkedAt": "2026-12-26"
+    }
+  },
+  "South London Gallery": {
+    "coordinates": [
+      51.47425,
+      -0.08041
+    ],
+    "address": "South London Gallery, 65–67 Peckham Road SE5 8UH, London",
+    "hours": {
+      "openDays": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "extraOpenDates": [],
+      "checkedAt": "2026-12-25"
+    }
   }
 }

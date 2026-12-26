@@ -79,6 +79,9 @@ Give every event you add a line in `scores`, and score anything in the brief's `
 - **Never invent** a date, time, price, age or availability. If the page doesn't say, write "Age guidance not stated" in `note`.
 - Stored copies happen: check that the year is right. If the fetch note gives a retrieval date, use that date as `verifiedAt`.
 - One production is one event with `sessions`. Set `"sessionsComplete": true` only when you list every remaining date.
+- An exhibition or other long run is open only when its venue is. Read the venue's visiting page, bank holidays and Christmas closures
+  included, and record `hours` under `venues`. It then applies to everything there. Without opening days a long run is shown as
+  unconfirmed and can't be a pick. Work through the brief's `checkOpeningDays`.
 - Leave out sold-out, cancelled, online-only and residents-only events.
 - `featured` puts a Scout's pick label on the best few. It doesn't affect the ranking.
 - `linkStatus`: `details` for the event's own page, `programme` when only a listings page exists (these can't be Top 20 picks).
@@ -100,7 +103,8 @@ As in the main README, plus these optional parts:
               "why": "One sentence from the organiser's page.", "scoredAt": "YYYY-MM-DD"}],
   "withdraw": [{"title": "Exact title", "venue": "Exact venue", "reason": "cancelled on the organiser's page"}],
   "newSources": [{"name": "Venue", "area": "Peckham", "category": "Music", "specialism": "improvised music", "url": "https://…"}],
-  "venues": {"Venue": {"coordinates": [51.46, -0.05], "address": "Full address"}},
+  "venues": {"Venue": {"coordinates": [51.46, -0.05], "address": "Full address",
+             "hours": {"openDays": [0, 2, 3, 4, 5, 6], "closedDates": ["2026-12-25"], "extraOpenDates": ["2027-01-04"], "checkedAt": "YYYY-MM-DD"}}},
   "report": "One or two sentences."
 }
 ```
@@ -109,7 +113,9 @@ As in the main README, plus these optional parts:
 - `scores`: keep the lines for events that are still upcoming, with their original `scoredAt`. The Auditor's score always wins.
 - `withdraw` removes a listing that is cancelled, sold out or wrong, until someone verifies it again on a later date.
 - `newSources` grows the source register. Keep earlier entries: they are read from this file each time.
-- `venues` puts a new venue on the map. Use OpenStreetMap coordinates, never a guess.
+- `venues` puts a new venue on the map. Use OpenStreetMap coordinates, never a guess. For a venue already listed, give `hours` alone.
+  `openDays` counts Sunday as 0. `extraOpenDates` are openings on a day it's normally shut. An event's own hours beat the venue's.
+- Runs can overlap safely. The publisher keeps both runs' changes, even in the same file. Don't merge by hand or push again for it.
 - Use the same title and venue wording as `events.json` for an event already listed, or it will appear twice.
 
 ## How the method learns

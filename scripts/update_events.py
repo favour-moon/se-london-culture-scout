@@ -71,6 +71,48 @@ def check(raw,today,until):
     e.setdefault("hiddenGem",False)
     e.setdefault("linkStatus","details")
     return e
+HOURS=("openDays","closedDates","extraOpenDates")
+def dates_only(v):
+    found=set()
+    for x in v if isinstance(v,list) else []:
+        try: found.add(day(x).isoformat())
+        except (TypeError,ValueError): pass
+    return sorted(found)
+def good_hours(h):
+    """Opening days as the site counts them: 0 is Sunday. None when unusable."""
+    if not isinstance(h,dict): return None
+    try: day(h["checkedAt"])
+    except (KeyError,TypeError,ValueError): return None
+    out={"checkedAt":h["checkedAt"],"closedDates":dates_only(h.get("closedDates")),"extraOpenDates":dates_only(h.get("extraOpenDates"))}
+    days=h.get("openDays")
+    if isinstance(days,list) and days and all(type(d) is int and 0<=d<=6 for d in days): out["openDays"]=sorted(set(days))
+    return out
+def own_hours(e):
+    """Undo the last compile's venue hours, so a venue's changed hours always apply afresh."""
+    if "ownHours" not in e: return e
+    e=dict(e); own=e.pop("ownHours")
+    for k in (*HOURS,"scheduleUnverified"): e.pop(k,None)
+    if isinstance(own,dict): e.update(own)
+    return e
+def apply_hours(events,venues,today,until):
+    """A show listed as a run of dates is open only when its venue is. Returns runs whose opening days need checking."""
+    unsure=[]
+    for e in events:
+        if e.get("sessions") or e.get("endDate",e["date"])==e["date"]: continue
+        e["ownHours"]={k:e[k] for k in (*HOURS,"scheduleUnverified") if k in e}
+        h=good_hours(venues.get(e["venue"],{}).get("hours")) or {}
+        extra=set(dates_only(e.get("extraOpenDates"))); closed=set(dates_only(e.get("closedDates")))|(set(h.get("closedDates",[]))-extra)
+        if not e.get("openDays") and h.get("openDays"):
+            e["openDays"]=h["openDays"]; e.pop("scheduleUnverified",None)
+        extra|=set(h.get("extraOpenDates",[]))-closed
+        # Almost everywhere shuts on Christmas Day. Assume so unless the organiser says otherwise.
+        closed|={x for x in (f"{y}-12-25" for y in range(day(e["date"]).year,day(e["endDate"]).year+1)) if e["date"]<=x<=e["endDate"]}-extra
+        e["closedDates"]=sorted(closed)
+        if extra: e["extraOpenDates"]=sorted(extra)
+        long=(day(e["endDate"])-day(e["date"])).days>13
+        if long and not e.get("openDays"): e["scheduleUnverified"]=True # never claim a long run is open every day without evidence
+        if long and (not e.get("openDays") or (h.get("checkedAt") or e.get("verifiedAt") or "")<(today-dt.timedelta(days=30)).isoformat()): unsure.append({"title":e["title"],"venue":e["venue"]})
+    return unsure
 def explicit(e):
     if e.get("sessions"): return e["sessions"]
     if e["date"]==e.get("endDate",e["date"]):
@@ -270,10 +312,15 @@ def all_sources(register,batches):
     return sources
 def all_venues(previous,fixed,batches):
     venues={**previous,**fixed}
+    for name,v in previous.items():
+        a,b=((x.get("hours") or {}).get("checkedAt","") for x in (v,venues[name]))
+        if a>b: venues[name]={**venues[name],"hours":v["hours"]}
     for b in batches:
         for name,v in (b.get("venues") or {}).items():
             c=v.get("coordinates") if isinstance(v,dict) else None
-            if name not in venues and isinstance(c,list) and len(c)==2 and all(isinstance(x,(int,float)) for x in c) and 51.2<c[0]<51.8 and -0.6<c[1]<0.4 and v.get("address"): venues[name]={"coordinates":c,"address":v["address"]}
+            h=good_hours(v.get("hours")) if isinstance(v,dict) else None
+            if h and name in venues and h["checkedAt"]>=str((venues[name].get("hours") or {}).get("checkedAt","")): venues[name]={**venues[name],"hours":h}
+            if name not in venues and isinstance(c,list) and len(c)==2 and all(isinstance(x,(int,float)) for x in c) and 51.2<c[0]<51.8 and -0.6<c[1]<0.4 and v.get("address"): venues[name]={"coordinates":c,"address":v["address"],**({"hours":h} if h else {})}
     return venues
 def broken_links(events):
     """Only a definite 'gone' counts: many venues block automated checks."""
@@ -288,7 +335,7 @@ def compile_catalogue(today,previous,batches,crawled,coverage,fixed_venues=None,
     inputs=[("existing",previous.get("events",[]))]+[(b.get("worker","editorial"),b.get("events",[])) for b in batches]+[("crawler",crawled)]
     for label,items in inputs:
         for raw in items:
-            e=check(raw,today,until)
+            e=check(own_hours(raw) if isinstance(raw,dict) else raw,today,until)
             if not e: rejected+=1; continue
             k=identity(e)
             if k in records: records[k]=merge(records[k],e)
@@ -299,6 +346,7 @@ def compile_catalogue(today,previous,batches,crawled,coverage,fixed_venues=None,
     broken=broken_links(events) if check_links else []
     oldkeys={identity(e) for e in previous.get("events",[]) if isinstance(e,dict) and "title" in e and "venue" in e}
     judge(events,read_scores(batches)); venues=all_venues(previous.get("venues",{}),fixed_venues or {},batches)
+    unsure=apply_hours(events,venues,today,until)
     picks=rank(events,{e["id"] for e in broken},read_tuning(batches),today,venues); pickids={e["id"]:i+1 for i,e in enumerate(picks)}
     for e in events:
         e["editorRank"]=pickids.get(e["id"])
@@ -306,7 +354,7 @@ def compile_catalogue(today,previous,batches,crawled,coverage,fixed_venues=None,
         e["newThisEdition"]=e.get("addedAt")==today.isoformat()
     quirky=sum(bool(e.get("hiddenGem")) for e in picks)
     memory=update(ledger or {},today,events,archive,sources,batches,coverage); measured=measures(memory,today,events,picks); remember(memory,today,measured)
-    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"measures":measured,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"health":research_health(batches,today),"batchProblems":list(problems),"brokenLinks":[{"title":e["title"],"url":e["url"]} for e in broken],"staleListings":[{"title":e["title"],"verifiedAt":e.get("verifiedAt")} for e in events if (e.get("verifiedAt") or "")<(today-dt.timedelta(days=21)).isoformat()],"withdrawn":len(gone),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"report":str(b.get("report") or "")[:600],"coverage":b.get("coverage",[])} for b in batches]}
+    status={"updated":today.isoformat(),"windowEnd":until.isoformat(),"catalogueCount":len(events),"newCount":sum(e["newThisEdition"] for e in events),"filteredInputRecords":rejected,"top20Count":len(picks),"top20HiddenGems":quirky,"qualityTargetMet":len(picks)==20 and quirky>=10,"measures":measured,"areas":dict(Counter(e["area"] for e in events)),"categories":dict(Counter(e["category"] for e in events)),"health":research_health(batches,today),"batchProblems":list(problems),"brokenLinks":[{"title":e["title"],"url":e["url"]} for e in broken],"staleListings":[{"title":e["title"],"verifiedAt":e.get("verifiedAt")} for e in events if (e.get("verifiedAt") or "")<(today-dt.timedelta(days=21)).isoformat()],"hoursToCheck":unsure,"withdrawn":len(gone),"sources":coverage,"editorialBatches":[{"worker":b.get("worker"),"researchedAt":b.get("researchedAt"),"count":len(b.get("events",[])),"report":str(b.get("report") or "")[:600],"coverage":b.get("coverage",[])} for b in batches]}
     data={**previous,"venues":venues,"issue":today.strftime("%d %B %Y")+" · SE London Culture Scout","range":f"{today:%d %B %Y} – {until:%d %B %Y}","notice":f"Rolling 21-day catalogue compiled {today:%d %B}. {len(events)} unique productions; {quirky} hidden gems among {len(picks)} editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.","events":events,"editorPicks":[e["id"] for e in picks],"updatedAt":today.isoformat(),"compiledAt":dt.datetime.now(dt.timezone.utc).isoformat()}
     if ledger is not None: ledger.clear(); ledger.update(memory)
     return data,status
