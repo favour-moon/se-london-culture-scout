@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-26",
   "windowEnd": "2027-01-15",
-  "catalogueCount": 40,
-  "newCount": 13,
-  "filteredInputRecords": 9,
+  "catalogueCount": 43,
+  "newCount": 18,
+  "filteredInputRecords": 22,
   "top20Count": 20,
-  "top20HiddenGems": 17,
+  "top20HiddenGems": 20,
   "qualityTargetMet": true,
   "areas": {
-    "Dulwich": 7,
-    "Greenwich": 7,
+    "Dulwich": 8,
+    "Greenwich": 6,
     "Forest Hill": 1,
     "Camberwell": 2,
     "Sydenham": 2,
@@ -17,21 +17,22 @@
     "Nunhead": 2,
     "Brockley": 1,
     "Ladywell": 1,
-    "Deptford": 8,
+    "Deptford": 9,
     "Crystal Palace": 1,
     "Blackheath": 1,
+    "Crofton Park": 2,
     "Bankside": 1,
-    "Crofton Park": 1,
+    "West Norwood": 1,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 16,
+    "Art": 17,
     "Oddities": 7,
-    "Comedy": 2,
-    "Theatre": 4,
+    "Theatre": 7,
     "Music": 7,
     "Heritage": 2,
-    "Jazz": 2
+    "Jazz": 2,
+    "Comedy": 1
   },
   "health": [
     {
@@ -54,27 +55,15 @@
   "brokenLinks": [],
   "staleListings": [
     {
-      "title": "Hokusai: Thirty-six Views of Mount Fuji",
-      "verifiedAt": "2026-11-15"
-    },
-    {
-      "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
-      "verifiedAt": "2026-11-15"
-    },
-    {
       "title": "Queen's House Ice Rink",
       "verifiedAt": null
-    },
-    {
-      "title": "Saturday Night Comedy",
-      "verifiedAt": "2026-11-15"
     },
     {
       "title": "A Christmas Carol",
       "verifiedAt": "2026-11-15"
     }
   ],
-  "withdrawn": 0,
+  "withdrawn": 2,
   "sources": [
     {
       "name": "Creekside Discovery Centre",
@@ -1132,6 +1121,69 @@
       "status": "manual research"
     },
     {
+      "name": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "worker": "performance",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "The Albany and Deptford Lounge",
+      "area": "Deptford",
+      "worker": "performance",
+      "url": "https://www.thealbany.org.uk/events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Trinity Laban performances",
+      "area": "Deptford",
+      "worker": "performance",
+      "url": "https://www.trinitylaban.ac.uk/whats-on-performance",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Up the Creek programme",
+      "area": "Greenwich",
+      "worker": "performance",
+      "url": "https://up-the-creek.com/whats-on.php",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "The Goose Is Out!",
+      "area": "Nunhead",
+      "worker": "performance",
+      "url": "https://www.wegottickets.com/thegooseisout",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "London Short Film Festival",
+      "area": "Nunhead",
+      "worker": "performance",
+      "url": "https://www.shortfilms.org.uk/programme",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Beckenham Comedy Cabaret",
+      "area": "Beckenham",
+      "worker": "performance",
+      "url": "https://www.tickettailor.com/events/beckenhamcomedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1172,47 +1224,102 @@
     {
       "worker": "claude-arts",
       "researchedAt": "2026-12-26",
-      "count": 14,
+      "count": 33,
       "coverage": [
         {
-          "area": "Crofton Park",
-          "source": "brockleyjack.co.uk",
-          "result": "three January productions confirmed on their own pages"
+          "area": "Dulwich",
+          "source": "dulwichpicturegallery.org.uk",
+          "result": "Hokusai marked sold out and withdrawn; curator talk sold out; lecture and workshop added; Mackesy re-checked"
         },
         {
           "area": "Dulwich",
-          "source": "bellhouse.co.uk",
-          "result": "exhibition, concert and workshops confirmed"
+          "source": "bellhouse.co.uk/upcoming-events",
+          "result": "three more January events added"
         },
         {
-          "area": "Nunhead",
-          "source": "ivyhousenunhead.com/whats-on",
-          "result": "programme read; no individual pages, so shown as programme listings"
+          "area": "Crofton Park",
+          "source": "brockleyjack.co.uk",
+          "result": "January Jumpstart added; Ghost Light re-checked; A Christmas Carol page was only available as an October copy, so not refreshed"
         },
         {
-          "area": "Crystal Palace",
-          "source": "ma.to listing for Crystal Palace Jazz Club",
-          "result": "5 January confirmed on the ticket page"
+          "area": "West Norwood",
+          "source": "southlondontheatre.co.uk",
+          "result": "two January productions added; Till the Stars Come Down gives no price or age guidance"
         },
         {
           "area": "Greenwich",
-          "source": "rmg.co.uk and ornc.org",
-          "result": "Flamsteed talk and dome tour checked; dome dates are not listed, so not published"
+          "source": "greenwichtheatre.org.uk",
+          "result": "Qawwali concert added; lift reported out of order"
+        },
+        {
+          "area": "Greenwich",
+          "source": "up-the-creek.com",
+          "result": "regular club nights only on the page read; Jamesy & Pals is waitlist only; old Saturday listing withdrawn"
+        },
+        {
+          "area": "Blackheath",
+          "source": "blackheathhalls.com",
+          "result": "jazz double bill added; Burns Night sold out"
+        },
+        {
+          "area": "Deptford",
+          "source": "trinitylaban.ac.uk and thealbany.org.uk",
+          "result": "four events added; both listings have further pages not read"
         },
         {
           "area": "Camberwell",
-          "source": "Jazzlive at the Crypt on WeGotTickets",
-          "result": "only January 2026 pages found; nothing used"
+          "source": "southlondongallery.org",
+          "result": "nothing new"
         },
         {
-          "area": "Catford",
-          "source": "broadwaytheatre.org.uk/whats-on",
-          "result": "only the pantomime falls in the window"
+          "area": "Camberwell",
+          "source": "goldengoosetheatre.co.uk",
+          "result": "Open Season 2027 added; three January plays left out because their pages give no year or times"
+        },
+        {
+          "area": "Camberwell",
+          "source": "arts.ac.uk Camberwell Space",
+          "result": "one exhibition added"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Jazzlive at the Crypt on ma.to",
+          "result": "no dates announced"
+        },
+        {
+          "area": "Nunhead",
+          "source": "ivyhousenunhead.com and wegottickets.com/thegooseisout",
+          "result": "two gigs added; film festival listing now links to its own page"
+        },
+        {
+          "area": "Nunhead",
+          "source": "shortfilms.org.uk",
+          "result": "London Lives on 30 January is sold out"
         },
         {
           "area": "Peckham",
-          "source": "theatrepeckham.co.uk",
-          "result": "no January 2027 dates found"
+          "source": "setspace.uk",
+          "result": "no eligible arts events; PUPPY is in Shoreditch"
+        },
+        {
+          "area": "Peckham",
+          "source": "Vespers: Shit and Shine, 23 January",
+          "result": "only an aggregator page could be read; ticket page failed, so not listed"
+        },
+        {
+          "area": "Peckham",
+          "source": "peckhamplex.london",
+          "result": "no special events or dates on the page read"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Comedy Cabaret on Ticket Tailor",
+          "result": "29 January confirmed but acts not announced, so not listed yet"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "thebridgehousetheatre.co.uk",
+          "result": "Penge pantomime page gives no year; not listed"
         }
       ]
     },

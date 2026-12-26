@@ -1,51 +1,8 @@
 {
   "issue": "26 December 2026 · SE London Culture Scout",
   "range": "26 December 2026 – 15 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 26 December. 40 unique productions; 17 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 26 December. 43 unique productions; 20 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
-    {
-      "date": "2026-10-20",
-      "title": "Hokusai: Thirty-six Views of Mount Fuji",
-      "venue": "Dulwich Picture Gallery",
-      "area": "Dulwich",
-      "category": "Art",
-      "price": "Adults from £21.50",
-      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/",
-      "description": "Complete series of iconic Japanese woodblock prints, including The Great Wave.",
-      "note": "Timed entry. Check the organiser’s booking page for available slots and late openings.",
-      "family": true,
-      "featured": true,
-      "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/",
-      "id": "2026-11-15-hokusai-thirty-six-views-of-mount-fuji",
-      "endDate": "2027-01-17",
-      "verifiedAt": "2026-11-15",
-      "newThisEdition": false,
-      "hiddenGem": false,
-      "minAge": 12,
-      "verdict": "A rewarding cultural detour with a strong sense of place.",
-      "linkStatus": "details",
-      "openDays": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "extraOpenDates": [
-        "2026-12-07",
-        "2027-01-04",
-        "2027-01-11"
-      ],
-      "imageKind": "event",
-      "imageAlt": "Hokusai’s The Great Wave off Kanagawa — exhibition artwork",
-      "imageCaption": "Gallery’s event image",
-      "imageUrl": "https://assets.dulwich-gallery.substrakt.net/images/Hokusai_great_wave.9404bdc2.fill-2000x1000.png",
-      "imageCredit": "Dulwich Picture Gallery",
-      "imageSourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-collection/",
-      "imageVerifiedAt": "2026-11-18",
-      "editorRank": null
-    },
     {
       "date": "2026-11-03",
       "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
@@ -55,13 +12,13 @@
       "price": "Included with gallery admission",
       "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
       "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
-      "note": "Included with gallery admission.",
+      "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January.",
       "family": true,
       "featured": false,
       "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
       "id": "2026-11-16-charlie-mackesy-the-boy-the-mole-the-fox-the-horse-and-you",
       "endDate": "2027-02-07",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-26",
       "newThisEdition": false,
       "hiddenGem": false,
       "minAge": 12,
@@ -75,14 +32,14 @@
         6
       ],
       "extraOpenDates": [
-        "2026-12-07",
         "2027-01-04",
         "2027-01-11"
       ],
       "imageKind": "category",
       "imageAlt": "Art illustration for Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
       "imageCaption": "Art illustration · event photo unavailable",
-      "editorRank": null
+      "editorRank": null,
+      "origin": "editorial"
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -112,35 +69,6 @@
       "imageVerifiedAt": "2026-11-18",
       "newThisEdition": false,
       "hiddenGem": false,
-      "editorRank": null
-    },
-    {
-      "id": "scout-saturday-night-comedy",
-      "title": "Saturday Night Comedy",
-      "date": "2026-11-21",
-      "endDate": "2026-12-26",
-      "venue": "Up the Creek",
-      "area": "Greenwich",
-      "category": "Comedy",
-      "description": "Saturday stand-up; doors 6pm, show 7:30pm. Check age guidance.",
-      "url": "https://blackheathandgreenwich.uk/whats-on/saturday-night-comedy-up-the-creek-greenwich-2026-11-14",
-      "sourceUrl": "https://blackheathandgreenwich.uk/whats-on/saturday-night-comedy-up-the-creek-greenwich-2026-11-14",
-      "price": "Check organiser",
-      "note": "See organiser or linked programme for tickets and current availability.",
-      "family": false,
-      "minAge": 18,
-      "featured": false,
-      "hiddenGem": false,
-      "newThisEdition": false,
-      "verifiedAt": "2026-11-15",
-      "linkStatus": "details",
-      "startTime": "19:30",
-      "openDays": [
-        6
-      ],
-      "imageKind": "category",
-      "imageAlt": "Comedy illustration for Saturday Night Comedy",
-      "imageCaption": "Comedy illustration · event photo unavailable",
       "editorRank": null
     },
     {
@@ -474,7 +402,7 @@
       "imageCredit": "Jack Studio Theatre",
       "imageSourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
       "imageVerifiedAt": "2026-11-18",
-      "editorRank": 20
+      "editorRank": null
     },
     {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
@@ -499,7 +427,7 @@
       "imageKind": "category",
       "imageAlt": "Jazz illustration",
       "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": 18
+      "editorRank": null
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -634,11 +562,17 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "20:00",
       "id": "scout-87d0ccffbe58d833",
       "editorRank": 13,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "startTime": "20:00"
+        }
+      ],
+      "endDate": "2027-01-05"
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -687,12 +621,18 @@
       "origin": "editorial",
       "imageKind": "category",
       "minAge": 16,
-      "startTime": "10:00",
-      "endTime": "16:30",
       "id": "scout-79194dae76c77bbf",
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "10:00",
+          "endTime": "16:30"
+        }
+      ],
+      "endDate": "2027-01-08"
     },
     {
       "title": "The Fae, The Weird and the Inside",
@@ -796,6 +736,31 @@
       "endDate": "2027-01-09"
     },
     {
+      "title": "January Jumpstart",
+      "date": "2027-01-09",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "New theatre and spoken word by emerging South London artists, with guests and a few open mic slots.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
+      "price": "£8",
+      "note": "16+. Strong language and adult themes. Box office opens 7.20pm; no latecomers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 16,
+      "startTime": "19:30",
+      "id": "scout-f05b7800061e9f94",
+      "editorRank": 18,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
       "title": "Lino Block Printing Workshop",
       "date": "2027-01-09",
       "venue": "Something Good Workshops",
@@ -843,12 +808,18 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "12:00",
-      "endTime": "15:30",
       "id": "scout-d60c392dc9b983c0",
       "editorRank": 1,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "12:00",
+          "endTime": "15:30"
+        }
+      ],
+      "endDate": "2027-01-09"
     },
     {
       "title": "BSL Tour: Kang Seung Lee",
@@ -898,11 +869,17 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "12:00",
       "id": "scout-6df84fdeac6aa5bc",
       "editorRank": 4,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "startTime": "12:00"
+        }
+      ],
+      "endDate": "2027-01-10"
     },
     {
       "title": "Paper Flower Making Workshop",
@@ -951,7 +928,7 @@
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
       "id": "scout-b4a9c8bd15a86905",
-      "editorRank": 19,
+      "editorRank": null,
       "addedAt": "2026-12-25",
       "newThisEdition": false,
       "sessions": [
@@ -980,11 +957,17 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "19:30",
       "id": "scout-3934332f968c9a17",
       "editorRank": 10,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-11",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2027-01-11"
     },
     {
       "title": "Print 4 Way – six-week taster course",
@@ -1005,7 +988,7 @@
       "note": "Six-week course, not a one-off workshop; confirm current price and age with organiser.",
       "imageKind": "category",
       "id": "scout-a87500069f232ffe",
-      "editorRank": 16,
+      "editorRank": 17,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1015,6 +998,32 @@
         }
       ],
       "endDate": "2027-01-11"
+    },
+    {
+      "title": "Till the Stars Come Down",
+      "date": "2027-01-11",
+      "venue": "South London Theatre",
+      "area": "West Norwood",
+      "category": "Theatre",
+      "description": "Beth Steel's family drama of a chaotic wedding in a former mining town, staged in a Victorian fire station.",
+      "url": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
+      "sourceUrl": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
+      "price": "Check organiser",
+      "note": "Listed as 11 to 16 January at 8pm; confirm your date when booking. Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "endDate": "2027-01-16",
+      "startTime": "20:00",
+      "endTime": "22:15",
+      "id": "scout-372021cb645223c5",
+      "editorRank": 15,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
     },
     {
       "title": "New Lands: Frank Lloyd Wleft + minesafe",
@@ -1034,11 +1043,17 @@
       "linkStatus": "programme",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "19:30",
       "id": "scout-cf85b788aca40aa2",
       "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2027-01-12"
     },
     {
       "title": "Tuning in to the music of the cosmos",
@@ -1058,11 +1073,17 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "19:15",
       "id": "scout-b8cc0cd46e6cf133",
-      "editorRank": 15,
+      "editorRank": 16,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "startTime": "19:15"
+        }
+      ],
+      "endDate": "2027-01-12"
     },
     {
       "title": "Chef",
@@ -1188,9 +1209,41 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "18:00",
-      "endTime": "20:30",
       "id": "scout-35bb5b1aa82d50ed",
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "18:00",
+          "endTime": "20:30"
+        }
+      ],
+      "endDate": "2027-01-13"
+    },
+    {
+      "title": "Introductory Lino workshop",
+      "date": "2027-01-13",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Carve a lino plate and print it on vintage presses with local printmaker Sarah.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
+      "price": "£50.60",
+      "note": "Not suitable for under-16s. Also listed for 20 and 27 January.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 16,
+      "startTime": "14:00",
+      "endTime": "16:30",
+      "id": "scout-332cb936af6c6c60",
       "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": true
@@ -1288,12 +1341,18 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "19:00",
-      "endTime": "20:30",
       "id": "scout-c17eccfac319aeb7",
-      "editorRank": 17,
+      "editorRank": null,
       "addedAt": "2026-12-26",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "19:00",
+          "endTime": "20:30"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
@@ -1313,10 +1372,67 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "13:30",
-      "endTime": "15:30",
       "id": "scout-0b5e7749fbe60ed6",
       "editorRank": 8,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "13:30",
+          "endTime": "15:30"
+        }
+      ],
+      "endDate": "2027-01-14"
+    },
+    {
+      "title": "Deptford Scratch: In Conversation",
+      "date": "2027-01-14",
+      "venue": "Deptford Lounge",
+      "area": "Deptford",
+      "category": "Theatre",
+      "description": "Talk by Selorm Adonu, creative conversation and informal networking for people making new work.",
+      "url": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
+      "sourceUrl": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
+      "price": "Pay what you decide",
+      "note": "16+. Two hours.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 16,
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "id": "scout-074bb9f538684fd0",
+      "editorRank": 19,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true
+    },
+    {
+      "title": "Hokusai and the Art of Transformation",
+      "date": "2027-01-14",
+      "venue": "Dulwich Picture Gallery",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Dr Ellis Tinios on the influences behind Hokusai's late book illustrations.",
+      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
+      "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
+      "price": "£35 / £30 concessions",
+      "note": "Lunchtime lecture. Age guidance not stated. The Hokusai exhibition itself is marked sold out.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": true,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "12:30",
+      "endTime": "13:30",
+      "id": "scout-bf53a5cfaf70a233",
+      "editorRank": 20,
       "addedAt": "2026-12-26",
       "newThisEdition": true
     },
@@ -1560,6 +1676,41 @@
         0.03201
       ],
       "address": "Prince Philip Maritime Collections Centre, Nelson Mandela Road, London SE3 9QS"
+    },
+    "The Ivy House": {
+      "coordinates": [
+        51.4582,
+        -0.0521
+      ],
+      "address": "The Ivy House, 40 Stuart Road, London SE15 3BE"
+    },
+    "St Alfege Church": {
+      "coordinates": [
+        51.48048,
+        -0.00972
+      ],
+      "address": "St Alfege Church, Greenwich Church Street, London SE10 9BJ"
+    },
+    "Golden Goose Theatre": {
+      "coordinates": [
+        51.47812,
+        -0.10343
+      ],
+      "address": "Golden Goose Theatre, 146 Camberwell New Road, London SE5 0RR"
+    },
+    "Camberwell Space": {
+      "coordinates": [
+        51.47426,
+        -0.08024
+      ],
+      "address": "Camberwell Space, Camberwell College of Arts, 45-65 Peckham Road, London SE5 8UF"
+    },
+    "National Maritime Museum": {
+      "coordinates": [
+        51.48078,
+        -0.00512
+      ],
+      "address": "National Maritime Museum, Romney Road, London SE10 9NF"
     }
   },
   "editorPicks": [
@@ -1577,13 +1728,13 @@
     "scout-82c13a455460b04f",
     "scout-87d0ccffbe58d833",
     "scout-3d6b45ea6cdbff18",
+    "scout-372021cb645223c5",
     "scout-b8cc0cd46e6cf133",
     "scout-a87500069f232ffe",
-    "scout-c17eccfac319aeb7",
-    "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
-    "scout-b4a9c8bd15a86905",
-    "2026-12-08-a-christmas-carol"
+    "scout-f05b7800061e9f94",
+    "scout-074bb9f538684fd0",
+    "scout-bf53a5cfaf70a233"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:20:12.185461+00:00"
+  "compiledAt": "2026-12-26T08:38:17.630321+00:00"
 }
