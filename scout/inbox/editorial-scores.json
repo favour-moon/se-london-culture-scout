@@ -446,6 +446,83 @@
    "local": 3,
    "teens": 0,
    "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Late Late Late Show Matinée",
+   "venue": "SET Social",
+   "originality": 4,
+   "culture": 3,
+   "rarity": 4,
+   "local": 3,
+   "teens": 0,
+   "why": "A one-night mix of character comedy, sketch and drag in a Peckham community arts space, only its second edition.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Permacomputing Club",
+   "venue": "SET Social",
+   "originality": 5,
+   "culture": 4,
+   "rarity": 1,
+   "local": 4,
+   "teens": 3,
+   "why": "A repair club for people who want to compute slowly, with old kit and no big tech.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Page of Wands Writers' Collective",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 1,
+   "local": 4,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Resonance Open Mic Poetry Night",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 1,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Peckham Chess Club",
+   "venue": "SET Social",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 1,
+   "local": 4,
+   "teens": 3,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Zine Making and Collage Club",
+   "venue": "SET Social",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 3,
+   "why": "",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Disco Neurotico",
+   "venue": "Theatre Peckham",
+   "originality": 5,
+   "culture": 3,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "why": "A disco designed for people who find clubs overwhelming, with crafting, games and a quiet room.",
+   "scoredAt": "2026-12-26"
   }
  ],
  "lessons": [
@@ -475,6 +552,16 @@
    "change": "Search by technique, community or place, and record each search so it isn't repeated",
    "status": "trying",
    "foundBy": "Andy's lessons from the first version"
+  },
+  {
+   "id": "open-the-calendar",
+   "date": "2026-12-26",
+   "missed": "Six January events at SET Social in Peckham",
+   "why": "The source was known, but its calendar was dismissed because the headline show was elsewhere",
+   "foundBy": "Searching for independent spaces in SE15, then reading the whole calendar",
+   "newSource": "SET Social",
+   "change": "Open each community venue's full calendar and read the small regular gatherings too",
+   "status": "trying"
   }
  ]
 }
