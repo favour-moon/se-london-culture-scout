@@ -55,7 +55,29 @@
         "2026-12-26",
         "2026-12-31",
         "2027-01-01"
-      ]
+      ],
+      "ownHours": {
+        "openDays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "extraOpenDates": [
+          "2026-12-28",
+          "2027-01-04",
+          "2027-01-11"
+        ]
+      }
     },
     {
       "id": "xmas26-queen-s-house-ice-rink",
@@ -94,7 +116,13 @@
         "teens": 4,
         "why": ""
       },
-      "verifiedAt": "2026-12-26"
+      "verifiedAt": "2026-12-26",
+      "ownHours": {
+        "scheduleUnverified": true
+      },
+      "closedDates": [
+        "2026-12-25"
+      ]
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -116,9 +144,8 @@
       "imageKind": "category",
       "minAge": 0,
       "endDate": "2027-11-25",
-      "scheduleUnverified": true,
       "id": "scout-d72c157095b0c68e",
-      "editorRank": null,
+      "editorRank": 19,
       "newThisEdition": false,
       "editorial": {
         "originality": 3,
@@ -132,6 +159,23 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26"
+      ],
+      "ownHours": {
+        "closedDates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26"
+        ],
+        "scheduleUnverified": true
+      },
+      "openDays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
@@ -180,6 +224,22 @@
         "local": 2,
         "teens": 2,
         "why": ""
+      },
+      "ownHours": {
+        "openDays": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ]
       }
     },
     {
@@ -212,7 +272,13 @@
         "local": 4,
         "teens": 1,
         "why": ""
-      }
+      },
+      "ownHours": {
+        "scheduleUnverified": true
+      },
+      "closedDates": [
+        "2026-12-25"
+      ]
     },
     {
       "title": "Blackheath Morris Men: Boxing Day Tour",
@@ -1740,7 +1806,7 @@
       "note": "Age guidance not stated; confirm before booking.",
       "imageKind": "category",
       "id": "scout-b4a9c8bd15a86905",
-      "editorRank": 20,
+      "editorRank": null,
       "addedAt": "2026-12-25",
       "newThisEdition": false,
       "sessions": [
@@ -1857,7 +1923,7 @@
       "startTime": "20:00",
       "endTime": "22:15",
       "id": "scout-372021cb645223c5",
-      "editorRank": 19,
+      "editorRank": 20,
       "addedAt": "2026-12-26",
       "newThisEdition": true,
       "editorial": {
@@ -1867,7 +1933,9 @@
         "local": 3,
         "teens": 1,
         "why": ""
-      }
+      },
+      "ownHours": {},
+      "closedDates": []
     },
     {
       "title": "New Lands: Frank Lloyd Wleft + minesafe",
@@ -2471,7 +2539,30 @@
         51.44675,
         -0.08678
       ],
-      "address": "Dulwich Picture Gallery, 14 Gallery Road SE21 7AD, London"
+      "address": "Dulwich Picture Gallery, 14 Gallery Road SE21 7AD, London",
+      "hours": {
+        "openDays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "extraOpenDates": [
+          "2026-12-28",
+          "2027-01-04",
+          "2027-01-11"
+        ],
+        "checkedAt": "2026-12-26"
+      }
     },
     "Deptford Lounge": {
       "coordinates": [
@@ -2485,7 +2576,25 @@
         51.47425,
         -0.08041
       ],
-      "address": "South London Gallery, 65–67 Peckham Road SE5 8UH, London"
+      "address": "South London Gallery, 65–67 Peckham Road SE5 8UH, London",
+      "hours": {
+        "openDays": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "extraOpenDates": [],
+        "checkedAt": "2026-12-25"
+      }
     },
     "South London Gallery Fire Station": {
       "coordinates": [
@@ -2590,7 +2699,25 @@
         51.44102,
         -0.061
       ],
-      "address": "Horniman Museum, 100 London Road, London SE23 3PQ"
+      "address": "Horniman Museum, 100 London Road, London SE23 3PQ",
+      "hours": {
+        "openDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26"
+        ],
+        "extraOpenDates": [],
+        "checkedAt": "2026-12-26"
+      }
     },
     "Queen's House": {
       "coordinates": [
@@ -2808,9 +2935,9 @@
     "scout-3d6b45ea6cdbff18",
     "scout-67afdbbaf7cc35e4",
     "scout-82c13a455460b04f",
-    "scout-372021cb645223c5",
-    "scout-b4a9c8bd15a86905"
+    "scout-d72c157095b0c68e",
+    "scout-372021cb645223c5"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T11:46:36.160868+00:00"
+  "compiledAt": "2026-12-26T11:49:19.993976+00:00"
 }

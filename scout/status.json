@@ -85,6 +85,16 @@
   "batchProblems": [],
   "brokenLinks": [],
   "staleListings": [],
+  "hoursToCheck": [
+    {
+      "title": "Queen's House Ice Rink",
+      "venue": "Queen's House"
+    },
+    {
+      "title": "Anna Lovely Gallery Winter Show",
+      "venue": "Anna Lovely Gallery"
+    }
+  ],
   "withdrawn": 2,
   "sources": [
     {
