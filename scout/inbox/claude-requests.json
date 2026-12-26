@@ -3,110 +3,154 @@
  "researchedAt": "2026-12-26",
  "coverage": [
   {
-   "area": "Blackheath",
-   "source": "Blackheath Morris Men",
-   "outcome": "found",
-   "result": "Boxing Day tour of two pubs, confirmed on its own diary and by The Morris Ring"
-  },
-  {
-   "area": "New Cross",
-   "source": "Venue MOT",
-   "outcome": "found",
-   "result": "one late-night event"
-  },
-  {
    "area": "Lewisham",
    "source": "Fox & Firkin",
    "outcome": "found",
-   "result": "tonight's listing re-checked; cheapest tickets sold out"
+   "result": "three added; three ageing listings refreshed; two parties sold out and left out"
+  },
+  {
+   "area": "Ladywell",
+   "source": "Ladywell Tavern",
+   "outcome": "found",
+   "result": "New Year listing refreshed; monthly gypsy jazz not confirmed for January"
+  },
+  {
+   "area": "Deptford",
+   "source": "Something Good Workshops",
+   "outcome": "found",
+   "result": "mushroom workshop confirmed"
   },
   {
    "area": "Greenwich",
-   "source": "Greenwich Theatre",
+   "source": "Greenwich Historical Society",
    "outcome": "found",
-   "result": "pantomime at 2pm and 7pm re-checked"
+   "result": "magic lantern evening on 27 January"
   },
   {
-   "area": "Greenwich",
-   "source": "Royal Museums Greenwich",
-   "outcome": "found",
-   "result": "ice rink listed as open 10am to 9pm"
-  },
-  {
-   "area": "Dulwich",
-   "source": "Dulwich Picture Gallery",
+   "area": "Blackheath",
+   "source": "Blackheath Society",
    "outcome": "nothing",
-   "result": "closed today; holiday closures added to its exhibition"
+   "result": "January talk is online only"
+  },
+  {
+   "area": "West Norwood",
+   "source": "Friends of West Norwood Cemetery",
+   "outcome": "found",
+   "result": "monthly tour added; start times are not on the page"
   },
   {
    "area": "Forest Hill",
-   "source": "Horniman Museum and Gardens",
-   "outcome": "nothing",
-   "result": "museum closed today, gardens open; closure added to its exhibition"
+   "source": "Calico Projects",
+   "outcome": "found",
+   "result": "free teenage writing club"
   },
   {
-   "area": "Nunhead",
-   "source": "The Ivy House",
-   "outcome": "nothing",
-   "result": "nothing listed today"
+   "area": "Beckenham",
+   "source": "Beckenham Comedy Cabaret",
+   "outcome": "found",
+   "result": "January date on sale, acts not announced"
   },
   {
-   "area": "New Cross",
-   "source": "New Cross Learning",
+   "area": "Crystal Palace",
+   "source": "Crystal Palace Subway",
    "outcome": "nothing",
-   "result": "library closed until 5 January; Saturday basement archive visits worth a look after that"
+   "result": "no January open day announced yet"
   },
   {
-   "area": "Greenwich",
-   "source": "Heritage Guides",
+   "area": "Forest Hill",
+   "source": "The Signal",
    "outcome": "nothing",
-   "result": "morning walk had ended ticket sales"
+   "result": "no confirmed January dates for its monthly life drawing"
+  },
+  {
+   "area": "Honor Oak",
+   "source": "The Honor Oak comedy nights",
+   "outcome": "nothing",
+   "result": "no 2027 dates listed"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Sydenham Arts",
+   "outcome": "nothing",
+   "result": "no upcoming events on the page opened"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Lewisham Libraries",
+   "outcome": "failed",
+   "result": "page would not load again; collage journal workshop not re-checked"
+  },
+  {
+   "area": "All areas",
+   "source": "Current top ten",
+   "outcome": "found",
+   "result": "three opened again with no changes found; six had already been checked earlier today; one would not load"
   }
  ],
  "searches": [
   {
-   "query": "Boxing Day live music pub Peckham Nunhead Deptford New Cross Lewisham",
-   "area": "New Cross",
+   "query": "Crystal Palace folk club storytelling supper talk subway tour",
+   "area": "Crystal Palace",
+   "found": 1
+  },
+  {
+   "query": "Friends of West Norwood Cemetery tour January",
+   "area": "West Norwood",
+   "found": 1
+  },
+  {
+   "query": "Forest Hill SE23 comedy night pub January",
+   "area": "Forest Hill",
+   "found": 1
+  },
+  {
+   "query": "Brockley jazz night choir film screening wassail Hilly Fields",
+   "area": "Brockley",
    "found": 0
   },
   {
-   "query": "Boxing Day guided walk morris mummers Greenwich Blackheath Dulwich",
+   "query": "Blackheath and Greenwich history society talk January",
    "area": "Blackheath",
    "found": 1
   },
   {
-   "query": "Boxing Day pub live jazz folk vinyl Crystal Palace West Norwood Forest Hill Brockley",
-   "area": "Crystal Palace",
-   "found": 1
-  },
-  {
-   "query": "Boxing Day repertory film Peckhamplex Catford Mews Everyman Crystal Palace",
-   "area": "Peckham",
+   "query": "Good Ship Comedy The Honor Oak",
+   "area": "Honor Oak",
    "found": 0
   },
   {
-   "query": "Deptford Boxing Day gig Matchstick Piehouse Bunker Club Buster Mantis Bird's Nest",
-   "area": "Deptford",
+   "query": "Catford Bridge Tavern Blythe Hill Tavern folk jazz comedy",
+   "area": "Catford",
    "found": 0
   },
   {
-   "query": "Crystal Palace Boxing Day jazz comedy market walk SE19",
-   "area": "Crystal Palace",
+   "query": "East Dulwich Tavern Christ Church workshop talk gig",
+   "area": "East Dulwich",
    "found": 0
   },
   {
-   "query": "Dulwich Peckham Camberwell Boxing Day swim carols folk session open studio",
-   "area": "Dulwich",
-   "found": 0
-  },
-  {
-   "query": "West Norwood Streatham Herne Hill Boxing Day live jazz blues pub",
+   "query": "Portico Gallery South London Makerspace West Norwood",
    "area": "West Norwood",
    "found": 0
   },
   {
-   "query": "Basement Archive access New Cross Learning",
-   "area": "New Cross",
+   "query": "New Year's Day guided local history walk Dulwich Sydenham Hill",
+   "area": "Dulwich",
+   "found": 0
+  },
+  {
+   "query": "St Hilda's Crofton Park concert January",
+   "area": "Crofton Park",
+   "found": 0
+  },
+  {
+   "query": "Forest Hill pottery printmaking ukulele shape-note ceilidh",
+   "area": "Forest Hill",
+   "found": 1
+  },
+  {
+   "query": "Stanley Arts South Norwood jazz club cabaret film",
+   "area": "Crystal Palace",
    "found": 0
   }
  ],
@@ -448,138 +492,311 @@
    "note": "Listed as 10am to 9pm. Check session times, prices and availability when booking. Age guidance not stated."
   },
   {
-   "title": "Blackheath Morris Men: Boxing Day Tour",
-   "category": "Heritage",
-   "date": "2026-12-26",
+   "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+   "category": "Oddities",
+   "date": "2027-01-10",
    "sessions": [
     {
-     "date": "2026-12-26",
-     "startTime": "13:00"
+     "date": "2027-01-10",
+     "startTime": "19:00",
+     "endTime": "01:00"
     }
    ],
-   "sessionsComplete": true,
-   "price": "Price not stated",
-   "url": "https://www.blackheathmorris.com/",
-   "sourceUrl": "https://www.blackheathmorris.com/",
-   "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
-   "venue": "The Princess of Wales",
-   "area": "Blackheath",
-   "linkStatus": "programme",
-   "verifiedAt": "2026-12-26",
-   "foundBy": "discovery",
-   "family": true,
-   "featured": true,
-   "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated."
-  },
-  {
-   "title": "Don't & Distant Planet: Warehouse Rave",
-   "category": "Music",
-   "date": "2026-12-26",
-   "sessions": [
-    {
-     "date": "2026-12-26",
-     "startTime": "23:00"
-    }
-   ],
-   "sessionsComplete": true,
-   "price": "£8–£20",
-   "url": "https://ra.co/events/2607156",
-   "sourceUrl": "https://ra.co/events/2607156",
-   "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
-   "venue": "Venue MOT",
-   "area": "New Cross",
+   "price": "£8–£20 plus booking fee",
+   "url": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+   "sourceUrl": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+   "description": "DJs and serious dressing up to help save Prangsta, the New Cross costume studio, which may close without the money. All ticket sales go to the appeal.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
    "linkStatus": "details",
    "verifiedAt": "2026-12-26",
    "foundBy": "discovery",
    "family": false,
-   "featured": false,
+   "note": "18+. Runs until 1am. Prangsta also hires out costumes.",
    "minAge": 18,
-   "note": "18+. Runs until 6am. Check remaining tickets before travelling."
+   "featured": true
+  },
+  {
+   "title": "Our Latin Thing with Orquesta Mambarito",
+   "category": "Music",
+   "date": "2027-01-08",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "20:00",
+     "endTime": "03:00"
+    }
+   ],
+   "price": "£10–£15 plus booking fee",
+   "url": "https://foxfirkin.com/event/our-latin-thing-w-orquesta-mambarito-live-8th-january-2027/",
+   "sourceUrl": "https://foxfirkin.com/event/our-latin-thing-w-orquesta-mambarito-live-8th-january-2027/",
+   "description": "A 13-piece salsa band plays 1970s tracks from New York, Colombia and Puerto Rico, with DJs into the early hours.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "18+. The £5 and £8 early tickets have sold out.",
+   "minAge": 18
+  },
+  {
+   "title": "An Afternoon of Magic",
+   "category": "Oddities",
+   "date": "2027-01-17",
+   "sessions": [
+    {
+     "date": "2027-01-17",
+     "startTime": "13:00",
+     "endTime": "15:00"
+    }
+   ],
+   "price": "Free, ticket needed",
+   "url": "https://foxfirkin.com/event/an-afternoon-of-magic-17th-january-2027/",
+   "sourceUrl": "https://foxfirkin.com/event/an-afternoon-of-magic-17th-january-2027/",
+   "description": "Close-up magic at your table from Professor Palmermoff: vanishing cards, dancing matchboxes and mind reading.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": true,
+   "note": "All ages. Free tickets are limited; remaining availability not stated."
+  },
+  {
+   "title": "A Magic Lantern Spectacular: the Noakescope",
+   "category": "Heritage",
+   "date": "2027-01-27",
+   "sessions": [
+    {
+     "date": "2027-01-27",
+     "startTime": "19:30"
+    }
+   ],
+   "price": "Members free; visitor price not stated",
+   "url": "https://www.ghsoc.co.uk/programme/",
+   "sourceUrl": "https://www.ghsoc.co.uk/programme/",
+   "description": "Greenwich Historical Society promises a magic lantern show revealed by the four-lens Noakescope, in a riverside tavern.",
+   "venue": "The Trafalgar Tavern",
+   "area": "Greenwich",
+   "linkStatus": "programme",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Visitors welcome. Doors 7pm. These are the society's usual time and place; it will publish details nearer the date. Age guidance not stated.",
+   "featured": true
+  },
+  {
+   "title": "Beckenham Comedy Cabaret: January",
+   "category": "Comedy",
+   "date": "2027-01-29",
+   "sessions": [
+    {
+     "date": "2027-01-29",
+     "startTime": "20:00",
+     "endTime": "22:15"
+    }
+   ],
+   "price": "£10–£22 plus booking fee",
+   "url": "https://www.tickettailor.com/events/beckenhamcomedy/2385450",
+   "sourceUrl": "https://www.tickettailor.com/events/beckenhamcomedy/2385450",
+   "description": "Stand-up in a church hall. The January line-up has not been announced yet.",
+   "venue": "St George's Church Hall",
+   "area": "Beckenham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Doors 7.30pm. Under-25s £10 with ID. Minimum age not stated.",
+   "recurring": true
+  },
+  {
+   "title": "Teens Creative Writing Club",
+   "category": "Oddities",
+   "date": "2027-01-14",
+   "sessions": [
+    {
+     "date": "2027-01-14",
+     "startTime": "17:00",
+     "endTime": "19:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://www.tickettailor.com/events/calico/2348518",
+   "sourceUrl": "https://www.tickettailor.com/events/calico/2348518",
+   "description": "A free monthly club for young writers: warm-ups, techniques, writing time and friendly feedback, with snacks. Last year's members were published in a pamphlet.",
+   "venue": "Forest Hill Library",
+   "area": "Forest Hill",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": true,
+   "note": "For ages 14 to 18, any experience. Held on the second Thursday of each month; confirm the January date when booking.",
+   "minAge": 14,
+   "recurring": true,
+   "featured": true
+  },
+  {
+   "title": "New Year's Day Open Mic Special",
+   "category": "Music",
+   "date": "2027-01-01",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "18:00",
+     "endTime": "23:00"
+    }
+   ],
+   "price": "Free",
+   "url": "https://www.designmynight.com/london/pubs/crystal-palace/the-white-hart-crystal-palace/new-years-day-open-mic-special",
+   "sourceUrl": "https://www.designmynight.com/london/pubs/crystal-palace/the-white-hart-crystal-palace/new-years-day-open-mic-special",
+   "description": "A relaxed pub open mic to start the year. Musicians, singers and listeners of any experience are welcome.",
+   "venue": "The White Hart",
+   "area": "Crystal Palace",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "18+.",
+   "minAge": 18
+  },
+  {
+   "title": "Exploring the Victorian Way of Death",
+   "category": "Heritage",
+   "date": "2027-01-16",
+   "sessions": [
+    {
+     "date": "2027-01-16"
+    }
+   ],
+   "price": "£10 donation",
+   "url": "https://www.fownc.org.uk/tours/",
+   "sourceUrl": "https://www.fownc.org.uk/tours/",
+   "description": "Funeral mutes, ostrich plumes and the language of flowers: a guided cemetery tour that usually includes St Stephen's Chapel.",
+   "venue": "West Norwood Cemetery",
+   "area": "West Norwood",
+   "linkStatus": "programme",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "discovery",
+   "family": false,
+   "note": "Held on the third Saturday of each month. Start time and age guidance not stated; confirm the date and time when booking.",
+   "recurring": true,
+   "scheduleUnverified": true
   },
   {
    "title": "Juno Reactor & Friends",
    "category": "Music",
    "date": "2026-12-26",
-   "price": "£18–£22 plus booking fee",
-   "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
-   "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
-   "description": "A 90-minute set covering three decades of Juno Reactor, including unreleased music, within an eight-hour night of electronic dance music.",
-   "venue": "Fox & Firkin",
-   "area": "Lewisham",
-   "linkStatus": "details",
-   "family": false,
-   "featured": true,
-   "note": "8pm to 4am. The £15 tickets have sold out. Age guidance not stated; check before booking.",
-   "verifiedAt": "2026-12-26",
    "sessions": [
     {
      "date": "2026-12-26",
-     "startTime": "20:00"
+     "startTime": "20:00",
+     "endTime": "04:00"
     }
    ],
-   "sessionsComplete": true
-  },
-  {
-   "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
-   "category": "Art",
-   "date": "2026-11-03",
-   "endDate": "2027-02-07",
-   "price": "Included with gallery admission",
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
-   "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
-   "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
-   "venue": "Dulwich Picture Gallery",
-   "area": "Dulwich",
+   "price": "£15–£22 plus booking fee",
+   "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+   "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+   "description": "A 90-minute live set spanning three decades of electronic music, plus an outdoor chill-out garden.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
    "linkStatus": "details",
-   "family": true,
-   "featured": false,
-   "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January. Closed 24, 25, 26 and 31 December and 1 January; open 27 and 28 December.",
-   "minAge": 12,
-   "openDays": [
-    0,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "extraOpenDates": [
-    "2026-12-28",
-    "2027-01-04",
-    "2027-01-11"
-   ],
    "verifiedAt": "2026-12-26",
-   "closedDates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-31",
-    "2027-01-01"
-   ]
+   "foundBy": "harvest",
+   "family": false,
+   "note": "Runs until 4am. £15 tickets have sold out. Age guidance not stated. Check with the venue before bringing under-18s."
   },
   {
-   "title": "Un-Collectable / منّا وفينا",
-   "category": "Art",
-   "date": "2026-12-04",
-   "endDate": "2027-11-25",
+   "title": "The John Holt Tribute Show",
+   "category": "Music",
+   "date": "2026-12-27",
+   "sessions": [
+    {
+     "date": "2026-12-27",
+     "startTime": "19:00",
+     "endTime": "00:00"
+    }
+   ],
+   "price": "£15 plus booking fee",
+   "url": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
+   "sourceUrl": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
+   "description": "Michael Mendez sings John Holt, from The Paragons to the solo hits.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "harvest",
+   "family": false,
+   "note": "Over-14s admitted with an adult. Early tickets have sold out.",
+   "minAge": 14
+  },
+  {
+   "title": "The Filthy Six — A Filthy Soul Christmas",
+   "category": "Jazz",
+   "date": "2026-12-29",
+   "sessions": [
+    {
+     "date": "2026-12-29",
+     "startTime": "19:00",
+     "endTime": "23:00"
+    }
+   ],
+   "price": "£10 plus booking fee",
+   "url": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+   "sourceUrl": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+   "description": "Horn-led soul jazz with organ, funk, blues and Latin boogaloo, plus a DJ playing soul 45s.",
+   "venue": "Fox & Firkin",
+   "area": "Lewisham",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "harvest",
+   "family": false,
+   "note": "Age guidance not stated. Check with the venue before bringing under-18s."
+  },
+  {
+   "title": "The Band Who Fell To Earth",
+   "category": "Music",
+   "date": "2026-12-31",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "21:00"
+    }
+   ],
    "price": "Free",
-   "url": "https://www.horniman.ac.uk/event/un-collectable/",
-   "sourceUrl": "https://www.horniman.ac.uk/event/un-collectable/",
-   "description": "Community commissions and museum belongings examine who gets to interpret South-West Asian and North African heritage.",
-   "venue": "Horniman Museum and Gardens",
-   "area": "Forest Hill",
+   "url": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+   "sourceUrl": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+   "description": "A David Bowie tribute sees in the New Year at a local pub.",
+   "venue": "Ladywell Tavern",
+   "area": "Ladywell",
    "linkStatus": "details",
-   "family": true,
-   "featured": true,
-   "note": "Museum closed 24 to 26 December; only the gardens open on 26 December.",
-   "minAge": 0,
-   "scheduleUnverified": true,
    "verifiedAt": "2026-12-26",
-   "closedDates": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ]
+   "foundBy": "harvest",
+   "family": false,
+   "note": "Open until 2am. Tables can be booked. Age guidance not stated. Check with the venue before bringing under-18s."
+  },
+  {
+   "title": "Needlefelt a Mushroom",
+   "category": "Art",
+   "date": "2027-01-02",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "14:00",
+     "endTime": "16:30"
+    }
+   ],
+   "price": "£35",
+   "url": "https://learn.london/class/make-a-needlefelt-mushroom-something-good-workshops?session=veO0Jn5FQP6tQ0cDQq9E",
+   "sourceUrl": "https://learn.london/class/make-a-needlefelt-mushroom-something-good-workshops?session=veO0Jn5FQP6tQ0cDQq9E",
+   "description": "Create a soft sculptural mushroom from loose fibres. No experience needed.",
+   "venue": "Something Good Workshops",
+   "area": "Deptford",
+   "linkStatus": "details",
+   "verifiedAt": "2026-12-26",
+   "foundBy": "harvest",
+   "family": false,
+   "note": "Age guidance and remaining places not stated."
   }
  ],
  "scores": [
@@ -661,25 +878,91 @@
    "scoredAt": "2026-12-26"
   },
   {
-   "title": "Blackheath Morris Men: Boxing Day Tour",
-   "venue": "The Princess of Wales",
+   "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+   "venue": "Fox & Firkin",
    "originality": 4,
-   "culture": 4,
+   "culture": 3,
    "rarity": 5,
    "local": 5,
-   "teens": 3,
-   "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes.",
+   "teens": 0,
+   "why": "A one-night dress-up party to save a New Cross costume studio that may close.",
    "scoredAt": "2026-12-26"
   },
   {
-   "title": "Don't & Distant Planet: Warehouse Rave",
-   "venue": "Venue MOT",
-   "originality": 2,
-   "culture": 2,
-   "rarity": 4,
+   "title": "Our Latin Thing with Orquesta Mambarito",
+   "venue": "Fox & Firkin",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 3,
    "local": 2,
    "teens": 0,
-   "why": "",
+   "why": "A 13-piece band playing 1970s salsa in a Lewisham pub.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "An Afternoon of Magic",
+   "venue": "Fox & Firkin",
+   "originality": 3,
+   "culture": 2,
+   "rarity": 4,
+   "local": 3,
+   "teens": 4,
+   "why": "A free afternoon of close-up magic at pub tables.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "A Magic Lantern Spectacular: the Noakescope",
+   "venue": "The Trafalgar Tavern",
+   "originality": 5,
+   "culture": 5,
+   "rarity": 5,
+   "local": 4,
+   "teens": 3,
+   "why": "A local history society stages a magic lantern show with a four-lens Noakescope.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Beckenham Comedy Cabaret: January",
+   "venue": "St George's Church Hall",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 2,
+   "local": 3,
+   "teens": 1,
+   "why": "Stand-up in a Beckenham church hall.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Teens Creative Writing Club",
+   "venue": "Forest Hill Library",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 1,
+   "local": 4,
+   "teens": 5,
+   "why": "A free library writing club run for 14 to 18-year-olds, whose members have been published in a pamphlet.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "New Year's Day Open Mic Special",
+   "venue": "The White Hart",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 4,
+   "local": 3,
+   "teens": 0,
+   "why": "An open mic for all comers on New Year's Day.",
+   "scoredAt": "2026-12-26"
+  },
+  {
+   "title": "Exploring the Victorian Way of Death",
+   "venue": "West Norwood Cemetery",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 1,
+   "local": 5,
+   "teens": 3,
+   "why": "A tour of Victorian funeral customs, from hired mutes to ostrich plumes, in the cemetery itself.",
    "scoredAt": "2026-12-26"
   }
  ],
@@ -741,18 +1024,39 @@
    "specialism": "punk and hardcore gigs"
   },
   {
-   "name": "Blackheath Morris Men",
-   "area": "Blackheath",
+   "name": "Greenwich Historical Society",
+   "area": "Greenwich",
    "category": "Heritage",
-   "specialism": "folk dance",
-   "url": "https://www.blackheathmorris.com/"
+   "specialism": "local history talks",
+   "url": "https://www.ghsoc.co.uk/programme/"
   },
   {
-   "name": "New Cross Learning",
-   "area": "New Cross",
+   "name": "Blackheath Society",
+   "area": "Blackheath",
    "category": "Heritage",
-   "specialism": "community library and archive",
-   "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/new-cross-learning"
+   "specialism": "local history talks and walks",
+   "url": "https://www.blackheath.org/events"
+  },
+  {
+   "name": "Friends of West Norwood Cemetery",
+   "area": "West Norwood",
+   "category": "Heritage",
+   "specialism": "cemetery tours",
+   "url": "https://www.fownc.org.uk/tours/"
+  },
+  {
+   "name": "Beckenham Comedy Cabaret",
+   "area": "Beckenham",
+   "category": "Comedy",
+   "specialism": "church hall stand-up",
+   "url": "https://www.tickettailor.com/events/beckenhamcomedy/2385450"
+  },
+  {
+   "name": "Calico Projects",
+   "area": "Forest Hill",
+   "category": "Oddities",
+   "specialism": "teenage creative writing",
+   "url": "https://www.tickettailor.com/events/calico/2348518"
   }
  ],
  "venues": {
@@ -777,19 +1081,40 @@
    ],
    "address": "323 New Cross Road, London SE14 6AS"
   },
-  "The Princess of Wales": {
+  "The Trafalgar Tavern": {
    "coordinates": [
-    51.46935,
-    0.01042
+    51.48459,
+    -0.00417
    ],
-   "address": "1a Montpelier Row, Blackheath, London SE3 0RL"
+   "address": "Park Row, Greenwich, London SE10 9NW"
   },
-  "Venue MOT": {
+  "St George's Church Hall": {
    "coordinates": [
-    51.48492,
-    -0.04842
+    51.41042,
+    -0.02286
    ],
-   "address": "Orion Business Centre, Surrey Canal Road, London SE14 5RT"
+   "address": "25-27 Albemarle Road, Beckenham BR3 5HZ"
+  },
+  "Forest Hill Library": {
+   "coordinates": [
+    51.43576,
+    -0.05605
+   ],
+   "address": "Forest Hill Library, London SE23 3HZ"
+  },
+  "West Norwood Cemetery": {
+   "coordinates": [
+    51.43281,
+    -0.09796
+   ],
+   "address": "West Norwood Cemetery, London"
+  },
+  "The White Hart": {
+   "coordinates": [
+    51.4172,
+    -0.08133
+   ],
+   "address": "96 Church Road, London SE19 2EZ"
   }
  },
  "lessons": [
@@ -804,5 +1129,5 @@
    "status": "trying"
   }
  ],
- "report": "Request for events on 26 December: two added, in Blackheath and New Cross, and today's existing listings re-checked. Two exhibitions no longer show as open today, because their museums are closed."
+ "report": "Second quick update of the day: eight events added across Lewisham, Greenwich, Forest Hill, West Norwood, Beckenham and Crystal Palace, and five ageing listings refreshed."
 }
