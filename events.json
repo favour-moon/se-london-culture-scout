@@ -1735,6 +1735,13 @@
         -0.00512
       ],
       "address": "National Maritime Museum, Romney Road, London SE10 9NF"
+    },
+    "Queen's House Grounds, Romney Road, Greenwich, London SE10 9NF": {
+      "coordinates": [
+        51.48119,
+        -0.00386
+      ],
+      "address": "Queen's House, Romney Road, London SE10 9NF"
     }
   },
   "editorPicks": [
@@ -1760,5 +1767,5 @@
     "scout-bf53a5cfaf70a233"
   ],
   "updatedAt": "2026-12-26",
-  "compiledAt": "2026-12-26T08:40:51.820564+00:00"
+  "compiledAt": "2026-12-26T08:44:43.163396+00:00"
 }
