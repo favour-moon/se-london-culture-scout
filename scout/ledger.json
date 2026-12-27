@@ -444,7 +444,7 @@
     "scout-332cb936af6c6c60": {
       "source": "Bell House",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "distinctive": false,
       "foundBy": null
     },
@@ -661,7 +661,7 @@
     "scout-6c2c697c06ee7829": {
       "source": "Dulwich Picture Gallery",
       "firstSeen": "2026-12-27",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "distinctive": false,
       "foundBy": null
     },
@@ -669,7 +669,7 @@
       "source": "Greenwich Theatre",
       "firstSeen": "2026-12-27",
       "checked": "2026-12-26",
-      "distinctive": false,
+      "distinctive": true,
       "foundBy": null
     },
     "scout-87cfeb3699f9636e": {
@@ -685,6 +685,27 @@
       "checked": "2026-12-27",
       "distinctive": false,
       "foundBy": "harvest"
+    },
+    "scout-c03929ef9601592d": {
+      "source": "Hannah Barry Gallery",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-f4f46e25fd872af1": {
+      "source": "Adult Learning Lewisham",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-c5f23c94f451b227": {
+      "source": "Adult Learning Lewisham",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-03",
+      "distinctive": false,
+      "foundBy": "discovery"
     }
   },
   "sources": {
@@ -732,7 +753,7 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-26",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -787,7 +808,7 @@
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 5,
-      "distinctive": 0,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -848,8 +869,8 @@
       "area": "Brockley",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -875,7 +896,7 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": null,
-      "lastSuccess": "2026-12-26",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 6,
       "distinctive": 1,
@@ -1056,7 +1077,7 @@
       "area": "Catford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1173,7 +1194,7 @@
       "area": "Brockley",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1472,9 +1493,9 @@
       "area": "East Dulwich",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -1485,7 +1506,7 @@
       "area": "East Dulwich",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1641,8 +1662,8 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1654,7 +1675,7 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1719,9 +1740,9 @@
       "area": "Lewisham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -1888,7 +1909,7 @@
       "area": "Blackheath",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1966,9 +1987,9 @@
       "area": "Crystal Palace",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2300,6 +2321,58 @@
       "auditCatches": 0,
       "needsInterpreting": true
     },
+    "Adult Learning Lewisham": {
+      "area": "Honor Oak",
+      "specialism": "craft and art courses",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
+      "lastFailed": null,
+      "verified": 2,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Hannah Barry Gallery": {
+      "area": "Peckham",
+      "specialism": "contemporary art",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Thames-Side Studios Gallery": {
+      "area": "Greenwich",
+      "specialism": "artist studios and gallery",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Upper Norwood Library Hub": {
+      "area": "Crystal Palace",
+      "specialism": "life drawing and community workshops",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
     "London Wildlife Trust": {
       "area": "Dulwich",
       "specialism": "Oddities",
@@ -2330,8 +2403,8 @@
       "area": "Dulwich",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2913,25 +2986,103 @@
       "area": "Honor Oak",
       "last": "2026-12-27",
       "found": 0
+    },
+    "silver ring making jewellery workshop forest hill honor oak se23": {
+      "query": "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "artist run gallery east dulwich se22 exhibition private view": {
+      "query": "artist-run gallery East Dulwich SE22 exhibition private view",
+      "area": "East Dulwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "brockley se4 pottery printmaking ceramics studio workshop": {
+      "query": "Brockley SE4 pottery printmaking ceramics studio workshop",
+      "area": "Brockley",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "catford se6 weaving natural dye textile workshop": {
+      "query": "Catford SE6 weaving natural dye textile workshop",
+      "area": "Catford",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "crystal palace se19 stained glass silversmithing ceramics workshop": {
+      "query": "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
+      "area": "Crystal Palace",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "lordship lane shop studio craft workshop evening ceramics embroidery": {
+      "query": "Lordship Lane shop studio craft workshop evening ceramics embroidery",
+      "area": "East Dulwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "peckham printmaking risograph letterpress etching beginners": {
+      "query": "Peckham printmaking risograph letterpress etching beginners",
+      "area": "Peckham",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "spoon carving basketry willow weaving sydenham dulwich crystal palace": {
+      "query": "spoon carving basketry willow weaving Sydenham Dulwich Crystal Palace",
+      "area": "Sydenham",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "artist led drawing walk deptford greenwich sketching": {
+      "query": "artist-led drawing walk Deptford Greenwich sketching",
+      "area": "Greenwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "visible mending darning sashiko workshop crystal palace honor oak brockley catford": {
+      "query": "visible mending darning sashiko workshop Crystal Palace Honor Oak Brockley Catford",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "deptford peckham gallery opening private view artist run space": {
+      "query": "Deptford Peckham gallery opening private view artist-run space",
+      "area": "Peckham",
+      "last": "2026-12-27",
+      "found": 1
+    },
+    "catford artist exhibition life drawing print fair": {
+      "query": "Catford artist exhibition life drawing print fair",
+      "area": "Catford",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "lewisham adult learning brockley rise centre jewellery stained glass upholstery taster": {
+      "query": "Lewisham adult learning Brockley Rise Centre jewellery stained glass upholstery taster",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 5
     }
   },
   "areas": {
     "Honor Oak": "2026-12-27",
     "Catford": "2026-12-27",
-    "Peckham": "2026-12-26",
+    "Peckham": "2026-12-27",
     "East Dulwich": "2026-12-27",
     "Beckenham": "2026-12-27",
     "Deptford": "2026-12-26",
     "Blackheath": "2026-12-26",
-    "Crystal Palace": "2026-12-26",
+    "Crystal Palace": "2026-12-27",
     "Dulwich": "2026-12-26",
     "West Norwood": "2026-12-27",
     "Forest Hill": "2026-12-26",
-    "Brockley": "2026-12-26",
+    "Brockley": "2026-12-27",
     "Crofton Park": "2026-12-26",
     "Nunhead": "2026-12-26",
     "Camberwell": "2026-12-26",
-    "Sydenham": "2026-12-26",
+    "Sydenham": "2026-12-27",
     "Greenwich": "2026-12-27",
     "Lewisham": "2026-12-26"
   },
@@ -2999,15 +3150,15 @@
       "updateDaysThisWeek": 1
     },
     "2026-12-27": {
-      "checkedEvents": 72,
-      "quirkyPicks": 13,
+      "checkedEvents": 74,
+      "quirkyPicks": 14,
       "establishedPicks": 5,
-      "areasCovered": 16,
-      "venues": 36,
-      "biggestVenueShare": 0.1,
+      "areasCovered": 17,
+      "venues": 39,
+      "biggestVenueShare": 0.09,
       "categories": 8,
-      "foundByDiscovery": 0.77,
-      "newSourcesThisWeek": 10,
+      "foundByDiscovery": 0.79,
+      "newSourcesThisWeek": 14,
       "possibleDuplicates": 0,
       "estimatedRecall": null,
       "auditErrorRate": null,

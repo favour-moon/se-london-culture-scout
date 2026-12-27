@@ -1,101 +1,108 @@
 {
   "worker": "claude-arts",
-  "researchedAt": "2026-12-26",
+  "researchedAt": "2026-12-27",
   "coverage": [
     {
-      "area": "Dulwich",
-      "source": "dulwichpicturegallery.org.uk",
-      "result": "Hokusai marked sold out and withdrawn; curator talk sold out; lecture and workshop added; Mackesy re-checked"
-    },
-    {
-      "area": "Dulwich",
-      "source": "bellhouse.co.uk/upcoming-events",
-      "result": "three more January events added"
-    },
-    {
-      "area": "Crofton Park",
-      "source": "brockleyjack.co.uk",
-      "result": "January Jumpstart added; Ghost Light re-checked; A Christmas Carol page was only available as an October copy, so not refreshed"
-    },
-    {
-      "area": "West Norwood",
-      "source": "southlondontheatre.co.uk",
-      "result": "two January productions added; Till the Stars Come Down gives no price or age guidance"
-    },
-    {
-      "area": "Greenwich",
-      "source": "greenwichtheatre.org.uk",
-      "result": "Qawwali concert added; lift reported out of order"
-    },
-    {
-      "area": "Greenwich",
-      "source": "up-the-creek.com",
-      "result": "regular club nights only on the page read; Jamesy & Pals is waitlist only; old Saturday listing withdrawn"
-    },
-    {
-      "area": "Blackheath",
-      "source": "blackheathhalls.com",
-      "result": "jazz double bill added; Burns Night sold out"
+      "area": "Brockley",
+      "source": "Beker Studio",
+      "outcome": "found",
+      "result": "monthly screen printing day, 23 January and 13 February"
     },
     {
       "area": "Deptford",
-      "source": "trinitylaban.ac.uk and thealbany.org.uk",
-      "result": "four events added; both listings have further pages not read"
+      "source": "APT Gallery",
+      "outcome": "found",
+      "result": "one January exhibition"
     },
     {
-      "area": "Camberwell",
-      "source": "southlondongallery.org",
-      "result": "nothing new"
+      "area": "Brockley",
+      "source": "Brockley Open Studios",
+      "outcome": "nothing",
+      "result": "annual July weekend; nothing in January"
     },
     {
-      "area": "Camberwell",
-      "source": "goldengoosetheatre.co.uk",
-      "result": "Open Season 2027 added; three January plays left out because their pages give no year or times"
-    },
-    {
-      "area": "Camberwell",
-      "source": "arts.ac.uk Camberwell Space",
-      "result": "one exhibition added"
-    },
-    {
-      "area": "Camberwell",
-      "source": "Jazzlive at the Crypt on ma.to",
-      "result": "no dates announced"
-    },
-    {
-      "area": "Nunhead",
-      "source": "ivyhousenunhead.com and wegottickets.com/thegooseisout",
-      "result": "two gigs added; film festival listing now links to its own page"
-    },
-    {
-      "area": "Nunhead",
-      "source": "shortfilms.org.uk",
-      "result": "London Lives on 30 January is sold out"
-    },
-    {
-      "area": "Peckham",
-      "source": "setspace.uk",
-      "result": "no eligible arts events; PUPPY is in Shoreditch"
-    },
-    {
-      "area": "Peckham",
-      "source": "Vespers: Shit and Shine, 23 January",
-      "result": "only an aggregator page could be read; ticket page failed, so not listed"
-    },
-    {
-      "area": "Peckham",
-      "source": "peckhamplex.london",
-      "result": "no special events or dates on the page read"
-    },
-    {
-      "area": "Beckenham",
-      "source": "Beckenham Comedy Cabaret on Ticket Tailor",
-      "result": "29 January confirmed but acts not announced, so not listed yet"
+      "area": "Catford",
+      "source": "Catford Arts Trail",
+      "outcome": "nothing",
+      "result": "annual October trail; 2027 applications open in May"
     },
     {
       "area": "Crystal Palace",
-      "source": "thebridgehousetheatre.co.uk",
-      "result": "Penge pantomime page gives no year; not listed"
+      "source": "Crystal Palace Artists' Open House",
+      "outcome": "failed",
+      "result": "no official page found"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "Dulwich Art Group and School",
+      "outcome": "failed",
+      "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "Lordship Lane independent shops and studios",
+      "outcome": "nothing",
+      "result": "no single official page and no dated January workshop found"
+    },
+    {
+      "area": "Blackheath",
+      "source": "Blackheath Art Society",
+      "outcome": "nothing",
+      "result": "winter exhibition ended 18 December"
+    },
+    {
+      "area": "Honor Oak",
+      "source": "Adult Learning Lewisham",
+      "outcome": "found",
+      "result": "five courses and tasters at Brockley Rise and Granville Park"
+    },
+    {
+      "area": "Peckham",
+      "source": "Hannah Barry Gallery",
+      "outcome": "found",
+      "result": "one exhibition to 23 January"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "Jeannie Avent Gallery",
+      "outcome": "failed",
+      "result": "home page gave December shows only; January schedule not readable"
+    },
+    {
+      "area": "Lewisham",
+      "source": "Lewisham Arthouse",
+      "outcome": "failed",
+      "result": "only an old copy of the programme was available"
+    },
+    {
+      "area": "Deptford",
+      "source": "Cockpit Deptford",
+      "outcome": "nothing",
+      "result": "only online courses listed for January"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Upper Norwood Library Hub",
+      "outcome": "nothing",
+      "result": "Monday life drawing runs, but individual dates are not shown"
+    },
+    {
+      "area": "Greenwich",
+      "source": "Thames-Side Studios Gallery",
+      "outcome": "nothing",
+      "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
+    },
+    {
+      "area": "Dulwich",
+      "source": "Bell House upcoming events",
+      "outcome": "found",
+      "result": "two further dates for the lino workshop"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Historical Association Beckenham and Bromley",
+      "outcome": "nothing",
+      "result": "not re-read: already checked today by the Hyperlocal Scout"
     }
   ],
   "events": [
@@ -725,8 +732,8 @@
       "url": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
       "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
       "price": "£50.60",
-      "note": "Not suitable for under-16s. Also listed for 20 and 27 January.",
-      "verifiedAt": "2026-12-26",
+      "note": "Not suitable for under-16s. Afternoons on 13 and 20 January, evening on 27 January.",
+      "verifiedAt": "2026-12-27",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -734,8 +741,23 @@
       "origin": "editorial",
       "imageKind": "category",
       "minAge": 16,
-      "startTime": "14:00",
-      "endTime": "16:30"
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "14:00",
+          "endTime": "16:30"
+        },
+        {
+          "date": "2027-01-20",
+          "startTime": "14:00",
+          "endTime": "16:30"
+        },
+        {
+          "date": "2027-01-27",
+          "startTime": "18:00",
+          "endTime": "20:30"
+        }
+      ]
     },
     {
       "title": "Hokusai and the Art of Transformation",
@@ -769,7 +791,7 @@
       "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/ikebana-flower-arranging-inspired-by-hokusai/",
       "price": "£70 / £65 concessions",
       "note": "For adults of all abilities. Materials provided.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -916,6 +938,257 @@
         "2027-01-04",
         "2027-01-11"
       ]
+    },
+    {
+      "title": "Anselm Kiefer: the power of materials",
+      "date": "2027-01-23",
+      "venue": "Brockley Rise Centre",
+      "area": "Honor Oak",
+      "category": "Art",
+      "description": "A one-day painting class on Kiefer's thick, layered surfaces, trying different materials in a picture of your own.",
+      "url": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
+      "sourceUrl": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
+      "price": "£48.75 / £28.75 reduced",
+      "note": "Adult learning course APP0195BR. Minimum age and remaining places not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": true,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "10:00",
+      "endTime": "15:30"
+    },
+    {
+      "title": "New Year throwing intensive",
+      "date": "2027-01-06",
+      "venue": "Brockley Rise Centre",
+      "area": "Honor Oak",
+      "category": "Art",
+      "description": "Two full days at the potter's wheel, from preparing clay to cylinders and bowls, in a group of up to eight.",
+      "url": "https://all.org.uk/courses/pottery/",
+      "sourceUrl": "https://all.org.uk/courses/pottery/",
+      "price": "£132 for both days",
+      "note": "One course over two days, for all levels. Course APP068SBR. Minimum age and remaining places not stated.",
+      "verifiedAt": "2026-12-26",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "startTime": "09:00",
+          "endTime": "16:00"
+        },
+        {
+          "date": "2027-01-07",
+          "startTime": "09:00",
+          "endTime": "16:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Getting started with a first upholstery project",
+      "date": "2027-01-14",
+      "venue": "Granville Park Adult Education Centre",
+      "area": "Lewisham",
+      "category": "Art",
+      "description": "A free hour with upholsterer Stephanie Boissonnet: choose a sensible first project and try some beginner techniques.",
+      "url": "https://all.org.uk/courses/upholstery/",
+      "sourceUrl": "https://all.org.uk/courses/upholstery/",
+      "price": "Free",
+      "note": "Adult learning taster; enrol first. Minimum age and remaining places not stated.",
+      "verifiedAt": "2026-12-03",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "18:45",
+      "endTime": "19:45"
+    },
+    {
+      "title": "Glass engraving: essential skills and techniques",
+      "date": "2027-01-26",
+      "venue": "Granville Park Adult Education Centre",
+      "area": "Lewisham",
+      "category": "Art",
+      "description": "Learn engraving strokes, shading and texture, then finish a piece of engraved glass. For beginners.",
+      "url": "https://all.org.uk/courses/glasswork/",
+      "sourceUrl": "https://all.org.uk/courses/glasswork/",
+      "price": "£157.50 / £97.50 reduced",
+      "note": "Six-week Tuesday course ending 9 March, not a one-off. Course DMF1130GR. Minimum age and remaining places not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "21:30"
+    },
+    {
+      "title": "Kiln forming glass for beginners",
+      "date": "2027-01-28",
+      "venue": "Granville Park Adult Education Centre",
+      "area": "Lewisham",
+      "category": "Art",
+      "description": "Shape and colour float glass with heat, gravity and moulds, making something sculptural or useful.",
+      "url": "https://all.org.uk/courses/glasswork/",
+      "sourceUrl": "https://all.org.uk/courses/glasswork/",
+      "price": "£165 / £105 reduced",
+      "note": "Six-week Thursday course ending 11 March, not a one-off. Course DMF1129GR. Minimum age and remaining places not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "21:30"
+    },
+    {
+      "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
+      "date": "2026-11-26",
+      "venue": "Hannah Barry Gallery",
+      "area": "Peckham",
+      "category": "Art",
+      "description": "Two artists pass folded paper back and forth to draw surreal bodies, shown with long painted textiles.",
+      "url": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+      "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+      "price": "Check organiser",
+      "note": "Closed for the holidays until 6 January, then Wednesday to Saturday, 11am to 6pm. Some drawings include nudity. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "endDate": "2027-01-23",
+      "openDays": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "closedDates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "startTime": "11:00",
+      "endTime": "18:00"
+    },
+    {
+      "title": "Pace and Degrees of Differentiation",
+      "date": "2027-01-21",
+      "venue": "APT Gallery",
+      "area": "Deptford",
+      "category": "Art",
+      "description": "Nine artists make the case for working slowly, through preparation, technique and experiments with materials.",
+      "url": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
+      "sourceUrl": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
+      "price": "Check organiser",
+      "note": "Opening on 21 January, 6pm to 8pm, then Thursday to Sunday, 12pm to 5pm. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessions": [
+        {
+          "date": "2027-01-21",
+          "startTime": "18:00",
+          "endTime": "20:00"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-24",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-28",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-30",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "12:00",
+          "endTime": "17:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Beginners' Screen Printing Workshop",
+      "date": "2027-01-23",
+      "venue": "Beker Studio",
+      "area": "Brockley",
+      "category": "Art",
+      "description": "A full day learning to screen print in a Brockley mews studio, with no more than six people.",
+      "url": "https://www.beker-studio.com/Workshops",
+      "sourceUrl": "https://www.beker-studio.com/Workshops",
+      "price": "£88",
+      "note": "16+. Runs one Saturday a month. Materials included. Remaining places not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "minAge": 16,
+      "recurring": true,
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "startTime": "10:00",
+          "endTime": "18:00"
+        },
+        {
+          "date": "2027-02-13",
+          "startTime": "10:00",
+          "endTime": "18:00"
+        }
+      ]
     }
   ],
   "venues": {
@@ -967,6 +1240,71 @@
         -0.00512
       ],
       "address": "National Maritime Museum, Romney Road, London SE10 9NF"
+    },
+    "Brockley Rise Centre": {
+      "coordinates": [
+        51.44393,
+        -0.04227
+      ],
+      "address": "Brockley Rise Centre, 2 Brockley Rise, London SE23 1PR"
+    },
+    "Granville Park Adult Education Centre": {
+      "coordinates": [
+        51.46542,
+        -0.0102
+      ],
+      "address": "Granville Park Adult Education Centre, 100 Granville Park, London SE13 7DU"
+    },
+    "Hannah Barry Gallery": {
+      "coordinates": [
+        51.47023,
+        -0.06967
+      ],
+      "address": "Hannah Barry Gallery, 4 Holly Grove, London SE15 5DF",
+      "hours": {
+        "openDays": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05"
+        ],
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "APT Gallery": {
+      "coordinates": [
+        51.47688,
+        -0.02158
+      ],
+      "address": "APT Gallery, Harold Wharf, 6 Creekside, London SE8 4SA",
+      "hours": {
+        "openDays": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "Beker Studio": {
+      "coordinates": [
+        51.4674,
+        -0.03265
+      ],
+      "address": "Beker Studio, 85 Ashby Mews, London SE4 1TB"
     }
   },
   "newSources": [
@@ -1060,6 +1398,94 @@
       "worker": "performance",
       "category": "Comedy",
       "url": "https://www.tickettailor.com/events/beckenhamcomedy"
+    },
+    {
+      "name": "Adult Learning Lewisham",
+      "area": "Honor Oak",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "craft and art courses",
+      "url": "https://all.org.uk/school-of-arts-and-design/"
+    },
+    {
+      "name": "Hannah Barry Gallery",
+      "area": "Peckham",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "contemporary art",
+      "url": "https://hannahbarry.com/"
+    },
+    {
+      "name": "Jeannie Avent Gallery",
+      "area": "East Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "artist-hired gallery",
+      "url": "http://www.jeannieavent.com"
+    },
+    {
+      "name": "Thames-Side Studios Gallery",
+      "area": "Greenwich",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "artist studios and gallery",
+      "url": "https://thames-sidestudios.co.uk/exhibitions/forthcoming"
+    },
+    {
+      "name": "Upper Norwood Library Hub",
+      "area": "Crystal Palace",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "life drawing and community workshops",
+      "url": "https://www.tickettailor.com/events/uppernorwoodlibraryhub"
+    },
+    {
+      "name": "APT Gallery",
+      "area": "Deptford",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "artist-run gallery",
+      "url": "https://aptstudios.org/"
+    },
+    {
+      "name": "Brockley Open Studios",
+      "area": "Brockley",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "open studios",
+      "url": "https://brockleyopenstudios.co.uk"
+    },
+    {
+      "name": "Catford Arts Trail",
+      "area": "Catford",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "open studios",
+      "url": "https://www.catfordarts.org/"
+    },
+    {
+      "name": "Dulwich Art Group and School",
+      "area": "East Dulwich",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "life drawing",
+      "url": "https://www.meetup.com/dulwich-art-group/events/"
+    },
+    {
+      "name": "Blackheath Art Society",
+      "area": "Blackheath",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "local artists",
+      "url": "https://blackheathartsociety.org.uk/exhibitions"
+    },
+    {
+      "name": "Lewisham Arthouse",
+      "area": "Lewisham",
+      "worker": "makers",
+      "category": "Art",
+      "specialism": "artist-run gallery",
+      "url": "https://www.lewishamarthouse.org.uk/projectspace"
     }
   ],
   "withdraw": [
@@ -1074,5 +1500,195 @@
       "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
     }
   ],
-  "report": "Eighteen new events added across eight areas, one stale exhibition refreshed, and two listings withdrawn, including the sold-out Hokusai exhibition."
+  "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January.",
+  "scores": [
+    {
+      "title": "Anselm Kiefer: the power of materials",
+      "venue": "Brockley Rise Centre",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 4,
+      "local": 3,
+      "teens": 1,
+      "why": "A single day given to one painter's thick, layered surfaces.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "New Year throwing intensive",
+      "venue": "Brockley Rise Centre",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "Two consecutive days at the wheel with no more than eight people.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Getting started with a first upholstery project",
+      "venue": "Granville Park Adult Education Centre",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 4,
+      "local": 3,
+      "teens": 1,
+      "why": "A free hour with a working upholsterer to help you pick a first project.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Glass engraving: essential skills and techniques",
+      "venue": "Granville Park Adult Education Centre",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "Glass engraving is rarely taught to beginners, and everyone finishes a piece.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Kiln forming glass for beginners",
+      "venue": "Granville Park Adult Education Centre",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "Beginners shape and colour float glass using heat, gravity and moulds.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
+      "venue": "Hannah Barry Gallery",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 2,
+      "local": 3,
+      "teens": 2,
+      "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Pace and Degrees of Differentiation",
+      "venue": "APT Gallery",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 2,
+      "why": "Nine artists argue for slow making as a way of seeing, against fast image culture.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Beginners' Screen Printing Workshop",
+      "venue": "Beker Studio",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 2,
+      "local": 4,
+      "teens": 2,
+      "why": "A full day's printing in a small mews studio, limited to six people.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Ikebana Flower Arranging Inspired by Hokusai",
+      "venue": "Dulwich Picture Gallery",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 4,
+      "local": 3,
+      "teens": 0,
+      "why": "The gallery's own Head Gardener teaches Japanese flower arranging with seasonal materials.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Legacy of Qawwali feat. Chand Ali Khan",
+      "venue": "Greenwich Theatre",
+      "originality": 4,
+      "culture": 5,
+      "rarity": 5,
+      "local": 2,
+      "teens": 3,
+      "why": "Live Qawwali in a Greenwich theatre, marking thirty years since Nusrat Fateh Ali Khan died.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Repair Hub: Electrics and Electronics",
+      "venue": "Bell House",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 2,
+      "local": 4,
+      "teens": 4,
+      "why": "You learn to test and mend your own broken appliance alongside volunteers.",
+      "scoredAt": "2026-12-27"
+    }
+  ],
+  "searches": [
+    {
+      "query": "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "artist-run gallery East Dulwich SE22 exhibition private view",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Brockley SE4 pottery printmaking ceramics studio workshop",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "Catford SE6 weaving natural dye textile workshop",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Lordship Lane shop studio craft workshop evening ceramics embroidery",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Peckham printmaking risograph letterpress etching beginners",
+      "area": "Peckham",
+      "found": 0
+    },
+    {
+      "query": "spoon carving basketry willow weaving Sydenham Dulwich Crystal Palace",
+      "area": "Sydenham",
+      "found": 0
+    },
+    {
+      "query": "artist-led drawing walk Deptford Greenwich sketching",
+      "area": "Greenwich",
+      "found": 0
+    },
+    {
+      "query": "visible mending darning sashiko workshop Crystal Palace Honor Oak Brockley Catford",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Deptford Peckham gallery opening private view artist-run space",
+      "area": "Peckham",
+      "found": 1
+    },
+    {
+      "query": "Catford artist exhibition life drawing print fair",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Lewisham adult learning Brockley Rise Centre jewellery stained glass upholstery taster",
+      "area": "Honor Oak",
+      "found": 5
+    }
+  ]
 }

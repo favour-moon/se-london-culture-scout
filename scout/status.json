@@ -1,32 +1,27 @@
 {
   "updated": "2026-12-27",
   "windowEnd": "2027-01-16",
-  "catalogueCount": 72,
-  "newCount": 11,
-  "filteredInputRecords": 32,
+  "catalogueCount": 75,
+  "newCount": 14,
+  "filteredInputRecords": 34,
   "top20Count": 20,
-  "top20HiddenGems": 13,
+  "top20HiddenGems": 14,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 72,
-    "quirkyPicks": 13,
+    "checkedEvents": 74,
+    "quirkyPicks": 14,
     "establishedPicks": 5,
-    "areasCovered": 16,
+    "areasCovered": 17,
     "emptyAreas": [
-      "Honor Oak",
       "East Dulwich"
     ],
-    "venues": 36,
-    "biggestVenueShare": 0.1,
+    "venues": 39,
+    "biggestVenueShare": 0.09,
     "categories": 8,
-    "foundByDiscovery": 0.77,
-    "newSourcesThisWeek": 10,
+    "foundByDiscovery": 0.79,
+    "newSourcesThisWeek": 14,
     "possibleDuplicates": 0,
-    "notScored": [
-      "Ikebana Flower Arranging Inspired by Hokusai",
-      "Legacy of Qawwali feat. Chand Ali Khan",
-      "Repair Hub: Electrics and Electronics"
-    ],
+    "notScored": [],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
@@ -36,18 +31,19 @@
     "Dulwich": 10,
     "Greenwich": 13,
     "Beckenham": 4,
+    "Peckham": 6,
     "Forest Hill": 2,
     "Camberwell": 2,
     "Sydenham": 3,
     "Catford": 1,
     "Nunhead": 4,
-    "Lewisham": 7,
+    "Lewisham": 8,
     "Brockley": 1,
-    "Peckham": 5,
     "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 2,
+    "Honor Oak": 1,
     "Blackheath": 1,
     "Crofton Park": 2,
     "Bankside": 1,
@@ -55,7 +51,7 @@
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 23,
+    "Art": 26,
     "Oddities": 15,
     "Theatre": 8,
     "Heritage": 8,
@@ -72,7 +68,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2026-12-26",
+      "lastRun": "2026-12-27",
       "overdue": false
     },
     {
@@ -88,7 +84,12 @@
       "url": "https://history.org.uk/events/calendar/9979/living-on-borrowed-time-the-raj-in-india"
     }
   ],
-  "staleListings": [],
+  "staleListings": [
+    {
+      "title": "Getting started with a first upholstery project",
+      "verifiedAt": "2026-12-03"
+    }
+  ],
   "hoursToCheck": [],
   "withdrawn": 2,
   "sources": [
@@ -162,9 +163,10 @@
       "area": "Greenwich",
       "worker": "performance",
       "url": "https://greenwichtheatre.org.uk/whats-on/all/",
-      "pages": 13,
+      "pages": 12,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed"
+      "status": "no eligible structured events; editorial search needed",
+      "detailErrors": 1
     },
     {
       "name": "Sydenham Society",
@@ -225,9 +227,9 @@
       "area": "Dulwich",
       "worker": "makers",
       "url": "https://www.bellhouse.co.uk/events",
-      "pages": 13,
+      "pages": 0,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed"
+      "status": "fetch failed: TimeoutError"
     },
     {
       "name": "South London Theatre",
@@ -350,7 +352,7 @@
       "name": "Catford Arts Trail",
       "area": "Catford",
       "worker": "makers",
-      "url": "",
+      "url": "https://www.catfordarts.org/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -431,7 +433,7 @@
       "name": "Brockley Open Studios",
       "area": "Brockley",
       "worker": "makers",
-      "url": "",
+      "url": "https://brockleyopenstudios.co.uk",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -638,7 +640,7 @@
       "name": "Dulwich Art Group and School",
       "area": "East Dulwich",
       "worker": "makers",
-      "url": "",
+      "url": "https://www.meetup.com/dulwich-art-group/events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -755,7 +757,7 @@
       "name": "APT Gallery",
       "area": "Deptford",
       "worker": "makers",
-      "url": "",
+      "url": "https://aptstudios.org/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -809,7 +811,7 @@
       "name": "Lewisham Arthouse",
       "area": "Lewisham",
       "worker": "makers",
-      "url": "",
+      "url": "https://www.lewishamarthouse.org.uk/projectspace",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -926,7 +928,7 @@
       "name": "Blackheath Art Society",
       "area": "Blackheath",
       "worker": "makers",
-      "url": "",
+      "url": "https://blackheathartsociety.org.uk/exhibitions",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1211,6 +1213,42 @@
       "status": "manual research"
     },
     {
+      "name": "Adult Learning Lewisham",
+      "area": "Honor Oak",
+      "worker": "makers",
+      "url": "https://all.org.uk/school-of-arts-and-design/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Hannah Barry Gallery",
+      "area": "Peckham",
+      "worker": "makers",
+      "url": "https://hannahbarry.com/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Thames-Side Studios Gallery",
+      "area": "Greenwich",
+      "worker": "makers",
+      "url": "https://thames-sidestudios.co.uk/exhibitions/forthcoming",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Upper Norwood Library Hub",
+      "area": "Crystal Palace",
+      "worker": "makers",
+      "url": "https://www.tickettailor.com/events/uppernorwoodlibraryhub",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1376,104 +1414,111 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2026-12-26",
-      "count": 33,
-      "report": "Eighteen new events added across eight areas, one stale exhibition refreshed, and two listings withdrawn, including the sold-out Hokusai exhibition.",
+      "researchedAt": "2026-12-27",
+      "count": 41,
+      "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January.",
       "coverage": [
         {
-          "area": "Dulwich",
-          "source": "dulwichpicturegallery.org.uk",
-          "result": "Hokusai marked sold out and withdrawn; curator talk sold out; lecture and workshop added; Mackesy re-checked"
-        },
-        {
-          "area": "Dulwich",
-          "source": "bellhouse.co.uk/upcoming-events",
-          "result": "three more January events added"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "brockleyjack.co.uk",
-          "result": "January Jumpstart added; Ghost Light re-checked; A Christmas Carol page was only available as an October copy, so not refreshed"
-        },
-        {
-          "area": "West Norwood",
-          "source": "southlondontheatre.co.uk",
-          "result": "two January productions added; Till the Stars Come Down gives no price or age guidance"
-        },
-        {
-          "area": "Greenwich",
-          "source": "greenwichtheatre.org.uk",
-          "result": "Qawwali concert added; lift reported out of order"
-        },
-        {
-          "area": "Greenwich",
-          "source": "up-the-creek.com",
-          "result": "regular club nights only on the page read; Jamesy & Pals is waitlist only; old Saturday listing withdrawn"
-        },
-        {
-          "area": "Blackheath",
-          "source": "blackheathhalls.com",
-          "result": "jazz double bill added; Burns Night sold out"
+          "area": "Brockley",
+          "source": "Beker Studio",
+          "outcome": "found",
+          "result": "monthly screen printing day, 23 January and 13 February"
         },
         {
           "area": "Deptford",
-          "source": "trinitylaban.ac.uk and thealbany.org.uk",
-          "result": "four events added; both listings have further pages not read"
+          "source": "APT Gallery",
+          "outcome": "found",
+          "result": "one January exhibition"
         },
         {
-          "area": "Camberwell",
-          "source": "southlondongallery.org",
-          "result": "nothing new"
+          "area": "Brockley",
+          "source": "Brockley Open Studios",
+          "outcome": "nothing",
+          "result": "annual July weekend; nothing in January"
         },
         {
-          "area": "Camberwell",
-          "source": "goldengoosetheatre.co.uk",
-          "result": "Open Season 2027 added; three January plays left out because their pages give no year or times"
-        },
-        {
-          "area": "Camberwell",
-          "source": "arts.ac.uk Camberwell Space",
-          "result": "one exhibition added"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Jazzlive at the Crypt on ma.to",
-          "result": "no dates announced"
-        },
-        {
-          "area": "Nunhead",
-          "source": "ivyhousenunhead.com and wegottickets.com/thegooseisout",
-          "result": "two gigs added; film festival listing now links to its own page"
-        },
-        {
-          "area": "Nunhead",
-          "source": "shortfilms.org.uk",
-          "result": "London Lives on 30 January is sold out"
-        },
-        {
-          "area": "Peckham",
-          "source": "setspace.uk",
-          "result": "no eligible arts events; PUPPY is in Shoreditch"
-        },
-        {
-          "area": "Peckham",
-          "source": "Vespers: Shit and Shine, 23 January",
-          "result": "only an aggregator page could be read; ticket page failed, so not listed"
-        },
-        {
-          "area": "Peckham",
-          "source": "peckhamplex.london",
-          "result": "no special events or dates on the page read"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Comedy Cabaret on Ticket Tailor",
-          "result": "29 January confirmed but acts not announced, so not listed yet"
+          "area": "Catford",
+          "source": "Catford Arts Trail",
+          "outcome": "nothing",
+          "result": "annual October trail; 2027 applications open in May"
         },
         {
           "area": "Crystal Palace",
-          "source": "thebridgehousetheatre.co.uk",
-          "result": "Penge pantomime page gives no year; not listed"
+          "source": "Crystal Palace Artists' Open House",
+          "outcome": "failed",
+          "result": "no official page found"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "Dulwich Art Group and School",
+          "outcome": "failed",
+          "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "Lordship Lane independent shops and studios",
+          "outcome": "nothing",
+          "result": "no single official page and no dated January workshop found"
+        },
+        {
+          "area": "Blackheath",
+          "source": "Blackheath Art Society",
+          "outcome": "nothing",
+          "result": "winter exhibition ended 18 December"
+        },
+        {
+          "area": "Honor Oak",
+          "source": "Adult Learning Lewisham",
+          "outcome": "found",
+          "result": "five courses and tasters at Brockley Rise and Granville Park"
+        },
+        {
+          "area": "Peckham",
+          "source": "Hannah Barry Gallery",
+          "outcome": "found",
+          "result": "one exhibition to 23 January"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "Jeannie Avent Gallery",
+          "outcome": "failed",
+          "result": "home page gave December shows only; January schedule not readable"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Lewisham Arthouse",
+          "outcome": "failed",
+          "result": "only an old copy of the programme was available"
+        },
+        {
+          "area": "Deptford",
+          "source": "Cockpit Deptford",
+          "outcome": "nothing",
+          "result": "only online courses listed for January"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Upper Norwood Library Hub",
+          "outcome": "nothing",
+          "result": "Monday life drawing runs, but individual dates are not shown"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Thames-Side Studios Gallery",
+          "outcome": "nothing",
+          "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Bell House upcoming events",
+          "outcome": "found",
+          "result": "two further dates for the lino workshop"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Historical Association Beckenham and Bromley",
+          "outcome": "nothing",
+          "result": "not re-read: already checked today by the Hyperlocal Scout"
         }
       ]
     },
