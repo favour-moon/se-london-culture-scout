@@ -1,46 +1,96 @@
 {
   "worker": "claude-hyperlocal",
-  "researchedAt": "2026-12-26",
+  "researchedAt": "2026-12-27",
   "coverage": [
     {
-      "area": "Nunhead",
-      "source": "nunheadcemetery.org.uk guided tours",
-      "result": "three January-window tours"
+      "area": "Beckenham",
+      "source": "Beckenham Place Park",
+      "outcome": "nothing",
+      "result": "only the Winter Gardens to 3 January and a weekly food market are listed"
     },
     {
-      "area": "Dulwich",
-      "source": "bellhouse.co.uk/upcoming-events",
-      "result": "19 January listings read, in-person public ones checked individually"
+      "area": "Beckenham",
+      "source": "Beckenham Society",
+      "outcome": "failed",
+      "result": "no official website found"
     },
     {
-      "area": "Dulwich",
-      "source": "wildlondon.org.uk winter events",
-      "result": "Wassail confirmed; 31 January folklore walk excluded because it is only for residents of named streets"
-    },
-    {
-      "area": "Greenwich",
-      "source": "sitp.online/sitp/greenwich",
-      "result": "January talk confirmed"
-    },
-    {
-      "area": "Greenwich",
-      "source": "rmg.co.uk Maritime Collections Centre",
-      "result": "14 January tour confirmed"
+      "area": "Honor Oak",
+      "source": "Blythe Hill Fields Friends",
+      "outcome": "nothing",
+      "result": "no dates after November 2026"
     },
     {
       "area": "West Norwood",
-      "source": "norwoodsociety.co.uk",
-      "result": "21 January talk has no title or venue on the page; not published"
+      "source": "Norwood Society",
+      "outcome": "nothing",
+      "result": "21 January Harold Road talk now has a title, but still no venue, so not published"
     },
     {
-      "area": "Lewisham",
-      "source": "libraries.lewisham.gov.uk",
-      "result": "page could not be read; retry"
+      "area": "Camberwell",
+      "source": "Camberwell Society",
+      "outcome": "nothing",
+      "result": "only the April AGM is listed"
     },
     {
-      "area": "Forest Hill",
-      "source": "horniman.ac.uk/whats-on",
-      "result": "only an old stored copy was readable; nothing used"
+      "area": "Crystal Palace",
+      "source": "Crystal Palace Museum",
+      "outcome": "failed",
+      "result": "stored copy with old dates; a 21 January Museum Late is reported elsewhere but could not be confirmed"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Crystal Palace Park Trust",
+      "outcome": "failed",
+      "result": "what's-on page would not load"
+    },
+    {
+      "area": "Greenwich",
+      "source": "Cutty Sark",
+      "outcome": "found",
+      "result": "two events; also two at the Queen's House and National Maritime Museum. Peglar papers workshop sold out"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Bethlem Museum of the Mind",
+      "outcome": "found",
+      "result": "history walk and The 544"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Bethlem Gallery",
+      "outcome": "found",
+      "result": "art fair"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Historical Association Beckenham and Bromley",
+      "outcome": "found",
+      "result": "7 January lecture"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Beckenham Comedy Cabaret",
+      "outcome": "found",
+      "result": "29 January show"
+    },
+    {
+      "area": "Greenwich",
+      "source": "St Alfege Church heritage programme",
+      "outcome": "nothing",
+      "result": "hidden spaces tours have no 2027 dates on the church's page"
+    },
+    {
+      "area": "West Norwood",
+      "source": "Friends of West Norwood Cemetery",
+      "outcome": "nothing",
+      "result": "cemetery events page is empty"
+    },
+    {
+      "area": "Sydenham",
+      "source": "Anna Lovely Gallery",
+      "outcome": "found",
+      "result": "regular hours confirmed as Thursday to Sunday, noon to 6pm; Christmas closure not stated"
     }
   ],
   "events": [
@@ -217,6 +267,210 @@
       "imageKind": "category",
       "startTime": "19:00",
       "endTime": "20:30"
+    },
+    {
+      "title": "Bethlem History Walk: What Was Here Before?",
+      "date": "2027-01-16",
+      "venue": "Bethlem Museum of the Mind",
+      "area": "Beckenham",
+      "category": "Heritage",
+      "description": "A guided hour around the working hospital that carries on from the original Bedlam, asking what stood here before it moved in 1930, where the name Monks Orchard came from and why the chapel looks as it does.",
+      "url": "https://museumofthemind.org.uk/whats-on/events/bethlem-history-walk-40",
+      "sourceUrl": "https://museumofthemind.org.uk/whats-on/events/bethlem-history-walk-40",
+      "price": "Check organiser",
+      "note": "Ticketed; the price is not on the page. Starts promptly at 11am in the Bethlem Gallery, rain or shine. Paths may be muddy. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "11:00",
+      "endTime": "12:00"
+    },
+    {
+      "title": "The 544: Sarah Ketelaars",
+      "date": "2026-11-21",
+      "venue": "Bethlem Museum of the Mind",
+      "area": "Beckenham",
+      "category": "Art",
+      "description": "544 cyanotype prints, one for each psychiatric patient murdered by the Nazis in Latvia in 1941. The artist, whose grandmother worked at their hospital, imagines each as a person with happier days behind them.",
+      "url": "https://museumofthemind.org.uk/whats-on/exhibitions/the-544",
+      "sourceUrl": "https://museumofthemind.org.uk/whats-on/exhibitions/the-544",
+      "price": "Free",
+      "note": "Wednesday to Saturday, 9.30am to 5pm (last entry 4.30pm). Closed until 2 January. A sombre subject. Children are welcome with a parent or carer; no age guidance for the exhibition.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "endDate": "2027-03-13"
+    },
+    {
+      "title": "Bethlem Art Fair 2026",
+      "date": "2026-12-12",
+      "venue": "Bethlem Gallery",
+      "area": "Beckenham",
+      "category": "Art",
+      "description": "Paintings, prints, ceramics, textiles and sculpture for sale by more than 100 artists at the gallery in the grounds of Bethlem Royal Hospital.",
+      "url": "https://bethlemgallery.com/whats-on/exhibition-bethlem-art-fair-2026/",
+      "sourceUrl": "https://bethlemgallery.com/whats-on/exhibition-bethlem-art-fair-2026/",
+      "price": "Check organiser",
+      "note": "Wednesday to Saturday, 9.30am to 5pm. Closed 25 December to 1 January. Admission price and age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "endDate": "2027-01-16"
+    },
+    {
+      "title": "Living on Borrowed Time: the Raj in India",
+      "date": "2027-01-07",
+      "venue": "Christ Church Hall, Beckenham",
+      "area": "Beckenham",
+      "category": "Heritage",
+      "description": "Dr Sean Lang speaks on British rule in India at the Historical Association's Beckenham and Bromley branch.",
+      "url": "https://history.org.uk/events/calendar/9979/living-on-borrowed-time-the-raj-in-india",
+      "sourceUrl": "https://history.org.uk/events/calendar/9979/living-on-borrowed-time-the-raj-in-india",
+      "price": "£2 (Historical Association members free)",
+      "note": "No booking needed. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:30"
+    },
+    {
+      "title": "Beckenham Comedy Cabaret",
+      "date": "2027-01-29",
+      "venue": "St George's Church Hall, Beckenham",
+      "area": "Beckenham",
+      "category": "Comedy",
+      "description": "Stand-up in a church hall where you bring your own drinks. The acts are still to be announced.",
+      "url": "https://www.tickettailor.com/events/beckenhamcomedy/2385450",
+      "sourceUrl": "https://www.tickettailor.com/events/beckenhamcomedy/2385450",
+      "price": "From £16.50 plus booking fee; under-25s £10",
+      "note": "Doors 7.30pm. Bring ID for the under-25 ticket. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "20:00",
+      "endTime": "22:15"
+    },
+    {
+      "title": "Capturing the Cosmos",
+      "date": "2027-01-09",
+      "venue": "Queen's House",
+      "area": "Greenwich",
+      "category": "Heritage",
+      "description": "Curators tell the story of early attempts to map the Moon and stars, then Royal Observatory astronomers take you outside to look through their telescopes. There are historic astronomy objects to handle too.",
+      "url": "https://www.rmg.co.uk/whats-on/queens-house/capturing-cosmos",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/capturing-cosmos",
+      "price": "£26 / £23.40 members",
+      "note": "Over-18s only. Dress warmly: observing is outdoors. It goes ahead if cloudy, with no refunds for weather.",
+      "verifiedAt": "2026-12-27",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "minAge": 18
+    },
+    {
+      "title": "Shipkeeping Wednesday",
+      "date": "2027-01-13",
+      "venue": "Cutty Sark",
+      "area": "Greenwich",
+      "category": "Heritage",
+      "description": "Meet the people who keep the tea clipper in shape. Each month has a different focus, such as gilding, rigging or caulking the deck.",
+      "url": "https://www.rmg.co.uk/whats-on/cutty-sark/shipkeeping-wednesdays",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/cutty-sark/shipkeeping-wednesdays",
+      "price": "Free with ship entry (£22 adults / £11 children)",
+      "note": "Drop in, second Wednesday of the month. The page has not confirmed this month's activity. Described as suitable for all.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "11:00",
+      "endTime": "15:00",
+      "recurring": true
+    },
+    {
+      "title": "Chuck Ragan beneath the Cutty Sark",
+      "date": "2027-01-26",
+      "venue": "Cutty Sark",
+      "area": "Greenwich",
+      "category": "Music",
+      "description": "An acoustic concert in the dry berth, standing directly under the clipper's copper hull.",
+      "url": "https://www.rmg.co.uk/whats-on/cutty-sark/chuck-ragan-concert",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/cutty-sark/chuck-ragan-concert",
+      "price": "£30 / £27 members, plus £3 booking fee",
+      "note": "Standing show. Doors 6.30pm; final timings to be confirmed. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:00",
+      "endTime": "22:00"
+    },
+    {
+      "title": "Unboxing the Universe",
+      "date": "2027-01-16",
+      "venue": "National Maritime Museum",
+      "area": "Greenwich",
+      "category": "Oddities",
+      "description": "Live science theatre with Royal Observatory astronomers: black holes, rocket launches, whether anything can beat the speed of light, and what the Solar System smells like.",
+      "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/unboxing-universe",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/unboxing-universe",
+      "price": "£8",
+      "note": "For ages 7 and over; under-16s with an adult. Shows at 11.30am and 1.30pm (the page misprints the first as 11.30pm).",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "13:30"
+        }
+      ]
     }
   ],
   "venues": {
@@ -254,6 +508,111 @@
         0.03201
       ],
       "address": "Prince Philip Maritime Collections Centre, Nelson Mandela Road, London SE3 9QS"
+    },
+    "Bethlem Museum of the Mind": {
+      "coordinates": [
+        51.38095,
+        -0.02945
+      ],
+      "address": "Bethlem Museum of the Mind, Bethlem Royal Hospital, Monks Orchard Road, Beckenham BR3 3BX",
+      "hours": {
+        "openDays": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "Bethlem Gallery": {
+      "coordinates": [
+        51.38095,
+        -0.02945
+      ],
+      "address": "Bethlem Gallery, Bethlem Royal Hospital, Monks Orchard Road, Beckenham BR3 3BX",
+      "hours": {
+        "openDays": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "Christ Church Hall, Beckenham": {
+      "coordinates": [
+        51.40689,
+        -0.02651
+      ],
+      "address": "Christ Church Hall, Fairfield Road, Beckenham BR3 3LE"
+    },
+    "St George's Church Hall, Beckenham": {
+      "coordinates": [
+        51.41042,
+        -0.02286
+      ],
+      "address": "St George's Church Hall, Albemarle Road, Beckenham BR3 5HZ"
+    },
+    "Cutty Sark": {
+      "coordinates": [
+        51.48293,
+        -0.00961
+      ],
+      "address": "Cutty Sark, King William Walk, London SE10 9HT"
+    },
+    "National Maritime Museum": {
+      "coordinates": [
+        51.48078,
+        -0.00512
+      ],
+      "address": "National Maritime Museum, Romney Road, London SE10 9NF"
+    },
+    "Queen's House": {
+      "hours": {
+        "openDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25"
+        ],
+        "checkedAt": "2026-12-27"
+      }
+    },
+    "Anna Lovely Gallery": {
+      "hours": {
+        "openDays": [
+          0,
+          4,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2026-12-25"
+        ],
+        "checkedAt": "2026-12-27"
+      }
     }
   },
   "newSources": [
@@ -291,8 +650,303 @@
       "worker": "hyperlocal",
       "category": "Heritage",
       "url": "https://www.norwoodsociety.co.uk/walks-and-talks"
+    },
+    {
+      "name": "Beckenham Place Park",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://beckenham-place-park.squarespace.com/events"
+    },
+    {
+      "name": "Blythe Hill Fields Friends",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.blythehillfields.org.uk/events"
+    },
+    {
+      "name": "Norwood Society",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.norwoodsociety.co.uk/walks-and-talks"
+    },
+    {
+      "name": "Camberwell Society",
+      "area": "Camberwell",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.camberwellsociety.org.uk/events/"
+    },
+    {
+      "name": "Crystal Palace Museum",
+      "area": "Crystal Palace",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.crystalpalacemuseum.org.uk/"
+    },
+    {
+      "name": "Crystal Palace Park Trust",
+      "area": "Crystal Palace",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.crystalpalacepark.org.uk/whats-on"
+    },
+    {
+      "name": "Cutty Sark",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.rmg.co.uk/cutty-sark/exhibitions-events"
+    },
+    {
+      "name": "Bethlem Museum of the Mind",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://museumofthemind.org.uk/whats-on/events"
+    },
+    {
+      "name": "Bethlem Gallery",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "specialism": "makers",
+      "url": "https://bethlemgallery.com/whats-on/"
+    },
+    {
+      "name": "Historical Association Beckenham and Bromley",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "neighbourhood intelligence",
+      "url": "https://beckenham-historical-association.org/events.php"
+    },
+    {
+      "name": "Beckenham Comedy Cabaret",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Comedy",
+      "specialism": "performance",
+      "url": "https://www.tickettailor.com/events/beckenhamcomedy/2385450"
+    },
+    {
+      "name": "St Alfege Church heritage programme",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://st-alfege.org.uk/Articles/682086/St_Alfege_Church_Heritage.aspx"
+    },
+    {
+      "name": "So Last Century vintage markets",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "marketplace",
+      "url": "https://www.solastcenturyfair.co.uk/next-events"
+    },
+    {
+      "name": "South London Botanical Institute",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "hidden history",
+      "url": "https://www.slbi.org.uk/events/"
     }
   ],
   "withdraw": [],
-  "report": "First Claude hyperlocal run."
+  "report": "Nine new events, five of them in Beckenham, which had none. Honor Oak, East Dulwich, Catford and West Norwood gave no new confirmed dates.",
+  "scores": [
+    {
+      "title": "Bethlem History Walk: What Was Here Before?",
+      "venue": "Bethlem Museum of the Mind",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 3,
+      "local": 5,
+      "teens": 2,
+      "why": "A guided walk through the grounds of the working Bethlem Royal Hospital that asks what was there before it arrived in 1930.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "The 544: Sarah Ketelaars",
+      "venue": "Bethlem Museum of the Mind",
+      "originality": 4,
+      "culture": 5,
+      "rarity": 1,
+      "local": 3,
+      "teens": 2,
+      "why": "544 cyanotypes stand in for 544 murdered patients who, the artist says, have no memorial where they died.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Bethlem Art Fair 2026",
+      "venue": "Bethlem Gallery",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 3,
+      "local": 4,
+      "teens": 2,
+      "why": "A yearly sale of work by more than 100 artists, held in the grounds of a psychiatric hospital.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Living on Borrowed Time: the Raj in India",
+      "venue": "Christ Church Hall, Beckenham",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 3,
+      "local": 2,
+      "teens": 2,
+      "why": "A £2 history lecture in a church hall with no booking.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Beckenham Comedy Cabaret",
+      "venue": "St George's Church Hall, Beckenham",
+      "originality": 2,
+      "culture": 2,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "Stand-up in a church hall where the audience brings its own drinks.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Capturing the Cosmos",
+      "venue": "Queen's House",
+      "originality": 4,
+      "culture": 5,
+      "rarity": 4,
+      "local": 4,
+      "teens": 1,
+      "why": "Curators' stories of early Moon maps are followed by real observing through the Royal Observatory's telescopes.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Shipkeeping Wednesday",
+      "venue": "Cutty Sark",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 2,
+      "local": 5,
+      "teens": 3,
+      "why": "The people who maintain the clipper show visitors the trades that keep her in shape.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Chuck Ragan beneath the Cutty Sark",
+      "venue": "Cutty Sark",
+      "originality": 4,
+      "culture": 3,
+      "rarity": 5,
+      "local": 4,
+      "teens": 2,
+      "why": "The audience stands in the dry berth, underneath the ship's copper hull.",
+      "scoredAt": "2026-12-27"
+    },
+    {
+      "title": "Unboxing the Universe",
+      "venue": "National Maritime Museum",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 4,
+      "why": "A live show by astronomers in which the audience smells the Solar System.",
+      "scoredAt": "2026-12-27"
+    }
+  ],
+  "searches": [
+    {
+      "query": "Beckenham Place Park mansion heritage tour volunteer history walk",
+      "area": "Beckenham",
+      "found": 0
+    },
+    {
+      "query": "Honor Oak One Tree Hill Camberwell Old Cemetery guided walk friends",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "disused railway Crystal Palace High Level line walk Honor Oak Sydenham Hill Wood tunnel",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "West Norwood Cemetery catacombs Greek necropolis tour",
+      "area": "West Norwood",
+      "found": 0
+    },
+    {
+      "query": "Catford Broadway Theatre backstage heritage tour",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "East Dulwich chapel organ recital history talk Dulwich Society",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Beckenham Society talk local history meeting",
+      "area": "Beckenham",
+      "found": 1
+    },
+    {
+      "query": "air raid shelter underground tour Norwood Crystal Palace subway open day",
+      "area": "West Norwood",
+      "found": 0
+    },
+    {
+      "query": "Greater London Industrial Archaeology Society walks talks",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Bethlem Museum of the Mind Beckenham talk exhibition",
+      "area": "Beckenham",
+      "found": 4
+    },
+    {
+      "query": "Lordship Lane guided history walk ghost",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Catford Hither Green cemetery history group Corbett estate library",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Portico Gallery St Luke's West Norwood bell tower crypt",
+      "area": "West Norwood",
+      "found": 0
+    },
+    {
+      "query": "St Alfege Church hidden spaces crypt tour",
+      "area": "Greenwich",
+      "found": 0
+    },
+    {
+      "query": "South London Botanical Institute herbarium tour",
+      "area": "West Norwood",
+      "found": 0
+    },
+    {
+      "query": "Rivoli Ballroom pumping station reservoir heritage tour Honor Oak Brockley",
+      "area": "Honor Oak",
+      "found": 0
+    }
+  ]
 }
