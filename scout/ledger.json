@@ -608,6 +608,83 @@
       "checked": "2026-12-24",
       "distinctive": false,
       "foundBy": "discovery"
+    },
+    "scout-bc38bf2d11b9e5cd": {
+      "source": "Bethlem Museum of the Mind",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-424bdafcf6db2766": {
+      "source": "Bethlem Gallery",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-5707ee8158472933": {
+      "source": null,
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-f78e1ebd49b0bee7": {
+      "source": null,
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": true,
+      "foundBy": "harvest"
+    },
+    "scout-821d8c28a298044b": {
+      "source": "Cutty Sark",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "harvest"
+    },
+    "scout-ea6be63ca7032f55": {
+      "source": "Bethlem Museum of the Mind",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-34dc1d100b027042": {
+      "source": "Friends of West Norwood Cemetery",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-26",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-6c2c697c06ee7829": {
+      "source": "Dulwich Picture Gallery",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-1f92d7c9b62c01d6": {
+      "source": "Greenwich Theatre",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-87cfeb3699f9636e": {
+      "source": "Bell House",
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-5d5193cae35601f1": {
+      "source": null,
+      "firstSeen": "2026-12-27",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "harvest"
     }
   },
   "sources": {
@@ -657,7 +734,7 @@
       "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -709,7 +786,7 @@
       "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 4,
+      "verified": 5,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -800,7 +877,7 @@
       "lastSearched": null,
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 5,
+      "verified": 6,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -862,7 +939,7 @@
       "area": "Honor Oak",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1031,8 +1108,8 @@
       "area": "Sydenham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-25",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -1499,7 +1576,7 @@
       "area": "Camberwell",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1707,10 +1784,10 @@
       "area": "Greenwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1837,9 +1914,9 @@
       "area": "Crystal Palace",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -1850,9 +1927,9 @@
       "area": "Crystal Palace",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -1941,7 +2018,7 @@
       "area": "Beckenham",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1980,9 +2057,9 @@
       "area": "Beckenham",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-27",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -1993,11 +2070,11 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-27",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 0,
-      "distinctive": 0,
+      "verified": 1,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2006,7 +2083,7 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-27",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2214,8 +2291,8 @@
       "area": "Beckenham",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-26",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2267,6 +2344,84 @@
       "specialism": "Heritage",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Bethlem Museum of the Mind": {
+      "area": "Beckenham",
+      "specialism": "hidden history",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
+      "lastFailed": null,
+      "verified": 2,
+      "distinctive": 2,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Bethlem Gallery": {
+      "area": "Beckenham",
+      "specialism": "makers",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Historical Association Beckenham and Bromley": {
+      "area": "Beckenham",
+      "specialism": "neighbourhood intelligence",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": "2026-12-27",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "St Alfege Church heritage programme": {
+      "area": "Greenwich",
+      "specialism": "hidden history",
+      "firstSeen": "2026-12-27",
+      "lastSearched": "2026-12-27",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "So Last Century vintage markets": {
+      "area": "Beckenham",
+      "specialism": "marketplace",
+      "firstSeen": "2026-12-27",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "South London Botanical Institute": {
+      "area": "West Norwood",
+      "specialism": "hidden history",
+      "firstSeen": "2026-12-27",
+      "lastSearched": null,
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2662,26 +2817,122 @@
       "area": "Camberwell",
       "last": "2026-12-26",
       "found": 0
+    },
+    "beckenham place park mansion heritage tour volunteer history walk": {
+      "query": "Beckenham Place Park mansion heritage tour volunteer history walk",
+      "area": "Beckenham",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "honor oak one tree hill camberwell old cemetery guided walk friends": {
+      "query": "Honor Oak One Tree Hill Camberwell Old Cemetery guided walk friends",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "disused railway crystal palace high level line walk honor oak sydenham hill wood tunnel": {
+      "query": "disused railway Crystal Palace High Level line walk Honor Oak Sydenham Hill Wood tunnel",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "west norwood cemetery catacombs greek necropolis tour": {
+      "query": "West Norwood Cemetery catacombs Greek necropolis tour",
+      "area": "West Norwood",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "catford broadway theatre backstage heritage tour": {
+      "query": "Catford Broadway Theatre backstage heritage tour",
+      "area": "Catford",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "east dulwich chapel organ recital history talk dulwich society": {
+      "query": "East Dulwich chapel organ recital history talk Dulwich Society",
+      "area": "East Dulwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "beckenham society talk local history meeting": {
+      "query": "Beckenham Society talk local history meeting",
+      "area": "Beckenham",
+      "last": "2026-12-27",
+      "found": 1
+    },
+    "air raid shelter underground tour norwood crystal palace subway open day": {
+      "query": "air raid shelter underground tour Norwood Crystal Palace subway open day",
+      "area": "West Norwood",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "greater london industrial archaeology society walks talks": {
+      "query": "Greater London Industrial Archaeology Society walks talks",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "bethlem museum of the mind beckenham talk exhibition": {
+      "query": "Bethlem Museum of the Mind Beckenham talk exhibition",
+      "area": "Beckenham",
+      "last": "2026-12-27",
+      "found": 4
+    },
+    "lordship lane guided history walk ghost": {
+      "query": "Lordship Lane guided history walk ghost",
+      "area": "East Dulwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "catford hither green cemetery history group corbett estate library": {
+      "query": "Catford Hither Green cemetery history group Corbett estate library",
+      "area": "Catford",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "portico gallery st luke s west norwood bell tower crypt": {
+      "query": "Portico Gallery St Luke's West Norwood bell tower crypt",
+      "area": "West Norwood",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "st alfege church hidden spaces crypt tour": {
+      "query": "St Alfege Church hidden spaces crypt tour",
+      "area": "Greenwich",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "south london botanical institute herbarium tour": {
+      "query": "South London Botanical Institute herbarium tour",
+      "area": "West Norwood",
+      "last": "2026-12-27",
+      "found": 0
+    },
+    "rivoli ballroom pumping station reservoir heritage tour honor oak brockley": {
+      "query": "Rivoli Ballroom pumping station reservoir heritage tour Honor Oak Brockley",
+      "area": "Honor Oak",
+      "last": "2026-12-27",
+      "found": 0
     }
   },
   "areas": {
-    "Honor Oak": "2026-12-26",
-    "Catford": "2026-12-26",
+    "Honor Oak": "2026-12-27",
+    "Catford": "2026-12-27",
     "Peckham": "2026-12-26",
-    "East Dulwich": "2026-12-26",
-    "Beckenham": "2026-12-26",
+    "East Dulwich": "2026-12-27",
+    "Beckenham": "2026-12-27",
     "Deptford": "2026-12-26",
     "Blackheath": "2026-12-26",
     "Crystal Palace": "2026-12-26",
     "Dulwich": "2026-12-26",
-    "West Norwood": "2026-12-26",
+    "West Norwood": "2026-12-27",
     "Forest Hill": "2026-12-26",
     "Brockley": "2026-12-26",
     "Crofton Park": "2026-12-26",
     "Nunhead": "2026-12-26",
     "Camberwell": "2026-12-26",
     "Sydenham": "2026-12-26",
-    "Greenwich": "2026-12-26",
+    "Greenwich": "2026-12-27",
     "Lewisham": "2026-12-26"
   },
   "audits": {},
@@ -2746,6 +2997,21 @@
       "estimatedRecall": null,
       "auditErrorRate": null,
       "updateDaysThisWeek": 1
+    },
+    "2026-12-27": {
+      "checkedEvents": 72,
+      "quirkyPicks": 13,
+      "establishedPicks": 5,
+      "areasCovered": 16,
+      "venues": 36,
+      "biggestVenueShare": 0.1,
+      "categories": 8,
+      "foundByDiscovery": 0.77,
+      "newSourcesThisWeek": 10,
+      "possibleDuplicates": 0,
+      "estimatedRecall": null,
+      "auditErrorRate": null,
+      "updateDaysThisWeek": 2
     }
   }
 }

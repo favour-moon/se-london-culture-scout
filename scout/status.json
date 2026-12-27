@@ -1,61 +1,65 @@
 {
-  "updated": "2026-12-26",
-  "windowEnd": "2027-01-15",
-  "catalogueCount": 64,
-  "newCount": 39,
-  "filteredInputRecords": 28,
+  "updated": "2026-12-27",
+  "windowEnd": "2027-01-16",
+  "catalogueCount": 72,
+  "newCount": 11,
+  "filteredInputRecords": 32,
   "top20Count": 20,
-  "top20HiddenGems": 12,
+  "top20HiddenGems": 13,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 64,
-    "quirkyPicks": 12,
-    "establishedPicks": 6,
-    "areasCovered": 15,
+    "checkedEvents": 72,
+    "quirkyPicks": 13,
+    "establishedPicks": 5,
+    "areasCovered": 16,
     "emptyAreas": [
       "Honor Oak",
-      "East Dulwich",
-      "Beckenham"
+      "East Dulwich"
     ],
-    "venues": 33,
-    "biggestVenueShare": 0.12,
+    "venues": 36,
+    "biggestVenueShare": 0.1,
     "categories": 8,
-    "foundByDiscovery": 0.81,
-    "newSourcesThisWeek": 4,
+    "foundByDiscovery": 0.77,
+    "newSourcesThisWeek": 10,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Ikebana Flower Arranging Inspired by Hokusai",
+      "Legacy of Qawwali feat. Chand Ali Khan",
+      "Repair Hub: Electrics and Electronics"
+    ],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
-    "updateDaysThisWeek": 1
+    "updateDaysThisWeek": 2
   },
   "areas": {
-    "Dulwich": 8,
-    "Greenwich": 9,
+    "Dulwich": 10,
+    "Greenwich": 13,
+    "Beckenham": 4,
     "Forest Hill": 2,
     "Camberwell": 2,
     "Sydenham": 3,
-    "Blackheath": 2,
     "Catford": 1,
-    "New Cross": 2,
-    "Lewisham": 8,
     "Nunhead": 4,
+    "Lewisham": 7,
     "Brockley": 1,
     "Peckham": 5,
+    "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 2,
+    "Blackheath": 1,
     "Crofton Park": 2,
     "Bankside": 1,
-    "West Norwood": 1,
+    "West Norwood": 2,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 20,
-    "Oddities": 13,
-    "Heritage": 4,
+    "Art": 23,
+    "Oddities": 15,
     "Theatre": 8,
-    "Music": 14,
+    "Heritage": 8,
+    "Music": 13,
     "Jazz": 2,
     "Film": 1,
     "Comedy": 2
@@ -63,7 +67,7 @@
   "health": [
     {
       "worker": "claude-hyperlocal",
-      "lastRun": "2026-12-26",
+      "lastRun": "2026-12-27",
       "overdue": false
     },
     {
@@ -78,18 +82,14 @@
     }
   ],
   "batchProblems": [],
-  "brokenLinks": [],
-  "staleListings": [],
-  "hoursToCheck": [
+  "brokenLinks": [
     {
-      "title": "Queen's House Ice Rink",
-      "venue": "Queen's House"
-    },
-    {
-      "title": "Anna Lovely Gallery Winter Show",
-      "venue": "Anna Lovely Gallery"
+      "title": "Living on Borrowed Time: the Raj in India",
+      "url": "https://history.org.uk/events/calendar/9979/living-on-borrowed-time-the-raj-in-india"
     }
   ],
+  "staleListings": [],
+  "hoursToCheck": [],
   "withdrawn": 2,
   "sources": [
     {
@@ -269,7 +269,7 @@
       "name": "Blythe Hill Fields Friends",
       "area": "Honor Oak",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.blythehillfields.org.uk/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -710,7 +710,7 @@
       "name": "Camberwell Society",
       "area": "Camberwell",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.camberwellsociety.org.uk/events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -854,7 +854,7 @@
       "name": "Cutty Sark",
       "area": "Greenwich",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.rmg.co.uk/cutty-sark/exhibitions-events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -944,7 +944,7 @@
       "name": "Crystal Palace Museum",
       "area": "Crystal Palace",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.crystalpalacemuseum.org.uk/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -953,7 +953,7 @@
       "name": "Crystal Palace Park Trust",
       "area": "Crystal Palace",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.crystalpalacepark.org.uk/whats-on",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1016,7 +1016,7 @@
       "name": "Beckenham Place Park",
       "area": "Beckenham",
       "worker": "heritage",
-      "url": "",
+      "url": "https://beckenham-place-park.squarespace.com/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1061,7 +1061,7 @@
       "name": "Norwood Society",
       "area": "West Norwood",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.norwoodsociety.co.uk/walks-and-talks",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1247,6 +1247,60 @@
       "status": "manual research"
     },
     {
+      "name": "Bethlem Museum of the Mind",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "url": "https://museumofthemind.org.uk/whats-on/events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Bethlem Gallery",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "url": "https://bethlemgallery.com/whats-on/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Historical Association Beckenham and Bromley",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "url": "https://beckenham-historical-association.org/events.php",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "St Alfege Church heritage programme",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "url": "https://st-alfege.org.uk/Articles/682086/St_Alfege_Church_Heritage.aspx",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "So Last Century vintage markets",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "url": "https://www.solastcenturyfair.co.uk/next-events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "South London Botanical Institute",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "url": "https://www.slbi.org.uk/events/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1425,49 +1479,99 @@
     },
     {
       "worker": "claude-hyperlocal",
-      "researchedAt": "2026-12-26",
-      "count": 8,
-      "report": "First Claude hyperlocal run.",
+      "researchedAt": "2026-12-27",
+      "count": 17,
+      "report": "Nine new events, five of them in Beckenham, which had none. Honor Oak, East Dulwich, Catford and West Norwood gave no new confirmed dates.",
       "coverage": [
         {
-          "area": "Nunhead",
-          "source": "nunheadcemetery.org.uk guided tours",
-          "result": "three January-window tours"
+          "area": "Beckenham",
+          "source": "Beckenham Place Park",
+          "outcome": "nothing",
+          "result": "only the Winter Gardens to 3 January and a weekly food market are listed"
         },
         {
-          "area": "Dulwich",
-          "source": "bellhouse.co.uk/upcoming-events",
-          "result": "19 January listings read, in-person public ones checked individually"
+          "area": "Beckenham",
+          "source": "Beckenham Society",
+          "outcome": "failed",
+          "result": "no official website found"
         },
         {
-          "area": "Dulwich",
-          "source": "wildlondon.org.uk winter events",
-          "result": "Wassail confirmed; 31 January folklore walk excluded because it is only for residents of named streets"
-        },
-        {
-          "area": "Greenwich",
-          "source": "sitp.online/sitp/greenwich",
-          "result": "January talk confirmed"
-        },
-        {
-          "area": "Greenwich",
-          "source": "rmg.co.uk Maritime Collections Centre",
-          "result": "14 January tour confirmed"
+          "area": "Honor Oak",
+          "source": "Blythe Hill Fields Friends",
+          "outcome": "nothing",
+          "result": "no dates after November 2026"
         },
         {
           "area": "West Norwood",
-          "source": "norwoodsociety.co.uk",
-          "result": "21 January talk has no title or venue on the page; not published"
+          "source": "Norwood Society",
+          "outcome": "nothing",
+          "result": "21 January Harold Road talk now has a title, but still no venue, so not published"
         },
         {
-          "area": "Lewisham",
-          "source": "libraries.lewisham.gov.uk",
-          "result": "page could not be read; retry"
+          "area": "Camberwell",
+          "source": "Camberwell Society",
+          "outcome": "nothing",
+          "result": "only the April AGM is listed"
         },
         {
-          "area": "Forest Hill",
-          "source": "horniman.ac.uk/whats-on",
-          "result": "only an old stored copy was readable; nothing used"
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Museum",
+          "outcome": "failed",
+          "result": "stored copy with old dates; a 21 January Museum Late is reported elsewhere but could not be confirmed"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Park Trust",
+          "outcome": "failed",
+          "result": "what's-on page would not load"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Cutty Sark",
+          "outcome": "found",
+          "result": "two events; also two at the Queen's House and National Maritime Museum. Peglar papers workshop sold out"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Bethlem Museum of the Mind",
+          "outcome": "found",
+          "result": "history walk and The 544"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Bethlem Gallery",
+          "outcome": "found",
+          "result": "art fair"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Historical Association Beckenham and Bromley",
+          "outcome": "found",
+          "result": "7 January lecture"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Comedy Cabaret",
+          "outcome": "found",
+          "result": "29 January show"
+        },
+        {
+          "area": "Greenwich",
+          "source": "St Alfege Church heritage programme",
+          "outcome": "nothing",
+          "result": "hidden spaces tours have no 2027 dates on the church's page"
+        },
+        {
+          "area": "West Norwood",
+          "source": "Friends of West Norwood Cemetery",
+          "outcome": "nothing",
+          "result": "cemetery events page is empty"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Anna Lovely Gallery",
+          "outcome": "found",
+          "result": "regular hours confirmed as Thursday to Sunday, noon to 6pm; Christmas closure not stated"
         }
       ]
     },

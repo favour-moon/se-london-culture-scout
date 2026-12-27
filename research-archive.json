@@ -3,6 +3,127 @@
   "source": "Andys_SE_London_Culture_Scout_7-29_Nov_2026.pdf and follow-up comedy searches",
   "pastEvents": [
     {
+      "title": "Blackheath Morris Men: Boxing Day Tour",
+      "category": "Heritage",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "Price not stated",
+      "url": "https://www.blackheathmorris.com/",
+      "sourceUrl": "https://www.blackheathmorris.com/",
+      "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
+      "venue": "The Princess of Wales",
+      "area": "Blackheath",
+      "linkStatus": "programme",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": true,
+      "featured": true,
+      "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated.",
+      "endDate": "2026-12-26",
+      "id": "scout-d5061d8539bee6a1",
+      "imageKind": "category",
+      "hiddenGem": true,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 5,
+        "teens": 3,
+        "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes."
+      }
+    },
+    {
+      "title": "Don't & Distant Planet: Warehouse Rave",
+      "category": "Music",
+      "date": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "23:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£8–£20",
+      "url": "https://ra.co/events/2607156",
+      "sourceUrl": "https://ra.co/events/2607156",
+      "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
+      "venue": "Venue MOT",
+      "area": "New Cross",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "featured": false,
+      "minAge": 18,
+      "note": "18+. Runs until 6am. Check remaining tickets before travelling.",
+      "endDate": "2026-12-26",
+      "id": "scout-2626e44927b57835",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 4,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      }
+    },
+    {
+      "id": "2026-12-26-juno-reactor-friends",
+      "date": "2026-12-26",
+      "title": "Juno Reactor & Friends",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "price": "£15–£22 plus booking fee",
+      "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
+      "description": "A 90-minute live set spanning three decades of electronic music, plus an outdoor chill-out garden.",
+      "note": "Runs until 4am. £15 tickets have sold out. Age guidance not stated. Check with the venue before bringing under-18s.",
+      "family": false,
+      "minAge": null,
+      "featured": true,
+      "hiddenGem": false,
+      "newThisEdition": false,
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "imageKind": "category",
+      "imageAlt": "Music illustration",
+      "imageCaption": "Category illustration · event photo unavailable",
+      "editorRank": null,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 4,
+        "local": 1,
+        "teens": 0,
+        "why": ""
+      },
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "startTime": "20:00",
+          "endTime": "04:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2026-12-26",
+      "foundBy": "harvest"
+    },
+    {
       "id": "2026-12-23-a-buena-vista-christmas",
       "date": "2026-12-23",
       "title": "A Buena Vista Christmas",
