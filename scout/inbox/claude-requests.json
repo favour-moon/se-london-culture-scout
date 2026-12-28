@@ -1,7 +1,14 @@
 {
  "worker": "claude-requests",
  "researchedAt": "2026-12-28",
- "coverage": [],
+ "coverage": [
+  {
+   "area": "All areas",
+   "source": "One-off request",
+   "outcome": "nothing",
+   "result": "the request was for somewhere outside the area this site covers, so nothing was listed"
+  }
+ ],
  "searches": [],
  "events": [
   {
