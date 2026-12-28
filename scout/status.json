@@ -1,64 +1,61 @@
 {
   "updated": "2026-12-28",
   "windowEnd": "2027-01-17",
-  "catalogueCount": 77,
-  "newCount": 4,
-  "filteredInputRecords": 34,
+  "catalogueCount": 81,
+  "newCount": 8,
+  "filteredInputRecords": 35,
   "top20Count": 20,
   "top20HiddenGems": 15,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 76,
+    "checkedEvents": 81,
     "quirkyPicks": 15,
-    "establishedPicks": 5,
+    "establishedPicks": 4,
     "areasCovered": 17,
     "emptyAreas": [
       "East Dulwich"
     ],
-    "venues": 39,
+    "venues": 42,
     "biggestVenueShare": 0.1,
     "categories": 8,
-    "foundByDiscovery": 0.82,
-    "newSourcesThisWeek": 14,
+    "foundByDiscovery": 0.84,
+    "newSourcesThisWeek": 20,
     "possibleDuplicates": 0,
-    "notScored": [
-      "Jasmine Quartet: Beethoven, Smith & Shaw",
-      "Make a card that pops: pop-up paper design",
-      "Nunhead Cemetery: Cemetery Symbols Tour"
-    ],
+    "notScored": [],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
     "updateDaysThisWeek": 3
   },
   "areas": {
+    "Forest Hill": 3,
     "Dulwich": 12,
     "Greenwich": 13,
     "Beckenham": 4,
     "Peckham": 6,
-    "Forest Hill": 2,
+    "Catford": 2,
     "Camberwell": 2,
     "Sydenham": 3,
     "Brockley": 1,
-    "Catford": 1,
     "Lewisham": 8,
     "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 2,
+    "Herne Hill": 1,
     "Honor Oak": 1,
     "Nunhead": 4,
-    "Blackheath": 1,
+    "Blackheath": 2,
     "Crofton Park": 2,
     "Bankside": 1,
     "West Norwood": 2,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 27,
-    "Oddities": 16,
+    "Art": 29,
+    "Oddities": 17,
     "Theatre": 8,
-    "Heritage": 8,
+    "Heritage": 9,
     "Jazz": 2,
     "Music": 13,
     "Film": 1,
@@ -67,7 +64,7 @@
   "health": [
     {
       "worker": "claude-hyperlocal",
-      "lastRun": "2026-12-27",
+      "lastRun": "2026-12-28",
       "overdue": false
     },
     {
@@ -88,12 +85,7 @@
       "url": "https://history.org.uk/events/calendar/9979/living-on-borrowed-time-the-raj-in-india"
     }
   ],
-  "staleListings": [
-    {
-      "title": "Getting started with a first upholstery project",
-      "verifiedAt": "2026-12-03"
-    }
-  ],
+  "staleListings": [],
   "hoursToCheck": [],
   "withdrawn": 2,
   "sources": [
@@ -301,7 +293,7 @@
       "name": "Forest Hill Society",
       "area": "Forest Hill",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.foresthillsociety.com/our-events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -328,7 +320,7 @@
       "name": "Dacres Wood Nature Reserve",
       "area": "Forest Hill",
       "worker": "heritage",
-      "url": "",
+      "url": "https://dacreswood.org.uk/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -364,7 +356,7 @@
       "name": "Catford Library",
       "area": "Catford",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://libraries.lewisham.gov.uk/digital-content/libraries-/catford-library",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -445,7 +437,7 @@
       "name": "Brockley Society",
       "area": "Brockley",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://brockleysociety.org.uk/category/events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -625,7 +617,7 @@
       "name": "East Dulwich Forum",
       "area": "East Dulwich",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.eastdulwichforum.co.uk/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -634,7 +626,7 @@
       "name": "East Dulwich Library",
       "area": "East Dulwich",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.southwark.gov.uk/culture-and-sport/libraries/find-library/dulwich-library",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1342,6 +1334,60 @@
       "status": "manual research"
     },
     {
+      "name": "Flamsteed Astronomy Society",
+      "area": "Blackheath",
+      "worker": "hyperlocal",
+      "url": "https://www.flamsteed.info/events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Friends of Brockwell Park",
+      "area": "Herne Hill",
+      "worker": "hyperlocal",
+      "url": "https://www.friendsofbrockwellpark.org/events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Gallery SE6",
+      "area": "Catford",
+      "worker": "hyperlocal",
+      "url": "https://corbettcommunity.org.uk/events/gallery-se6/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "We Are Lewisham",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "url": "https://www.wearelewisham.com/events/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Hamlet Comedy",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://hamletcomedy.co.uk",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "EDT Comedy",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.jokepit.com/comedy-by/edt-comedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1527,99 +1573,111 @@
     },
     {
       "worker": "claude-hyperlocal",
-      "researchedAt": "2026-12-27",
-      "count": 17,
-      "report": "Nine new events, five of them in Beckenham, which had none. Honor Oak, East Dulwich, Catford and West Norwood gave no new confirmed dates.",
+      "researchedAt": "2026-12-28",
+      "count": 25,
+      "report": "Seven new events, led by a New Year's Day flower and folklore hunt and a free public telescope night on Blackheath. Catford gained its first gallery show. Brockley, Honor Oak and East Dulwich gave no new confirmed dates.",
       "coverage": [
         {
-          "area": "Beckenham",
-          "source": "Beckenham Place Park",
+          "area": "Brockley",
+          "source": "Brockley Market",
           "outcome": "nothing",
-          "result": "only the Winter Gardens to 3 January and a weekly food market are listed"
+          "result": "no official page or January dates found"
         },
         {
-          "area": "Beckenham",
-          "source": "Beckenham Society",
+          "area": "Brockley",
+          "source": "Brockley Society",
+          "outcome": "nothing",
+          "result": "newest events post dates from 2020"
+        },
+        {
+          "area": "Catford",
+          "source": "Catford Library",
+          "outcome": "nothing",
+          "result": "page lists hours but no dated events"
+        },
+        {
+          "area": "Catford",
+          "source": "Catford local community groups",
+          "outcome": "found",
+          "result": "Quaggy Printmakers at Gallery SE6 in Corbett Community Library"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Dacres Wood Nature Reserve",
+          "outcome": "found",
+          "result": "monthly open afternoon, next in reach 30 January"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "East Dulwich Forum",
           "outcome": "failed",
-          "result": "no official website found"
+          "result": "events calendar cannot be read automatically"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "East Dulwich Library",
+          "outcome": "nothing",
+          "result": "Dulwich Library games club page would not open; no dated January events"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Forest Hill Society",
+          "outcome": "nothing",
+          "result": "its page says no events at the moment"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
+          "outcome": "found",
+          "result": "one exhibition added; January family sessions are mostly for young children"
         },
         {
           "area": "Honor Oak",
           "source": "Blythe Hill Fields Friends",
           "outcome": "nothing",
-          "result": "no dates after November 2026"
+          "result": "no 2027 wassail date yet; the last was 31 January 2026"
         },
         {
-          "area": "West Norwood",
-          "source": "Norwood Society",
-          "outcome": "nothing",
-          "result": "21 January Harold Road talk now has a title, but still no venue, so not published"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Camberwell Society",
-          "outcome": "nothing",
-          "result": "only the April AGM is listed"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Museum",
+          "area": "Honor Oak",
+          "source": "Honor Oak pub event calendar",
           "outcome": "failed",
-          "result": "stored copy with old dates; a 21 January Museum Late is reported elsewhere but could not be confirmed"
+          "result": "Good Ship Comedy page would not open"
         },
         {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Park Trust",
-          "outcome": "failed",
-          "result": "what's-on page would not load"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Cutty Sark",
-          "outcome": "found",
-          "result": "two events; also two at the Queen's House and National Maritime Museum. Peglar papers workshop sold out"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Bethlem Museum of the Mind",
-          "outcome": "found",
-          "result": "history walk and The 544"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Bethlem Gallery",
-          "outcome": "found",
-          "result": "art fair"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Historical Association Beckenham and Bromley",
-          "outcome": "found",
-          "result": "7 January lecture"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Comedy Cabaret",
-          "outcome": "found",
-          "result": "29 January show"
-        },
-        {
-          "area": "Greenwich",
-          "source": "St Alfege Church heritage programme",
+          "area": "East Dulwich",
+          "source": "Hamlet Comedy",
           "outcome": "nothing",
-          "result": "hidden spaces tours have no 2027 dates on the church's page"
+          "result": "no January show; it runs on first Thursdays in other months"
         },
         {
-          "area": "West Norwood",
-          "source": "Friends of West Norwood Cemetery",
+          "area": "East Dulwich",
+          "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "cemetery events page is empty"
+          "result": "no one-off January screenings with usable dates"
         },
         {
-          "area": "Sydenham",
-          "source": "Anna Lovely Gallery",
+          "area": "Deptford",
+          "source": "Deptford Lounge",
           "outcome": "found",
-          "result": "regular hours confirmed as Thursday to Sunday, noon to 6pm; Christmas closure not stated"
+          "result": "one new date from The Albany"
+        },
+        {
+          "area": "Blackheath",
+          "source": "Flamsteed Astronomy Society",
+          "outcome": "found",
+          "result": "one public night; Halley's grave visit on 23 January is booked through the members' newsletter"
+        },
+        {
+          "area": "Herne Hill",
+          "source": "Friends of Brockwell Park",
+          "outcome": "found",
+          "result": "New Year's Day flower hunt"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Bell House upcoming events",
+          "outcome": "nothing",
+          "result": "everything eligible is already listed"
         }
       ]
     },
