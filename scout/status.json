@@ -1,25 +1,25 @@
 {
   "updated": "2026-12-28",
   "windowEnd": "2027-01-17",
-  "catalogueCount": 81,
-  "newCount": 8,
-  "filteredInputRecords": 35,
+  "catalogueCount": 86,
+  "newCount": 13,
+  "filteredInputRecords": 42,
   "top20Count": 20,
   "top20HiddenGems": 15,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 81,
+    "checkedEvents": 86,
     "quirkyPicks": 15,
     "establishedPicks": 4,
     "areasCovered": 17,
     "emptyAreas": [
       "East Dulwich"
     ],
-    "venues": 42,
-    "biggestVenueShare": 0.1,
+    "venues": 44,
+    "biggestVenueShare": 0.09,
     "categories": 8,
-    "foundByDiscovery": 0.84,
-    "newSourcesThisWeek": 20,
+    "foundByDiscovery": 0.77,
+    "newSourcesThisWeek": 24,
     "possibleDuplicates": 0,
     "notScored": [],
     "estimatedRecall": null,
@@ -34,32 +34,32 @@
     "Beckenham": 4,
     "Peckham": 6,
     "Catford": 2,
-    "Camberwell": 2,
+    "Camberwell": 5,
     "Sydenham": 3,
     "Brockley": 1,
+    "Crystal Palace": 3,
     "Lewisham": 8,
     "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
-    "Crystal Palace": 2,
     "Herne Hill": 1,
     "Honor Oak": 1,
+    "West Norwood": 3,
     "Nunhead": 4,
     "Blackheath": 2,
     "Crofton Park": 2,
     "Bankside": 1,
-    "West Norwood": 2,
     "Kidbrooke": 1
   },
   "categories": {
     "Art": 29,
     "Oddities": 17,
-    "Theatre": 8,
+    "Theatre": 10,
     "Heritage": 9,
+    "Comedy": 5,
     "Jazz": 2,
     "Music": 13,
-    "Film": 1,
-    "Comedy": 2
+    "Film": 1
   },
   "health": [
     {
@@ -69,7 +69,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2026-12-27",
+      "lastRun": "2026-12-28",
       "overdue": false
     },
     {
@@ -1244,6 +1244,60 @@
       "status": "manual research"
     },
     {
+      "name": "Good Ship Comedy",
+      "area": "Honor Oak",
+      "worker": "claude",
+      "url": "https://wegottickets.com/GoodShipComedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "EDT Comedy",
+      "area": "East Dulwich",
+      "worker": "claude",
+      "url": "https://www.designmynight.com/london/pubs/east-dulwich-tavern/edt-comedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Hamlet Comedy",
+      "area": "East Dulwich",
+      "worker": "claude",
+      "url": "https://www.designmynight.com/london/whats-on/comedy/hamlet-comedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "The Forest Improv Comedy",
+      "area": "Forest Hill",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/theforest",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Collywobblers Comedy",
+      "area": "Brockley",
+      "worker": "claude",
+      "url": "https://wegottickets.com/collycomedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Sydenham Arts Film Club",
+      "area": "Sydenham",
+      "worker": "claude",
+      "url": "https://www.sydenhamfilmclub.org/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1370,24 +1424,6 @@
       "status": "manual research"
     },
     {
-      "name": "Hamlet Comedy",
-      "area": "East Dulwich",
-      "worker": "hyperlocal",
-      "url": "https://hamletcomedy.co.uk",
-      "pages": 0,
-      "events": 0,
-      "status": "manual research"
-    },
-    {
-      "name": "EDT Comedy",
-      "area": "East Dulwich",
-      "worker": "hyperlocal",
-      "url": "https://www.jokepit.com/comedy-by/edt-comedy",
-      "pages": 0,
-      "events": 0,
-      "status": "manual research"
-    },
-    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1463,9 +1499,9 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2026-12-27",
-      "count": 41,
-      "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January.",
+      "researchedAt": "2026-12-28",
+      "count": 53,
+      "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January. Twelve new events, mostly small-theatre comedy and drama in Camberwell, West Norwood and Crofton Park. The pub comedy nights in East Dulwich, Honor Oak and Forest Hill have no dated January shows yet.",
       "coverage": [
         {
           "area": "Brockley",
@@ -1568,6 +1604,108 @@
           "source": "Historical Association Beckenham and Bromley",
           "outcome": "nothing",
           "result": "not re-read: already checked today by the Hyperlocal Scout"
+        },
+        {
+          "area": "Catford",
+          "source": "Broadway Theatre Catford",
+          "outcome": "nothing",
+          "result": "only Cinderella, already listed, until February"
+        },
+        {
+          "area": "Brockley",
+          "source": "London Pub Theatres",
+          "outcome": "found",
+          "result": "confirmed the Jack Studio season and gave Golden Goose synopses"
+        },
+        {
+          "area": "Deptford",
+          "source": "The Albany and Deptford Lounge",
+          "outcome": "found",
+          "result": "Just Write It! added; Deptford Scratch rechecked"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Greenwich Theatre",
+          "outcome": "found",
+          "result": "Christopher Biggins added"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Golden Goose Theatre",
+          "outcome": "found",
+          "result": "five shows added; start times are not on its pages"
+        },
+        {
+          "area": "Crofton Park",
+          "source": "Jack Studio Theatre",
+          "outcome": "found",
+          "result": "3 Minutes Inside My Brain added"
+        },
+        {
+          "area": "Crofton Park",
+          "source": "Jack Studio Theatre official pages",
+          "outcome": "found",
+          "result": "Jarman and Ghost Light rechecked"
+        },
+        {
+          "area": "West Norwood",
+          "source": "South London Theatre",
+          "outcome": "found",
+          "result": "open evening and youth show added"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Bridge House Theatre",
+          "outcome": "found",
+          "result": "Robyn Hood until 9 January; drag bingo has no 2027 dates yet"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Society",
+          "outcome": "found",
+          "result": "Raj talk confirmed on the Historical Association page for 7 January"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Adult Learning Lewisham",
+          "outcome": "found",
+          "result": "upholstery taster confirmed for 14 January"
+        },
+        {
+          "area": "Peckham",
+          "source": "Theatre Peckham",
+          "outcome": "nothing",
+          "result": "no January or February shows on its home page"
+        },
+        {
+          "area": "Honor Oak",
+          "source": "Honor Oak pub event calendar",
+          "outcome": "nothing",
+          "result": "Good Ship Comedy lists no 2027 dates at The Honor Oak"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "The Signal",
+          "outcome": "nothing",
+          "result": "monthly improv night, but the page shows no dates"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "EDT Comedy",
+          "outcome": "nothing",
+          "result": "second and fourth Thursdays in general, but no dated 2027 shows"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Sydenham Arts",
+          "outcome": "nothing",
+          "result": "film club page still shows autumn films"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Lewisham Libraries",
+          "outcome": "failed",
+          "result": "events site would not open, so Deptford Library Cinema Club is unverified"
         }
       ]
     },

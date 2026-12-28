@@ -1,1694 +1,2484 @@
 {
-  "worker": "claude-arts",
-  "researchedAt": "2026-12-27",
-  "coverage": [
-    {
-      "area": "Brockley",
-      "source": "Beker Studio",
-      "outcome": "found",
-      "result": "monthly screen printing day, 23 January and 13 February"
-    },
-    {
-      "area": "Deptford",
-      "source": "APT Gallery",
-      "outcome": "found",
-      "result": "one January exhibition"
-    },
-    {
-      "area": "Brockley",
-      "source": "Brockley Open Studios",
-      "outcome": "nothing",
-      "result": "annual July weekend; nothing in January"
-    },
-    {
-      "area": "Catford",
-      "source": "Catford Arts Trail",
-      "outcome": "nothing",
-      "result": "annual October trail; 2027 applications open in May"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Crystal Palace Artists' Open House",
-      "outcome": "failed",
-      "result": "no official page found"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Dulwich Art Group and School",
-      "outcome": "failed",
-      "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Lordship Lane independent shops and studios",
-      "outcome": "nothing",
-      "result": "no single official page and no dated January workshop found"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Art Society",
-      "outcome": "nothing",
-      "result": "winter exhibition ended 18 December"
-    },
-    {
-      "area": "Honor Oak",
-      "source": "Adult Learning Lewisham",
-      "outcome": "found",
-      "result": "five courses and tasters at Brockley Rise and Granville Park"
-    },
-    {
-      "area": "Peckham",
-      "source": "Hannah Barry Gallery",
-      "outcome": "found",
-      "result": "one exhibition to 23 January"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Jeannie Avent Gallery",
-      "outcome": "failed",
-      "result": "home page gave December shows only; January schedule not readable"
-    },
-    {
-      "area": "Lewisham",
-      "source": "Lewisham Arthouse",
-      "outcome": "failed",
-      "result": "only an old copy of the programme was available"
-    },
-    {
-      "area": "Deptford",
-      "source": "Cockpit Deptford",
-      "outcome": "nothing",
-      "result": "only online courses listed for January"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Upper Norwood Library Hub",
-      "outcome": "nothing",
-      "result": "Monday life drawing runs, but individual dates are not shown"
-    },
-    {
-      "area": "Greenwich",
-      "source": "Thames-Side Studios Gallery",
-      "outcome": "nothing",
-      "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
-    },
-    {
-      "area": "Dulwich",
-      "source": "Bell House upcoming events",
-      "outcome": "found",
-      "result": "two further dates for the lino workshop"
-    },
-    {
-      "area": "Beckenham",
-      "source": "Historical Association Beckenham and Bromley",
-      "outcome": "nothing",
-      "result": "not re-read: already checked today by the Hyperlocal Scout"
-    }
-  ],
-  "events": [
-    {
-      "title": "The Fae, The Weird and the Inside",
-      "date": "2027-01-08",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "A three-day exhibition of human-animal hybrids and uncanny nature, inspired by a Richard Dadd show. Curator's talk on Saturday at 1pm.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
-      "price": "Free",
-      "note": "Drop in. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "sessions": [
-        {
-          "date": "2027-01-08",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-09",
-          "startTime": "11:00",
-          "endTime": "16:00"
-        },
-        {
-          "date": "2027-01-10",
-          "startTime": "11:00",
-          "endTime": "16:00"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Japanese stab binding workshop",
-      "date": "2027-01-08",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Make three soft-backed books and a hard cover, then perhaps a bookplate on a vintage letterpress.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
-      "price": "£80.60",
-      "note": "Not suitable for under-16s. Only four places. Basement studio without wheelchair access.",
-      "verifiedAt": "2026-12-23",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 16,
-      "startTime": "10:00",
-      "endTime": "16:30"
-    },
-    {
-      "title": "Collage Mood Boards",
-      "date": "2027-01-13",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "An evening in the print room turning old magazines and painted papers into a picture of the year ahead.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
-      "price": "£20.60",
-      "note": "Age guidance not stated. All levels of experience welcome.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "18:00",
-      "endTime": "20:30"
-    },
-    {
-      "title": "Make a card that pops: pop-up paper design",
-      "date": "2027-01-17",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Learn one paper-engineering mechanism, the wheel, and take home a moving pop-up card.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
-      "price": "£20.60",
-      "note": "Six to eight people. Age guidance not stated, so ask about teenagers.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "13:00",
-      "endTime": "15:00"
-    },
-    {
-      "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
-      "date": "2027-01-17",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Music",
-      "description": "Beethoven's Serioso beside Caroline Shaw and Gabriella Smith's Carrot Revolution, in a Georgian house.",
-      "url": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
-      "price": "£22.60",
-      "note": "Concert 4pm to 5pm, then meet the players. Age guidance not stated.",
-      "verifiedAt": "2026-12-23",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "16:00",
-      "endTime": "17:30"
-    },
-    {
-      "title": "A Series of Fortunate Events, with potter Chris Keenan",
-      "date": "2027-01-29",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "How meeting Edmund de Waal turned an actor into a potter, with pots to handle.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
-      "price": "£10.60",
-      "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-23",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:00",
-      "endTime": "20:30"
-    },
-    {
-      "title": "Jarman",
-      "date": "2027-01-13",
-      "venue": "Jack Studio Theatre",
-      "area": "Crofton Park",
-      "category": "Theatre",
-      "description": "Mark Farrelly's acclaimed solo play about film-maker, painter and Dungeness gardener Derek Jarman.",
-      "url": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
-      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
-      "price": "£17 / £15 concessions",
-      "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 14,
-      "sessions": [
-        {
-          "date": "2027-01-13",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-14",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-15",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-16",
-          "startTime": "19:30"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Ghost Light",
-      "date": "2027-01-19",
-      "venue": "Jack Studio Theatre",
-      "area": "Crofton Park",
-      "category": "Theatre",
-      "description": "An 1865 ghost story lit almost entirely by hand-held lanterns.",
-      "url": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
-      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
-      "price": "£17 / £15 concessions",
-      "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 14,
-      "sessions": [
-        {
-          "date": "2027-01-19",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-20",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-21",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-22",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-23",
-          "startTime": "19:30"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Third Class: A Titanic Story",
-      "date": "2027-01-26",
-      "venue": "Jack Studio Theatre",
-      "area": "Crofton Park",
-      "category": "Theatre",
-      "description": "A one-man show about Titanic survivor Edward Dorking and his later life in American vaudeville.",
-      "url": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
-      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
-      "price": "£17 / £15 (27 January £18 / £16)",
-      "note": "14+. Adult themes. Q&A after the 27 January show. Box office opens 7.15pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 14,
-      "sessions": [
-        {
-          "date": "2027-01-26",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-27",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-28",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-29",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-30",
-          "startTime": "19:30"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Crystal Palace Jazz Club: Georgia Mancio",
-      "date": "2027-01-05",
-      "venue": "Hopscotch Taprooms",
-      "area": "Crystal Palace",
-      "category": "Jazz",
-      "description": "Vocalist Georgia Mancio with Dave Ohm, Tom Ollendorff and Sam Burgess in a small whisky bar.",
-      "url": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
-      "sourceUrl": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
-      "price": "£25",
-      "note": "Doors 7pm. Bar venue; age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "20:00"
-    },
-    {
-      "title": "Tuning in to the music of the cosmos",
-      "date": "2027-01-12",
-      "venue": "National Maritime Museum",
-      "area": "Greenwich",
-      "category": "Music",
-      "description": "Milton Mermikides on music and astronomy, with new music made from John Flamsteed's observations.",
-      "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
-      "price": "£15 guests / £12 RMG members",
-      "note": "Flamsteed members' event: other prices are for their guests and Royal Museums Greenwich members. Age guidance not stated.",
-      "verifiedAt": "2026-12-25",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:15"
-    },
-    {
-      "title": "New Lands: Frank Lloyd Wleft + minesafe",
-      "date": "2027-01-12",
-      "venue": "The Ivy House",
-      "area": "Nunhead",
-      "category": "Music",
-      "description": "Experimental double bill in the community-owned pub's panelled ballroom.",
-      "url": "https://www.ivyhousenunhead.com/whats-on",
-      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
-      "price": "£7",
-      "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:30"
-    },
-    {
-      "title": "London Short Film Festival: Strange Beasts and Unwanted Visitors",
-      "date": "2027-01-25",
-      "venue": "The Ivy House",
-      "area": "Nunhead",
-      "category": "Film",
-      "description": "Folk-horror shorts with wyrms, the Black Dog, bog bodies and Goblin Market, plus a South East London Folklore Society talk.",
-      "url": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
-      "sourceUrl": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
-      "price": "Pay what you can",
-      "note": "The festival says pay what you can; the pub's programme says £11.50. Contains graphic violence and animal cruelty. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:00"
-    },
-    {
-      "title": "The Ivy House Book Fair",
-      "date": "2027-01-23",
-      "venue": "The Ivy House",
-      "area": "Nunhead",
-      "category": "Oddities",
-      "description": "A free book fair inside London's first community-owned pub.",
-      "url": "https://www.ivyhousenunhead.com/whats-on",
-      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
-      "price": "Free",
-      "note": "Listed on the venue programme; no separate event page found.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "12:00"
-    },
-    {
-      "title": "January Jumpstart",
-      "date": "2027-01-09",
-      "venue": "Jack Studio Theatre",
-      "area": "Crofton Park",
-      "category": "Theatre",
-      "description": "New theatre and spoken word by emerging South London artists, with guests and a few open mic slots.",
-      "url": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
-      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
-      "price": "£8",
-      "note": "16+. Strong language and adult themes. Box office opens 7.20pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 16,
-      "startTime": "19:30"
-    },
-    {
-      "title": "Till the Stars Come Down",
-      "date": "2027-01-11",
-      "venue": "South London Theatre",
-      "area": "West Norwood",
-      "category": "Theatre",
-      "description": "Beth Steel's family drama of a chaotic wedding in a former mining town, staged in a Victorian fire station.",
-      "url": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
-      "sourceUrl": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
-      "price": "Check organiser",
-      "note": "Listed as 11 to 16 January at 8pm; confirm your date when booking. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "endDate": "2027-01-16",
-      "startTime": "20:00",
-      "endTime": "22:15"
-    },
-    {
-      "title": "Southside Players: Shakespeare in Love",
-      "date": "2027-01-20",
-      "venue": "South London Theatre",
-      "area": "West Norwood",
-      "category": "Theatre",
-      "description": "A blocked young Will Shakespeare, a disguise and a forbidden romance, played in a Victorian fire station.",
-      "url": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
-      "sourceUrl": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
-      "price": "£17 / £15 concessions",
-      "note": "11+. 2 hours 15 minutes with interval. Saturday starts at 6pm.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 11,
-      "sessions": [
-        {
-          "date": "2027-01-20",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-21",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-22",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-23",
-          "startTime": "18:00"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Legacy of Qawwali feat. Chand Ali Khan",
-      "date": "2027-01-16",
-      "venue": "Greenwich Theatre",
-      "area": "Greenwich",
-      "category": "Music",
-      "description": "Live Qawwali in tribute to Nusrat Fateh Ali Khan, thirty years after his death.",
-      "url": "https://greenwichtheatre.org.uk/events/legacy-of-qawwali-feat-chand-ali-khan/",
-      "sourceUrl": "https://greenwichtheatre.org.uk/events/legacy-of-qawwali-feat-chand-ali-khan/",
-      "price": "Check organiser",
-      "note": "12+. About 2 hours 45 minutes. The theatre says its auditorium lift is out of order.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 12,
-      "startTime": "19:00"
-    },
-    {
-      "title": "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-      "date": "2027-01-20",
-      "venue": "Blackheath Halls",
-      "area": "Blackheath",
-      "category": "Jazz",
-      "description": "Two conservatoire big bands in one evening, directed by Winston Rollins and Calum Gourlay.",
-      "url": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
-      "sourceUrl": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
-      "price": "£10 / £5",
-      "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:00"
-    },
-    {
-      "title": "Carducci String Quartet",
-      "date": "2027-01-29",
-      "venue": "St Alfege Church",
-      "area": "Greenwich",
-      "category": "Music",
-      "description": "A free afternoon concert by Trinity Laban's ensemble in residence in Hawksmoor's Greenwich church.",
-      "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concert-carducci-string-quartet/",
-      "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concert-carducci-string-quartet/",
-      "price": "Free",
-      "note": "No ticket required. Listed as a lunchtime concert but starts at 3pm. Age guidance not stated.",
-      "verifiedAt": "2026-12-25",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "15:00"
-    },
-    {
-      "title": "BA3 Contemporary Dance: Choreography Show",
-      "date": "2027-01-19",
-      "venue": "Laban Theatre",
-      "area": "Deptford",
-      "category": "Theatre",
-      "description": "Original choreography by final-year dance students, an early look at new makers.",
-      "url": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
-      "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
-      "price": "£10 / £5 concessions",
-      "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:30"
-    },
-    {
-      "title": "The Goose Is Out! Blues Night",
-      "date": "2027-01-29",
-      "venue": "The Ivy House",
-      "area": "Nunhead",
-      "category": "Music",
-      "description": "Blues from Alan Glen & Dave Peabody, Fran McGillivray & Mike Burke, and Simon Prager & Wendy Lanchin.",
-      "url": "https://wegottickets.com/f/29069",
-      "sourceUrl": "https://wegottickets.com/f/29069",
-      "price": "£13.20 online / £14 on the door",
-      "note": "18+. Doors 7pm. Cash or bank transfer only on the door.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 18,
-      "startTime": "20:00",
-      "endTime": "23:00"
-    },
-    {
-      "title": "New Lands: Will Rowland + Tape Dispenser",
-      "date": "2027-01-26",
-      "venue": "The Ivy House",
-      "area": "Nunhead",
-      "category": "Music",
-      "description": "Another experimental double bill in the community-owned pub's New Lands series.",
-      "url": "https://www.ivyhousenunhead.com/whats-on",
-      "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
-      "price": "£7",
-      "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "19:30"
-    },
-    {
-      "title": "Court Connections: Madera",
-      "date": "2027-01-24",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Music",
-      "description": "Baroque flute and recorder duets, from grand court music to intimate pieces, in a Georgian house.",
-      "url": "https://www.bellhouse.co.uk/events/2027/01/24/court-connections",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/24/court-connections",
-      "price": "£18.60",
-      "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "15:00",
-      "endTime": "17:00"
-    },
-    {
-      "title": "Visible Stitches bookbinding workshop",
-      "date": "2027-01-22",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Bind one or two sketchbooks with decorative exposed stitching in the basement bindery.",
-      "url": "https://www.bellhouse.co.uk/events/2027/01/22/bookbinding",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/22/bookbinding",
-      "price": "£80.60",
-      "note": "Not suitable for under-16s. Only four places. No wheelchair access.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 16,
-      "startTime": "10:00",
-      "endTime": "16:30"
-    },
-    {
-      "title": "Introductory Lino workshop",
-      "date": "2027-01-13",
-      "venue": "Bell House",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Carve a lino plate and print it on vintage presses with local printmaker Sarah.",
-      "url": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
-      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
-      "price": "£50.60",
-      "note": "Not suitable for under-16s. Afternoons on 13 and 20 January, evening on 27 January.",
-      "verifiedAt": "2026-12-27",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 16,
-      "sessions": [
-        {
-          "date": "2027-01-13",
-          "startTime": "14:00",
-          "endTime": "16:30"
-        },
-        {
-          "date": "2027-01-20",
-          "startTime": "14:00",
-          "endTime": "16:30"
-        },
-        {
-          "date": "2027-01-27",
-          "startTime": "18:00",
-          "endTime": "20:30"
-        }
-      ]
-    },
-    {
-      "title": "Hokusai and the Art of Transformation",
-      "date": "2027-01-14",
-      "venue": "Dulwich Picture Gallery",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Dr Ellis Tinios on the influences behind Hokusai's late book illustrations.",
-      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
-      "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
-      "price": "£35 / £30 concessions",
-      "note": "Lunchtime lecture. Age guidance not stated. The Hokusai exhibition itself is marked sold out.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "startTime": "12:30",
-      "endTime": "13:30"
-    },
-    {
-      "title": "Ikebana Flower Arranging Inspired by Hokusai",
-      "date": "2027-01-16",
-      "venue": "Dulwich Picture Gallery",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Learn Japanese flower arranging with the gallery's Head Gardener, using seasonal materials.",
-      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/ikebana-flower-arranging-inspired-by-hokusai/",
-      "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/ikebana-flower-arranging-inspired-by-hokusai/",
-      "price": "£70 / £65 concessions",
-      "note": "For adults of all abilities. Materials provided.",
-      "verifiedAt": "2026-12-27",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 18,
-      "startTime": "12:00",
-      "endTime": "14:00"
-    },
-    {
-      "title": "2000 Clouds: Luke Chin-Joseph",
-      "date": "2027-01-22",
-      "venue": "Camberwell Space",
-      "area": "Camberwell",
-      "category": "Art",
-      "description": "Delicately balanced sculptures made from found objects by the 2025 Vanguard Prize winner.",
-      "url": "https://www.arts.ac.uk/whats-on/2000-clouds-luke-chin-joseph",
-      "sourceUrl": "https://www.arts.ac.uk/whats-on/2000-clouds-luke-chin-joseph",
-      "price": "Check organiser",
-      "note": "Thursday to Saturday, 11am to 4pm. Free opening on 21 January, 6pm to 8.30pm, must be booked. Age guidance not stated.",
-      "verifiedAt": "2026-12-23",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "endDate": "2027-04-09",
-      "openDays": [
-        4,
-        5,
-        6
-      ],
-      "startTime": "11:00",
-      "endTime": "16:00"
-    },
-    {
-      "title": "Deptford Scratch: In Conversation",
-      "date": "2027-01-14",
-      "venue": "Deptford Lounge",
-      "area": "Deptford",
-      "category": "Theatre",
-      "description": "Talk by Selorm Adonu, creative conversation and informal networking for people making new work.",
-      "url": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
-      "sourceUrl": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
-      "price": "Pay what you decide",
-      "note": "16+. Two hours.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "minAge": 16,
-      "startTime": "19:00",
-      "endTime": "21:00"
-    },
-    {
-      "title": "Roller Disco",
-      "date": "2027-01-21",
-      "venue": "Deptford Lounge",
-      "area": "Deptford",
-      "category": "Oddities",
-      "description": "An alcohol-free indoor roller disco with lights and a disco playlist in the library building.",
-      "url": "https://www.thealbany.org.uk/events/dl-roller-disco-2",
-      "sourceUrl": "https://www.thealbany.org.uk/events/dl-roller-disco-2",
-      "price": "Pay what you decide",
-      "note": "All ages; under-16s need an adult. Bring your own skates. Last entry 8pm.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": false,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "sessions": [
-        {
-          "date": "2027-01-21",
-          "startTime": "18:00",
-          "endTime": "21:00"
-        },
-        {
-          "date": "2027-02-25",
-          "startTime": "18:00",
-          "endTime": "21:00"
-        },
-        {
-          "date": "2027-03-18",
-          "startTime": "18:00",
-          "endTime": "21:00"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Open Season 2027",
-      "date": "2027-01-30",
-      "venue": "Golden Goose Theatre",
-      "area": "Camberwell",
-      "category": "Theatre",
-      "description": "New theatre, music and art inspired by works coming out of copyright in 2027.",
-      "url": "https://www.goldengoosetheatre.co.uk/whatson/open-season-2027",
-      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/open-season-2027",
-      "price": "Check organiser",
-      "note": "Start time and age guidance not stated on the event page.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category"
-    },
-    {
-      "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
-      "date": "2026-11-03",
-      "venue": "Dulwich Picture Gallery",
-      "area": "Dulwich",
-      "category": "Art",
-      "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
-      "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
-      "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
-      "price": "Included with gallery admission",
-      "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January.",
-      "verifiedAt": "2026-12-26",
-      "hiddenGem": false,
-      "featured": false,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "endDate": "2027-02-07",
-      "openDays": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "extraOpenDates": [
-        "2027-01-04",
-        "2027-01-11"
-      ]
-    },
-    {
-      "title": "Anselm Kiefer: the power of materials",
-      "date": "2027-01-23",
-      "venue": "Brockley Rise Centre",
-      "area": "Honor Oak",
-      "category": "Art",
-      "description": "A one-day painting class on Kiefer's thick, layered surfaces, trying different materials in a picture of your own.",
-      "url": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
-      "sourceUrl": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
-      "price": "£48.75 / £28.75 reduced",
-      "note": "Adult learning course APP0195BR. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": true,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "startTime": "10:00",
-      "endTime": "15:30"
-    },
-    {
-      "title": "New Year throwing intensive",
-      "date": "2027-01-06",
-      "venue": "Brockley Rise Centre",
-      "area": "Honor Oak",
-      "category": "Art",
-      "description": "Two full days at the potter's wheel, from preparing clay to cylinders and bowls, in a group of up to eight.",
-      "url": "https://all.org.uk/courses/pottery/",
-      "sourceUrl": "https://all.org.uk/courses/pottery/",
-      "price": "£132 for both days",
-      "note": "One course over two days, for all levels. Course APP068SBR. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-26",
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "sessions": [
-        {
-          "date": "2027-01-06",
-          "startTime": "09:00",
-          "endTime": "16:00"
-        },
-        {
-          "date": "2027-01-07",
-          "startTime": "09:00",
-          "endTime": "16:00"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Getting started with a first upholstery project",
-      "date": "2027-01-14",
-      "venue": "Granville Park Adult Education Centre",
-      "area": "Lewisham",
-      "category": "Art",
-      "description": "A free hour with upholsterer Stephanie Boissonnet: choose a sensible first project and try some beginner techniques.",
-      "url": "https://all.org.uk/courses/upholstery/",
-      "sourceUrl": "https://all.org.uk/courses/upholstery/",
-      "price": "Free",
-      "note": "Adult learning taster; enrol first. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-03",
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "startTime": "18:45",
-      "endTime": "19:45"
-    },
-    {
-      "title": "Glass engraving: essential skills and techniques",
-      "date": "2027-01-26",
-      "venue": "Granville Park Adult Education Centre",
-      "area": "Lewisham",
-      "category": "Art",
-      "description": "Learn engraving strokes, shading and texture, then finish a piece of engraved glass. For beginners.",
-      "url": "https://all.org.uk/courses/glasswork/",
-      "sourceUrl": "https://all.org.uk/courses/glasswork/",
-      "price": "£157.50 / £97.50 reduced",
-      "note": "Six-week Tuesday course ending 9 March, not a one-off. Course DMF1130GR. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "startTime": "19:00",
-      "endTime": "21:30"
-    },
-    {
-      "title": "Kiln forming glass for beginners",
-      "date": "2027-01-28",
-      "venue": "Granville Park Adult Education Centre",
-      "area": "Lewisham",
-      "category": "Art",
-      "description": "Shape and colour float glass with heat, gravity and moulds, making something sculptural or useful.",
-      "url": "https://all.org.uk/courses/glasswork/",
-      "sourceUrl": "https://all.org.uk/courses/glasswork/",
-      "price": "£165 / £105 reduced",
-      "note": "Six-week Thursday course ending 11 March, not a one-off. Course DMF1129GR. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "startTime": "19:00",
-      "endTime": "21:30"
-    },
-    {
-      "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
-      "date": "2026-11-26",
-      "venue": "Hannah Barry Gallery",
-      "area": "Peckham",
-      "category": "Art",
-      "description": "Two artists pass folded paper back and forth to draw surreal bodies, shown with long painted textiles.",
-      "url": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
-      "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
-      "price": "Check organiser",
-      "note": "Closed for the holidays until 6 January, then Wednesday to Saturday, 11am to 6pm. Some drawings include nudity. Age guidance not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": true,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "endDate": "2027-01-23",
-      "openDays": [
-        3,
-        4,
-        5,
-        6
-      ],
-      "closedDates": [
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-04",
-        "2027-01-05"
-      ],
-      "startTime": "11:00",
-      "endTime": "18:00"
-    },
-    {
-      "title": "Pace and Degrees of Differentiation",
-      "date": "2027-01-21",
-      "venue": "APT Gallery",
-      "area": "Deptford",
-      "category": "Art",
-      "description": "Nine artists make the case for working slowly, through preparation, technique and experiments with materials.",
-      "url": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
-      "sourceUrl": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
-      "price": "Check organiser",
-      "note": "Opening on 21 January, 6pm to 8pm, then Thursday to Sunday, 12pm to 5pm. Age guidance not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "harvest",
-      "sessions": [
-        {
-          "date": "2027-01-21",
-          "startTime": "18:00",
-          "endTime": "20:00"
-        },
-        {
-          "date": "2027-01-22",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-23",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-24",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-28",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-29",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-30",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        },
-        {
-          "date": "2027-01-31",
-          "startTime": "12:00",
-          "endTime": "17:00"
-        }
-      ],
-      "sessionsComplete": true
-    },
-    {
-      "title": "Beginners' Screen Printing Workshop",
-      "date": "2027-01-23",
-      "venue": "Beker Studio",
-      "area": "Brockley",
-      "category": "Art",
-      "description": "A full day learning to screen print in a Brockley mews studio, with no more than six people.",
-      "url": "https://www.beker-studio.com/Workshops",
-      "sourceUrl": "https://www.beker-studio.com/Workshops",
-      "price": "£88",
-      "note": "16+. Runs one Saturday a month. Materials included. Remaining places not stated.",
-      "verifiedAt": "2026-12-27",
-      "featured": false,
-      "family": false,
-      "linkStatus": "programme",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "harvest",
-      "minAge": 16,
-      "recurring": true,
-      "sessions": [
-        {
-          "date": "2027-01-23",
-          "startTime": "10:00",
-          "endTime": "18:00"
-        },
-        {
-          "date": "2027-02-13",
-          "startTime": "10:00",
-          "endTime": "18:00"
-        }
-      ]
-    }
-  ],
-  "venues": {
-    "Bell House": {
-      "coordinates": [
-        51.44454,
-        -0.08455
-      ],
-      "address": "Bell House, 27 College Road, London SE21 7BG"
-    },
-    "Hopscotch Taprooms": {
-      "coordinates": [
-        51.41957,
-        -0.08072
-      ],
-      "address": "Hopscotch Taprooms, 54 Westow Hill, London SE19 1RX"
-    },
-    "The Ivy House": {
-      "coordinates": [
-        51.4582,
-        -0.0521
-      ],
-      "address": "The Ivy House, 40 Stuart Road, London SE15 3BE"
-    },
-    "St Alfege Church": {
-      "coordinates": [
-        51.48048,
-        -0.00972
-      ],
-      "address": "St Alfege Church, Greenwich Church Street, London SE10 9BJ"
-    },
-    "Golden Goose Theatre": {
-      "coordinates": [
-        51.47812,
-        -0.10343
-      ],
-      "address": "Golden Goose Theatre, 146 Camberwell New Road, London SE5 0RR"
-    },
-    "Camberwell Space": {
-      "coordinates": [
-        51.47426,
-        -0.08024
-      ],
-      "address": "Camberwell Space, Camberwell College of Arts, 45-65 Peckham Road, London SE5 8UF"
-    },
-    "National Maritime Museum": {
-      "coordinates": [
-        51.48078,
-        -0.00512
-      ],
-      "address": "National Maritime Museum, Romney Road, London SE10 9NF"
-    },
-    "Brockley Rise Centre": {
-      "coordinates": [
-        51.44393,
-        -0.04227
-      ],
-      "address": "Brockley Rise Centre, 2 Brockley Rise, London SE23 1PR"
-    },
-    "Granville Park Adult Education Centre": {
-      "coordinates": [
-        51.46542,
-        -0.0102
-      ],
-      "address": "Granville Park Adult Education Centre, 100 Granville Park, London SE13 7DU"
-    },
-    "Hannah Barry Gallery": {
-      "coordinates": [
-        51.47023,
-        -0.06967
-      ],
-      "address": "Hannah Barry Gallery, 4 Holly Grove, London SE15 5DF",
-      "hours": {
-        "openDays": [
-          3,
-          4,
-          5,
-          6
-        ],
-        "closedDates": [
-          "2026-12-27",
-          "2026-12-28",
-          "2026-12-29",
-          "2026-12-30",
-          "2026-12-31",
-          "2027-01-01",
-          "2027-01-02",
-          "2027-01-03",
-          "2027-01-04",
-          "2027-01-05"
-        ],
-        "checkedAt": "2026-12-27"
-      }
-    },
-    "APT Gallery": {
-      "coordinates": [
-        51.47688,
-        -0.02158
-      ],
-      "address": "APT Gallery, Harold Wharf, 6 Creekside, London SE8 4SA",
-      "hours": {
-        "openDays": [
-          0,
-          4,
-          5,
-          6
-        ],
-        "checkedAt": "2026-12-27"
-      }
-    },
-    "Beker Studio": {
-      "coordinates": [
-        51.4674,
-        -0.03265
-      ],
-      "address": "Beker Studio, 85 Ashby Mews, London SE4 1TB"
-    }
+ "worker": "claude-arts",
+ "researchedAt": "2026-12-28",
+ "coverage": [
+  {
+   "area": "Brockley",
+   "source": "Beker Studio",
+   "outcome": "found",
+   "result": "monthly screen printing day, 23 January and 13 February"
   },
-  "newSources": [
+  {
+   "area": "Deptford",
+   "source": "APT Gallery",
+   "outcome": "found",
+   "result": "one January exhibition"
+  },
+  {
+   "area": "Brockley",
+   "source": "Brockley Open Studios",
+   "outcome": "nothing",
+   "result": "annual July weekend; nothing in January"
+  },
+  {
+   "area": "Catford",
+   "source": "Catford Arts Trail",
+   "outcome": "nothing",
+   "result": "annual October trail; 2027 applications open in May"
+  },
+  {
+   "area": "Crystal Palace",
+   "source": "Crystal Palace Artists' Open House",
+   "outcome": "failed",
+   "result": "no official page found"
+  },
+  {
+   "area": "East Dulwich",
+   "source": "Dulwich Art Group and School",
+   "outcome": "failed",
+   "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
+  },
+  {
+   "area": "East Dulwich",
+   "source": "Lordship Lane independent shops and studios",
+   "outcome": "nothing",
+   "result": "no single official page and no dated January workshop found"
+  },
+  {
+   "area": "Blackheath",
+   "source": "Blackheath Art Society",
+   "outcome": "nothing",
+   "result": "winter exhibition ended 18 December"
+  },
+  {
+   "area": "Honor Oak",
+   "source": "Adult Learning Lewisham",
+   "outcome": "found",
+   "result": "five courses and tasters at Brockley Rise and Granville Park"
+  },
+  {
+   "area": "Peckham",
+   "source": "Hannah Barry Gallery",
+   "outcome": "found",
+   "result": "one exhibition to 23 January"
+  },
+  {
+   "area": "East Dulwich",
+   "source": "Jeannie Avent Gallery",
+   "outcome": "failed",
+   "result": "home page gave December shows only; January schedule not readable"
+  },
+  {
+   "area": "Lewisham",
+   "source": "Lewisham Arthouse",
+   "outcome": "failed",
+   "result": "only an old copy of the programme was available"
+  },
+  {
+   "area": "Deptford",
+   "source": "Cockpit Deptford",
+   "outcome": "nothing",
+   "result": "only online courses listed for January"
+  },
+  {
+   "area": "Crystal Palace",
+   "source": "Upper Norwood Library Hub",
+   "outcome": "nothing",
+   "result": "Monday life drawing runs, but individual dates are not shown"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Thames-Side Studios Gallery",
+   "outcome": "nothing",
+   "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
+  },
+  {
+   "area": "Dulwich",
+   "source": "Bell House upcoming events",
+   "outcome": "found",
+   "result": "two further dates for the lino workshop"
+  },
+  {
+   "area": "Beckenham",
+   "source": "Historical Association Beckenham and Bromley",
+   "outcome": "nothing",
+   "result": "not re-read: already checked today by the Hyperlocal Scout"
+  },
+  {
+   "area": "Catford",
+   "source": "Broadway Theatre Catford",
+   "outcome": "nothing",
+   "result": "only Cinderella, already listed, until February"
+  },
+  {
+   "area": "Brockley",
+   "source": "London Pub Theatres",
+   "outcome": "found",
+   "result": "confirmed the Jack Studio season and gave Golden Goose synopses"
+  },
+  {
+   "area": "Deptford",
+   "source": "The Albany and Deptford Lounge",
+   "outcome": "found",
+   "result": "Just Write It! added; Deptford Scratch rechecked"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Greenwich Theatre",
+   "outcome": "found",
+   "result": "Christopher Biggins added"
+  },
+  {
+   "area": "Camberwell",
+   "source": "Golden Goose Theatre",
+   "outcome": "found",
+   "result": "five shows added; start times are not on its pages"
+  },
+  {
+   "area": "Crofton Park",
+   "source": "Jack Studio Theatre",
+   "outcome": "found",
+   "result": "3 Minutes Inside My Brain added"
+  },
+  {
+   "area": "Crofton Park",
+   "source": "Jack Studio Theatre official pages",
+   "outcome": "found",
+   "result": "Jarman and Ghost Light rechecked"
+  },
+  {
+   "area": "West Norwood",
+   "source": "South London Theatre",
+   "outcome": "found",
+   "result": "open evening and youth show added"
+  },
+  {
+   "area": "Crystal Palace",
+   "source": "Bridge House Theatre",
+   "outcome": "found",
+   "result": "Robyn Hood until 9 January; drag bingo has no 2027 dates yet"
+  },
+  {
+   "area": "Beckenham",
+   "source": "Beckenham Society",
+   "outcome": "found",
+   "result": "Raj talk confirmed on the Historical Association page for 7 January"
+  },
+  {
+   "area": "Lewisham",
+   "source": "Adult Learning Lewisham",
+   "outcome": "found",
+   "result": "upholstery taster confirmed for 14 January"
+  },
+  {
+   "area": "Peckham",
+   "source": "Theatre Peckham",
+   "outcome": "nothing",
+   "result": "no January or February shows on its home page"
+  },
+  {
+   "area": "Honor Oak",
+   "source": "Honor Oak pub event calendar",
+   "outcome": "nothing",
+   "result": "Good Ship Comedy lists no 2027 dates at The Honor Oak"
+  },
+  {
+   "area": "Forest Hill",
+   "source": "The Signal",
+   "outcome": "nothing",
+   "result": "monthly improv night, but the page shows no dates"
+  },
+  {
+   "area": "East Dulwich",
+   "source": "EDT Comedy",
+   "outcome": "nothing",
+   "result": "second and fourth Thursdays in general, but no dated 2027 shows"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Sydenham Arts",
+   "outcome": "nothing",
+   "result": "film club page still shows autumn films"
+  },
+  {
+   "area": "Lewisham",
+   "source": "Lewisham Libraries",
+   "outcome": "failed",
+   "result": "events site would not open, so Deptford Library Cinema Club is unverified"
+  }
+ ],
+ "events": [
+  {
+   "title": "The Fae, The Weird and the Inside",
+   "date": "2027-01-08",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "A three-day exhibition of human-animal hybrids and uncanny nature, inspired by a Richard Dadd show. Curator's talk on Saturday at 1pm.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/the-fae-the-weird-and-the-inside",
+   "price": "Free",
+   "note": "Drop in. Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "sessions": [
     {
-      "name": "Jack Studio Theatre official pages",
-      "area": "Crofton Park",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://brockleyjack.co.uk/"
+     "date": "2027-01-08",
+     "startTime": "12:00",
+     "endTime": "17:00"
     },
     {
-      "name": "The Ivy House programme",
-      "area": "Nunhead",
-      "worker": "performance",
-      "category": "Music",
-      "url": "https://www.ivyhousenunhead.com/whats-on"
+     "date": "2027-01-09",
+     "startTime": "11:00",
+     "endTime": "16:00"
     },
     {
-      "name": "Broadway Theatre Catford",
-      "area": "Catford",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://www.broadwaytheatre.org.uk/whats-on"
-    },
-    {
-      "name": "Royal Museums Greenwich programme",
-      "area": "Greenwich",
-      "worker": "heritage",
-      "category": "Heritage",
-      "url": "https://www.rmg.co.uk/whats-on"
-    },
-    {
-      "name": "Theatre Peckham",
-      "area": "Peckham",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://www.theatrepeckham.co.uk/"
-    },
-    {
-      "name": "Golden Goose Theatre",
-      "area": "Camberwell",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://www.goldengoosetheatre.co.uk/whatson"
-    },
-    {
-      "name": "The Albany and Deptford Lounge",
-      "area": "Deptford",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://www.thealbany.org.uk/events"
-    },
-    {
-      "name": "Trinity Laban performances",
-      "area": "Deptford",
-      "worker": "performance",
-      "category": "Music",
-      "url": "https://www.trinitylaban.ac.uk/whats-on-performance"
-    },
-    {
-      "name": "Up the Creek programme",
-      "area": "Greenwich",
-      "worker": "performance",
-      "category": "Comedy",
-      "url": "https://up-the-creek.com/whats-on.php"
-    },
-    {
-      "name": "The Goose Is Out!",
-      "area": "Nunhead",
-      "worker": "performance",
-      "category": "Music",
-      "url": "https://www.wegottickets.com/thegooseisout"
-    },
-    {
-      "name": "London Short Film Festival",
-      "area": "Nunhead",
-      "worker": "performance",
-      "category": "Film",
-      "url": "https://www.shortfilms.org.uk/programme"
-    },
-    {
-      "name": "Bridge House Theatre",
-      "area": "Crystal Palace",
-      "worker": "performance",
-      "category": "Theatre",
-      "url": "https://thebridgehousetheatre.co.uk/current-shows/"
-    },
-    {
-      "name": "Beckenham Comedy Cabaret",
-      "area": "Beckenham",
-      "worker": "performance",
-      "category": "Comedy",
-      "url": "https://www.tickettailor.com/events/beckenhamcomedy"
-    },
-    {
-      "name": "Adult Learning Lewisham",
-      "area": "Honor Oak",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "craft and art courses",
-      "url": "https://all.org.uk/school-of-arts-and-design/"
-    },
-    {
-      "name": "Hannah Barry Gallery",
-      "area": "Peckham",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "contemporary art",
-      "url": "https://hannahbarry.com/"
-    },
-    {
-      "name": "Jeannie Avent Gallery",
-      "area": "East Dulwich",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "artist-hired gallery",
-      "url": "http://www.jeannieavent.com"
-    },
-    {
-      "name": "Thames-Side Studios Gallery",
-      "area": "Greenwich",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "artist studios and gallery",
-      "url": "https://thames-sidestudios.co.uk/exhibitions/forthcoming"
-    },
-    {
-      "name": "Upper Norwood Library Hub",
-      "area": "Crystal Palace",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "life drawing and community workshops",
-      "url": "https://www.tickettailor.com/events/uppernorwoodlibraryhub"
-    },
-    {
-      "name": "APT Gallery",
-      "area": "Deptford",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "artist-run gallery",
-      "url": "https://aptstudios.org/"
-    },
-    {
-      "name": "Brockley Open Studios",
-      "area": "Brockley",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "open studios",
-      "url": "https://brockleyopenstudios.co.uk"
-    },
-    {
-      "name": "Catford Arts Trail",
-      "area": "Catford",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "open studios",
-      "url": "https://www.catfordarts.org/"
-    },
-    {
-      "name": "Dulwich Art Group and School",
-      "area": "East Dulwich",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "life drawing",
-      "url": "https://www.meetup.com/dulwich-art-group/events/"
-    },
-    {
-      "name": "Blackheath Art Society",
-      "area": "Blackheath",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "local artists",
-      "url": "https://blackheathartsociety.org.uk/exhibitions"
-    },
-    {
-      "name": "Lewisham Arthouse",
-      "area": "Lewisham",
-      "worker": "makers",
-      "category": "Art",
-      "specialism": "artist-run gallery",
-      "url": "https://www.lewishamarthouse.org.uk/projectspace"
+     "date": "2027-01-10",
+     "startTime": "11:00",
+     "endTime": "16:00"
     }
-  ],
-  "withdraw": [
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Japanese stab binding workshop",
+   "date": "2027-01-08",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Make three soft-backed books and a hard cover, then perhaps a bookplate on a vintage letterpress.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/8/bookbinding",
+   "price": "£80.60",
+   "note": "Not suitable for under-16s. Only four places. Basement studio without wheelchair access.",
+   "verifiedAt": "2026-12-23",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 16,
+   "startTime": "10:00",
+   "endTime": "16:30"
+  },
+  {
+   "title": "Collage Mood Boards",
+   "date": "2027-01-13",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "An evening in the print room turning old magazines and painted papers into a picture of the year ahead.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/collage-mood-boards",
+   "price": "£20.60",
+   "note": "Age guidance not stated. All levels of experience welcome.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "18:00",
+   "endTime": "20:30"
+  },
+  {
+   "title": "Make a card that pops: pop-up paper design",
+   "date": "2027-01-17",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Learn one paper-engineering mechanism, the wheel, and take home a moving pop-up card.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+   "price": "£20.60",
+   "note": "Six to eight people. Age guidance not stated, so ask about teenagers.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "13:00",
+   "endTime": "15:00"
+  },
+  {
+   "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
+   "date": "2027-01-17",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Music",
+   "description": "Beethoven's Serioso beside Caroline Shaw and Gabriella Smith's Carrot Revolution, in a Georgian house.",
+   "url": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+   "price": "£22.60",
+   "note": "Concert 4pm to 5pm, then meet the players. Age guidance not stated.",
+   "verifiedAt": "2026-12-23",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "16:00",
+   "endTime": "17:30"
+  },
+  {
+   "title": "A Series of Fortunate Events, with potter Chris Keenan",
+   "date": "2027-01-29",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "How meeting Edmund de Waal turned an actor into a potter, with pots to handle.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/29/a-series-of-fortunate-events",
+   "price": "£10.60",
+   "note": "Age guidance not stated.",
+   "verifiedAt": "2026-12-23",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:00",
+   "endTime": "20:30"
+  },
+  {
+   "title": "Jarman",
+   "date": "2027-01-13",
+   "venue": "Jack Studio Theatre",
+   "area": "Crofton Park",
+   "category": "Theatre",
+   "description": "Mark Farrelly's acclaimed solo play about film-maker, painter and Dungeness gardener Derek Jarman.",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+   "price": "£17 / £15 concessions",
+   "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
+   "verifiedAt": "2026-12-28",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 14,
+   "sessions": [
     {
-      "title": "Hokusai: Thirty-six Views of Mount Fuji",
-      "venue": "Dulwich Picture Gallery",
-      "reason": "marked sold out on the gallery's page; access only through becoming a Friend"
+     "date": "2027-01-13",
+     "startTime": "19:30"
     },
     {
-      "title": "Saturday Night Comedy",
-      "venue": "Up the Creek",
-      "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
+     "date": "2027-01-14",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-15",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-16",
+     "startTime": "19:30"
     }
-  ],
-  "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January.",
-  "scores": [
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Ghost Light",
+   "date": "2027-01-19",
+   "venue": "Jack Studio Theatre",
+   "area": "Crofton Park",
+   "category": "Theatre",
+   "description": "An 1865 ghost story lit almost entirely by hand-held lanterns.",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+   "price": "£17 / £15 concessions",
+   "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
+   "verifiedAt": "2026-12-28",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 14,
+   "sessions": [
     {
-      "title": "Anselm Kiefer: the power of materials",
-      "venue": "Brockley Rise Centre",
-      "originality": 3,
-      "culture": 4,
-      "rarity": 4,
-      "local": 3,
-      "teens": 1,
-      "why": "A single day given to one painter's thick, layered surfaces.",
-      "scoredAt": "2026-12-27"
+     "date": "2027-01-19",
+     "startTime": "19:30"
     },
     {
-      "title": "New Year throwing intensive",
-      "venue": "Brockley Rise Centre",
-      "originality": 2,
-      "culture": 4,
-      "rarity": 3,
-      "local": 3,
-      "teens": 1,
-      "why": "Two consecutive days at the wheel with no more than eight people.",
-      "scoredAt": "2026-12-27"
+     "date": "2027-01-20",
+     "startTime": "19:30"
     },
     {
-      "title": "Getting started with a first upholstery project",
-      "venue": "Granville Park Adult Education Centre",
-      "originality": 3,
-      "culture": 3,
-      "rarity": 4,
-      "local": 3,
-      "teens": 1,
-      "why": "A free hour with a working upholsterer to help you pick a first project.",
-      "scoredAt": "2026-12-27"
+     "date": "2027-01-21",
+     "startTime": "19:30"
     },
     {
-      "title": "Glass engraving: essential skills and techniques",
-      "venue": "Granville Park Adult Education Centre",
-      "originality": 4,
-      "culture": 4,
-      "rarity": 3,
-      "local": 3,
-      "teens": 1,
-      "why": "Glass engraving is rarely taught to beginners, and everyone finishes a piece.",
-      "scoredAt": "2026-12-27"
+     "date": "2027-01-22",
+     "startTime": "19:30"
     },
     {
-      "title": "Kiln forming glass for beginners",
-      "venue": "Granville Park Adult Education Centre",
-      "originality": 3,
-      "culture": 4,
-      "rarity": 3,
-      "local": 3,
-      "teens": 1,
-      "why": "Beginners shape and colour float glass using heat, gravity and moulds.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
-      "venue": "Hannah Barry Gallery",
-      "originality": 4,
-      "culture": 4,
-      "rarity": 2,
-      "local": 3,
-      "teens": 2,
-      "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Pace and Degrees of Differentiation",
-      "venue": "APT Gallery",
-      "originality": 3,
-      "culture": 4,
-      "rarity": 3,
-      "local": 3,
-      "teens": 2,
-      "why": "Nine artists argue for slow making as a way of seeing, against fast image culture.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Beginners' Screen Printing Workshop",
-      "venue": "Beker Studio",
-      "originality": 2,
-      "culture": 4,
-      "rarity": 2,
-      "local": 4,
-      "teens": 2,
-      "why": "A full day's printing in a small mews studio, limited to six people.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Ikebana Flower Arranging Inspired by Hokusai",
-      "venue": "Dulwich Picture Gallery",
-      "originality": 3,
-      "culture": 4,
-      "rarity": 4,
-      "local": 3,
-      "teens": 0,
-      "why": "The gallery's own Head Gardener teaches Japanese flower arranging with seasonal materials.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Legacy of Qawwali feat. Chand Ali Khan",
-      "venue": "Greenwich Theatre",
-      "originality": 4,
-      "culture": 5,
-      "rarity": 5,
-      "local": 2,
-      "teens": 3,
-      "why": "Live Qawwali in a Greenwich theatre, marking thirty years since Nusrat Fateh Ali Khan died.",
-      "scoredAt": "2026-12-27"
-    },
-    {
-      "title": "Repair Hub: Electrics and Electronics",
-      "venue": "Bell House",
-      "originality": 3,
-      "culture": 3,
-      "rarity": 2,
-      "local": 4,
-      "teens": 4,
-      "why": "You learn to test and mend your own broken appliance alongside volunteers.",
-      "scoredAt": "2026-12-27"
+     "date": "2027-01-23",
+     "startTime": "19:30"
     }
-  ],
-  "searches": [
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Third Class: A Titanic Story",
+   "date": "2027-01-26",
+   "venue": "Jack Studio Theatre",
+   "area": "Crofton Park",
+   "category": "Theatre",
+   "description": "A one-man show about Titanic survivor Edward Dorking and his later life in American vaudeville.",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+   "price": "£17 / £15 (27 January £18 / £16)",
+   "note": "14+. Adult themes. Q&A after the 27 January show. Box office opens 7.15pm; no latecomers.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 14,
+   "sessions": [
     {
-      "query": "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-      "area": "Honor Oak",
-      "found": 0
+     "date": "2027-01-26",
+     "startTime": "19:30"
     },
     {
-      "query": "artist-run gallery East Dulwich SE22 exhibition private view",
-      "area": "East Dulwich",
-      "found": 0
+     "date": "2027-01-27",
+     "startTime": "19:30"
     },
     {
-      "query": "Brockley SE4 pottery printmaking ceramics studio workshop",
-      "area": "Brockley",
-      "found": 0
+     "date": "2027-01-28",
+     "startTime": "19:30"
     },
     {
-      "query": "Catford SE6 weaving natural dye textile workshop",
-      "area": "Catford",
-      "found": 0
+     "date": "2027-01-29",
+     "startTime": "19:30"
     },
     {
-      "query": "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Lordship Lane shop studio craft workshop evening ceramics embroidery",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "Peckham printmaking risograph letterpress etching beginners",
-      "area": "Peckham",
-      "found": 0
-    },
-    {
-      "query": "spoon carving basketry willow weaving Sydenham Dulwich Crystal Palace",
-      "area": "Sydenham",
-      "found": 0
-    },
-    {
-      "query": "artist-led drawing walk Deptford Greenwich sketching",
-      "area": "Greenwich",
-      "found": 0
-    },
-    {
-      "query": "visible mending darning sashiko workshop Crystal Palace Honor Oak Brockley Catford",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "Deptford Peckham gallery opening private view artist-run space",
-      "area": "Peckham",
-      "found": 1
-    },
-    {
-      "query": "Catford artist exhibition life drawing print fair",
-      "area": "Catford",
-      "found": 0
-    },
-    {
-      "query": "Lewisham adult learning Brockley Rise Centre jewellery stained glass upholstery taster",
-      "area": "Honor Oak",
-      "found": 5
+     "date": "2027-01-30",
+     "startTime": "19:30"
     }
-  ]
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Crystal Palace Jazz Club: Georgia Mancio",
+   "date": "2027-01-05",
+   "venue": "Hopscotch Taprooms",
+   "area": "Crystal Palace",
+   "category": "Jazz",
+   "description": "Vocalist Georgia Mancio with Dave Ohm, Tom Ollendorff and Sam Burgess in a small whisky bar.",
+   "url": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+   "sourceUrl": "https://ma.to/event/crystal-palace-jazz-club-05-jan-2027-1",
+   "price": "£25",
+   "note": "Doors 7pm. Bar venue; age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "20:00"
+  },
+  {
+   "title": "Tuning in to the music of the cosmos",
+   "date": "2027-01-12",
+   "venue": "National Maritime Museum",
+   "area": "Greenwich",
+   "category": "Music",
+   "description": "Milton Mermikides on music and astronomy, with new music made from John Flamsteed's observations.",
+   "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+   "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-special-talk-tuning-music-cosmos",
+   "price": "£15 guests / £12 RMG members",
+   "note": "Flamsteed members' event: other prices are for their guests and Royal Museums Greenwich members. Age guidance not stated.",
+   "verifiedAt": "2026-12-25",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:15"
+  },
+  {
+   "title": "New Lands: Frank Lloyd Wleft + minesafe",
+   "date": "2027-01-12",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Experimental double bill in the community-owned pub's panelled ballroom.",
+   "url": "https://www.ivyhousenunhead.com/whats-on",
+   "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+   "price": "£7",
+   "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:30"
+  },
+  {
+   "title": "London Short Film Festival: Strange Beasts and Unwanted Visitors",
+   "date": "2027-01-25",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Film",
+   "description": "Folk-horror shorts with wyrms, the Black Dog, bog bodies and Goblin Market, plus a South East London Folklore Society talk.",
+   "url": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
+   "sourceUrl": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
+   "price": "Pay what you can",
+   "note": "The festival says pay what you can; the pub's programme says £11.50. Contains graphic violence and animal cruelty. Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:00"
+  },
+  {
+   "title": "The Ivy House Book Fair",
+   "date": "2027-01-23",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Oddities",
+   "description": "A free book fair inside London's first community-owned pub.",
+   "url": "https://www.ivyhousenunhead.com/whats-on",
+   "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+   "price": "Free",
+   "note": "Listed on the venue programme; no separate event page found.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "12:00"
+  },
+  {
+   "title": "January Jumpstart",
+   "date": "2027-01-09",
+   "venue": "Jack Studio Theatre",
+   "area": "Crofton Park",
+   "category": "Theatre",
+   "description": "New theatre and spoken word by emerging South London artists, with guests and a few open mic slots.",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/january-jump-start/",
+   "price": "£8",
+   "note": "16+. Strong language and adult themes. Box office opens 7.20pm; no latecomers.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 16,
+   "startTime": "19:30"
+  },
+  {
+   "title": "Till the Stars Come Down",
+   "date": "2027-01-11",
+   "venue": "South London Theatre",
+   "area": "West Norwood",
+   "category": "Theatre",
+   "description": "Beth Steel's family drama of a chaotic wedding in a former mining town, staged in a Victorian fire station.",
+   "url": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
+   "sourceUrl": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
+   "price": "Check organiser",
+   "note": "Listed as 11 to 16 January at 8pm; confirm your date when booking. Age guidance not stated.",
+   "verifiedAt": "2026-12-28",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "endDate": "2027-01-16",
+   "startTime": "20:00",
+   "endTime": "22:15"
+  },
+  {
+   "title": "Southside Players: Shakespeare in Love",
+   "date": "2027-01-20",
+   "venue": "South London Theatre",
+   "area": "West Norwood",
+   "category": "Theatre",
+   "description": "A blocked young Will Shakespeare, a disguise and a forbidden romance, played in a Victorian fire station.",
+   "url": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
+   "sourceUrl": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
+   "price": "£17 / £15 concessions",
+   "note": "11+. 2 hours 15 minutes with interval. Saturday starts at 6pm.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": true,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 11,
+   "sessions": [
+    {
+     "date": "2027-01-20",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-21",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-22",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-23",
+     "startTime": "18:00"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Legacy of Qawwali feat. Chand Ali Khan",
+   "date": "2027-01-16",
+   "venue": "Greenwich Theatre",
+   "area": "Greenwich",
+   "category": "Music",
+   "description": "Live Qawwali in tribute to Nusrat Fateh Ali Khan, thirty years after his death.",
+   "url": "https://greenwichtheatre.org.uk/events/legacy-of-qawwali-feat-chand-ali-khan/",
+   "sourceUrl": "https://greenwichtheatre.org.uk/events/legacy-of-qawwali-feat-chand-ali-khan/",
+   "price": "Check organiser",
+   "note": "12+. About 2 hours 45 minutes. The theatre says its auditorium lift is out of order.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": true,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 12,
+   "startTime": "19:00"
+  },
+  {
+   "title": "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+   "date": "2027-01-20",
+   "venue": "Blackheath Halls",
+   "area": "Blackheath",
+   "category": "Jazz",
+   "description": "Two conservatoire big bands in one evening, directed by Winston Rollins and Calum Gourlay.",
+   "url": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
+   "sourceUrl": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
+   "price": "£10 / £5",
+   "note": "Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:00"
+  },
+  {
+   "title": "Carducci String Quartet",
+   "date": "2027-01-29",
+   "venue": "St Alfege Church",
+   "area": "Greenwich",
+   "category": "Music",
+   "description": "A free afternoon concert by Trinity Laban's ensemble in residence in Hawksmoor's Greenwich church.",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concert-carducci-string-quartet/",
+   "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concert-carducci-string-quartet/",
+   "price": "Free",
+   "note": "No ticket required. Listed as a lunchtime concert but starts at 3pm. Age guidance not stated.",
+   "verifiedAt": "2026-12-25",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "15:00"
+  },
+  {
+   "title": "BA3 Contemporary Dance: Choreography Show",
+   "date": "2027-01-19",
+   "venue": "Laban Theatre",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "Original choreography by final-year dance students, an early look at new makers.",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
+   "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
+   "price": "£10 / £5 concessions",
+   "note": "Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:30"
+  },
+  {
+   "title": "The Goose Is Out! Blues Night",
+   "date": "2027-01-29",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Blues from Alan Glen & Dave Peabody, Fran McGillivray & Mike Burke, and Simon Prager & Wendy Lanchin.",
+   "url": "https://wegottickets.com/f/29069",
+   "sourceUrl": "https://wegottickets.com/f/29069",
+   "price": "£13.20 online / £14 on the door",
+   "note": "18+. Doors 7pm. Cash or bank transfer only on the door.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 18,
+   "startTime": "20:00",
+   "endTime": "23:00"
+  },
+  {
+   "title": "New Lands: Will Rowland + Tape Dispenser",
+   "date": "2027-01-26",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Another experimental double bill in the community-owned pub's New Lands series.",
+   "url": "https://www.ivyhousenunhead.com/whats-on",
+   "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
+   "price": "£7",
+   "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "19:30"
+  },
+  {
+   "title": "Court Connections: Madera",
+   "date": "2027-01-24",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Music",
+   "description": "Baroque flute and recorder duets, from grand court music to intimate pieces, in a Georgian house.",
+   "url": "https://www.bellhouse.co.uk/events/2027/01/24/court-connections",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/24/court-connections",
+   "price": "£18.60",
+   "note": "Age guidance not stated.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "15:00",
+   "endTime": "17:00"
+  },
+  {
+   "title": "Visible Stitches bookbinding workshop",
+   "date": "2027-01-22",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Bind one or two sketchbooks with decorative exposed stitching in the basement bindery.",
+   "url": "https://www.bellhouse.co.uk/events/2027/01/22/bookbinding",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/22/bookbinding",
+   "price": "£80.60",
+   "note": "Not suitable for under-16s. Only four places. No wheelchair access.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 16,
+   "startTime": "10:00",
+   "endTime": "16:30"
+  },
+  {
+   "title": "Introductory Lino workshop",
+   "date": "2027-01-13",
+   "venue": "Bell House",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Carve a lino plate and print it on vintage presses with local printmaker Sarah.",
+   "url": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
+   "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/13/introductory-lino-workshop",
+   "price": "£50.60",
+   "note": "Not suitable for under-16s. Afternoons on 13 and 20 January, evening on 27 January.",
+   "verifiedAt": "2026-12-27",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 16,
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "startTime": "14:00",
+     "endTime": "16:30"
+    },
+    {
+     "date": "2027-01-20",
+     "startTime": "14:00",
+     "endTime": "16:30"
+    },
+    {
+     "date": "2027-01-27",
+     "startTime": "18:00",
+     "endTime": "20:30"
+    }
+   ]
+  },
+  {
+   "title": "Hokusai and the Art of Transformation",
+   "date": "2027-01-14",
+   "venue": "Dulwich Picture Gallery",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Dr Ellis Tinios on the influences behind Hokusai's late book illustrations.",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
+   "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-and-the-art-of-transformation/",
+   "price": "£35 / £30 concessions",
+   "note": "Lunchtime lecture. Age guidance not stated. The Hokusai exhibition itself is marked sold out.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "startTime": "12:30",
+   "endTime": "13:30"
+  },
+  {
+   "title": "Ikebana Flower Arranging Inspired by Hokusai",
+   "date": "2027-01-16",
+   "venue": "Dulwich Picture Gallery",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Learn Japanese flower arranging with the gallery's Head Gardener, using seasonal materials.",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/ikebana-flower-arranging-inspired-by-hokusai/",
+   "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/ikebana-flower-arranging-inspired-by-hokusai/",
+   "price": "£70 / £65 concessions",
+   "note": "For adults of all abilities. Materials provided.",
+   "verifiedAt": "2026-12-27",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 18,
+   "startTime": "12:00",
+   "endTime": "14:00"
+  },
+  {
+   "title": "2000 Clouds: Luke Chin-Joseph",
+   "date": "2027-01-22",
+   "venue": "Camberwell Space",
+   "area": "Camberwell",
+   "category": "Art",
+   "description": "Delicately balanced sculptures made from found objects by the 2025 Vanguard Prize winner.",
+   "url": "https://www.arts.ac.uk/whats-on/2000-clouds-luke-chin-joseph",
+   "sourceUrl": "https://www.arts.ac.uk/whats-on/2000-clouds-luke-chin-joseph",
+   "price": "Check organiser",
+   "note": "Thursday to Saturday, 11am to 4pm. Free opening on 21 January, 6pm to 8.30pm, must be booked. Age guidance not stated.",
+   "verifiedAt": "2026-12-23",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "endDate": "2027-04-09",
+   "openDays": [
+    4,
+    5,
+    6
+   ],
+   "startTime": "11:00",
+   "endTime": "16:00"
+  },
+  {
+   "title": "Deptford Scratch: In Conversation",
+   "date": "2027-01-14",
+   "venue": "Deptford Lounge",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "Talk by Selorm Adonu, creative conversation and informal networking for people making new work.",
+   "url": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
+   "sourceUrl": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
+   "price": "Pay what you decide",
+   "note": "16+. Two hours.",
+   "verifiedAt": "2026-12-28",
+   "hiddenGem": true,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "minAge": 16,
+   "startTime": "19:00",
+   "endTime": "21:00"
+  },
+  {
+   "title": "Roller Disco",
+   "date": "2027-01-21",
+   "venue": "Deptford Lounge",
+   "area": "Deptford",
+   "category": "Oddities",
+   "description": "An alcohol-free indoor roller disco with lights and a disco playlist in the library building.",
+   "url": "https://www.thealbany.org.uk/events/dl-roller-disco-2",
+   "sourceUrl": "https://www.thealbany.org.uk/events/dl-roller-disco-2",
+   "price": "Pay what you decide",
+   "note": "All ages; under-16s need an adult. Bring your own skates. Last entry 8pm.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": true,
+   "featured": false,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "sessions": [
+    {
+     "date": "2027-01-21",
+     "startTime": "18:00",
+     "endTime": "21:00"
+    },
+    {
+     "date": "2027-02-25",
+     "startTime": "18:00",
+     "endTime": "21:00"
+    },
+    {
+     "date": "2027-03-18",
+     "startTime": "18:00",
+     "endTime": "21:00"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Open Season 2027",
+   "date": "2027-01-30",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Theatre",
+   "description": "New theatre, music and art inspired by works coming out of copyright in 2027.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/open-season-2027",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/open-season-2027",
+   "price": "Check organiser",
+   "note": "Start time and age guidance not stated on the event page.",
+   "verifiedAt": "2026-12-28",
+   "hiddenGem": true,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category"
+  },
+  {
+   "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
+   "date": "2026-11-03",
+   "venue": "Dulwich Picture Gallery",
+   "area": "Dulwich",
+   "category": "Art",
+   "description": "Illustrations from the acclaimed artist and author, displayed throughout winter.",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "price": "Included with gallery admission",
+   "note": "Tuesday to Sunday, 9.30am to 5pm, plus Mondays 4 and 11 January. Open until 7pm on 7, 8, 9 and 15 January.",
+   "verifiedAt": "2026-12-26",
+   "hiddenGem": false,
+   "featured": false,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "endDate": "2027-02-07",
+   "openDays": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "extraOpenDates": [
+    "2027-01-04",
+    "2027-01-11"
+   ]
+  },
+  {
+   "title": "Anselm Kiefer: the power of materials",
+   "date": "2027-01-23",
+   "venue": "Brockley Rise Centre",
+   "area": "Honor Oak",
+   "category": "Art",
+   "description": "A one-day painting class on Kiefer's thick, layered surfaces, trying different materials in a picture of your own.",
+   "url": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
+   "sourceUrl": "https://all.org.uk/courses/drawing-painting-and-watercolour-one-day-and-taster-courses/",
+   "price": "£48.75 / £28.75 reduced",
+   "note": "Adult learning course APP0195BR. Minimum age and remaining places not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": true,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "10:00",
+   "endTime": "15:30"
+  },
+  {
+   "title": "New Year throwing intensive",
+   "date": "2027-01-06",
+   "venue": "Brockley Rise Centre",
+   "area": "Honor Oak",
+   "category": "Art",
+   "description": "Two full days at the potter's wheel, from preparing clay to cylinders and bowls, in a group of up to eight.",
+   "url": "https://all.org.uk/courses/pottery/",
+   "sourceUrl": "https://all.org.uk/courses/pottery/",
+   "price": "£132 for both days",
+   "note": "One course over two days, for all levels. Course APP068SBR. Minimum age and remaining places not stated.",
+   "verifiedAt": "2026-12-26",
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "startTime": "09:00",
+     "endTime": "16:00"
+    },
+    {
+     "date": "2027-01-07",
+     "startTime": "09:00",
+     "endTime": "16:00"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Getting started with a first upholstery project",
+   "date": "2027-01-14",
+   "venue": "Granville Park Adult Education Centre",
+   "area": "Lewisham",
+   "category": "Art",
+   "description": "A free hour with upholsterer Stephanie Boissonnet: choose a sensible first project and try some beginner techniques.",
+   "url": "https://all.org.uk/courses/upholstery/",
+   "sourceUrl": "https://all.org.uk/courses/upholstery/",
+   "price": "Free",
+   "note": "Adult learning taster; enrol first. Minimum age and remaining places not stated.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "18:45",
+   "endTime": "19:45"
+  },
+  {
+   "title": "Glass engraving: essential skills and techniques",
+   "date": "2027-01-26",
+   "venue": "Granville Park Adult Education Centre",
+   "area": "Lewisham",
+   "category": "Art",
+   "description": "Learn engraving strokes, shading and texture, then finish a piece of engraved glass. For beginners.",
+   "url": "https://all.org.uk/courses/glasswork/",
+   "sourceUrl": "https://all.org.uk/courses/glasswork/",
+   "price": "£157.50 / £97.50 reduced",
+   "note": "Six-week Tuesday course ending 9 March, not a one-off. Course DMF1130GR. Minimum age and remaining places not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "19:00",
+   "endTime": "21:30"
+  },
+  {
+   "title": "Kiln forming glass for beginners",
+   "date": "2027-01-28",
+   "venue": "Granville Park Adult Education Centre",
+   "area": "Lewisham",
+   "category": "Art",
+   "description": "Shape and colour float glass with heat, gravity and moulds, making something sculptural or useful.",
+   "url": "https://all.org.uk/courses/glasswork/",
+   "sourceUrl": "https://all.org.uk/courses/glasswork/",
+   "price": "£165 / £105 reduced",
+   "note": "Six-week Thursday course ending 11 March, not a one-off. Course DMF1129GR. Minimum age and remaining places not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "19:00",
+   "endTime": "21:30"
+  },
+  {
+   "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
+   "date": "2026-11-26",
+   "venue": "Hannah Barry Gallery",
+   "area": "Peckham",
+   "category": "Art",
+   "description": "Two artists pass folded paper back and forth to draw surreal bodies, shown with long painted textiles.",
+   "url": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+   "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+   "price": "Check organiser",
+   "note": "Closed for the holidays until 6 January, then Wednesday to Saturday, 11am to 6pm. Some drawings include nudity. Age guidance not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "endDate": "2027-01-23",
+   "openDays": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "closedDates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05"
+   ],
+   "startTime": "11:00",
+   "endTime": "18:00"
+  },
+  {
+   "title": "Pace and Degrees of Differentiation",
+   "date": "2027-01-21",
+   "venue": "APT Gallery",
+   "area": "Deptford",
+   "category": "Art",
+   "description": "Nine artists make the case for working slowly, through preparation, technique and experiments with materials.",
+   "url": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
+   "sourceUrl": "https://aptstudios.org/20262027paceanddegreesofdifferentation",
+   "price": "Check organiser",
+   "note": "Opening on 21 January, 6pm to 8pm, then Thursday to Sunday, 12pm to 5pm. Age guidance not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessions": [
+    {
+     "date": "2027-01-21",
+     "startTime": "18:00",
+     "endTime": "20:00"
+    },
+    {
+     "date": "2027-01-22",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-23",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-24",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-28",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-29",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-30",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    },
+    {
+     "date": "2027-01-31",
+     "startTime": "12:00",
+     "endTime": "17:00"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Beginners' Screen Printing Workshop",
+   "date": "2027-01-23",
+   "venue": "Beker Studio",
+   "area": "Brockley",
+   "category": "Art",
+   "description": "A full day learning to screen print in a Brockley mews studio, with no more than six people.",
+   "url": "https://www.beker-studio.com/Workshops",
+   "sourceUrl": "https://www.beker-studio.com/Workshops",
+   "price": "£88",
+   "note": "16+. Runs one Saturday a month. Materials included. Remaining places not stated.",
+   "verifiedAt": "2026-12-27",
+   "featured": false,
+   "family": false,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "minAge": 16,
+   "recurring": true,
+   "sessions": [
+    {
+     "date": "2027-01-23",
+     "startTime": "10:00",
+     "endTime": "18:00"
+    },
+    {
+     "date": "2027-02-13",
+     "startTime": "10:00",
+     "endTime": "18:00"
+    }
+   ]
+  },
+  {
+   "title": "3 Minutes Inside My Brain",
+   "date": "2027-02-02",
+   "venue": "Jack Studio Theatre",
+   "area": "Crofton Park",
+   "category": "Theatre",
+   "description": "Jennifer Jordan shrinks the audience for a comedy sci-fi tour of her own brain, with facts, puppets and a ball pit.",
+   "url": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+   "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+   "price": "£17 / £15",
+   "note": "16+. 60 minutes. Semi-nudity, flashing lights, mild gore and themes of anxiety. Joining in is optional.",
+   "verifiedAt": "2026-12-28",
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "minAge": 16,
+   "sessions": [
+    {
+     "date": "2027-02-02",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-03",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-04",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-05",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-06",
+     "startTime": "19:30"
+    }
+   ]
+  },
+  {
+   "title": "The Ballad of Cailleach",
+   "date": "2027-01-29",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Music",
+   "description": "Erinn McDonnell's Irish folk musical: a young woman and her family face a harsh winter, and the fae, in 1920s Roscommon.",
+   "url": "https://www.eventbrite.co.uk/e/the-ballad-of-cailleach-winter-run-opening-night-tickets-2007432615993",
+   "sourceUrl": "https://www.eventbrite.co.uk/e/the-ballad-of-cailleach-winter-run-opening-night-tickets-2007432615993",
+   "price": "Check organiser",
+   "note": "All ages. One night here before the show moves to the Union Theatre in Southwark. Doors 6.30pm.",
+   "verifiedAt": "2026-12-28",
+   "featured": true,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "19:00",
+   "endTime": "21:30"
+  },
+  {
+   "title": "Meteor, Incoming!",
+   "date": "2027-01-05",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Comedy",
+   "description": "Four actors play 20 characters in a farce about a fan mistaken for his hero at a small-town Comic Con.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/meteor-incoming",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/meteor-incoming",
+   "price": "£17 / £14.50",
+   "note": "14+. Strong language, sexual references and drug use. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "minAge": 14,
+   "sessions": [
+    {
+     "date": "2027-01-05"
+    },
+    {
+     "date": "2027-01-06"
+    },
+    {
+     "date": "2027-01-07"
+    },
+    {
+     "date": "2027-01-08"
+    },
+    {
+     "date": "2027-01-09"
+    }
+   ]
+  },
+  {
+   "title": "Dead End",
+   "date": "2027-01-12",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Comedy",
+   "description": "A zombie farce: a divorcing couple clearing out a country cottage must team up when a flesh-eating virus breaks out.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/dead-end",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/dead-end",
+   "price": "Check organiser",
+   "note": "Age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2027-01-12"
+    },
+    {
+     "date": "2027-01-13"
+    },
+    {
+     "date": "2027-01-14"
+    },
+    {
+     "date": "2027-01-15"
+    },
+    {
+     "date": "2027-01-16"
+    }
+   ]
+  },
+  {
+   "title": "Four's A Party",
+   "date": "2027-01-19",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Theatre",
+   "description": "Handwritten Theatre's comedy-drama about two exes, an old friend and a Tinder date in one flat.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+   "price": "Check organiser",
+   "note": "Adult subject matter; age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2027-01-19"
+    },
+    {
+     "date": "2027-01-20"
+    },
+    {
+     "date": "2027-01-21"
+    },
+    {
+     "date": "2027-01-22"
+    },
+    {
+     "date": "2027-01-23"
+    }
+   ]
+  },
+  {
+   "title": "Ages Of The Moon",
+   "date": "2027-02-02",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Theatre",
+   "description": "Sam Shepard's two-hander: old friends reunite and their memories turn into a comic standoff with a shotgun.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/ages-of-the-moon",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/ages-of-the-moon",
+   "price": "Check organiser",
+   "note": "Age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2027-02-02"
+    },
+    {
+     "date": "2027-02-03"
+    },
+    {
+     "date": "2027-02-04"
+    },
+    {
+     "date": "2027-02-05"
+    }
+   ]
+  },
+  {
+   "title": "The Big Cheese",
+   "date": "2026-12-29",
+   "venue": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "category": "Comedy",
+   "description": "A failed artist living with her mother gets a trial shift at a posh cheese shop, and the day spirals into farce.",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+   "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+   "price": "Check organiser",
+   "note": "Returns after Lambeth Fringe. Themes include alcoholism. Start times and age guidance not stated on the theatre's page.",
+   "verifiedAt": "2026-12-22",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2026-12-29"
+    },
+    {
+     "date": "2026-12-30"
+    },
+    {
+     "date": "2027-01-31"
+    }
+   ]
+  },
+  {
+   "title": "Love and Information (Youth Show)",
+   "date": "2027-02-03",
+   "venue": "South London Theatre",
+   "area": "West Norwood",
+   "category": "Theatre",
+   "description": "Three youth theatre casts take turns at Caryl Churchill's quick-fire play of more than a hundred characters.",
+   "url": "https://www.southlondontheatre.co.uk/event/love-and-information-youth-show/",
+   "sourceUrl": "https://www.southlondontheatre.co.uk/event/love-and-information-youth-show/",
+   "price": "Check organiser",
+   "note": "Each cast has its own ticket link. Age guidance not stated.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2027-02-03",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-04",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-05",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-06",
+     "startTime": "14:30"
+    },
+    {
+     "date": "2027-02-06",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-10",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-11",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-12",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-02-13",
+     "startTime": "14:30"
+    },
+    {
+     "date": "2027-02-13",
+     "startTime": "19:30"
+    }
+   ]
+  },
+  {
+   "title": "South London Theatre Open Evening",
+   "date": "2027-01-06",
+   "venue": "South London Theatre",
+   "area": "West Norwood",
+   "category": "Theatre",
+   "description": "Tour a theatre in a former fire station and find out how to act, direct, build, light or run the bar there.",
+   "url": "https://www.southlondontheatre.co.uk/event/open-evening-january-2027/",
+   "sourceUrl": "https://www.southlondontheatre.co.uk/event/open-evening-january-2027/",
+   "price": "Check organiser",
+   "note": "18+. No booking; arrive between 7.45pm and 8pm for the tour.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "19:45",
+   "endTime": "22:00",
+   "minAge": 18
+  },
+  {
+   "title": "Just Write It!",
+   "date": "2027-01-25",
+   "venue": "Deptford Lounge",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "A monthly writing group led by Ella Dorman-Gajic: an hour on your own project, then an hour of sharing and feedback.",
+   "url": "https://www.thealbany.org.uk/events/just-write-it-26",
+   "sourceUrl": "https://www.thealbany.org.uk/events/just-write-it-26",
+   "price": "Pay what you decide, £3 to £10",
+   "note": "16+.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "18:30",
+   "endTime": "20:30",
+   "minAge": 16,
+   "recurring": true
+  },
+  {
+   "title": "An Audience with Christopher Biggins",
+   "date": "2027-01-18",
+   "venue": "Greenwich Theatre",
+   "area": "Greenwich",
+   "category": "Theatre",
+   "description": "Showbusiness stories from a long career, then a live Q&A with the audience.",
+   "url": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+   "sourceUrl": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+   "price": "Check organiser",
+   "note": "12+. No step-free access to the main house while the lift is out of order.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "19:30",
+   "minAge": 12
+  },
+  {
+   "title": "Robyn Hood",
+   "date": "2026-12-28",
+   "venue": "Bridge House Theatre",
+   "area": "Crystal Palace",
+   "category": "Theatre",
+   "description": "A home-made pub-theatre panto in Penge: Robyn, Maid Marian and Freya Tuck take on the Sheriff and Derek From Finance.",
+   "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+   "sourceUrl": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+   "price": "Check organiser",
+   "note": "Family panto with audience participation. Age guidance not stated.",
+   "verifiedAt": "2026-12-28",
+   "featured": false,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "sessionsComplete": true,
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2026-12-29",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2026-12-30",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2027-01-02",
+     "startTime": "15:00"
+    },
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30"
+    },
+    {
+     "date": "2027-01-05",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2027-01-06",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2027-01-07",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2027-01-08",
+     "startTime": "18:30"
+    },
+    {
+     "date": "2027-01-09",
+     "startTime": "18:30"
+    }
+   ]
+  }
+ ],
+ "venues": {
+  "Bell House": {
+   "coordinates": [
+    51.44454,
+    -0.08455
+   ],
+   "address": "Bell House, 27 College Road, London SE21 7BG"
+  },
+  "Hopscotch Taprooms": {
+   "coordinates": [
+    51.41957,
+    -0.08072
+   ],
+   "address": "Hopscotch Taprooms, 54 Westow Hill, London SE19 1RX"
+  },
+  "The Ivy House": {
+   "coordinates": [
+    51.4582,
+    -0.0521
+   ],
+   "address": "The Ivy House, 40 Stuart Road, London SE15 3BE"
+  },
+  "St Alfege Church": {
+   "coordinates": [
+    51.48048,
+    -0.00972
+   ],
+   "address": "St Alfege Church, Greenwich Church Street, London SE10 9BJ"
+  },
+  "Golden Goose Theatre": {
+   "coordinates": [
+    51.47812,
+    -0.10343
+   ],
+   "address": "Golden Goose Theatre, 146 Camberwell New Road, London SE5 0RR"
+  },
+  "Camberwell Space": {
+   "coordinates": [
+    51.47426,
+    -0.08024
+   ],
+   "address": "Camberwell Space, Camberwell College of Arts, 45-65 Peckham Road, London SE5 8UF"
+  },
+  "National Maritime Museum": {
+   "coordinates": [
+    51.48078,
+    -0.00512
+   ],
+   "address": "National Maritime Museum, Romney Road, London SE10 9NF"
+  },
+  "Brockley Rise Centre": {
+   "coordinates": [
+    51.44393,
+    -0.04227
+   ],
+   "address": "Brockley Rise Centre, 2 Brockley Rise, London SE23 1PR"
+  },
+  "Granville Park Adult Education Centre": {
+   "coordinates": [
+    51.46542,
+    -0.0102
+   ],
+   "address": "Granville Park Adult Education Centre, 100 Granville Park, London SE13 7DU"
+  },
+  "Hannah Barry Gallery": {
+   "coordinates": [
+    51.47023,
+    -0.06967
+   ],
+   "address": "Hannah Barry Gallery, 4 Holly Grove, London SE15 5DF",
+   "hours": {
+    "openDays": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "closedDates": [
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-03",
+     "2027-01-04",
+     "2027-01-05"
+    ],
+    "checkedAt": "2026-12-27"
+   }
+  },
+  "APT Gallery": {
+   "coordinates": [
+    51.47688,
+    -0.02158
+   ],
+   "address": "APT Gallery, Harold Wharf, 6 Creekside, London SE8 4SA",
+   "hours": {
+    "openDays": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "checkedAt": "2026-12-27"
+   }
+  },
+  "Beker Studio": {
+   "coordinates": [
+    51.4674,
+    -0.03265
+   ],
+   "address": "Beker Studio, 85 Ashby Mews, London SE4 1TB"
+  },
+  "Bridge House Theatre": {
+   "address": "Bridge House Theatre, 2 High Street, London SE20 8RZ"
+  }
+ },
+ "newSources": [
+  {
+   "name": "Jack Studio Theatre official pages",
+   "area": "Crofton Park",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://brockleyjack.co.uk/"
+  },
+  {
+   "name": "The Ivy House programme",
+   "area": "Nunhead",
+   "worker": "performance",
+   "category": "Music",
+   "url": "https://www.ivyhousenunhead.com/whats-on"
+  },
+  {
+   "name": "Broadway Theatre Catford",
+   "area": "Catford",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://www.broadwaytheatre.org.uk/whats-on"
+  },
+  {
+   "name": "Royal Museums Greenwich programme",
+   "area": "Greenwich",
+   "worker": "heritage",
+   "category": "Heritage",
+   "url": "https://www.rmg.co.uk/whats-on"
+  },
+  {
+   "name": "Theatre Peckham",
+   "area": "Peckham",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://www.theatrepeckham.co.uk/"
+  },
+  {
+   "name": "Golden Goose Theatre",
+   "area": "Camberwell",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://www.goldengoosetheatre.co.uk/whatson"
+  },
+  {
+   "name": "The Albany and Deptford Lounge",
+   "area": "Deptford",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://www.thealbany.org.uk/events"
+  },
+  {
+   "name": "Trinity Laban performances",
+   "area": "Deptford",
+   "worker": "performance",
+   "category": "Music",
+   "url": "https://www.trinitylaban.ac.uk/whats-on-performance"
+  },
+  {
+   "name": "Up the Creek programme",
+   "area": "Greenwich",
+   "worker": "performance",
+   "category": "Comedy",
+   "url": "https://up-the-creek.com/whats-on.php"
+  },
+  {
+   "name": "The Goose Is Out!",
+   "area": "Nunhead",
+   "worker": "performance",
+   "category": "Music",
+   "url": "https://www.wegottickets.com/thegooseisout"
+  },
+  {
+   "name": "London Short Film Festival",
+   "area": "Nunhead",
+   "worker": "performance",
+   "category": "Film",
+   "url": "https://www.shortfilms.org.uk/programme"
+  },
+  {
+   "name": "Bridge House Theatre",
+   "area": "Crystal Palace",
+   "worker": "performance",
+   "category": "Theatre",
+   "url": "https://thebridgehousetheatre.co.uk/current-shows/"
+  },
+  {
+   "name": "Beckenham Comedy Cabaret",
+   "area": "Beckenham",
+   "worker": "performance",
+   "category": "Comedy",
+   "url": "https://www.tickettailor.com/events/beckenhamcomedy"
+  },
+  {
+   "name": "Adult Learning Lewisham",
+   "area": "Honor Oak",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "craft and art courses",
+   "url": "https://all.org.uk/school-of-arts-and-design/"
+  },
+  {
+   "name": "Hannah Barry Gallery",
+   "area": "Peckham",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "contemporary art",
+   "url": "https://hannahbarry.com/"
+  },
+  {
+   "name": "Jeannie Avent Gallery",
+   "area": "East Dulwich",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "artist-hired gallery",
+   "url": "http://www.jeannieavent.com"
+  },
+  {
+   "name": "Thames-Side Studios Gallery",
+   "area": "Greenwich",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "artist studios and gallery",
+   "url": "https://thames-sidestudios.co.uk/exhibitions/forthcoming"
+  },
+  {
+   "name": "Upper Norwood Library Hub",
+   "area": "Crystal Palace",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "life drawing and community workshops",
+   "url": "https://www.tickettailor.com/events/uppernorwoodlibraryhub"
+  },
+  {
+   "name": "APT Gallery",
+   "area": "Deptford",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "artist-run gallery",
+   "url": "https://aptstudios.org/"
+  },
+  {
+   "name": "Brockley Open Studios",
+   "area": "Brockley",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "open studios",
+   "url": "https://brockleyopenstudios.co.uk"
+  },
+  {
+   "name": "Catford Arts Trail",
+   "area": "Catford",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "open studios",
+   "url": "https://www.catfordarts.org/"
+  },
+  {
+   "name": "Dulwich Art Group and School",
+   "area": "East Dulwich",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "life drawing",
+   "url": "https://www.meetup.com/dulwich-art-group/events/"
+  },
+  {
+   "name": "Blackheath Art Society",
+   "area": "Blackheath",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "local artists",
+   "url": "https://blackheathartsociety.org.uk/exhibitions"
+  },
+  {
+   "name": "Lewisham Arthouse",
+   "area": "Lewisham",
+   "worker": "makers",
+   "category": "Art",
+   "specialism": "artist-run gallery",
+   "url": "https://www.lewishamarthouse.org.uk/projectspace"
+  },
+  {
+   "name": "Good Ship Comedy",
+   "area": "Honor Oak",
+   "category": "Comedy",
+   "specialism": "stand-up in pub rooms",
+   "url": "https://wegottickets.com/GoodShipComedy"
+  },
+  {
+   "name": "EDT Comedy",
+   "area": "East Dulwich",
+   "category": "Comedy",
+   "specialism": "stand-up above a pub",
+   "url": "https://www.designmynight.com/london/pubs/east-dulwich-tavern/edt-comedy"
+  },
+  {
+   "name": "Hamlet Comedy",
+   "area": "East Dulwich",
+   "category": "Comedy",
+   "specialism": "stand-up at a football club",
+   "url": "https://www.designmynight.com/london/whats-on/comedy/hamlet-comedy"
+  },
+  {
+   "name": "The Forest Improv Comedy",
+   "area": "Forest Hill",
+   "category": "Comedy",
+   "specialism": "improvised comedy",
+   "url": "https://www.tickettailor.com/events/theforest"
+  },
+  {
+   "name": "Collywobblers Comedy",
+   "area": "Brockley",
+   "category": "Comedy",
+   "specialism": "stand-up in a brewery taproom",
+   "url": "https://wegottickets.com/collycomedy"
+  },
+  {
+   "name": "Sydenham Arts Film Club",
+   "area": "Sydenham",
+   "category": "Film",
+   "specialism": "community cinema",
+   "url": "https://www.sydenhamfilmclub.org/"
+  }
+ ],
+ "withdraw": [
+  {
+   "title": "Hokusai: Thirty-six Views of Mount Fuji",
+   "venue": "Dulwich Picture Gallery",
+   "reason": "marked sold out on the gallery's page; access only through becoming a Friend"
+  },
+  {
+   "title": "Saturday Night Comedy",
+   "venue": "Up the Creek",
+   "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
+  }
+ ],
+ "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January. Twelve new events, mostly small-theatre comedy and drama in Camberwell, West Norwood and Crofton Park. The pub comedy nights in East Dulwich, Honor Oak and Forest Hill have no dated January shows yet.",
+ "scores": [
+  {
+   "title": "Anselm Kiefer: the power of materials",
+   "venue": "Brockley Rise Centre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 1,
+   "why": "A single day given to one painter's thick, layered surfaces.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "New Year throwing intensive",
+   "venue": "Brockley Rise Centre",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "Two consecutive days at the wheel with no more than eight people.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Getting started with a first upholstery project",
+   "venue": "Granville Park Adult Education Centre",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 4,
+   "local": 3,
+   "teens": 1,
+   "why": "A free hour with a working upholsterer to help you pick a first project.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Glass engraving: essential skills and techniques",
+   "venue": "Granville Park Adult Education Centre",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "Glass engraving is rarely taught to beginners, and everyone finishes a piece.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Kiln forming glass for beginners",
+   "venue": "Granville Park Adult Education Centre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "Beginners shape and colour float glass using heat, gravity and moulds.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Triple Socket: Leo Benavides & Ellen Poppy Hill",
+   "venue": "Hannah Barry Gallery",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 2,
+   "local": 3,
+   "teens": 2,
+   "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Pace and Degrees of Differentiation",
+   "venue": "APT Gallery",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 2,
+   "why": "Nine artists argue for slow making as a way of seeing, against fast image culture.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Beginners' Screen Printing Workshop",
+   "venue": "Beker Studio",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 2,
+   "local": 4,
+   "teens": 2,
+   "why": "A full day's printing in a small mews studio, limited to six people.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Ikebana Flower Arranging Inspired by Hokusai",
+   "venue": "Dulwich Picture Gallery",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 0,
+   "why": "The gallery's own Head Gardener teaches Japanese flower arranging with seasonal materials.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Legacy of Qawwali feat. Chand Ali Khan",
+   "venue": "Greenwich Theatre",
+   "originality": 4,
+   "culture": 5,
+   "rarity": 5,
+   "local": 2,
+   "teens": 3,
+   "why": "Live Qawwali in a Greenwich theatre, marking thirty years since Nusrat Fateh Ali Khan died.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "Repair Hub: Electrics and Electronics",
+   "venue": "Bell House",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 2,
+   "local": 4,
+   "teens": 4,
+   "why": "You learn to test and mend your own broken appliance alongside volunteers.",
+   "scoredAt": "2026-12-27"
+  },
+  {
+   "title": "3 Minutes Inside My Brain",
+   "venue": "Jack Studio Theatre",
+   "originality": 4,
+   "culture": 3,
+   "rarity": 3,
+   "local": 3,
+   "teens": 2,
+   "why": "The audience is 'shrunk' for a guided tour of the performer's own brain, with puppets and a ball pit.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "The Ballad of Cailleach",
+   "venue": "Golden Goose Theatre",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 2,
+   "teens": 3,
+   "why": "An original Irish folk musical about the fae, in Camberwell for one night only.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Meteor, Incoming!",
+   "venue": "Golden Goose Theatre",
+   "originality": 3,
+   "culture": 2,
+   "rarity": 3,
+   "local": 2,
+   "teens": 4,
+   "why": "Four actors cover 20 characters in a farce set at a small-town Comic Con.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Dead End",
+   "venue": "Golden Goose Theatre",
+   "originality": 3,
+   "culture": 2,
+   "rarity": 3,
+   "local": 2,
+   "teens": 3,
+   "why": "A divorce comedy that turns into a zombie farce.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Four's A Party",
+   "venue": "Golden Goose Theatre",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 3,
+   "local": 2,
+   "teens": 0,
+   "why": "A comedy-drama about four people whose plans in one flat go awkwardly wrong.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Ages Of The Moon",
+   "venue": "Golden Goose Theatre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 2,
+   "teens": 2,
+   "why": "A rarely staged late Sam Shepard two-hander in a small room.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "The Big Cheese",
+   "venue": "Golden Goose Theatre",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Love and Information (Youth Show)",
+   "venue": "South London Theatre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 4,
+   "teens": 4,
+   "why": "Three local youth casts each perform their own version of Caryl Churchill's play.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "South London Theatre Open Evening",
+   "venue": "South London Theatre",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 3,
+   "local": 5,
+   "teens": 0,
+   "why": "A look round a working theatre in a former fire station, for people who might join it.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Just Write It!",
+   "venue": "Deptford Lounge",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 1,
+   "local": 3,
+   "teens": 1,
+   "why": "Half the evening is writing time and half is feedback from other writers.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "An Audience with Christopher Biggins",
+   "venue": "Greenwich Theatre",
+   "originality": 1,
+   "culture": 2,
+   "rarity": 4,
+   "local": 1,
+   "teens": 1,
+   "why": "The audience's questions make up part of the second half.",
+   "scoredAt": "2026-12-28"
+  },
+  {
+   "title": "Robyn Hood",
+   "venue": "Bridge House Theatre",
+   "originality": 2,
+   "culture": 1,
+   "rarity": 2,
+   "local": 4,
+   "teens": 2,
+   "why": "Written, directed and staged by the pub theatre's own team.",
+   "scoredAt": "2026-12-28"
+  }
+ ],
+ "searches": [
+  {
+   "query": "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "artist-run gallery East Dulwich SE22 exhibition private view",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Brockley SE4 pottery printmaking ceramics studio workshop",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "Catford SE6 weaving natural dye textile workshop",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
+   "area": "Crystal Palace",
+   "found": 0
+  },
+  {
+   "query": "Lordship Lane shop studio craft workshop evening ceramics embroidery",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Peckham printmaking risograph letterpress etching beginners",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "spoon carving basketry willow weaving Sydenham Dulwich Crystal Palace",
+   "area": "Sydenham",
+   "found": 0
+  },
+  {
+   "query": "artist-led drawing walk Deptford Greenwich sketching",
+   "area": "Greenwich",
+   "found": 0
+  },
+  {
+   "query": "visible mending darning sashiko workshop Crystal Palace Honor Oak Brockley Catford",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "Deptford Peckham gallery opening private view artist-run space",
+   "area": "Peckham",
+   "found": 1
+  },
+  {
+   "query": "Catford artist exhibition life drawing print fair",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Lewisham adult learning Brockley Rise Centre jewellery stained glass upholstery taster",
+   "area": "Honor Oak",
+   "found": 5
+  },
+  {
+   "query": "comedy night above pub East Dulwich SE22 work in progress",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Good Ship Comedy The Honor Oak SE23 comedy night",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "Catford scratch night theatre performance",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "puppetry object theatre Brockley Deptford New Cross",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "Forest Hill improv comedy The Signal The Forest dates",
+   "area": "Forest Hill",
+   "found": 0
+  },
+  {
+   "query": "stand-up work in progress tour preview Peckham Camberwell Crystal Palace",
+   "area": "Camberwell",
+   "found": 0
+  },
+  {
+   "query": "live art clown night experimental performance Deptford Peckham",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "Hamlet Comedy Dulwich Hamlet football club Champion Hill",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Bridge House Theatre Penge comedy play",
+   "area": "Crystal Palace",
+   "found": 1
+  },
+  {
+   "query": "Matchstick Piehouse Deptford cabaret theatre",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "Right Track Theatre Golden Goose other shows on the same stage",
+   "area": "Camberwell",
+   "found": 1
+  },
+  {
+   "query": "Brockley SE4 spoken word storytelling fringe theatre",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "community cinema film club Catford Forest Hill Sydenham Deptford",
+   "area": "Sydenham",
+   "found": 0
+  },
+  {
+   "query": "Catford comedy Constitutional Club Fellowship Inn Ninth Life stand-up",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Telegraph Hill Ladywell amateur drama puppet play reading",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "Crystal Palace Subway stand-up comedy festival",
+   "area": "Crystal Palace",
+   "found": 0
+  }
+ ]
 }
