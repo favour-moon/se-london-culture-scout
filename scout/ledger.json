@@ -624,7 +624,7 @@
       "foundBy": "discovery"
     },
     "scout-5707ee8158472933": {
-      "source": null,
+      "source": "Historical Association Beckenham and Bromley",
       "firstSeen": "2026-12-27",
       "checked": "2026-12-28",
       "distinctive": false,
@@ -2653,9 +2653,9 @@
       "specialism": "neighbourhood intelligence",
       "firstSeen": "2026-12-27",
       "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-27",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
