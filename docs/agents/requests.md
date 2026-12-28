@@ -4,6 +4,9 @@ Read [the playbook](README.md) first. Worker name: `claude-requests`. File: `sco
 
 Andy starts this from Mission Control. What they typed says which of these it is. It can be more than one.
 
+**If the first line is "Run the Hyperlocal Scout now.", "Run the Arts & Culture Scout now." or "Run the Quality Auditor now.",** do that
+researcher's whole run instead: follow its own page, use its worker name and write its file, not this one.
+
 Run `python3 scripts/brief.py requests` first, and score what you add.
 
 - **Nothing typed, or "update now":** a quick fresh search across both beats. Look for events in the next 10 days that the

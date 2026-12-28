@@ -40,12 +40,14 @@ gave it the badge. Five of the 18 neighbourhoods had nothing. So:
 | Published and live | Seen on the live site 26 December |
 | Unattended scheduled run | Arts & Culture started by itself at 8:33 on 26 December, added 18 events, removed 2 and published at 8:38 |
 | Features and graphics | The site's browser checks passed on the live site at three widths. Filters, saved events, map pins and banner also checked |
-| Still to see | First scheduled Hyperlocal run (27 December) and Quality Auditor run (28 December) |
+| Seen working | Scheduled Hyperlocal and Arts runs (27 December) and the first audit (28 December): an estimated 75% of its benchmark was already listed |
+| Still to see | A run on Codex, started from Mission Control on the Mac |
 
 ## Costs
 
 No API keys, paid services or metered calls. Runs use Andy's Claude subscription allowance and GitHub Actions on a public
-repository. If the allowance runs out, runs stop until it resets, unless usage credits are turned on in Claude's settings.
+repository. If the allowance runs out, runs wait until it resets, unless usage credits are turned on in Claude's settings.
+Mission Control can run any researcher on Codex instead, on Andy's ChatGPT plan, while the Mac is on.
 
 ## Limits
 

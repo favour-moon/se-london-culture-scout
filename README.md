@@ -11,6 +11,7 @@ Live guide: https://favour-moon.github.io/se-london-culture-scout/
 - `scripts/update_events.py`: crawls eligible sources concurrently using standard Python, obeying robots rules, then merges with inbox and previous catalogue. Validates URLs and dates, excludes expired records, groups explicit performances into one production, preserves reviewed image metadata and saved IDs, and archives finished productions. Unknown multi-day event schedules are not inferred from structured metadata.
 - `scout/inbox/claude-*.json`: Claude's researchers. They push one file to a `claude/` branch, and `.github/workflows/publish-research.yml` checks it, compiles and publishes. Nothing else is taken from that branch.
 - `scout/ledger.json`: what each source, search and audit has produced, lessons, and measures day by day. Written by the compiler (`scripts/learning.py`).
+- `scout/briefs.json`: the next few days' research briefs, for Codex, which can't run the scripts (`docs/agents/search-only.md`). Written by the compiler.
 - `scripts/editorial.py`: how events are scored, ranked and given the hidden gem badge. `scripts/brief.py`: the daily research brief.
 - `scout/inbox/editorial-scores.json`: starting scores and lessons.
 - `scout/venues.json`: map positions and opening `hours`, which apply to every long run at that venue. Researchers can add venues in their own file.

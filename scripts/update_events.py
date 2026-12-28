@@ -293,11 +293,11 @@ def withdrawn(batches):
             if isinstance(w,dict) and w.get("title") and w.get("venue") and w.get("reason"): found[identity(w)]=max(str(b.get("researchedAt","")),found.get(identity(w),""))
     return found
 def research_health(batches,today):
-    last={}
+    last={}; by={b.get("worker"):b["by"] for b in batches if b.get("by") in ("codex","claude")}
     for b in batches:
         try: last[b.get("worker")]=max(day(b["researchedAt"]),last.get(b.get("worker"),dt.date.min))
         except (KeyError,TypeError,ValueError): pass
-    return [{"worker":w,"lastRun":last[w].isoformat() if w in last else None,"overdue":w not in last or (today-last[w]).days>limit} for w,limit in WORKERS.items()]
+    return [{"worker":w,"lastRun":last[w].isoformat() if w in last else None,"by":by.get(w,"claude"),"overdue":w not in last or (today-last[w]).days>limit} for w,limit in WORKERS.items()]
 def all_sources(register,batches):
     """The register plus sources researchers have discovered. New ones are never crawled until reviewed."""
     sources=[dict(s) for s in register]; known={norm(s["name"]) for s in register}
@@ -379,5 +379,7 @@ def main():
     archive["pastEvents"]=sorted(archive_entries.values(),key=lambda e:e.get("date",""),reverse=True)
     write(archive_path,archive)
     write(ROOT/"events.json",output);write(ROOT/"scout/status.json",status);write(ledger_path,ledger)
+    from brief import briefs  # brief.py imports this file
+    write(ROOT/"scout/briefs.json",briefs(today,output["events"],status,ledger,sources,batches))
     print(json.dumps({k:v for k,v in status.items() if k not in ("sources","editorialBatches")},indent=2))
 if __name__=="__main__": main()

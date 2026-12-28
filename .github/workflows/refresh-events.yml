@@ -40,7 +40,7 @@ jobs:
             git reset --hard origin/main
             python scripts/update_events.py
             node scripts/build-static.js
-            git add events.json index.html research-archive.json scout/status.json scout/ledger.json
+            git add events.json index.html research-archive.json scout/status.json scout/ledger.json scout/briefs.json
             if git diff --cached --quiet; then
               echo "No change to publish."
               exit 0
