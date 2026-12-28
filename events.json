@@ -1,7 +1,7 @@
 {
   "issue": "28 December 2026 · SE London Culture Scout",
   "range": "28 December 2026 – 17 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 28 December. 86 unique productions; 15 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 28 December. 90 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "title": "British Wildlife Photography Awards",
@@ -26,11 +26,11 @@
       "hiddenGem": false,
       "editorial": {
         "originality": 2,
-        "culture": 3,
+        "culture": 4,
         "rarity": 1,
         "local": 2,
         "teens": 4,
-        "why": "A national wildlife photography show with categories for young photographers."
+        "why": ""
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
@@ -319,7 +319,7 @@
         "teens": 2,
         "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show."
       },
-      "editorRank": 20,
+      "editorRank": 18,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "openDays": [
@@ -860,18 +860,18 @@
       "venue": "Bridge House Theatre",
       "area": "Crystal Palace",
       "category": "Theatre",
-      "description": "A home-made pub-theatre panto in Penge: Robyn, Maid Marian and Freya Tuck take on the Sheriff and Derek From Finance.",
+      "description": "A comic, musical retelling of the Sherwood Forest story in a small theatre above a Penge pub, billed as a family panto.",
       "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
-      "sourceUrl": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "sourceUrl": "https://thebridgehousetheatre.co.uk/",
       "price": "Check organiser",
-      "note": "Family panto with audience participation. Age guidance not stated.",
+      "note": "Only dates still on sale when checked are listed; 29 and 30 December and 9 January are sold out. Stairs only. Age guidance not stated.",
       "verifiedAt": "2026-12-28",
       "featured": false,
       "family": true,
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "foundBy": "discovery",
+      "foundBy": "audit",
       "sessionsComplete": true,
       "sessions": [
         {
@@ -920,11 +920,11 @@
       "hiddenGem": false,
       "editorial": {
         "originality": 2,
-        "culture": 1,
-        "rarity": 2,
+        "culture": 2,
+        "rarity": 3,
         "local": 4,
-        "teens": 2,
-        "why": "Written, directed and staged by the pub theatre's own team."
+        "teens": 3,
+        "why": ""
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
@@ -1071,7 +1071,7 @@
         "teens": 1,
         "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop."
       },
-      "editorRank": null,
+      "editorRank": 19,
       "addedAt": "2026-12-28",
       "newThisEdition": true
     },
@@ -1250,7 +1250,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-82c13a455460b04f",
-      "editorRank": null,
+      "editorRank": 2,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1465,6 +1465,44 @@
       }
     },
     {
+      "title": "The Victorian Grave: Walking Tour",
+      "venue": "West Norwood Cemetery",
+      "area": "West Norwood",
+      "category": "Heritage",
+      "date": "2027-01-03",
+      "description": "A Friends of West Norwood Cemetery walking tour of its Victorian graves and memorials.",
+      "url": "https://www.eventbrite.co.uk/e/the-victorian-grave-walking-tour-of-west-norwood-cemetery-tickets-2004886356061",
+      "sourceUrl": "https://www.fownc.org.uk/tours/",
+      "price": "£10 donation",
+      "note": "Date and time are from the Friends' own Eventbrite page; price and meeting point are from a listings copy, so confirm when booking. Meet outside the Visitor Centre. Marked as going fast. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00"
+        }
+      ],
+      "source": "Friends of West Norwood Cemetery",
+      "foundBy": "audit",
+      "endDate": "2027-01-03",
+      "id": "scout-b14ae69b6bf59eda",
+      "imageKind": "category",
+      "family": false,
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 2,
+        "local": 5,
+        "teens": 2,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
       "title": "Traditional Irish Music",
       "category": "Music",
       "date": "2027-01-03",
@@ -1588,19 +1626,19 @@
       "area": "Deptford",
       "category": "Art",
       "url": "https://ruby-sheep-5mfk.squarespace.com/events/bobbin-lace-workshop-london-5thjanuary2027",
-      "sourceUrl": "https://ruby-sheep-5mfk.squarespace.com/events/bobbin-lace-workshop-london-5thjanuary2027",
+      "sourceUrl": "https://classbento.co.uk/w/t6fx",
       "description": "Learn traditional lacemaking stitches using bobbins, a pillow and thread; leave with a first piece of lace.",
-      "price": "Check organiser",
+      "price": "£37",
       "hiddenGem": true,
       "featured": true,
       "family": false,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "origin": "editorial",
       "linkStatus": "details",
-      "note": "Check organiser for booking availability; age guidance unknown.",
+      "note": "For beginners; everything is provided. Age guidance not stated.",
       "imageKind": "category",
       "id": "scout-7108ca558d9cd470",
-      "editorRank": 16,
+      "editorRank": 14,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1638,7 +1676,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-87d0ccffbe58d833",
-      "editorRank": 19,
+      "editorRank": 17,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -1823,7 +1861,7 @@
         "teens": 0,
         "why": "A look round a working theatre in a former fire station, for people who might join it."
       },
-      "editorRank": 17,
+      "editorRank": 15,
       "addedAt": "2026-12-28",
       "newThisEdition": true,
       "sessions": [
@@ -1987,6 +2025,45 @@
       }
     },
     {
+      "title": "Dreamweavers: Citadel",
+      "venue": "Jazzlive at the Crypt",
+      "area": "Camberwell",
+      "category": "Jazz",
+      "date": "2027-01-08",
+      "description": "Album launch by a quartet of guitar, piano, bass and drums, mixing jazz with rock, folk, blues and Latin music, in the crypt of St Giles Church.",
+      "url": "https://wegottickets.com/f/33901",
+      "sourceUrl": "https://wegottickets.com/location/802",
+      "price": "£11 / £8.80 students, including booking fee",
+      "note": "18+. The time shown is when doors open.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "20:00"
+        }
+      ],
+      "minAge": 18,
+      "source": "Jazzlive at the Crypt",
+      "foundBy": "audit",
+      "endDate": "2027-01-08",
+      "id": "scout-868a9a1764cf6394",
+      "imageKind": "category",
+      "family": false,
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 4,
+        "rarity": 4,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
       "title": "Japanese stab binding workshop",
       "date": "2027-01-08",
       "venue": "Bell House",
@@ -2103,7 +2180,7 @@
       "sessionsComplete": true,
       "endDate": "2027-01-10",
       "id": "scout-4df8d7b66884b688",
-      "editorRank": 5,
+      "editorRank": 4,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "editorial": {
@@ -2153,6 +2230,45 @@
       }
     },
     {
+      "title": "Ballroom & Latin Jukebox with DJ Charles",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "date": "2027-01-09",
+      "description": "A friendly dance night running since 1995 with a strong LGBTQ+ following: ballroom, tango, salsa, line and sequence dances.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/charles-jukebox-at-the-rivoli-ballroom-8",
+      "sourceUrl": "https://www.rivoliballroom.com/upcoming-events",
+      "price": "From £14.30 advance",
+      "note": "18+. ID may be required. Runs until midnight.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:30",
+          "endTime": "00:00"
+        }
+      ],
+      "minAge": 18,
+      "foundBy": "audit",
+      "endDate": "2027-01-09",
+      "id": "scout-f3cc34e0bfabdbd7",
+      "imageKind": "category",
+      "family": false,
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 2,
+        "local": 5,
+        "teens": 0,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
       "title": "Blackheath Observing Event",
       "date": "2027-01-09",
       "venue": "Blackheath, north of Talbot Place",
@@ -2181,7 +2297,7 @@
         "teens": 5,
         "why": "Amateur astronomers set up telescopes on the open heath at night and share them with anyone who turns up."
       },
-      "editorRank": null,
+      "editorRank": 20,
       "addedAt": "2026-12-28",
       "newThisEdition": true,
       "sessions": [
@@ -2222,7 +2338,7 @@
         "teens": 1,
         "why": "Curators' stories of early Moon maps are followed by real observing through the Royal Observatory's telescopes."
       },
-      "editorRank": 18,
+      "editorRank": 8,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "sessions": [
@@ -2253,7 +2369,7 @@
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
       "id": "scout-89f75286693eac5a",
-      "editorRank": 14,
+      "editorRank": 11,
       "newThisEdition": false,
       "sessions": [
         {
@@ -2292,7 +2408,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-f05b7800061e9f94",
-      "editorRank": 12,
+      "editorRank": 9,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2368,7 +2484,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-d60c392dc9b983c0",
-      "editorRank": 2,
+      "editorRank": 1,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2445,7 +2561,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-6df84fdeac6aa5bc",
-      "editorRank": 13,
+      "editorRank": 10,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2490,17 +2606,17 @@
       "endDate": "2027-01-10",
       "id": "scout-0ff98b6bbac92eed",
       "imageKind": "category",
-      "hiddenGem": true,
-      "editorRank": 9,
+      "hiddenGem": false,
+      "editorRank": 12,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "editorial": {
-        "originality": 4,
+        "originality": 3,
         "culture": 3,
         "rarity": 4,
         "local": 3,
         "teens": 0,
-        "why": "A one-night mix of character comedy, sketch and drag in a Peckham community arts space, only its second edition."
+        "why": "A mixed comedy and drag bill: lively, but not unusual for Peckham."
       }
     },
     {
@@ -2575,7 +2691,7 @@
         "teens": 0,
         "why": "A one-night dress-up party to save a New Cross costume studio that may close."
       },
-      "editorRank": 8,
+      "editorRank": 7,
       "addedAt": "2026-12-26",
       "newThisEdition": false
     },
@@ -2721,7 +2837,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-3934332f968c9a17",
-      "editorRank": 6,
+      "editorRank": 5,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2915,14 +3031,14 @@
       "price": "£15 guests / £12 RMG members",
       "note": "Flamsteed members' event: the prices are for their guests and for Royal Museums Greenwich members. Others must join first. Age guidance not stated.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": false,
       "family": false,
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-b8cc0cd46e6cf133",
-      "editorRank": 4,
+      "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2933,12 +3049,12 @@
       ],
       "endDate": "2027-01-12",
       "editorial": {
-        "originality": 4,
-        "culture": 5,
-        "rarity": 5,
+        "originality": 3,
+        "culture": 4,
+        "rarity": 3,
         "local": 3,
-        "teens": 3,
-        "why": "A composer turns John Flamsteed's Greenwich star observations into new music, for one evening."
+        "teens": 2,
+        "why": "A strong subject, but the organiser limits it to Flamsteed and museum members and their guests."
       }
     },
     {
@@ -3257,7 +3373,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-9a6efe0a198b9e09",
-      "editorRank": 1,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -3268,12 +3384,12 @@
       ],
       "endDate": "2027-01-13",
       "editorial": {
-        "originality": 5,
+        "originality": 4,
         "culture": 4,
-        "rarity": 4,
+        "rarity": 3,
         "local": 5,
         "teens": 4,
-        "why": "You take the water samples yourself in Deptford Creek, as part of a real community science survey."
+        "why": "You sample the water and wildlife of Deptford Creek yourself, as part of a regular community science programme."
       }
     },
     {
@@ -3327,14 +3443,14 @@
       "price": "£16 / £12 members",
       "note": "Designed for adults, but younger enthusiasts are welcome. Two hours including tea or coffee.",
       "verifiedAt": "2026-12-25",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": false,
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-0b5e7749fbe60ed6",
-      "editorRank": 7,
+      "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -3346,12 +3462,12 @@
       ],
       "endDate": "2027-01-14",
       "editorial": {
-        "originality": 4,
+        "originality": 3,
         "culture": 5,
-        "rarity": 4,
+        "rarity": 2,
         "local": 3,
-        "teens": 3,
-        "why": "Access to a working museum store that is normally closed, with the conservators who look after it."
+        "teens": 2,
+        "why": "The organiser runs this on the second and fourth Thursday of most months, so it isn't rare."
       }
     },
     {
@@ -3579,7 +3695,7 @@
         "teens": 2,
         "why": "A guided walk through the grounds of the working Bethlem Royal Hospital that asks what was there before it arrived in 1930."
       },
-      "editorRank": 15,
+      "editorRank": 13,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "sessions": [
@@ -3592,25 +3708,65 @@
       "endDate": "2027-01-16"
     },
     {
+      "title": "Bugaloo Social Club with Our Latin Thing",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "date": "2027-01-16",
+      "description": "Boogaloo, Latin jazz, funk and salsa played on vinyl by DJ Pacheco and DJ Dani, with live percussion.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/bugaloo-social-club-at-the-rivoli",
+      "sourceUrl": "https://www.rivoliballroom.com/upcoming-events",
+      "price": "£11 advance",
+      "note": "18+. ID may be required. Runs until 1am.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "20:00",
+          "endTime": "01:00"
+        }
+      ],
+      "minAge": 18,
+      "foundBy": "audit",
+      "endDate": "2027-01-16",
+      "id": "scout-38e55052703c711a",
+      "imageKind": "category",
+      "family": false,
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 3,
+        "local": 4,
+        "teens": 0,
+        "why": ""
+      },
+      "editorRank": 16,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
       "title": "Exploring the Victorian Way of Death",
       "category": "Heritage",
       "date": "2027-01-16",
       "sessions": [
         {
-          "date": "2027-01-16"
+          "date": "2027-01-16",
+          "startTime": "11:00"
         }
       ],
       "price": "£10 donation",
-      "url": "https://www.fownc.org.uk/tours/",
+      "url": "https://www.eventbrite.co.uk/e/exploring-the-victorian-way-of-death-at-west-norwood-cemetery-tickets-2006837097782",
       "sourceUrl": "https://www.fownc.org.uk/tours/",
       "description": "Funeral mutes, ostrich plumes and the language of flowers: a guided cemetery tour that usually includes St Stephen's Chapel.",
       "venue": "West Norwood Cemetery",
       "area": "West Norwood",
-      "linkStatus": "programme",
-      "verifiedAt": "2026-12-26",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
       "foundBy": "discovery",
       "family": false,
-      "note": "Held on the third Saturday of each month. Start time and age guidance not stated; confirm the date and time when booking.",
+      "note": "Starts promptly. Meet under the main arched entrance off Norwood Road. Book each place separately. Age guidance not stated.",
       "recurring": true,
       "endDate": "2027-01-16",
       "id": "scout-34dc1d100b027042",
@@ -3680,7 +3836,7 @@
       "price": "Check organiser",
       "note": "12+. About 2 hours 45 minutes. The theatre says its auditorium lift is out of order.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": true,
+      "hiddenGem": false,
       "featured": true,
       "family": true,
       "linkStatus": "details",
@@ -3688,7 +3844,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-1f92d7c9b62c01d6",
-      "editorRank": 11,
+      "editorRank": null,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "sessions": [
@@ -3699,12 +3855,12 @@
       ],
       "endDate": "2027-01-16",
       "editorial": {
-        "originality": 4,
+        "originality": 3,
         "culture": 5,
-        "rarity": 5,
+        "rarity": 3,
         "local": 2,
         "teens": 3,
-        "why": "Live Qawwali in a Greenwich theatre, marking thirty years since Nusrat Fateh Ali Khan died."
+        "why": "Strong music, but the organiser describes it as a date on a UK tour."
       }
     },
     {
@@ -3932,7 +4088,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-03b2ad91c4587088",
-      "editorRank": 10,
+      "editorRank": 6,
       "addedAt": "2026-12-28",
       "newThisEdition": true,
       "sessions": [
@@ -3948,7 +4104,7 @@
         "rarity": 4,
         "local": 5,
         "teens": 3,
-        "why": "A themed tour that decodes the symbols carved on Nunhead's Victorian graves."
+        "why": ""
       }
     }
   ],
@@ -4566,30 +4722,44 @@
         -0.05216
       ],
       "address": "Dacres Wood Nature Reserve, Honeyfield Mews, off Dacres Road, London SE23 2NH"
+    },
+    "The Rivoli Ballroom": {
+      "coordinates": [
+        51.45533,
+        -0.03738
+      ],
+      "address": "The Rivoli Ballroom, 350 Brockley Road, London SE4 2BY"
+    },
+    "Bridge House Theatre": {
+      "coordinates": [
+        51.4181,
+        -0.06046
+      ],
+      "address": "Bridge House Theatre, 2 High Street, Penge, London SE20 8RZ"
     }
   },
   "editorPicks": [
-    "scout-9a6efe0a198b9e09",
     "scout-d60c392dc9b983c0",
+    "scout-82c13a455460b04f",
     "scout-81b933f21e4b8cb0",
-    "scout-b8cc0cd46e6cf133",
     "scout-4df8d7b66884b688",
     "scout-3934332f968c9a17",
-    "scout-0b5e7749fbe60ed6",
-    "scout-19424cc170c947e5",
-    "scout-0ff98b6bbac92eed",
     "scout-03b2ad91c4587088",
-    "scout-1f92d7c9b62c01d6",
+    "scout-19424cc170c947e5",
+    "scout-f78e1ebd49b0bee7",
     "scout-f05b7800061e9f94",
     "scout-6df84fdeac6aa5bc",
     "scout-89f75286693eac5a",
+    "scout-0ff98b6bbac92eed",
     "scout-ea6be63ca7032f55",
     "scout-7108ca558d9cd470",
     "scout-9346f8f792427a10",
-    "scout-f78e1ebd49b0bee7",
+    "scout-38e55052703c711a",
     "scout-87d0ccffbe58d833",
-    "scout-c03929ef9601592d"
+    "scout-c03929ef9601592d",
+    "scout-08caa82c8d1ba2b0",
+    "scout-f19e147d15cc8cbd"
   ],
   "updatedAt": "2026-12-28",
-  "compiledAt": "2026-12-28T10:08:38.936166+00:00"
+  "compiledAt": "2026-12-28T10:10:18.210631+00:00"
 }

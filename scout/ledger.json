@@ -283,7 +283,7 @@
     "scout-7108ca558d9cd470": {
       "source": "Something Good Workshops",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-25",
+      "checked": "2026-12-28",
       "distinctive": true,
       "foundBy": null
     },
@@ -375,7 +375,7 @@
       "source": "SET Social",
       "firstSeen": "2026-12-26",
       "checked": "2026-12-26",
-      "distinctive": true,
+      "distinctive": false,
       "foundBy": "discovery"
     },
     "scout-2568fec6365142a6": {
@@ -424,7 +424,7 @@
       "source": "Royal Museums Greenwich programme",
       "firstSeen": "2026-12-26",
       "checked": "2026-12-26",
-      "distinctive": true,
+      "distinctive": false,
       "foundBy": null
     },
     "scout-e81e34c7b8ab840a": {
@@ -473,7 +473,7 @@
       "source": "Royal Museums Greenwich programme",
       "firstSeen": "2026-12-26",
       "checked": "2026-12-25",
-      "distinctive": true,
+      "distinctive": false,
       "foundBy": null
     },
     "scout-074bb9f538684fd0": {
@@ -654,7 +654,7 @@
     "scout-34dc1d100b027042": {
       "source": "Friends of West Norwood Cemetery",
       "firstSeen": "2026-12-27",
-      "checked": "2026-12-26",
+      "checked": "2026-12-28",
       "distinctive": true,
       "foundBy": "discovery"
     },
@@ -669,7 +669,7 @@
       "source": "Greenwich Theatre",
       "firstSeen": "2026-12-27",
       "checked": "2026-12-26",
-      "distinctive": true,
+      "distinctive": false,
       "foundBy": null
     },
     "scout-87cfeb3699f9636e": {
@@ -768,7 +768,7 @@
       "firstSeen": "2026-12-28",
       "checked": "2026-12-28",
       "distinctive": false,
-      "foundBy": "discovery"
+      "foundBy": "audit"
     },
     "scout-08caa82c8d1ba2b0": {
       "source": "Golden Goose Theatre",
@@ -797,6 +797,34 @@
       "checked": "2026-12-28",
       "distinctive": false,
       "foundBy": "harvest"
+    },
+    "scout-b14ae69b6bf59eda": {
+      "source": "Friends of West Norwood Cemetery",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": "audit"
+    },
+    "scout-868a9a1764cf6394": {
+      "source": "Jazzlive at the Crypt",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": "audit"
+    },
+    "scout-f3cc34e0bfabdbd7": {
+      "source": "The Rivoli Ballroom",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": "audit"
+    },
+    "scout-38e55052703c711a": {
+      "source": "The Rivoli Ballroom",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": "audit"
     }
   },
   "sources": {
@@ -823,7 +851,7 @@
       "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
-      "auditCatches": 0,
+      "auditCatches": 1,
       "needsInterpreting": true
     },
     "South London Gallery": {
@@ -857,7 +885,7 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-26",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 6,
       "distinctive": 2,
@@ -899,7 +927,7 @@
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 5,
-      "distinctive": 1,
+      "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -977,7 +1005,7 @@
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 5,
-      "distinctive": 2,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -1376,21 +1404,21 @@
       "area": "Crofton Park",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
-      "auditCatches": 0,
+      "auditCatches": 2,
       "needsInterpreting": true
     },
     "Friends of Nunhead Cemetery": {
       "area": "Nunhead",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-25",
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 2,
       "distinctive": 0,
@@ -1454,7 +1482,7 @@
       "area": "Peckham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-28",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1649,13 +1677,13 @@
       "area": "Camberwell",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-04",
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 1,
+      "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
-      "auditCatches": 0,
+      "auditCatches": 1,
       "needsInterpreting": true
     },
     "Camberwell Arts": {
@@ -1714,8 +1742,8 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-13",
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -2097,7 +2125,7 @@
       "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
-      "auditCatches": 0,
+      "auditCatches": 1,
       "needsInterpreting": true
     },
     "Crystal Palace Food Market": {
@@ -2182,13 +2210,13 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-27",
-      "lastSuccess": "2026-12-26",
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 1,
+      "verified": 2,
       "distinctive": 1,
       "machineReadable": false,
-      "auditCatches": 0,
+      "auditCatches": 1,
       "needsInterpreting": true
     },
     "Norwood Society": {
@@ -2303,7 +2331,7 @@
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 4,
-      "distinctive": 2,
+      "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2780,8 +2808,8 @@
       "area": "New Cross",
       "specialism": "punk and hardcore gigs",
       "firstSeen": "2026-12-26",
-      "lastSearched": null,
-      "lastSuccess": "2026-12-26",
+      "lastSearched": "2026-12-28",
+      "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -3477,6 +3505,66 @@
       "area": "Crystal Palace",
       "last": "2026-12-28",
       "found": 0
+    },
+    "camberwell january 2027 jazz or folk or comedy se5 crypt": {
+      "query": "Camberwell January 2027 jazz OR folk OR comedy SE5 Crypt",
+      "area": "Camberwell",
+      "last": "2026-12-28",
+      "found": 1
+    },
+    "rivoli ballroom january 2027 jive or soul or swing dance night": {
+      "query": "Rivoli Ballroom January 2027 jive OR soul OR swing dance night",
+      "area": "Crofton Park",
+      "last": "2026-12-28",
+      "found": 2
+    },
+    "friends of west norwood cemetery eventbrite tour january 2027": {
+      "query": "Friends of West Norwood Cemetery Eventbrite tour January 2027",
+      "area": "West Norwood",
+      "last": "2026-12-28",
+      "found": 2
+    },
+    "stanley arts or bridge house theatre or upper norwood library january 2027": {
+      "query": "Stanley Arts OR Bridge House Theatre OR Upper Norwood Library January 2027",
+      "area": "Crystal Palace",
+      "last": "2026-12-28",
+      "found": 1
+    },
+    "east dulwich january 2027 comedy or jazz or life drawing se22": {
+      "query": "East Dulwich January 2027 comedy OR jazz OR life drawing SE22",
+      "area": "East Dulwich",
+      "last": "2026-12-28",
+      "found": 0
+    },
+    "catford mews or ninth life or catford bridge tavern events january 2027": {
+      "query": "Catford Mews OR Ninth Life OR Catford Bridge Tavern events January 2027",
+      "area": "Catford",
+      "last": "2026-12-28",
+      "found": 0
+    },
+    "forest hill or honor oak se23 january 2027 concert talk supper club art": {
+      "query": "Forest Hill OR Honor Oak SE23 January 2027 concert talk supper club art",
+      "area": "Honor Oak",
+      "last": "2026-12-28",
+      "found": 0
+    },
+    "kirkdale bookshop or sydenham arts author talk music january 2027 se26": {
+      "query": "Kirkdale Bookshop OR Sydenham Arts author talk music January 2027 SE26",
+      "area": "Sydenham",
+      "last": "2026-12-28",
+      "found": 0
+    },
+    "beckenham january 2027 concert or recital or film society": {
+      "query": "Beckenham January 2027 concert OR recital OR film society",
+      "area": "Beckenham",
+      "last": "2026-12-28",
+      "found": 0
+    },
+    "peckham gallery exhibition opening january 2027 se15": {
+      "query": "Peckham gallery exhibition opening January 2027 SE15",
+      "area": "Peckham",
+      "last": "2026-12-28",
+      "found": 0
     }
   },
   "areas": {
@@ -3489,17 +3577,75 @@
     "Blackheath": "2026-12-26",
     "Crystal Palace": "2026-12-28",
     "Dulwich": "2026-12-26",
-    "West Norwood": "2026-12-27",
+    "West Norwood": "2026-12-28",
     "Forest Hill": "2026-12-28",
     "Brockley": "2026-12-28",
-    "Crofton Park": "2026-12-26",
+    "Crofton Park": "2026-12-28",
     "Nunhead": "2026-12-26",
     "Camberwell": "2026-12-28",
     "Sydenham": "2026-12-28",
     "Greenwich": "2026-12-28",
     "Lewisham": "2026-12-26"
   },
-  "audits": {},
+  "audits": {
+    "2026-12-28": {
+      "benchmark": 24,
+      "present": 18,
+      "checked": 19,
+      "errors": 2,
+      "falseGems": 4,
+      "missed": [
+        {
+          "title": "Dreamweavers: Citadel",
+          "venue": "Jazzlive at the Crypt",
+          "area": "Camberwell",
+          "source": "Jazzlive at the Crypt",
+          "reason": "source not read properly: no recorded visit",
+          "foundBy": "Camberwell January 2027 jazz OR folk OR comedy SE5 Crypt"
+        },
+        {
+          "title": "Bugaloo Social Club with Our Latin Thing",
+          "venue": "The Rivoli Ballroom",
+          "area": "Crofton Park",
+          "source": "The Rivoli Ballroom",
+          "reason": "source not read properly: no recorded visit",
+          "foundBy": "Rivoli Ballroom Brockley January 2027 jive OR soul OR swing dance night"
+        },
+        {
+          "title": "Ballroom & Latin Jukebox with DJ Charles",
+          "venue": "The Rivoli Ballroom",
+          "area": "Crofton Park",
+          "source": "The Rivoli Ballroom",
+          "reason": "source not read properly: no recorded visit",
+          "foundBy": "Rivoli Ballroom Brockley January 2027 jive OR soul OR swing dance night"
+        },
+        {
+          "title": "British Wildlife Photography Awards",
+          "venue": "Horniman Museum and Gardens",
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
+          "reason": "source not read properly",
+          "foundBy": "Horniman what's on page"
+        },
+        {
+          "title": "Robyn Hood",
+          "venue": "Bridge House Theatre",
+          "area": "Crystal Palace",
+          "source": "Bridge House Theatre",
+          "reason": "source not read properly",
+          "foundBy": "Stanley Arts OR Bridge House Theatre Penge OR Upper Norwood Library January 2027"
+        },
+        {
+          "title": "The Victorian Grave: Walking Tour",
+          "venue": "West Norwood Cemetery",
+          "area": "West Norwood",
+          "source": "Friends of West Norwood Cemetery",
+          "reason": "source not read properly",
+          "foundBy": "Friends of West Norwood Cemetery Eventbrite tour January 2027"
+        }
+      ]
+    }
+  },
   "lessons": {
     "open-the-calendar": {
       "date": "2026-12-26",
@@ -3544,6 +3690,28 @@
       "status": "trying",
       "result": "",
       "updated": "2026-12-26"
+    },
+    "unvisited-known-sources": {
+      "date": "2026-12-28",
+      "missed": "Two Rivoli Ballroom dance nights and a jazz concert at the Crypt",
+      "why": "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched",
+      "foundBy": "Searching for the venue by name, then opening its own calendar",
+      "newSource": "The Rivoli Ballroom",
+      "change": "Each daily run opens at least three register sources that have never been visited, and sends back their web address",
+      "status": "trying",
+      "result": "",
+      "updated": "2026-12-28"
+    },
+    "read-every-date": {
+      "date": "2026-12-28",
+      "missed": "A West Norwood tour, a Horniman exhibition and a Penge show",
+      "why": "Each organiser was already known and had been visited, but not everything on its programme was listed",
+      "foundBy": "Reading the organiser's whole programme and its Eventbrite page",
+      "newSource": "",
+      "change": "When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing",
+      "status": "proposed",
+      "result": "",
+      "updated": "2026-12-28"
     }
   },
   "history": {
@@ -3578,18 +3746,18 @@
       "updateDaysThisWeek": 2
     },
     "2026-12-28": {
-      "checkedEvents": 86,
-      "quirkyPicks": 15,
-      "establishedPicks": 4,
+      "checkedEvents": 90,
+      "quirkyPicks": 12,
+      "establishedPicks": 2,
       "areasCovered": 17,
-      "venues": 44,
+      "venues": 46,
       "biggestVenueShare": 0.09,
       "categories": 8,
-      "foundByDiscovery": 0.77,
+      "foundByDiscovery": 0.79,
       "newSourcesThisWeek": 24,
       "possibleDuplicates": 0,
-      "estimatedRecall": null,
-      "auditErrorRate": null,
+      "estimatedRecall": 0.75,
+      "auditErrorRate": 0.11,
       "updateDaysThisWeek": 3
     }
   }

@@ -1,0 +1,720 @@
+{
+  "worker": "claude-auditor",
+  "researchedAt": "2026-12-28",
+  "coverage": [
+    {
+      "area": "Crofton Park",
+      "source": "The Rivoli Ballroom",
+      "outcome": "found",
+      "result": "two January dance nights missed"
+    },
+    {
+      "area": "Camberwell",
+      "source": "Jazzlive at the Crypt",
+      "outcome": "found",
+      "result": "one January concert missed"
+    },
+    {
+      "area": "Nunhead",
+      "source": "Friends of Nunhead Cemetery",
+      "outcome": "found",
+      "result": "17 January tour already researched; it enters the 21-day window today"
+    },
+    {
+      "area": "West Norwood",
+      "source": "Friends of West Norwood Cemetery",
+      "outcome": "found",
+      "result": "3 January tour missed; start time added for 16 January"
+    },
+    {
+      "area": "Forest Hill",
+      "source": "Horniman Museum and Gardens",
+      "outcome": "found",
+      "result": "long-running exhibition missed"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Bridge House Theatre",
+      "outcome": "found",
+      "result": "seasonal show missed"
+    },
+    {
+      "area": "Peckham",
+      "source": "Peckham Levels",
+      "outcome": "nothing",
+      "result": "no dated events before 20 January"
+    },
+    {
+      "area": "Deptford",
+      "source": "The Albany",
+      "outcome": "found",
+      "result": "one January event, already listed"
+    },
+    {
+      "area": "Deptford",
+      "source": "New Cross Inn",
+      "outcome": "found",
+      "result": "nightly gigs; none put in the benchmark"
+    }
+  ],
+  "searches": [
+    {
+      "query": "Camberwell January 2027 jazz OR folk OR comedy SE5 Crypt",
+      "area": "Camberwell",
+      "found": 1
+    },
+    {
+      "query": "Rivoli Ballroom January 2027 jive OR soul OR swing dance night",
+      "area": "Crofton Park",
+      "found": 2
+    },
+    {
+      "query": "Friends of West Norwood Cemetery Eventbrite tour January 2027",
+      "area": "West Norwood",
+      "found": 2
+    },
+    {
+      "query": "Stanley Arts OR Bridge House Theatre OR Upper Norwood Library January 2027",
+      "area": "Crystal Palace",
+      "found": 1
+    },
+    {
+      "query": "East Dulwich January 2027 comedy OR jazz OR life drawing SE22",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Catford Mews OR Ninth Life OR Catford Bridge Tavern events January 2027",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Forest Hill OR Honor Oak SE23 January 2027 concert talk supper club art",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Kirkdale Bookshop OR Sydenham Arts author talk music January 2027 SE26",
+      "area": "Sydenham",
+      "found": 0
+    },
+    {
+      "query": "Beckenham January 2027 concert OR recital OR film society",
+      "area": "Beckenham",
+      "found": 0
+    },
+    {
+      "query": "Peckham gallery exhibition opening January 2027 SE15",
+      "area": "Peckham",
+      "found": 0
+    }
+  ],
+  "events": [
+    {
+      "title": "Dreamweavers: Citadel",
+      "venue": "Jazzlive at the Crypt",
+      "area": "Camberwell",
+      "category": "Jazz",
+      "date": "2027-01-08",
+      "description": "Album launch by a quartet of guitar, piano, bass and drums, mixing jazz with rock, folk, blues and Latin music, in the crypt of St Giles Church.",
+      "url": "https://wegottickets.com/f/33901",
+      "sourceUrl": "https://wegottickets.com/location/802",
+      "price": "£11 / £8.80 students, including booking fee",
+      "note": "18+. The time shown is when doors open.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "startTime": "20:00"
+        }
+      ],
+      "minAge": 18,
+      "source": "Jazzlive at the Crypt",
+      "foundBy": "audit"
+    },
+    {
+      "title": "Bugaloo Social Club with Our Latin Thing",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "date": "2027-01-16",
+      "description": "Boogaloo, Latin jazz, funk and salsa played on vinyl by DJ Pacheco and DJ Dani, with live percussion.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/bugaloo-social-club-at-the-rivoli",
+      "sourceUrl": "https://www.rivoliballroom.com/upcoming-events",
+      "price": "£11 advance",
+      "note": "18+. ID may be required. Runs until 1am.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "20:00",
+          "endTime": "01:00"
+        }
+      ],
+      "minAge": 18,
+      "foundBy": "audit"
+    },
+    {
+      "title": "Ballroom & Latin Jukebox with DJ Charles",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "date": "2027-01-09",
+      "description": "A friendly dance night running since 1995 with a strong LGBTQ+ following: ballroom, tango, salsa, line and sequence dances.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/charles-jukebox-at-the-rivoli-ballroom-8",
+      "sourceUrl": "https://www.rivoliballroom.com/upcoming-events",
+      "price": "From £14.30 advance",
+      "note": "18+. ID may be required. Runs until midnight.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:30",
+          "endTime": "00:00"
+        }
+      ],
+      "minAge": 18,
+      "foundBy": "audit"
+    },
+    {
+      "title": "The Victorian Grave: Walking Tour",
+      "venue": "West Norwood Cemetery",
+      "area": "West Norwood",
+      "category": "Heritage",
+      "date": "2027-01-03",
+      "description": "A Friends of West Norwood Cemetery walking tour of its Victorian graves and memorials.",
+      "url": "https://www.eventbrite.co.uk/e/the-victorian-grave-walking-tour-of-west-norwood-cemetery-tickets-2004886356061",
+      "sourceUrl": "https://www.fownc.org.uk/tours/",
+      "price": "£10 donation",
+      "note": "Date and time are from the Friends' own Eventbrite page; price and meeting point are from a listings copy, so confirm when booking. Meet outside the Visitor Centre. Marked as going fast. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00"
+        }
+      ],
+      "source": "Friends of West Norwood Cemetery",
+      "foundBy": "audit"
+    },
+    {
+      "title": "British Wildlife Photography Awards",
+      "venue": "Horniman Museum and Gardens",
+      "area": "Forest Hill",
+      "category": "Art",
+      "date": "2026-07-17",
+      "description": "The award's photographs of British wildlife, on show in the Horniman's Studio.",
+      "url": "https://www.horniman.ac.uk/event/british-wildlife-photography-awards/",
+      "sourceUrl": "https://www.horniman.ac.uk/whats-on/",
+      "price": "Free",
+      "note": "10am to 5.30pm. Includes some distressing images and information about badger culling. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "endDate": "2027-02-21",
+      "family": true,
+      "foundBy": "audit"
+    },
+    {
+      "title": "Robyn Hood",
+      "venue": "Bridge House Theatre",
+      "area": "Crystal Palace",
+      "category": "Theatre",
+      "date": "2026-12-28",
+      "description": "A comic, musical retelling of the Sherwood Forest story in a small theatre above a Penge pub, billed as a family panto.",
+      "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "sourceUrl": "https://thebridgehousetheatre.co.uk/",
+      "price": "Check organiser",
+      "note": "Only dates still on sale when checked are listed; 29 and 30 December and 9 January are sold out. Stairs only. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "15:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-05",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-06",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-07",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "18:30"
+        }
+      ],
+      "family": true,
+      "foundBy": "audit"
+    },
+    {
+      "title": "Exploring the Victorian Way of Death",
+      "venue": "West Norwood Cemetery",
+      "area": "West Norwood",
+      "category": "Heritage",
+      "date": "2027-01-16",
+      "description": "Funeral mutes, ostrich plumes and the language of flowers: a guided cemetery tour that usually includes St Stephen's Chapel.",
+      "url": "https://www.eventbrite.co.uk/e/exploring-the-victorian-way-of-death-at-west-norwood-cemetery-tickets-2006837097782",
+      "sourceUrl": "https://www.fownc.org.uk/tours/",
+      "price": "£10 donation",
+      "note": "Starts promptly. Meet under the main arched entrance off Norwood Road. Book each place separately. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "11:00"
+        }
+      ]
+    },
+    {
+      "title": "Bobbin Lace Taster Class with The Lace Up",
+      "venue": "Something Good Workshops",
+      "area": "Deptford",
+      "category": "Art",
+      "date": "2027-01-05",
+      "description": "Learn traditional lacemaking stitches using bobbins, a pillow and thread; leave with a first piece of lace.",
+      "url": "https://ruby-sheep-5mfk.squarespace.com/events/bobbin-lace-workshop-london-5thjanuary2027",
+      "sourceUrl": "https://classbento.co.uk/w/t6fx",
+      "price": "£37",
+      "note": "For beginners; everything is provided. Age guidance not stated.",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "startTime": "19:00",
+          "endTime": "22:00"
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "title": "Dreamweavers: Citadel",
+      "venue": "Jazzlive at the Crypt",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 4,
+      "local": 2,
+      "teens": 0,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Bugaloo Social Club with Our Latin Thing",
+      "venue": "The Rivoli Ballroom",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 3,
+      "local": 4,
+      "teens": 0,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Ballroom & Latin Jukebox with DJ Charles",
+      "venue": "The Rivoli Ballroom",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 2,
+      "local": 5,
+      "teens": 0,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Nunhead Cemetery: Cemetery Symbols Tour",
+      "venue": "Nunhead Cemetery",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 4,
+      "local": 5,
+      "teens": 3,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "The Victorian Grave: Walking Tour",
+      "venue": "West Norwood Cemetery",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 2,
+      "local": 5,
+      "teens": 2,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "British Wildlife Photography Awards",
+      "venue": "Horniman Museum and Gardens",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 1,
+      "local": 2,
+      "teens": 4,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Robyn Hood",
+      "venue": "Bridge House Theatre",
+      "originality": 2,
+      "culture": 2,
+      "rarity": 3,
+      "local": 4,
+      "teens": 3,
+      "why": "",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
+      "venue": "Prince Philip Maritime Collections Centre",
+      "originality": 3,
+      "culture": 5,
+      "rarity": 2,
+      "local": 3,
+      "teens": 2,
+      "why": "The organiser runs this on the second and fourth Thursday of most months, so it isn't rare.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Late Late Late Show Matinée",
+      "venue": "SET Social",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 4,
+      "local": 3,
+      "teens": 0,
+      "why": "A mixed comedy and drag bill: lively, but not unusual for Peckham.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Legacy of Qawwali feat. Chand Ali Khan",
+      "venue": "Greenwich Theatre",
+      "originality": 3,
+      "culture": 5,
+      "rarity": 3,
+      "local": 2,
+      "teens": 3,
+      "why": "Strong music, but the organiser describes it as a date on a UK tour.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Tuning in to the music of the cosmos",
+      "venue": "National Maritime Museum",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 2,
+      "why": "A strong subject, but the organiser limits it to Flamsteed and museum members and their guests.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Wild Tide: River Health Survey",
+      "venue": "Creekside Discovery Centre",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 3,
+      "local": 5,
+      "teens": 4,
+      "why": "You sample the water and wildlife of Deptford Creek yourself, as part of a regular community science programme.",
+      "scoredAt": "2026-12-28"
+    }
+  ],
+  "withdraw": [],
+  "newSources": [
+    {
+      "name": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "specialism": "social dance nights",
+      "url": "https://www.rivoliballroom.com/upcoming-events"
+    },
+    {
+      "name": "Jazzlive at the Crypt",
+      "area": "Camberwell",
+      "category": "Music",
+      "specialism": "live jazz",
+      "url": "https://wegottickets.com/location/802"
+    },
+    {
+      "name": "Friends of Nunhead Cemetery",
+      "area": "Nunhead",
+      "category": "Heritage",
+      "specialism": "cemetery tours",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours"
+    },
+    {
+      "name": "Bridge House Theatre",
+      "area": "Crystal Palace",
+      "category": "Theatre",
+      "specialism": "pub theatre",
+      "url": "https://thebridgehousetheatre.co.uk/"
+    }
+  ],
+  "venues": {
+    "The Rivoli Ballroom": {
+      "coordinates": [
+        51.45533,
+        -0.03738
+      ],
+      "address": "The Rivoli Ballroom, 350 Brockley Road, London SE4 2BY"
+    },
+    "Bridge House Theatre": {
+      "coordinates": [
+        51.4181,
+        -0.06046
+      ],
+      "address": "Bridge House Theatre, 2 High Street, Penge, London SE20 8RZ"
+    }
+  },
+  "audit": {
+    "benchmark": [
+      {
+        "title": "Wassail Day at the Village Orchard",
+        "venue": "Dulwich Village Orchard",
+        "area": "Dulwich",
+        "present": true,
+        "source": "London Wildlife Trust"
+      },
+      {
+        "title": "Bankside Twelfth Night",
+        "venue": "Shakespeare's Globe, Bankside",
+        "area": "Bankside",
+        "present": true,
+        "source": "The Lions Part"
+      },
+      {
+        "title": "Legacy of Qawwali",
+        "venue": "Greenwich Theatre",
+        "area": "Greenwich",
+        "present": true,
+        "source": "Greenwich Theatre"
+      },
+      {
+        "title": "Chef",
+        "venue": "Greenwich Theatre",
+        "area": "Greenwich",
+        "present": true,
+        "source": "Greenwich Theatre"
+      },
+      {
+        "title": "An Audience with Jo Brand",
+        "venue": "Greenwich Theatre",
+        "area": "Greenwich",
+        "present": true,
+        "source": "Greenwich Theatre"
+      },
+      {
+        "title": "January Jump Start",
+        "venue": "Jack Studio Theatre",
+        "area": "Crofton Park",
+        "present": true,
+        "source": "Jack Studio Theatre"
+      },
+      {
+        "title": "Jarman",
+        "venue": "Jack Studio Theatre",
+        "area": "Crofton Park",
+        "present": true,
+        "source": "Jack Studio Theatre"
+      },
+      {
+        "title": "Dreamweavers: Citadel",
+        "venue": "Jazzlive at the Crypt",
+        "area": "Camberwell",
+        "present": false,
+        "source": "Jazzlive at the Crypt",
+        "reason": "source not read properly: no recorded visit",
+        "foundBy": "Camberwell January 2027 jazz OR folk OR comedy SE5 Crypt"
+      },
+      {
+        "title": "Trinity Laban Symphony Orchestra: Side-by-Side",
+        "venue": "Blackheath Halls",
+        "area": "Blackheath",
+        "present": true,
+        "source": "Blackheath Halls"
+      },
+      {
+        "title": "Nunhead Cemetery: Cemetery Symbols Tour",
+        "venue": "Nunhead Cemetery",
+        "area": "Nunhead",
+        "present": true,
+        "source": "Friends of Nunhead Cemetery"
+      },
+      {
+        "title": "Bugaloo Social Club with Our Latin Thing",
+        "venue": "The Rivoli Ballroom",
+        "area": "Crofton Park",
+        "present": false,
+        "source": "The Rivoli Ballroom",
+        "reason": "source not read properly: no recorded visit",
+        "foundBy": "Rivoli Ballroom Brockley January 2027 jive OR soul OR swing dance night"
+      },
+      {
+        "title": "Ballroom & Latin Jukebox with DJ Charles",
+        "venue": "The Rivoli Ballroom",
+        "area": "Crofton Park",
+        "present": false,
+        "source": "The Rivoli Ballroom",
+        "reason": "source not read properly: no recorded visit",
+        "foundBy": "Rivoli Ballroom Brockley January 2027 jive OR soul OR swing dance night"
+      },
+      {
+        "title": "Deptford Scratch: In Conversation",
+        "venue": "Deptford Lounge",
+        "area": "Deptford",
+        "present": true,
+        "source": "Deptford Lounge"
+      },
+      {
+        "title": "Crystal Palace Jazz Club",
+        "venue": "Hopscotch Taprooms",
+        "area": "Crystal Palace",
+        "present": true,
+        "source": "Crystal Palace Jazz Club"
+      },
+      {
+        "title": "Capturing the Cosmos",
+        "venue": "Queen's House",
+        "area": "Greenwich",
+        "present": true,
+        "source": "Royal Museums Greenwich"
+      },
+      {
+        "title": "Unboxing the Universe",
+        "venue": "National Maritime Museum",
+        "area": "Greenwich",
+        "present": true,
+        "source": "Royal Museums Greenwich"
+      },
+      {
+        "title": "New Lands: Frank Lloyd Wleft + minesafe",
+        "venue": "The Ivy House",
+        "area": "Nunhead",
+        "present": true,
+        "source": "The Ivy House"
+      },
+      {
+        "title": "Wax Jewellery Making Workshop",
+        "venue": "The Ivy House",
+        "area": "Nunhead",
+        "present": true,
+        "source": "The Ivy House"
+      },
+      {
+        "title": "The Classic Album Band: Bowie",
+        "venue": "The Ivy House",
+        "area": "Nunhead",
+        "present": true,
+        "source": "The Ivy House"
+      },
+      {
+        "title": "Charlie Mackesy",
+        "venue": "Dulwich Picture Gallery",
+        "area": "Dulwich",
+        "present": true,
+        "source": "Dulwich Picture Gallery"
+      },
+      {
+        "title": "British Wildlife Photography Awards",
+        "venue": "Horniman Museum and Gardens",
+        "area": "Forest Hill",
+        "present": false,
+        "source": "Horniman Museum and Gardens",
+        "reason": "source not read properly",
+        "foundBy": "Horniman what's on page"
+      },
+      {
+        "title": "Robyn Hood",
+        "venue": "Bridge House Theatre",
+        "area": "Crystal Palace",
+        "present": false,
+        "source": "Bridge House Theatre",
+        "reason": "source not read properly",
+        "foundBy": "Stanley Arts OR Bridge House Theatre Penge OR Upper Norwood Library January 2027"
+      },
+      {
+        "title": "The Victorian Grave: Walking Tour",
+        "venue": "West Norwood Cemetery",
+        "area": "West Norwood",
+        "present": false,
+        "source": "Friends of West Norwood Cemetery",
+        "reason": "source not read properly",
+        "foundBy": "Friends of West Norwood Cemetery Eventbrite tour January 2027"
+      },
+      {
+        "title": "Exploring the Victorian Way of Death",
+        "venue": "West Norwood Cemetery",
+        "area": "West Norwood",
+        "present": true,
+        "source": "Friends of West Norwood Cemetery"
+      }
+    ],
+    "checked": 19,
+    "errors": 2,
+    "falseGems": 4
+  },
+  "lessons": [
+    {
+      "id": "unvisited-known-sources",
+      "date": "2026-12-28",
+      "missed": "Two Rivoli Ballroom dance nights and a jazz concert at the Crypt",
+      "why": "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched",
+      "foundBy": "Searching for the venue by name, then opening its own calendar",
+      "newSource": "The Rivoli Ballroom",
+      "change": "Each daily run opens at least three register sources that have never been visited, and sends back their web address",
+      "status": "trying",
+      "result": ""
+    },
+    {
+      "id": "read-every-date",
+      "date": "2026-12-28",
+      "missed": "A West Norwood tour, a Horniman exhibition and a Penge show",
+      "why": "Each organiser was already known and had been visited, but not everything on its programme was listed",
+      "foundBy": "Reading the organiser's whole programme and its Eventbrite page",
+      "newSource": "",
+      "change": "When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing",
+      "status": "proposed",
+      "result": ""
+    }
+  ],
+  "focus": {
+    "areas": [
+      "East Dulwich",
+      "Catford",
+      "Honor Oak"
+    ],
+    "sources": [
+      "The Rivoli Ballroom",
+      "Jazzlive at the Crypt",
+      "Portico Gallery",
+      "East Dulwich Picturehouse",
+      "Catford Mews community listings"
+    ],
+    "searches": [
+      "East Dulwich pub quiz folk session or life drawing by venue name",
+      "Catford community arts workshop by venue name"
+    ]
+  },
+  "report": "About 75% of the benchmark (18 of 24) was already known: an estimate against this search only. 19 listings checked, 2 incomplete and corrected, none with a wrong date. Four hidden gem badges weren't earned. East Dulwich is weakest, with nothing listed. The one change: open three never-visited sources in every run."
+}

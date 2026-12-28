@@ -1,30 +1,30 @@
 {
   "updated": "2026-12-28",
   "windowEnd": "2027-01-17",
-  "catalogueCount": 86,
-  "newCount": 13,
+  "catalogueCount": 90,
+  "newCount": 17,
   "filteredInputRecords": 38,
   "top20Count": 20,
-  "top20HiddenGems": 15,
+  "top20HiddenGems": 12,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 86,
-    "quirkyPicks": 15,
-    "establishedPicks": 4,
+    "checkedEvents": 90,
+    "quirkyPicks": 12,
+    "establishedPicks": 2,
     "areasCovered": 17,
     "emptyAreas": [
       "East Dulwich"
     ],
-    "venues": 44,
+    "venues": 46,
     "biggestVenueShare": 0.09,
     "categories": 8,
-    "foundByDiscovery": 0.77,
+    "foundByDiscovery": 0.79,
     "newSourcesThisWeek": 24,
     "possibleDuplicates": 0,
     "notScored": [],
-    "estimatedRecall": null,
-    "auditErrorRate": null,
-    "lastAudit": null,
+    "estimatedRecall": 0.75,
+    "auditErrorRate": 0.11,
+    "lastAudit": "2026-12-28",
     "updateDaysThisWeek": 3
   },
   "areas": {
@@ -34,7 +34,7 @@
     "Beckenham": 4,
     "Peckham": 6,
     "Catford": 2,
-    "Camberwell": 5,
+    "Camberwell": 6,
     "Sydenham": 3,
     "Brockley": 1,
     "Crystal Palace": 3,
@@ -43,11 +43,11 @@
     "Ladywell": 1,
     "Deptford": 9,
     "Herne Hill": 1,
+    "West Norwood": 4,
     "Honor Oak": 1,
-    "West Norwood": 3,
     "Nunhead": 4,
     "Blackheath": 2,
-    "Crofton Park": 2,
+    "Crofton Park": 4,
     "Bankside": 1,
     "Kidbrooke": 1
   },
@@ -55,10 +55,10 @@
     "Art": 29,
     "Oddities": 17,
     "Theatre": 10,
-    "Heritage": 9,
+    "Heritage": 10,
     "Comedy": 5,
-    "Jazz": 2,
-    "Music": 13,
+    "Jazz": 3,
+    "Music": 15,
     "Film": 1
   },
   "health": [
@@ -74,8 +74,8 @@
     },
     {
       "worker": "claude-auditor",
-      "lastRun": null,
-      "overdue": true
+      "lastRun": "2026-12-28",
+      "overdue": false
     }
   ],
   "batchProblems": [],
@@ -491,7 +491,7 @@
       "name": "The Rivoli Ballroom",
       "area": "Crofton Park",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.rivoliballroom.com/upcoming-events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -680,7 +680,7 @@
       "name": "Jazzlive at the Crypt",
       "area": "Camberwell",
       "worker": "performance",
-      "url": "",
+      "url": "https://wegottickets.com/location/802",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1706,6 +1706,68 @@
           "source": "Lewisham Libraries",
           "outcome": "failed",
           "result": "events site would not open, so Deptford Library Cinema Club is unverified"
+        }
+      ]
+    },
+    {
+      "worker": "claude-auditor",
+      "researchedAt": "2026-12-28",
+      "count": 8,
+      "report": "About 75% of the benchmark (18 of 24) was already known: an estimate against this search only. 19 listings checked, 2 incomplete and corrected, none with a wrong date. Four hidden gem badges weren't earned. East Dulwich is weakest, with nothing listed. The one change: open three never-visited sources in every run.",
+      "coverage": [
+        {
+          "area": "Crofton Park",
+          "source": "The Rivoli Ballroom",
+          "outcome": "found",
+          "result": "two January dance nights missed"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Jazzlive at the Crypt",
+          "outcome": "found",
+          "result": "one January concert missed"
+        },
+        {
+          "area": "Nunhead",
+          "source": "Friends of Nunhead Cemetery",
+          "outcome": "found",
+          "result": "17 January tour already researched; it enters the 21-day window today"
+        },
+        {
+          "area": "West Norwood",
+          "source": "Friends of West Norwood Cemetery",
+          "outcome": "found",
+          "result": "3 January tour missed; start time added for 16 January"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
+          "outcome": "found",
+          "result": "long-running exhibition missed"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Bridge House Theatre",
+          "outcome": "found",
+          "result": "seasonal show missed"
+        },
+        {
+          "area": "Peckham",
+          "source": "Peckham Levels",
+          "outcome": "nothing",
+          "result": "no dated events before 20 January"
+        },
+        {
+          "area": "Deptford",
+          "source": "The Albany",
+          "outcome": "found",
+          "result": "one January event, already listed"
+        },
+        {
+          "area": "Deptford",
+          "source": "New Cross Inn",
+          "outcome": "found",
+          "result": "nightly gigs; none put in the benchmark"
         }
       ]
     },
