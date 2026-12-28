@@ -706,6 +706,34 @@
       "checked": "2026-12-03",
       "distinctive": false,
       "foundBy": "discovery"
+    },
+    "scout-bbe863360484c5b1": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-3bc77ef1105201d9": {
+      "source": "Bell House",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-23",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-9b194668ad2ef4c6": {
+      "source": "Bell House",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-03b2ad91c4587088": {
+      "source": "Friends of Nunhead Cemetery",
+      "firstSeen": "2026-12-28",
+      "checked": "2026-12-25",
+      "distinctive": false,
+      "foundBy": null
     }
   },
   "sources": {
@@ -781,7 +809,7 @@
       "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
-      "verified": 14,
+      "verified": 15,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -898,7 +926,7 @@
       "lastSearched": null,
       "lastSuccess": "2026-12-27",
       "lastFailed": null,
-      "verified": 6,
+      "verified": 8,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1301,7 +1329,7 @@
       "lastSearched": "2026-12-26",
       "lastSuccess": "2026-12-25",
       "lastFailed": null,
-      "verified": 1,
+      "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -3163,6 +3191,21 @@
       "estimatedRecall": null,
       "auditErrorRate": null,
       "updateDaysThisWeek": 2
+    },
+    "2026-12-28": {
+      "checkedEvents": 76,
+      "quirkyPicks": 15,
+      "establishedPicks": 5,
+      "areasCovered": 17,
+      "venues": 39,
+      "biggestVenueShare": 0.1,
+      "categories": 8,
+      "foundByDiscovery": 0.82,
+      "newSourcesThisWeek": 14,
+      "possibleDuplicates": 0,
+      "estimatedRecall": null,
+      "auditErrorRate": null,
+      "updateDaysThisWeek": 3
     }
   }
 }

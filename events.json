@@ -1,7 +1,7 @@
 {
-  "issue": "27 December 2026 · SE London Culture Scout",
-  "range": "27 December 2026 – 16 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 27 December. 75 unique productions; 14 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "issue": "28 December 2026 · SE London Culture Scout",
+  "range": "28 December 2026 – 17 January 2027",
+  "notice": "Rolling 21-day catalogue compiled 28 December. 77 unique productions; 15 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "date": "2026-11-03",
@@ -224,7 +224,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "ownHours": {},
       "openDays": [
         3,
@@ -259,6 +259,21 @@
       "imageKind": "category",
       "foundBy": "discovery",
       "endDate": "2027-01-23",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "id": "scout-c03929ef9601592d",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 2,
+        "local": 3,
+        "teens": 2,
+        "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show."
+      },
+      "editorRank": 17,
+      "addedAt": "2026-12-27",
+      "newThisEdition": false,
       "openDays": [
         3,
         4,
@@ -278,18 +293,6 @@
         "2027-01-04",
         "2027-01-05"
       ],
-      "startTime": "11:00",
-      "endTime": "18:00",
-      "id": "scout-c03929ef9601592d",
-      "hiddenGem": true,
-      "editorial": {
-        "originality": 4,
-        "culture": 4,
-        "rarity": 2,
-        "local": 3,
-        "teens": 2,
-        "why": "Each artist drew part of a body, folded the paper to hide it and passed it on, and the creases still show."
-      },
       "ownHours": {
         "openDays": [
           3,
@@ -309,10 +312,7 @@
           "2027-01-04",
           "2027-01-05"
         ]
-      },
-      "editorRank": 18,
-      "addedAt": "2026-12-27",
-      "newThisEdition": true
+      }
     },
     {
       "title": "Un-Collectable / منّا وفينا",
@@ -506,7 +506,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "ownHours": {},
       "openDays": [
         3,
@@ -521,264 +521,6 @@
         "2026-12-31",
         "2027-01-01"
       ]
-    },
-    {
-      "title": "Cinderella",
-      "category": "Theatre",
-      "date": "2026-12-27",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "17:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "17:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "17:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "13:00"
-        }
-      ],
-      "sessionsComplete": true,
-      "price": "£17 to £45.50",
-      "url": "https://www.broadwaytheatre.org.uk/events/cinderella",
-      "description": "The last week of Catford's own pantomime, with Amelle Berrabah of Sugababes.",
-      "venue": "Broadway Theatre",
-      "area": "Catford",
-      "family": true,
-      "note": "Final show 31 December. A signed and relaxed performance is listed on 30 December. Age guidance not stated.",
-      "sourceUrl": "https://www.broadwaytheatre.org.uk/events/cinderella",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "endDate": "2026-12-31",
-      "id": "scout-f66bb8935fcda970",
-      "imageKind": "category",
-      "hiddenGem": false,
-      "editorial": {
-        "originality": 1,
-        "culture": 2,
-        "rarity": 2,
-        "local": 3,
-        "teens": 2,
-        "why": ""
-      },
-      "editorRank": null,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false
-    },
-    {
-      "id": "scout-jack-and-the-beanstalk",
-      "title": "Jack and the Beanstalk",
-      "date": "2026-12-27",
-      "endDate": "2027-01-10",
-      "venue": "Greenwich Theatre",
-      "area": "Greenwich",
-      "category": "Theatre",
-      "description": "Greenwich Theatre's 2026 festive pantomime, running into January.",
-      "url": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
-      "sourceUrl": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
-      "price": "Check organiser",
-      "note": "Verified individual performance times; check age guidance and tickets. No show 25 Dec or 1 Jan.",
-      "family": false,
-      "featured": false,
-      "hiddenGem": false,
-      "newThisEdition": false,
-      "verifiedAt": "2026-12-25",
-      "linkStatus": "details",
-      "imageUrl": "https://greenwichtheatre.org.uk/wp-content/uploads/2026/07/jackweb.png",
-      "imageAlt": "Jack and the Beanstalk — organiser’s promotional image",
-      "imageKind": "event",
-      "imageCaption": "Official production artwork",
-      "imageCredit": "Greenwich Theatre",
-      "imageSourceUrl": "https://greenwichtheatre.org.uk/whats-on/",
-      "imageVerifiedAt": "2026-11-18",
-      "linkVerifiedAt": "2026-11-21",
-      "editorRank": null,
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "17:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "19:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "19:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "15:30"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "19:00"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "17:00"
-        },
-        {
-          "date": "2027-01-08",
-          "startTime": "19:00"
-        },
-        {
-          "date": "2027-01-09",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2027-01-09",
-          "startTime": "19:00"
-        },
-        {
-          "date": "2027-01-10",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2027-01-10",
-          "startTime": "17:00"
-        }
-      ],
-      "origin": "editorial",
-      "editorial": {
-        "originality": 1,
-        "culture": 2,
-        "rarity": 1,
-        "local": 2,
-        "teens": 2,
-        "why": ""
-      }
-    },
-    {
-      "title": "Nunhead Cemetery General Tour",
-      "date": "2026-12-27",
-      "venue": "Nunhead Cemetery",
-      "area": "Nunhead",
-      "category": "Heritage",
-      "description": "Volunteer-led wander through one of London's great overgrown Victorian cemeteries, with its monuments and stories.",
-      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
-      "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
-      "price": "Free (donation suggested)",
-      "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
-      "verifiedAt": "2026-12-25",
-      "hiddenGem": false,
-      "featured": true,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2027-01-31",
-          "startTime": "14:00"
-        }
-      ],
-      "sessionsComplete": true,
-      "endDate": "2027-01-31",
-      "id": "scout-5ea8046d4338c173",
-      "editorRank": 16,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false,
-      "editorial": {
-        "originality": 3,
-        "culture": 4,
-        "rarity": 2,
-        "local": 5,
-        "teens": 3,
-        "why": ""
-      }
-    },
-    {
-      "id": "2026-12-27-the-john-holt-tribute-show",
-      "date": "2026-12-27",
-      "title": "The John Holt Tribute Show",
-      "venue": "Fox & Firkin",
-      "area": "Lewisham",
-      "category": "Music",
-      "price": "£15 plus booking fee",
-      "url": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
-      "sourceUrl": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
-      "description": "Michael Mendez sings John Holt, from The Paragons to the solo hits.",
-      "note": "Over-14s admitted with an adult. Early tickets have sold out.",
-      "family": false,
-      "minAge": 14,
-      "featured": true,
-      "hiddenGem": false,
-      "newThisEdition": false,
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "imageKind": "category",
-      "imageAlt": "Music illustration",
-      "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null,
-      "editorial": {
-        "originality": 1,
-        "culture": 2,
-        "rarity": 3,
-        "local": 1,
-        "teens": 0,
-        "why": ""
-      },
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "startTime": "19:00",
-          "endTime": "00:00"
-        }
-      ],
-      "foundBy": "harvest",
-      "endDate": "2026-12-27"
     },
     {
       "date": "2026-12-28",
@@ -964,6 +706,164 @@
       "newThisEdition": false
     },
     {
+      "title": "Cinderella",
+      "category": "Theatre",
+      "date": "2026-12-28",
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-28",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£17 to £45.50",
+      "url": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "description": "The last week of Catford's own pantomime, with Amelle Berrabah of Sugababes.",
+      "venue": "Broadway Theatre",
+      "area": "Catford",
+      "family": true,
+      "note": "Final show 31 December. A signed and relaxed performance is listed on 30 December. Age guidance not stated.",
+      "sourceUrl": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2026-12-31",
+      "id": "scout-f66bb8935fcda970",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 2,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": false
+    },
+    {
+      "id": "scout-jack-and-the-beanstalk",
+      "title": "Jack and the Beanstalk",
+      "date": "2026-12-29",
+      "endDate": "2027-01-10",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Theatre",
+      "description": "Greenwich Theatre's 2026 festive pantomime, running into January.",
+      "url": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/jack-and-the-beanstalk/",
+      "price": "Check organiser",
+      "note": "Verified individual performance times; check age guidance and tickets. No show 25 Dec or 1 Jan.",
+      "family": false,
+      "featured": false,
+      "hiddenGem": false,
+      "newThisEdition": false,
+      "verifiedAt": "2026-12-25",
+      "linkStatus": "details",
+      "imageUrl": "https://greenwichtheatre.org.uk/wp-content/uploads/2026/07/jackweb.png",
+      "imageAlt": "Jack and the Beanstalk — organiser’s promotional image",
+      "imageKind": "event",
+      "imageCaption": "Official production artwork",
+      "imageCredit": "Greenwich Theatre",
+      "imageSourceUrl": "https://greenwichtheatre.org.uk/whats-on/",
+      "imageVerifiedAt": "2026-11-18",
+      "linkVerifiedAt": "2026-11-21",
+      "editorRank": null,
+      "sessions": [
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "15:30"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "17:00"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "19:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "13:00"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "17:00"
+        }
+      ],
+      "origin": "editorial",
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 1,
+        "local": 2,
+        "teens": 2,
+        "why": ""
+      }
+    },
+    {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
       "date": "2026-12-29",
       "title": "The Filthy Six — A Filthy Soul Christmas",
@@ -1138,7 +1038,7 @@
       "imageKind": "category",
       "minAge": 12,
       "id": "scout-82c13a455460b04f",
-      "editorRank": null,
+      "editorRank": 20,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1486,7 +1386,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-87d0ccffbe58d833",
-      "editorRank": 17,
+      "editorRank": 16,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -1549,7 +1449,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Resonance Open Mic Poetry Night",
@@ -1695,7 +1595,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-07",
@@ -1938,7 +1838,7 @@
       },
       "editorRank": 9,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-09",
@@ -2121,7 +2021,7 @@
       "note": "Tour conducted in BSL; check access and booking requirements.",
       "imageKind": "category",
       "id": "scout-3d6b45ea6cdbff18",
-      "editorRank": 20,
+      "editorRank": 19,
       "newThisEdition": false,
       "sessions": [
         {
@@ -2890,7 +2790,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-13",
@@ -3037,7 +2937,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-074bb9f538684fd0",
-      "editorRank": 19,
+      "editorRank": 18,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -3075,8 +2975,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "18:45",
-      "endTime": "19:45",
       "id": "scout-c5f23c94f451b227",
       "hiddenGem": false,
       "editorial": {
@@ -3089,7 +2987,15 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "18:45",
+          "endTime": "19:45"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Hokusai and the Art of Transformation",
@@ -3238,7 +3144,7 @@
       },
       "editorRank": 13,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-16",
@@ -3283,7 +3189,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Ikebana Flower Arranging Inspired by Hokusai",
@@ -3307,7 +3213,7 @@
       "id": "scout-6c2c697c06ee7829",
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-16",
@@ -3347,7 +3253,7 @@
       "id": "scout-1f92d7c9b62c01d6",
       "editorRank": 14,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-16",
@@ -3385,7 +3291,7 @@
       "id": "scout-87cfeb3699f9636e",
       "editorRank": null,
       "addedAt": "2026-12-27",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-16",
@@ -3452,6 +3358,118 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-27",
+      "newThisEdition": false
+    },
+    {
+      "title": "An Afternoon of Magic",
+      "category": "Oddities",
+      "date": "2027-01-17",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "startTime": "13:00",
+          "endTime": "15:00"
+        }
+      ],
+      "price": "Free, ticket needed",
+      "url": "https://foxfirkin.com/event/an-afternoon-of-magic-17th-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/an-afternoon-of-magic-17th-january-2027/",
+      "description": "Close-up magic at your table from Professor Palmermoff: vanishing cards, dancing matchboxes and mind reading.",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": true,
+      "note": "All ages. Free tickets are limited; remaining availability not stated.",
+      "endDate": "2027-01-17",
+      "id": "scout-bbe863360484c5b1",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 2,
+        "rarity": 4,
+        "local": 3,
+        "teens": 4,
+        "why": "A free afternoon of close-up magic at pub tables."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
+      "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
+      "date": "2027-01-17",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Music",
+      "description": "Beethoven's Serioso beside Caroline Shaw and Gabriella Smith's Carrot Revolution, in a Georgian house.",
+      "url": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/17/jasmine-quartet",
+      "price": "£22.60",
+      "note": "Concert 4pm to 5pm, then meet the players. Age guidance not stated.",
+      "verifiedAt": "2026-12-23",
+      "hiddenGem": false,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "id": "scout-3bc77ef1105201d9",
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
+      "title": "Make a card that pops: pop-up paper design",
+      "date": "2027-01-17",
+      "venue": "Bell House",
+      "area": "Dulwich",
+      "category": "Art",
+      "description": "Learn one paper-engineering mechanism, the wheel, and take home a moving pop-up card.",
+      "url": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+      "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/17/make-a-card-that-pops",
+      "price": "£20.60",
+      "note": "Six to eight people. Age guidance not stated, so ask about teenagers.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": false,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "id": "scout-9b194668ad2ef4c6",
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": true
+    },
+    {
+      "title": "Nunhead Cemetery: Cemetery Symbols Tour",
+      "date": "2027-01-17",
+      "venue": "Nunhead Cemetery",
+      "area": "Nunhead",
+      "category": "Heritage",
+      "description": "A themed tour decoding the symbols carved on Nunhead's Victorian graves.",
+      "url": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
+      "price": "Free (donation suggested)",
+      "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
+      "verifiedAt": "2026-12-25",
+      "hiddenGem": false,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "14:00",
+      "id": "scout-03b2ad91c4587088",
+      "editorRank": null,
+      "addedAt": "2026-12-28",
       "newThisEdition": true
     }
   ],
@@ -4041,12 +4059,12 @@
     "scout-ea6be63ca7032f55",
     "scout-1f92d7c9b62c01d6",
     "scout-7108ca558d9cd470",
-    "scout-5ea8046d4338c173",
     "scout-87d0ccffbe58d833",
     "scout-c03929ef9601592d",
     "scout-074bb9f538684fd0",
-    "scout-3d6b45ea6cdbff18"
+    "scout-3d6b45ea6cdbff18",
+    "scout-82c13a455460b04f"
   ],
-  "updatedAt": "2026-12-27",
-  "compiledAt": "2026-12-27T08:39:49.265022+00:00"
+  "updatedAt": "2026-12-28",
+  "compiledAt": "2026-12-28T10:04:31.453147+00:00"
 }

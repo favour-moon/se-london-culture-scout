@@ -1,49 +1,53 @@
 {
-  "updated": "2026-12-27",
-  "windowEnd": "2027-01-16",
-  "catalogueCount": 75,
-  "newCount": 14,
+  "updated": "2026-12-28",
+  "windowEnd": "2027-01-17",
+  "catalogueCount": 77,
+  "newCount": 4,
   "filteredInputRecords": 34,
   "top20Count": 20,
-  "top20HiddenGems": 14,
+  "top20HiddenGems": 15,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 74,
-    "quirkyPicks": 14,
+    "checkedEvents": 76,
+    "quirkyPicks": 15,
     "establishedPicks": 5,
     "areasCovered": 17,
     "emptyAreas": [
       "East Dulwich"
     ],
     "venues": 39,
-    "biggestVenueShare": 0.09,
+    "biggestVenueShare": 0.1,
     "categories": 8,
-    "foundByDiscovery": 0.79,
+    "foundByDiscovery": 0.82,
     "newSourcesThisWeek": 14,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Jasmine Quartet: Beethoven, Smith & Shaw",
+      "Make a card that pops: pop-up paper design",
+      "Nunhead Cemetery: Cemetery Symbols Tour"
+    ],
     "estimatedRecall": null,
     "auditErrorRate": null,
     "lastAudit": null,
-    "updateDaysThisWeek": 2
+    "updateDaysThisWeek": 3
   },
   "areas": {
-    "Dulwich": 10,
+    "Dulwich": 12,
     "Greenwich": 13,
     "Beckenham": 4,
     "Peckham": 6,
     "Forest Hill": 2,
     "Camberwell": 2,
     "Sydenham": 3,
-    "Catford": 1,
-    "Nunhead": 4,
-    "Lewisham": 8,
     "Brockley": 1,
+    "Catford": 1,
+    "Lewisham": 8,
     "New Cross": 1,
     "Ladywell": 1,
     "Deptford": 9,
     "Crystal Palace": 2,
     "Honor Oak": 1,
+    "Nunhead": 4,
     "Blackheath": 1,
     "Crofton Park": 2,
     "Bankside": 1,
@@ -51,12 +55,12 @@
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 26,
-    "Oddities": 15,
+    "Art": 27,
+    "Oddities": 16,
     "Theatre": 8,
     "Heritage": 8,
-    "Music": 13,
     "Jazz": 2,
+    "Music": 13,
     "Film": 1,
     "Comedy": 2
   },
@@ -163,10 +167,9 @@
       "area": "Greenwich",
       "worker": "performance",
       "url": "https://greenwichtheatre.org.uk/whats-on/all/",
-      "pages": 12,
+      "pages": 13,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed",
-      "detailErrors": 1
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Sydenham Society",
@@ -227,9 +230,9 @@
       "area": "Dulwich",
       "worker": "makers",
       "url": "https://www.bellhouse.co.uk/events",
-      "pages": 0,
+      "pages": 13,
       "events": 0,
-      "status": "fetch failed: TimeoutError"
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "South London Theatre",
