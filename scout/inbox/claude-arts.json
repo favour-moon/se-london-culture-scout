@@ -1,108 +1,108 @@
 {
   "worker": "claude-arts",
-  "researchedAt": "2026-12-27",
+  "researchedAt": "2026-12-28",
   "coverage": [
     {
-      "area": "Brockley",
-      "source": "Beker Studio",
-      "outcome": "found",
-      "result": "monthly screen printing day, 23 January and 13 February"
-    },
-    {
-      "area": "Deptford",
-      "source": "APT Gallery",
-      "outcome": "found",
-      "result": "one January exhibition"
-    },
-    {
-      "area": "Brockley",
-      "source": "Brockley Open Studios",
-      "outcome": "nothing",
-      "result": "annual July weekend; nothing in January"
-    },
-    {
       "area": "Catford",
-      "source": "Catford Arts Trail",
+      "source": "Broadway Theatre Catford",
       "outcome": "nothing",
-      "result": "annual October trail; 2027 applications open in May"
+      "result": "only Cinderella, already listed, until February"
     },
     {
-      "area": "Crystal Palace",
-      "source": "Crystal Palace Artists' Open House",
-      "outcome": "failed",
-      "result": "no official page found"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Dulwich Art Group and School",
-      "outcome": "failed",
-      "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Lordship Lane independent shops and studios",
-      "outcome": "nothing",
-      "result": "no single official page and no dated January workshop found"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Art Society",
-      "outcome": "nothing",
-      "result": "winter exhibition ended 18 December"
-    },
-    {
-      "area": "Honor Oak",
-      "source": "Adult Learning Lewisham",
+      "area": "Brockley",
+      "source": "London Pub Theatres",
       "outcome": "found",
-      "result": "five courses and tasters at Brockley Rise and Granville Park"
-    },
-    {
-      "area": "Peckham",
-      "source": "Hannah Barry Gallery",
-      "outcome": "found",
-      "result": "one exhibition to 23 January"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "Jeannie Avent Gallery",
-      "outcome": "failed",
-      "result": "home page gave December shows only; January schedule not readable"
-    },
-    {
-      "area": "Lewisham",
-      "source": "Lewisham Arthouse",
-      "outcome": "failed",
-      "result": "only an old copy of the programme was available"
+      "result": "confirmed the Jack Studio season and gave Golden Goose synopses"
     },
     {
       "area": "Deptford",
-      "source": "Cockpit Deptford",
-      "outcome": "nothing",
-      "result": "only online courses listed for January"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Upper Norwood Library Hub",
-      "outcome": "nothing",
-      "result": "Monday life drawing runs, but individual dates are not shown"
+      "source": "The Albany and Deptford Lounge",
+      "outcome": "found",
+      "result": "Just Write It! added; Deptford Scratch rechecked"
     },
     {
       "area": "Greenwich",
-      "source": "Thames-Side Studios Gallery",
-      "outcome": "nothing",
-      "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
+      "source": "Greenwich Theatre",
+      "outcome": "found",
+      "result": "Christopher Biggins added"
     },
     {
-      "area": "Dulwich",
-      "source": "Bell House upcoming events",
+      "area": "Camberwell",
+      "source": "Golden Goose Theatre",
       "outcome": "found",
-      "result": "two further dates for the lino workshop"
+      "result": "five shows added; start times are not on its pages"
+    },
+    {
+      "area": "Crofton Park",
+      "source": "Jack Studio Theatre",
+      "outcome": "found",
+      "result": "3 Minutes Inside My Brain added"
+    },
+    {
+      "area": "Crofton Park",
+      "source": "Jack Studio Theatre official pages",
+      "outcome": "found",
+      "result": "Jarman and Ghost Light rechecked"
+    },
+    {
+      "area": "West Norwood",
+      "source": "South London Theatre",
+      "outcome": "found",
+      "result": "open evening and youth show added"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Bridge House Theatre",
+      "outcome": "found",
+      "result": "Robyn Hood until 9 January; drag bingo has no 2027 dates yet"
     },
     {
       "area": "Beckenham",
-      "source": "Historical Association Beckenham and Bromley",
+      "source": "Beckenham Society",
+      "outcome": "found",
+      "result": "Raj talk confirmed on the Historical Association page for 7 January"
+    },
+    {
+      "area": "Lewisham",
+      "source": "Adult Learning Lewisham",
+      "outcome": "found",
+      "result": "upholstery taster confirmed for 14 January"
+    },
+    {
+      "area": "Peckham",
+      "source": "Theatre Peckham",
       "outcome": "nothing",
-      "result": "not re-read: already checked today by the Hyperlocal Scout"
+      "result": "no January or February shows on its home page"
+    },
+    {
+      "area": "Honor Oak",
+      "source": "Honor Oak pub event calendar",
+      "outcome": "nothing",
+      "result": "Good Ship Comedy lists no 2027 dates at The Honor Oak"
+    },
+    {
+      "area": "Forest Hill",
+      "source": "The Signal",
+      "outcome": "nothing",
+      "result": "monthly improv night, but the page shows no dates"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "EDT Comedy",
+      "outcome": "nothing",
+      "result": "second and fourth Thursdays in general, but no dated 2027 shows"
+    },
+    {
+      "area": "Sydenham",
+      "source": "Sydenham Arts",
+      "outcome": "nothing",
+      "result": "film club page still shows autumn films"
+    },
+    {
+      "area": "Lewisham",
+      "source": "Lewisham Libraries",
+      "outcome": "failed",
+      "result": "events site would not open, so Deptford Library Cinema Club is unverified"
     }
   ],
   "events": [
@@ -260,7 +260,7 @@
       "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
       "price": "£17 / £15 concessions",
       "note": "14+. Adult themes. 75 minutes. Box office opens 7.15pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "hiddenGem": true,
       "featured": true,
       "family": false,
@@ -299,7 +299,7 @@
       "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
       "price": "£17 / £15 concessions",
       "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "hiddenGem": true,
       "featured": true,
       "family": false,
@@ -506,7 +506,7 @@
       "sourceUrl": "https://www.southlondontheatre.co.uk/event/till-the-stars-come-down/",
       "price": "Check organiser",
       "note": "Listed as 11 to 16 January at 8pm; confirm your date when booking. Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -840,7 +840,7 @@
       "sourceUrl": "https://www.thealbany.org.uk/events/deptford-scratch-in-conversation",
       "price": "Pay what you decide",
       "note": "16+. Two hours.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -899,7 +899,7 @@
       "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/open-season-2027",
       "price": "Check organiser",
       "note": "Start time and age guidance not stated on the event page.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "hiddenGem": true,
       "featured": true,
       "family": false,
@@ -1003,7 +1003,7 @@
       "sourceUrl": "https://all.org.uk/courses/upholstery/",
       "price": "Free",
       "note": "Adult learning taster; enrol first. Minimum age and remaining places not stated.",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-28",
       "featured": false,
       "family": false,
       "linkStatus": "programme",
@@ -1189,6 +1189,437 @@
           "endTime": "18:00"
         }
       ]
+    },
+    {
+      "title": "3 Minutes Inside My Brain",
+      "date": "2027-02-02",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "Jennifer Jordan shrinks the audience for a comedy sci-fi tour of her own brain, with facts, puppets and a ball pit.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+      "price": "£17 / £15",
+      "note": "16+. 60 minutes. Semi-nudity, flashing lights, mild gore and themes of anxiety. Joining in is optional.",
+      "verifiedAt": "2026-12-28",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "minAge": 16,
+      "sessions": [
+        {
+          "date": "2027-02-02",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-03",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-04",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-05",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-06",
+          "startTime": "19:30"
+        }
+      ]
+    },
+    {
+      "title": "The Ballad of Cailleach",
+      "date": "2027-01-29",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Music",
+      "description": "Erinn McDonnell's Irish folk musical: a young woman and her family face a harsh winter, and the fae, in 1920s Roscommon.",
+      "url": "https://www.eventbrite.co.uk/e/the-ballad-of-cailleach-winter-run-opening-night-tickets-2007432615993",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/the-ballad-of-cailleach-winter-run-opening-night-tickets-2007432615993",
+      "price": "Check organiser",
+      "note": "All ages. One night here before the show moves to the Union Theatre in Southwark. Doors 6.30pm.",
+      "verifiedAt": "2026-12-28",
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "21:30"
+    },
+    {
+      "title": "Meteor, Incoming!",
+      "date": "2027-01-05",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Comedy",
+      "description": "Four actors play 20 characters in a farce about a fan mistaken for his hero at a small-town Comic Con.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/meteor-incoming",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/meteor-incoming",
+      "price": "£17 / £14.50",
+      "note": "14+. Strong language, sexual references and drug use. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-05"
+        },
+        {
+          "date": "2027-01-06"
+        },
+        {
+          "date": "2027-01-07"
+        },
+        {
+          "date": "2027-01-08"
+        },
+        {
+          "date": "2027-01-09"
+        }
+      ]
+    },
+    {
+      "title": "Dead End",
+      "date": "2027-01-12",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Comedy",
+      "description": "A zombie farce: a divorcing couple clearing out a country cottage must team up when a flesh-eating virus breaks out.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/dead-end",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/dead-end",
+      "price": "Check organiser",
+      "note": "Age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-01-12"
+        },
+        {
+          "date": "2027-01-13"
+        },
+        {
+          "date": "2027-01-14"
+        },
+        {
+          "date": "2027-01-15"
+        },
+        {
+          "date": "2027-01-16"
+        }
+      ]
+    },
+    {
+      "title": "Four's A Party",
+      "date": "2027-01-19",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Theatre",
+      "description": "Handwritten Theatre's comedy-drama about two exes, an old friend and a Tinder date in one flat.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+      "price": "Check organiser",
+      "note": "Adult subject matter; age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-01-19"
+        },
+        {
+          "date": "2027-01-20"
+        },
+        {
+          "date": "2027-01-21"
+        },
+        {
+          "date": "2027-01-22"
+        },
+        {
+          "date": "2027-01-23"
+        }
+      ]
+    },
+    {
+      "title": "Ages Of The Moon",
+      "date": "2027-02-02",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Theatre",
+      "description": "Sam Shepard's two-hander: old friends reunite and their memories turn into a comic standoff with a shotgun.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/ages-of-the-moon",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/ages-of-the-moon",
+      "price": "Check organiser",
+      "note": "Age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-02-02"
+        },
+        {
+          "date": "2027-02-03"
+        },
+        {
+          "date": "2027-02-04"
+        },
+        {
+          "date": "2027-02-05"
+        }
+      ]
+    },
+    {
+      "title": "The Big Cheese",
+      "date": "2026-12-29",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Comedy",
+      "description": "A failed artist living with her mother gets a trial shift at a posh cheese shop, and the day spirals into farce.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+      "price": "Check organiser",
+      "note": "Returns after Lambeth Fringe. Themes include alcoholism. Start times and age guidance not stated on the theatre's page.",
+      "verifiedAt": "2026-12-22",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2026-12-29"
+        },
+        {
+          "date": "2026-12-30"
+        },
+        {
+          "date": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "title": "Love and Information (Youth Show)",
+      "date": "2027-02-03",
+      "venue": "South London Theatre",
+      "area": "West Norwood",
+      "category": "Theatre",
+      "description": "Three youth theatre casts take turns at Caryl Churchill's quick-fire play of more than a hundred characters.",
+      "url": "https://www.southlondontheatre.co.uk/event/love-and-information-youth-show/",
+      "sourceUrl": "https://www.southlondontheatre.co.uk/event/love-and-information-youth-show/",
+      "price": "Check organiser",
+      "note": "Each cast has its own ticket link. Age guidance not stated.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-02-03",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-04",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-05",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-06",
+          "startTime": "14:30"
+        },
+        {
+          "date": "2027-02-06",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-10",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-11",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-12",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-02-13",
+          "startTime": "14:30"
+        },
+        {
+          "date": "2027-02-13",
+          "startTime": "19:30"
+        }
+      ]
+    },
+    {
+      "title": "South London Theatre Open Evening",
+      "date": "2027-01-06",
+      "venue": "South London Theatre",
+      "area": "West Norwood",
+      "category": "Theatre",
+      "description": "Tour a theatre in a former fire station and find out how to act, direct, build, light or run the bar there.",
+      "url": "https://www.southlondontheatre.co.uk/event/open-evening-january-2027/",
+      "sourceUrl": "https://www.southlondontheatre.co.uk/event/open-evening-january-2027/",
+      "price": "Check organiser",
+      "note": "18+. No booking; arrive between 7.45pm and 8pm for the tour.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:45",
+      "endTime": "22:00",
+      "minAge": 18
+    },
+    {
+      "title": "Just Write It!",
+      "date": "2027-01-25",
+      "venue": "Deptford Lounge",
+      "area": "Deptford",
+      "category": "Theatre",
+      "description": "A monthly writing group led by Ella Dorman-Gajic: an hour on your own project, then an hour of sharing and feedback.",
+      "url": "https://www.thealbany.org.uk/events/just-write-it-26",
+      "sourceUrl": "https://www.thealbany.org.uk/events/just-write-it-26",
+      "price": "Pay what you decide, £3 to £10",
+      "note": "16+.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "minAge": 16,
+      "recurring": true
+    },
+    {
+      "title": "An Audience with Christopher Biggins",
+      "date": "2027-01-18",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Theatre",
+      "description": "Showbusiness stories from a long career, then a live Q&A with the audience.",
+      "url": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+      "price": "Check organiser",
+      "note": "12+. No step-free access to the main house while the lift is out of order.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:30",
+      "minAge": 12
+    },
+    {
+      "title": "Robyn Hood",
+      "date": "2026-12-28",
+      "venue": "Bridge House Theatre",
+      "area": "Crystal Palace",
+      "category": "Theatre",
+      "description": "A home-made pub-theatre panto in Penge: Robyn, Maid Marian and Freya Tuck take on the Sheriff and Derek From Finance.",
+      "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "sourceUrl": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "price": "Check organiser",
+      "note": "Family panto with audience participation. Age guidance not stated.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "15:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-05",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-06",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-07",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "18:30"
+        }
+      ]
     }
   ],
   "venues": {
@@ -1305,6 +1736,9 @@
         -0.03265
       ],
       "address": "Beker Studio, 85 Ashby Mews, London SE4 1TB"
+    },
+    "Bridge House Theatre": {
+      "address": "Bridge House Theatre, 2 High Street, London SE20 8RZ"
     }
   },
   "newSources": [
@@ -1486,6 +1920,48 @@
       "category": "Art",
       "specialism": "artist-run gallery",
       "url": "https://www.lewishamarthouse.org.uk/projectspace"
+    },
+    {
+      "name": "Good Ship Comedy",
+      "area": "Honor Oak",
+      "category": "Comedy",
+      "specialism": "stand-up in pub rooms",
+      "url": "https://wegottickets.com/GoodShipComedy"
+    },
+    {
+      "name": "EDT Comedy",
+      "area": "East Dulwich",
+      "category": "Comedy",
+      "specialism": "stand-up above a pub",
+      "url": "https://www.designmynight.com/london/pubs/east-dulwich-tavern/edt-comedy"
+    },
+    {
+      "name": "Hamlet Comedy",
+      "area": "East Dulwich",
+      "category": "Comedy",
+      "specialism": "stand-up at a football club",
+      "url": "https://www.designmynight.com/london/whats-on/comedy/hamlet-comedy"
+    },
+    {
+      "name": "The Forest Improv Comedy",
+      "area": "Forest Hill",
+      "category": "Comedy",
+      "specialism": "improvised comedy",
+      "url": "https://www.tickettailor.com/events/theforest"
+    },
+    {
+      "name": "Collywobblers Comedy",
+      "area": "Brockley",
+      "category": "Comedy",
+      "specialism": "stand-up in a brewery taproom",
+      "url": "https://wegottickets.com/collycomedy"
+    },
+    {
+      "name": "Sydenham Arts Film Club",
+      "area": "Sydenham",
+      "category": "Film",
+      "specialism": "community cinema",
+      "url": "https://www.sydenhamfilmclub.org/"
     }
   ],
   "withdraw": [
@@ -1500,7 +1976,7 @@
       "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
     }
   ],
-  "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January.",
+  "report": "Twelve new events, mostly small-theatre comedy and drama in Camberwell, West Norwood and Crofton Park. The pub comedy nights in East Dulwich, Honor Oak and Forest Hill have no dated January shows yet.",
   "scores": [
     {
       "title": "Anselm Kiefer: the power of materials",
@@ -1613,82 +2089,218 @@
       "scoredAt": "2026-12-27"
     },
     {
-      "title": "Repair Hub: Electrics and Electronics",
-      "venue": "Bell House",
+      "title": "3 Minutes Inside My Brain",
+      "venue": "Jack Studio Theatre",
+      "originality": 4,
+      "culture": 3,
+      "rarity": 3,
+      "local": 3,
+      "teens": 2,
+      "why": "The audience is 'shrunk' for a guided tour of the performer's own brain, with puppets and a ball pit.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "The Ballad of Cailleach",
+      "venue": "Golden Goose Theatre",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 5,
+      "local": 2,
+      "teens": 3,
+      "why": "An original Irish folk musical about the fae, in Camberwell for one night only.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Meteor, Incoming!",
+      "venue": "Golden Goose Theatre",
+      "originality": 3,
+      "culture": 2,
+      "rarity": 3,
+      "local": 2,
+      "teens": 4,
+      "why": "Four actors cover 20 characters in a farce set at a small-town Comic Con.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Dead End",
+      "venue": "Golden Goose Theatre",
+      "originality": 3,
+      "culture": 2,
+      "rarity": 3,
+      "local": 2,
+      "teens": 3,
+      "why": "A divorce comedy that turns into a zombie farce.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Four's A Party",
+      "venue": "Golden Goose Theatre",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 3,
+      "local": 2,
+      "teens": 0,
+      "why": "A comedy-drama about four people whose plans in one flat go awkwardly wrong.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Ages Of The Moon",
+      "venue": "Golden Goose Theatre",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 2,
+      "teens": 2,
+      "why": "A rarely staged late Sam Shepard two-hander in a small room.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "The Big Cheese",
+      "venue": "Golden Goose Theatre",
       "originality": 3,
       "culture": 3,
-      "rarity": 2,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Love and Information (Youth Show)",
+      "venue": "South London Theatre",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
       "local": 4,
       "teens": 4,
-      "why": "You learn to test and mend your own broken appliance alongside volunteers.",
-      "scoredAt": "2026-12-27"
+      "why": "Three local youth casts each perform their own version of Caryl Churchill's play.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "South London Theatre Open Evening",
+      "venue": "South London Theatre",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 3,
+      "local": 5,
+      "teens": 0,
+      "why": "A look round a working theatre in a former fire station, for people who might join it.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Just Write It!",
+      "venue": "Deptford Lounge",
+      "originality": 2,
+      "culture": 4,
+      "rarity": 1,
+      "local": 3,
+      "teens": 1,
+      "why": "Half the evening is writing time and half is feedback from other writers.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "An Audience with Christopher Biggins",
+      "venue": "Greenwich Theatre",
+      "originality": 1,
+      "culture": 2,
+      "rarity": 4,
+      "local": 1,
+      "teens": 1,
+      "why": "The audience's questions make up part of the second half.",
+      "scoredAt": "2026-12-28"
+    },
+    {
+      "title": "Robyn Hood",
+      "venue": "Bridge House Theatre",
+      "originality": 2,
+      "culture": 1,
+      "rarity": 2,
+      "local": 4,
+      "teens": 2,
+      "why": "Written, directed and staged by the pub theatre's own team.",
+      "scoredAt": "2026-12-28"
     }
   ],
   "searches": [
     {
-      "query": "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "artist-run gallery East Dulwich SE22 exhibition private view",
+      "query": "comedy night above pub East Dulwich SE22 work in progress",
       "area": "East Dulwich",
       "found": 0
     },
     {
-      "query": "Brockley SE4 pottery printmaking ceramics studio workshop",
+      "query": "Good Ship Comedy The Honor Oak SE23 comedy night",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Catford scratch night theatre performance",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "puppetry object theatre Brockley Deptford New Cross",
       "area": "Brockley",
       "found": 0
     },
     {
-      "query": "Catford SE6 weaving natural dye textile workshop",
-      "area": "Catford",
+      "query": "Forest Hill improv comedy The Signal The Forest dates",
+      "area": "Forest Hill",
       "found": 0
     },
     {
-      "query": "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-      "area": "Crystal Palace",
+      "query": "stand-up work in progress tour preview Peckham Camberwell Crystal Palace",
+      "area": "Camberwell",
       "found": 0
     },
     {
-      "query": "Lordship Lane shop studio craft workshop evening ceramics embroidery",
+      "query": "live art clown night experimental performance Deptford Peckham",
+      "area": "Deptford",
+      "found": 0
+    },
+    {
+      "query": "Hamlet Comedy Dulwich Hamlet football club Champion Hill",
       "area": "East Dulwich",
       "found": 0
     },
     {
-      "query": "Peckham printmaking risograph letterpress etching beginners",
-      "area": "Peckham",
+      "query": "Bridge House Theatre Penge comedy play",
+      "area": "Crystal Palace",
+      "found": 1
+    },
+    {
+      "query": "Matchstick Piehouse Deptford cabaret theatre",
+      "area": "Deptford",
       "found": 0
     },
     {
-      "query": "spoon carving basketry willow weaving Sydenham Dulwich Crystal Palace",
+      "query": "Right Track Theatre Golden Goose other shows on the same stage",
+      "area": "Camberwell",
+      "found": 1
+    },
+    {
+      "query": "Brockley SE4 spoken word storytelling fringe theatre",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "community cinema film club Catford Forest Hill Sydenham Deptford",
       "area": "Sydenham",
       "found": 0
     },
     {
-      "query": "artist-led drawing walk Deptford Greenwich sketching",
-      "area": "Greenwich",
-      "found": 0
-    },
-    {
-      "query": "visible mending darning sashiko workshop Crystal Palace Honor Oak Brockley Catford",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "Deptford Peckham gallery opening private view artist-run space",
-      "area": "Peckham",
-      "found": 1
-    },
-    {
-      "query": "Catford artist exhibition life drawing print fair",
+      "query": "Catford comedy Constitutional Club Fellowship Inn Ninth Life stand-up",
       "area": "Catford",
       "found": 0
     },
     {
-      "query": "Lewisham adult learning Brockley Rise Centre jewellery stained glass upholstery taster",
-      "area": "Honor Oak",
-      "found": 5
+      "query": "Telegraph Hill Ladywell amateur drama puppet play reading",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "Crystal Palace Subway stand-up comedy festival",
+      "area": "Crystal Palace",
+      "found": 0
     }
   ]
 }
