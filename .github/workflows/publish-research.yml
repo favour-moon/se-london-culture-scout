@@ -38,7 +38,7 @@ jobs:
             python -m unittest discover -s scripts -p 'test_*.py'
             python scripts/update_events.py
             node scripts/build-static.js
-            git add scout/inbox events.json index.html research-archive.json scout/status.json scout/ledger.json scout/briefs.json
+            git add scout/inbox events.json index.html research-archive.json scout/status.json scout/ledger.json $(ls scout/briefs.json 2>/dev/null || true)
             if git diff --cached --quiet; then echo "No change to publish."; exit 0; fi
             git commit -m "Publish Claude research and compile catalogue" -m "Research-Commit: $RESEARCH"
             if git push origin HEAD:main; then exit 0; fi
