@@ -1,170 +1,8 @@
 {
  "worker": "claude-requests",
- "researchedAt": "2026-12-26",
- "coverage": [
-  {
-   "area": "Greenwich",
-   "source": "Old Royal Naval College",
-   "outcome": "found",
-   "result": "full calendar read: dome tour, Peace Doves and a film tour added; its Sunday spy film tour has no dated confirmation; concerts and murder mystery have no January dates"
-  },
-  {
-   "area": "Catford",
-   "source": "Broadway Theatre",
-   "outcome": "found",
-   "result": "last week of the pantomime; nothing else until February"
-  },
-  {
-   "area": "Sydenham",
-   "source": "Calico Projects",
-   "outcome": "found",
-   "result": "free art course for secondary pupils"
-  },
-  {
-   "area": "Sydenham",
-   "source": "Sydenham Arts",
-   "outcome": "nothing",
-   "result": "no upcoming events on the page opened"
-  },
-  {
-   "area": "Sydenham",
-   "source": "Lewisham Libraries",
-   "outcome": "failed",
-   "result": "collage journal page would not load; kept from the earlier check"
-  },
-  {
-   "area": "Sydenham",
-   "source": "Anna Lovely Gallery",
-   "outcome": "nothing",
-   "result": "opening days still not stated"
-  },
-  {
-   "area": "Dulwich",
-   "source": "London Wildlife Trust",
-   "outcome": "nothing",
-   "result": "wassail already listed; 31 January folklore walk is for nearby residents only"
-  },
-  {
-   "area": "Greenwich",
-   "source": "Greenwich Morris",
-   "outcome": "nothing",
-   "result": "a New Year's Day tour from the Cutty Sark is on The Morris Ring's page but without a year, and not on the side's own site"
-  },
-  {
-   "area": "Greenwich",
-   "source": "East Greenwich Pleasaunce",
-   "outcome": "nothing",
-   "result": "wassail page has no date"
-  },
-  {
-   "area": "Greenwich",
-   "source": "Royal Museums Greenwich",
-   "outcome": "found",
-   "result": "ice rink hours unchanged, holiday closures not stated; collections tour and Flamsteed talk re-checked"
-  },
-  {
-   "area": "Deptford",
-   "source": "Creekside Discovery Centre",
-   "outcome": "found",
-   "result": "New Year's Day low tide walk and river survey re-checked"
-  },
-  {
-   "area": "Deptford",
-   "source": "Deptford Cinema",
-   "outcome": "nothing",
-   "result": "no January screening announced"
-  },
-  {
-   "area": "New Cross",
-   "source": "Telegraph Hill Centre",
-   "outcome": "nothing",
-   "result": "no January events listed"
-  },
-  {
-   "area": "Camberwell",
-   "source": "Camberwell Life Drawing",
-   "outcome": "nothing",
-   "result": "stored page stops at early December"
-  },
-  {
-   "area": "All areas",
-   "source": "Current top ten",
-   "outcome": "found",
-   "result": "five opened again, no changes; the others were checked earlier today"
-  }
- ],
- "searches": [
-  {
-   "query": "Twelfth Night wassail mummers Nunhead Camberwell Lewisham",
-   "area": "Nunhead",
-   "found": 0
-  },
-  {
-   "query": "Catford comedy film jazz between Christmas and New Year",
-   "area": "Catford",
-   "found": 1
-  },
-  {
-   "query": "Camberwell life drawing improvised music film club January",
-   "area": "Camberwell",
-   "found": 0
-  },
-  {
-   "query": "Sydenham SE26 community concert talk craft film January",
-   "area": "Sydenham",
-   "found": 1
-  },
-  {
-   "query": "Greenwich organ recital Tudor foreshore walk New Year",
-   "area": "Greenwich",
-   "found": 3
-  },
-  {
-   "query": "bird lichen walk Beckenham Place Park Sydenham Hill Wood January",
-   "area": "Beckenham",
-   "found": 0
-  },
-  {
-   "query": "East Dulwich Honor Oak repair cafe choir ceilidh board games",
-   "area": "East Dulwich",
-   "found": 0
-  },
-  {
-   "query": "Hither Green Lee folk session storytelling astronomy model railway",
-   "area": "Lewisham",
-   "found": 0
-  },
-  {
-   "query": "New Year's Day guided history walk south London",
-   "area": "Dulwich",
-   "found": 0
-  },
-  {
-   "query": "Peckham Deptford experimental film screening jazz jam early January",
-   "area": "Peckham",
-   "found": 0
-  },
-  {
-   "query": "Greenwich Morris New Year's Day tour Cutty Sark",
-   "area": "Greenwich",
-   "found": 0
-  },
-  {
-   "query": "Peckhamplex Catford Mews Sydenham Film Club Crystal Palace Community Cinema special screening",
-   "area": "Crystal Palace",
-   "found": 0
-  },
-  {
-   "query": "Telegraph Hill Brockley folk dance quiz film craft evening",
-   "area": "Brockley",
-   "found": 0
-  },
-  {
-   "query": "Camberwell pubs The Sun The Cambria Joiners Arms January",
-   "area": "Camberwell",
-   "found": 0
-  }
- ],
+ "researchedAt": "2026-12-28",
+ "coverage": [],
+ "searches": [],
  "events": [
   {
    "title": "Late Late Late Show Matinée",
@@ -695,53 +533,6 @@
    "scheduleUnverified": true
   },
   {
-   "title": "Juno Reactor & Friends",
-   "category": "Music",
-   "date": "2026-12-26",
-   "sessions": [
-    {
-     "date": "2026-12-26",
-     "startTime": "20:00",
-     "endTime": "04:00"
-    }
-   ],
-   "price": "£15–£22 plus booking fee",
-   "url": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
-   "sourceUrl": "https://foxfirkin.com/event/juno-reactor-friends-26th-december-2026/",
-   "description": "A 90-minute live set spanning three decades of electronic music, plus an outdoor chill-out garden.",
-   "venue": "Fox & Firkin",
-   "area": "Lewisham",
-   "linkStatus": "details",
-   "verifiedAt": "2026-12-26",
-   "foundBy": "harvest",
-   "family": false,
-   "note": "Runs until 4am. £15 tickets have sold out. Age guidance not stated. Check with the venue before bringing under-18s."
-  },
-  {
-   "title": "The John Holt Tribute Show",
-   "category": "Music",
-   "date": "2026-12-27",
-   "sessions": [
-    {
-     "date": "2026-12-27",
-     "startTime": "19:00",
-     "endTime": "00:00"
-    }
-   ],
-   "price": "£15 plus booking fee",
-   "url": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
-   "sourceUrl": "https://foxfirkin.com/event/the-john-holt-tribute-show-27th-december-2026/",
-   "description": "Michael Mendez sings John Holt, from The Paragons to the solo hits.",
-   "venue": "Fox & Firkin",
-   "area": "Lewisham",
-   "linkStatus": "details",
-   "verifiedAt": "2026-12-26",
-   "foundBy": "harvest",
-   "family": false,
-   "note": "Over-14s admitted with an adult. Early tickets have sold out.",
-   "minAge": 14
-  },
-  {
    "title": "The Filthy Six — A Filthy Soul Christmas",
    "category": "Jazz",
    "date": "2026-12-29",
@@ -808,55 +599,6 @@
    "foundBy": "harvest",
    "family": false,
    "note": "Age guidance and remaining places not stated."
-  },
-  {
-   "title": "Blackheath Morris Men: Boxing Day Tour",
-   "category": "Heritage",
-   "date": "2026-12-26",
-   "sessions": [
-    {
-     "date": "2026-12-26",
-     "startTime": "13:00"
-    }
-   ],
-   "sessionsComplete": true,
-   "price": "Price not stated",
-   "url": "https://www.blackheathmorris.com/",
-   "sourceUrl": "https://www.blackheathmorris.com/",
-   "description": "A bracing afternoon of morris dancing around Blackheath pubs, followed by tunes. Starts at The Princess of Wales, then moves to The Crown.",
-   "venue": "The Princess of Wales",
-   "area": "Blackheath",
-   "linkStatus": "programme",
-   "verifiedAt": "2026-12-26",
-   "foundBy": "discovery",
-   "family": true,
-   "featured": true,
-   "note": "1pm at The Princess of Wales, 1.45pm at The Crown on Tranquil Vale. Price and age guidance not stated."
-  },
-  {
-   "title": "Don't & Distant Planet: Warehouse Rave",
-   "category": "Music",
-   "date": "2026-12-26",
-   "sessions": [
-    {
-     "date": "2026-12-26",
-     "startTime": "23:00"
-    }
-   ],
-   "sessionsComplete": true,
-   "price": "£8–£20",
-   "url": "https://ra.co/events/2607156",
-   "sourceUrl": "https://ra.co/events/2607156",
-   "description": "All-night warehouse party with Jerome Hill, Warlock, Hughesee, Louise Plus One and Sierpinski.",
-   "venue": "Venue MOT",
-   "area": "New Cross",
-   "linkStatus": "details",
-   "verifiedAt": "2026-12-26",
-   "foundBy": "discovery",
-   "family": false,
-   "featured": false,
-   "minAge": 18,
-   "note": "18+. Runs until 6am. Check remaining tickets before travelling."
   },
   {
    "title": "Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You",
@@ -1085,20 +827,8 @@
   {
    "title": "Cinderella",
    "category": "Theatre",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "sessions": [
-    {
-     "date": "2026-12-26",
-     "startTime": "15:00"
-    },
-    {
-     "date": "2026-12-27",
-     "startTime": "13:00"
-    },
-    {
-     "date": "2026-12-27",
-     "startTime": "17:00"
-    },
     {
      "date": "2026-12-28",
      "startTime": "13:00"
@@ -1448,28 +1178,6 @@
    "scoredAt": "2026-12-26"
   },
   {
-   "title": "Blackheath Morris Men: Boxing Day Tour",
-   "venue": "The Princess of Wales",
-   "originality": 4,
-   "culture": 4,
-   "rarity": 5,
-   "local": 5,
-   "teens": 3,
-   "why": "A once-a-year Boxing Day tour of Blackheath's pubs by the local morris side, ending in tunes.",
-   "scoredAt": "2026-12-26"
-  },
-  {
-   "title": "Don't & Distant Planet: Warehouse Rave",
-   "venue": "Venue MOT",
-   "originality": 2,
-   "culture": 2,
-   "rarity": 4,
-   "local": 2,
-   "teens": 0,
-   "why": "",
-   "scoredAt": "2026-12-26"
-  },
-  {
    "title": "Behind the Scenes: Secret Dome Tour",
    "venue": "Old Royal Naval College",
    "originality": 4,
@@ -1806,5 +1514,5 @@
    "status": "trying"
   }
  ],
- "report": "Quick update: five events added in Greenwich, Catford and Sydenham, including a dome climb at the Old Royal Naval College and a free art course for secondary pupils. Three upcoming listings refreshed. Camberwell and Nunhead searches found nothing new."
+ "report": "A one-off request for somewhere outside the area this site covers. It was answered directly and nothing was added here. Past events were removed."
 }
