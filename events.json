@@ -879,14 +879,6 @@
           "startTime": "18:30"
         },
         {
-          "date": "2026-12-29",
-          "startTime": "18:30"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "18:30"
-        },
-        {
           "date": "2027-01-02",
           "startTime": "15:00"
         },
@@ -909,13 +901,9 @@
         {
           "date": "2027-01-08",
           "startTime": "18:30"
-        },
-        {
-          "date": "2027-01-09",
-          "startTime": "18:30"
         }
       ],
-      "endDate": "2027-01-09",
+      "endDate": "2027-01-08",
       "id": "scout-d6cadbf17d08d983",
       "hiddenGem": false,
       "editorial": {
@@ -4761,5 +4749,5 @@
     "scout-f19e147d15cc8cbd"
   ],
   "updatedAt": "2026-12-28",
-  "compiledAt": "2026-12-28T10:10:18.210631+00:00"
+  "compiledAt": "2026-12-28T10:11:43.332435+00:00"
 }
