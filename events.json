@@ -1812,8 +1812,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "harvest",
-      "startTime": "19:45",
-      "endTime": "22:00",
       "minAge": 18,
       "id": "scout-9346f8f792427a10",
       "hiddenGem": false,
@@ -1827,7 +1825,15 @@
       },
       "editorRank": 17,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "startTime": "19:45",
+          "endTime": "22:00"
+        }
+      ],
+      "endDate": "2027-01-06"
     },
     {
       "title": "Wax Carving Jewellery Workshop",
@@ -4585,5 +4591,5 @@
     "scout-c03929ef9601592d"
   ],
   "updatedAt": "2026-12-28",
-  "compiledAt": "2026-12-28T10:07:45.470063+00:00"
+  "compiledAt": "2026-12-28T10:08:38.936166+00:00"
 }

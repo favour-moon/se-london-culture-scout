@@ -3,7 +3,7 @@
   "windowEnd": "2027-01-17",
   "catalogueCount": 86,
   "newCount": 13,
-  "filteredInputRecords": 42,
+  "filteredInputRecords": 38,
   "top20Count": 20,
   "top20HiddenGems": 15,
   "qualityTargetMet": true,
@@ -1821,99 +1821,15 @@
     },
     {
       "worker": "claude-requests",
-      "researchedAt": "2026-12-26",
-      "count": 39,
-      "report": "Quick update: five events added in Greenwich, Catford and Sydenham, including a dome climb at the Old Royal Naval College and a free art course for secondary pupils. Three upcoming listings refreshed. Camberwell and Nunhead searches found nothing new.",
+      "researchedAt": "2026-12-28",
+      "count": 35,
+      "report": "A one-off request for somewhere outside the area this site covers. It was answered directly and nothing was added here. Past events were removed.",
       "coverage": [
         {
-          "area": "Greenwich",
-          "source": "Old Royal Naval College",
-          "outcome": "found",
-          "result": "full calendar read: dome tour, Peace Doves and a film tour added; its Sunday spy film tour has no dated confirmation; concerts and murder mystery have no January dates"
-        },
-        {
-          "area": "Catford",
-          "source": "Broadway Theatre",
-          "outcome": "found",
-          "result": "last week of the pantomime; nothing else until February"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Calico Projects",
-          "outcome": "found",
-          "result": "free art course for secondary pupils"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Sydenham Arts",
-          "outcome": "nothing",
-          "result": "no upcoming events on the page opened"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Lewisham Libraries",
-          "outcome": "failed",
-          "result": "collage journal page would not load; kept from the earlier check"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Anna Lovely Gallery",
-          "outcome": "nothing",
-          "result": "opening days still not stated"
-        },
-        {
-          "area": "Dulwich",
-          "source": "London Wildlife Trust",
-          "outcome": "nothing",
-          "result": "wassail already listed; 31 January folklore walk is for nearby residents only"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Greenwich Morris",
-          "outcome": "nothing",
-          "result": "a New Year's Day tour from the Cutty Sark is on The Morris Ring's page but without a year, and not on the side's own site"
-        },
-        {
-          "area": "Greenwich",
-          "source": "East Greenwich Pleasaunce",
-          "outcome": "nothing",
-          "result": "wassail page has no date"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Royal Museums Greenwich",
-          "outcome": "found",
-          "result": "ice rink hours unchanged, holiday closures not stated; collections tour and Flamsteed talk re-checked"
-        },
-        {
-          "area": "Deptford",
-          "source": "Creekside Discovery Centre",
-          "outcome": "found",
-          "result": "New Year's Day low tide walk and river survey re-checked"
-        },
-        {
-          "area": "Deptford",
-          "source": "Deptford Cinema",
-          "outcome": "nothing",
-          "result": "no January screening announced"
-        },
-        {
-          "area": "New Cross",
-          "source": "Telegraph Hill Centre",
-          "outcome": "nothing",
-          "result": "no January events listed"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Camberwell Life Drawing",
-          "outcome": "nothing",
-          "result": "stored page stops at early December"
-        },
-        {
           "area": "All areas",
-          "source": "Current top ten",
-          "outcome": "found",
-          "result": "five opened again, no changes; the others were checked earlier today"
+          "source": "One-off request",
+          "outcome": "nothing",
+          "result": "the request was for somewhere outside the area this site covers, so nothing was listed"
         }
       ]
     },
