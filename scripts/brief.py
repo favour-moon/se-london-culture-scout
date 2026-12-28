@@ -56,6 +56,9 @@ def brief(worker, today, events, status, ledger, sources, batches):
         ideas = [ideas[(turn+i) % len(ideas)] for i in range(4)]
         out["startingIdeas"] = focus["searches"] + [f"{ideas[i % 4]}: {areas[i % 5]}" for i in range(5)]
         out["harvestThese"] = [{"name": s["name"], "area": s["area"], "url": s["url"] or "find the official page"} for s in source_order(sources, ledger, cats, areas, focus, today)[:8]]
+    known = ledger.get("sources", {}); unseen = [s for s in sources if not known.get(s["name"], {}).get("lastSearched") and s["name"] not in {h["name"] for h in out.get("harvestThese", [])}]
+    # Lesson "unvisited-known-sources": the first audit's misses were on the register, but nobody had ever opened them.
+    out["neverVisited"] = [{"name": s["name"], "area": s["area"], "url": s["url"] or "find the official page"} for s in sorted(unseen, key=lambda s: (s["name"] not in focus["sources"], s["area"] not in areas, (sources.index(s)-today.toordinal()*3) % len(sources)))[:3]]
     recent = sorted(ledger.get("searches", {}).values(), key=lambda q: q["last"], reverse=True)
     out["recentSearchesDontRepeat"] = [q["query"] for q in recent[:25]]
     out["searchesThatWorked"] = [q["query"] for q in recent if q["found"]][:8]
@@ -68,6 +71,10 @@ def brief(worker, today, events, status, ledger, sources, batches):
     out["checkOpeningDays"] = status.get("hoursToCheck", [])[:5]
     out["preferences"] = [p for b in batches if b.get("worker") == "claude-requests" for p in b.get("preferences") or []]
     return out
+
+def briefs(today, events, status, ledger, sources, batches):
+    """The next few days' briefs, for a researcher that can read this repository but not run it (search-only.md)."""
+    return {"days": {d.isoformat(): {w: brief(w, d, events, status, ledger, sources, batches) for w in ("hyperlocal", "arts", "requests")} for d in (today+dt.timedelta(days=i) for i in range(4))}}
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument("worker", choices=["hyperlocal", "arts", "requests"]); p.add_argument("--date", type=day); a = p.parse_args()

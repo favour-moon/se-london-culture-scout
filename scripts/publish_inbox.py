@@ -57,6 +57,27 @@ def combine_batches(base, ours, theirs):
         if reports: out["report"] = " ".join(dict.fromkeys(reports))
     return out
 
+def ends(e):
+    return max([str(e.get("date", "")), str(e.get("endDate") or ""), *(str(x.get("date", "")) for x in e.get("sessions") or [] if isinstance(x, dict))])
+
+def add_to(current, new):
+    """A batch marked "adds" holds only what one search found, from a researcher that can't edit files (search-only.md).
+    It goes on top of the published file: finished events are dropped, and nothing else is lost."""
+    out = {k: v for k, v in {**current, **new}.items() if k != "adds"}
+    for k in ("events", "scores", "newSources", "preferences", "lessons", "withdraw"):
+        rows = {row_key(x): x for x in current.get(k) or [] if isinstance(x, dict)}
+        for x in new.get(k) or []:
+            if isinstance(x, dict): rows[row_key(x)] = {**rows.get(row_key(x), {}), **x}
+        out[k] = list(rows.values())
+    listed = {row_key(e) for e in new.get("events") or [] if isinstance(e, dict)}
+    out["withdraw"] = [w for w in out["withdraw"] if row_key(w) not in listed]
+    out["events"] = [e for e in out["events"] if ends(e) >= new["researchedAt"]]
+    for k in ("venues", "tuning"):
+        old, more = current.get(k) or {}, new.get(k) if isinstance(new.get(k), dict) else {}
+        out[k] = {**old, **{n: {**old[n], **v} if isinstance(v, dict) and isinstance(old.get(n), dict) else v for n, v in more.items()}}
+    if "audit" not in new: out.pop("audit", None)  # an old audit must not be counted again under a new date
+    return {k: v for k, v in out.items() if v != [] and v != {} or k in ("events", "coverage")}
+
 def main(commit):
     git = lambda *args: subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout
     def show(ref, name):
@@ -80,7 +101,12 @@ def main(commit):
         try: current = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
         except ValueError: current = {}
         if incoming["researchedAt"] < str(current.get("researchedAt", "")): print(f"Skipped {name}: older than the published copy"); continue
-        if current and current != base:
+        if incoming.get("adds") is True:
+            text = json.dumps(add_to(current, incoming), ensure_ascii=False, indent=1) + "\n"
+            why = problem(name, text)
+            if why:
+                print(f"Refused {name}: added to the published file, {why}", file=sys.stderr); refused += 1; continue
+        elif current and current != base:
             text = json.dumps(combine_batches(base, current, incoming), ensure_ascii=False, indent=1) + "\n"
             why = problem(name, text)
             if why:
