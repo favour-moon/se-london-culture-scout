@@ -262,6 +262,7 @@
         }
       ],
       "family": true,
+      "sessionsComplete": true,
       "foundBy": "audit"
     },
     {
