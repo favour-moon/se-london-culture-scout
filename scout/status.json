@@ -65,16 +65,19 @@
     {
       "worker": "claude-hyperlocal",
       "lastRun": "2026-12-28",
+      "by": "claude",
       "overdue": false
     },
     {
       "worker": "claude-arts",
       "lastRun": "2026-12-28",
+      "by": "claude",
       "overdue": false
     },
     {
       "worker": "claude-auditor",
       "lastRun": "2026-12-28",
+      "by": "claude",
       "overdue": false
     }
   ],
@@ -131,10 +134,9 @@
       "area": "Deptford",
       "worker": "makers",
       "url": "https://www.somethinggoodworkshops.co.uk/workshops",
-      "pages": 6,
+      "pages": 1,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed",
-      "detailErrors": 1
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Fox & Firkin",
