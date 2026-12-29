@@ -1,7 +1,7 @@
 {
-  "issue": "28 December 2026 · SE London Culture Scout",
-  "range": "28 December 2026 – 17 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 28 December. 90 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "issue": "29 December 2026 · SE London Culture Scout",
+  "range": "29 December 2026 – 18 January 2027",
+  "notice": "Rolling 21-day catalogue compiled 29 December. 95 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "title": "British Wildlife Photography Awards",
@@ -34,7 +34,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "ownHours": {},
       "openDays": [
         0,
@@ -393,7 +393,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "ownHours": {},
       "openDays": [
         1,
@@ -614,7 +614,7 @@
       ]
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "A Christmas Carol",
       "venue": "Jack Studio Theatre",
       "area": "Brockley",
@@ -635,10 +635,6 @@
       "verdict": "A smaller-scale production worth seeking out.",
       "linkStatus": "details",
       "sessions": [
-        {
-          "date": "2026-12-28",
-          "startTime": "19:30"
-        },
         {
           "date": "2026-12-29",
           "startTime": "19:30"
@@ -674,141 +670,10 @@
       "sessionsComplete": true
     },
     {
-      "title": "Behind the Scenes: Secret Dome Tour",
-      "category": "Heritage",
-      "date": "2026-12-28",
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-01",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-01",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-04",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-04",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-08",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-08",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-11",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-11",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-15",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-15",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-18",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-18",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-22",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-22",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-25",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-25",
-          "startTime": "13:30"
-        },
-        {
-          "date": "2027-01-29",
-          "startTime": "11:30"
-        },
-        {
-          "date": "2027-01-29",
-          "startTime": "13:30"
-        }
-      ],
-      "price": "£48 / £32 students / £11 Universal Credit",
-      "url": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
-      "description": "Climb a narrow winding staircase inside the chapel dome to see its turret clock, relics of its wartime use and a 360-degree view over London.",
-      "venue": "Old Royal Naval College",
-      "area": "Greenwich",
-      "family": true,
-      "minAge": 14,
-      "recurring": true,
-      "note": "14+; ages 14 to 18 with an adult. 125 steps, climbed unaided. Advance booking essential; check availability. Ticket includes the Painted Hall.",
-      "sourceUrl": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "endDate": "2027-01-29",
-      "id": "scout-97f573abecf787b9",
-      "imageKind": "category",
-      "hiddenGem": true,
-      "editorial": {
-        "originality": 4,
-        "culture": 4,
-        "rarity": 1,
-        "local": 4,
-        "teens": 4,
-        "why": "A guided climb inside Wren's chapel dome to its turret clock and wartime relics, normally out of sight."
-      },
-      "editorRank": null,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false
-    },
-    {
       "title": "Cinderella",
       "category": "Theatre",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sessions": [
-        {
-          "date": "2026-12-28",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "17:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "13:00"
@@ -853,70 +718,6 @@
       "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": false
-    },
-    {
-      "title": "Robyn Hood",
-      "date": "2026-12-28",
-      "venue": "Bridge House Theatre",
-      "area": "Crystal Palace",
-      "category": "Theatre",
-      "description": "A comic, musical retelling of the Sherwood Forest story in a small theatre above a Penge pub, billed as a family panto.",
-      "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
-      "sourceUrl": "https://thebridgehousetheatre.co.uk/",
-      "price": "Check organiser",
-      "note": "Only dates still on sale when checked are listed; 29 and 30 December and 9 January are sold out. Stairs only. Age guidance not stated.",
-      "verifiedAt": "2026-12-28",
-      "featured": false,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "audit",
-      "sessionsComplete": true,
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "startTime": "18:30"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "15:00"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "19:30"
-        },
-        {
-          "date": "2027-01-05",
-          "startTime": "18:30"
-        },
-        {
-          "date": "2027-01-06",
-          "startTime": "18:30"
-        },
-        {
-          "date": "2027-01-07",
-          "startTime": "18:30"
-        },
-        {
-          "date": "2027-01-08",
-          "startTime": "18:30"
-        }
-      ],
-      "endDate": "2027-01-08",
-      "id": "scout-d6cadbf17d08d983",
-      "hiddenGem": false,
-      "editorial": {
-        "originality": 2,
-        "culture": 2,
-        "rarity": 3,
-        "local": 4,
-        "teens": 3,
-        "why": ""
-      },
-      "editorRank": null,
-      "addedAt": "2026-12-28",
-      "newThisEdition": true
     },
     {
       "id": "scout-jack-and-the-beanstalk",
@@ -1061,7 +862,7 @@
       },
       "editorRank": 19,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
@@ -1219,6 +1020,121 @@
       "foundBy": "harvest"
     },
     {
+      "title": "Behind the Scenes: Secret Dome Tour",
+      "category": "Heritage",
+      "date": "2027-01-01",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-01",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-04",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-04",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-11",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-11",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-15",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-18",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-18",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-25",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-25",
+          "startTime": "13:30"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "11:30"
+        },
+        {
+          "date": "2027-01-29",
+          "startTime": "13:30"
+        }
+      ],
+      "price": "£48 / £32 students / £11 Universal Credit",
+      "url": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+      "description": "Climb a narrow winding staircase inside the chapel dome to see its turret clock, relics of its wartime use and a 360-degree view over London.",
+      "venue": "Old Royal Naval College",
+      "area": "Greenwich",
+      "family": true,
+      "minAge": 14,
+      "recurring": true,
+      "note": "14+; ages 14 to 18 with an adult. 125 steps, climbed unaided. Advance booking essential; check availability. Ticket includes the Painted Hall.",
+      "sourceUrl": "https://ornc.org/whats-on/behind-the-scenes-secret-dome-tour/",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2027-01-29",
+      "id": "scout-97f573abecf787b9",
+      "imageKind": "category",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 1,
+        "local": 4,
+        "teens": 4,
+        "why": "A guided climb inside Wren's chapel dome to its turret clock and wartime relics, normally out of sight."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": false
+    },
+    {
       "title": "Creekside Low Tide Walk",
       "date": "2027-01-01",
       "venue": "Creekside Discovery Centre",
@@ -1326,7 +1242,7 @@
       },
       "editorRank": 3,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-01",
@@ -1416,6 +1332,66 @@
       "foundBy": "harvest"
     },
     {
+      "title": "Robyn Hood",
+      "date": "2027-01-02",
+      "venue": "Bridge House Theatre",
+      "area": "Crystal Palace",
+      "category": "Theatre",
+      "description": "A comic, musical retelling of the Sherwood Forest story in a small theatre above a Penge pub, billed as a family panto.",
+      "url": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "sourceUrl": "https://thebridgehousetheatre.co.uk/",
+      "price": "Check organiser",
+      "note": "Only dates still on sale when checked are listed; 29 and 30 December and 9 January are sold out. Stairs only. Age guidance not stated.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "audit",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "startTime": "15:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-05",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-06",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-07",
+          "startTime": "18:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "18:30"
+        }
+      ],
+      "endDate": "2027-01-08",
+      "id": "scout-d6cadbf17d08d983",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 4,
+        "teens": 3,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-28",
+      "newThisEdition": false
+    },
+    {
       "title": "Ska Vinyl Social",
       "category": "Music",
       "date": "2027-01-02",
@@ -1488,7 +1464,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Traditional Irish Music",
@@ -1684,6 +1660,53 @@
       }
     },
     {
+      "title": "Live Gypsy Jazz: Mazaika Swing Quartet",
+      "date": "2027-01-05",
+      "venue": "Ladywell Tavern",
+      "area": "Ladywell",
+      "category": "Jazz",
+      "description": "Russian folk and gypsy swing from Sarah Harrison and Igor Outkine's quartet, who have played Cadogan Hall and Glastonbury.",
+      "url": "https://www.designmynight.com/london/pubs/south-london/the-ladywell-tavern/live-gypsy-jazz-mazaika-swing-quartet",
+      "sourceUrl": "https://www.designmynight.com/london/pubs/south-london/the-ladywell-tavern/live-gypsy-jazz-mazaika-swing-quartet",
+      "price": "Free",
+      "note": "18+. ID may be required. Dates worked out from the standing rule, the first Tuesday of the month; check with the pub first.",
+      "verifiedAt": "2026-12-29",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "recurring": true,
+      "minAge": 18,
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "startTime": "20:00",
+          "endTime": "22:00"
+        },
+        {
+          "date": "2027-02-02",
+          "startTime": "20:00",
+          "endTime": "22:00"
+        }
+      ],
+      "endDate": "2027-02-02",
+      "id": "scout-10d9e71bf6b9486c",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 2,
+        "local": 3,
+        "teens": 0,
+        "why": "Russian folk meets gypsy swing in a neighbourhood pub, free."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": true
+    },
+    {
       "title": "Meteor, Incoming!",
       "date": "2027-01-05",
       "venue": "Golden Goose Theatre",
@@ -1733,7 +1756,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "New Year throwing intensive",
@@ -1851,7 +1874,7 @@
       },
       "editorRank": 15,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-06",
@@ -2049,7 +2072,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Japanese stab binding workshop",
@@ -2254,7 +2277,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Blackheath Observing Event",
@@ -2287,7 +2310,7 @@
       },
       "editorRank": 20,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-09",
@@ -2684,6 +2707,40 @@
       "newThisEdition": false
     },
     {
+      "title": "The Goose Is Out! Singaround",
+      "date": "2027-01-10",
+      "venue": "The Castle, East Dulwich",
+      "area": "East Dulwich",
+      "category": "Music",
+      "description": "An evening of songs taken in turn in the upstairs room of a pub. Anyone can sing, whatever the song, and people who only want to listen are welcome too.",
+      "url": "https://www.thegooseisout.com/faq",
+      "sourceUrl": "https://www.thegooseisout.com",
+      "price": "£5 on the door, cash or bank transfer",
+      "note": "Date worked out from the organisers' standing rule, the second Sunday of the month at 7pm; check their site first. Songs only, not instrumental tunes. The room is up a flight of stairs. Age guidance not stated.",
+      "verifiedAt": "2026-12-29",
+      "featured": true,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "recurring": true,
+      "id": "scout-5942c5651d6458d6",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 3,
+        "rarity": 2,
+        "local": 4,
+        "teens": 2,
+        "why": "Anyone can stand up and sing in an upstairs pub room, and the organisers don't vet who or what."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": true
+    },
+    {
       "title": "An Audience with Jo Brand",
       "date": "2027-01-11",
       "venue": "Greenwich Theatre",
@@ -2967,7 +3024,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "New Lands: Frank Lloyd Wleft + minesafe",
@@ -3499,6 +3556,51 @@
       }
     },
     {
+      "title": "EDT Comedy",
+      "date": "2027-01-14",
+      "venue": "East Dulwich Tavern",
+      "area": "East Dulwich",
+      "category": "Comedy",
+      "description": "Professional and up-and-coming stand-ups upstairs at the East Dulwich Tavern.",
+      "url": "https://www.jokepit.com/comedy-by/edt-comedy",
+      "sourceUrl": "https://www.jokepit.com/comedy-by/edt-comedy",
+      "price": "£5 to reserve, or pay what you want at the end",
+      "note": "18+. Dates worked out from the standing rule, every second and fourth Thursday; line-ups are posted on Instagram, so check there first. Doors 7:30pm.",
+      "verifiedAt": "2026-12-29",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "recurring": true,
+      "minAge": 18,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "20:00"
+        },
+        {
+          "date": "2027-01-28",
+          "startTime": "20:00"
+        }
+      ],
+      "endDate": "2027-01-28",
+      "id": "scout-23e5b05d0441ca65",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 1,
+        "local": 3,
+        "teens": 0,
+        "why": "A pay-what-you-want night upstairs at a neighbourhood pub."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": true
+    },
+    {
       "title": "Getting started with a first upholstery project",
       "date": "2027-01-14",
       "venue": "Granville Park Adult Education Centre",
@@ -3656,6 +3758,41 @@
       "newThisEdition": false
     },
     {
+      "title": "Boogie Down with DJ Swerve",
+      "date": "2027-01-15",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "description": "Soul, funk, boogie and disco, from Maze to Patrice Rushen, in the Rivoli Ballroom.",
+      "url": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
+      "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
+      "price": "From £11",
+      "note": "18+. ID may be required. Runs until midnight.",
+      "verifiedAt": "2026-12-29",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:30",
+      "endTime": "00:00",
+      "minAge": 18,
+      "id": "scout-43ea43d737f70e42",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": "Boogie and soul in a preserved ballroom."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": true
+    },
+    {
       "title": "Bethlem History Walk: What Was Here Before?",
       "date": "2027-01-16",
       "venue": "Bethlem Museum of the Mind",
@@ -3732,7 +3869,7 @@
       },
       "editorRank": 16,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Exploring the Victorian Way of Death",
@@ -3977,7 +4114,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
@@ -4000,7 +4137,7 @@
       "id": "scout-3bc77ef1105201d9",
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-17",
@@ -4039,7 +4176,7 @@
       "id": "scout-9b194668ad2ef4c6",
       "editorRank": null,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-17",
@@ -4078,7 +4215,7 @@
       "id": "scout-03b2ad91c4587088",
       "editorRank": 6,
       "addedAt": "2026-12-28",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-17",
@@ -4094,6 +4231,40 @@
         "teens": 3,
         "why": ""
       }
+    },
+    {
+      "title": "An Audience with Christopher Biggins",
+      "date": "2027-01-18",
+      "venue": "Greenwich Theatre",
+      "area": "Greenwich",
+      "category": "Theatre",
+      "description": "Showbusiness stories from a long career, then a live Q&A with the audience.",
+      "url": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+      "sourceUrl": "https://greenwichtheatre.org.uk/events/an-audience-with-christopher-biggins/",
+      "price": "Check organiser",
+      "note": "12+. No step-free access to the main house while the lift is out of order.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:30",
+      "minAge": 12,
+      "id": "scout-25dbadbc14013456",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 4,
+        "local": 1,
+        "teens": 1,
+        "why": "The audience's questions make up part of the second half."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": true
     }
   ],
   "venues": {
@@ -4724,6 +4895,53 @@
         -0.06046
       ],
       "address": "Bridge House Theatre, 2 High Street, Penge, London SE20 8RZ"
+    },
+    "The Castle, East Dulwich": {
+      "coordinates": [
+        51.452,
+        -0.0733
+      ],
+      "address": "The Castle, 280 Crystal Palace Road, London SE22 9JH"
+    },
+    "Catford Library": {
+      "coordinates": [
+        51.44616,
+        -0.02122
+      ],
+      "address": "Catford Library, 23-24 Winslade Way, London SE6 4JU"
+    },
+    "Mycenae House": {
+      "coordinates": [
+        51.47967,
+        0.01591
+      ],
+      "address": "Mycenae House, 90 Mycenae Road, London SE3 7SE"
+    },
+    "Goldsmiths Centre for Contemporary Art": {
+      "coordinates": [
+        51.47458,
+        -0.03854
+      ],
+      "address": "Goldsmiths CCA, St James', New Cross, London SE14 6AD",
+      "hours": {
+        "checkedAt": "2026-12-29",
+        "closedDates": [],
+        "extraOpenDates": [],
+        "openDays": [
+          0,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "East Dulwich Tavern": {
+      "coordinates": [
+        51.46038,
+        -0.07506
+      ],
+      "address": "East Dulwich Tavern, 1 Lordship Lane, London SE22 8EW"
     }
   },
   "editorPicks": [
@@ -4748,6 +4966,6 @@
     "scout-08caa82c8d1ba2b0",
     "scout-f19e147d15cc8cbd"
   ],
-  "updatedAt": "2026-12-28",
-  "compiledAt": "2026-12-28T10:57:01.962634+00:00"
+  "updatedAt": "2026-12-29",
+  "compiledAt": "2026-12-29T07:43:00.777242+00:00"
 }
