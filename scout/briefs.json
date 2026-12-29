@@ -9,7 +9,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -18,7 +18,7 @@
           "independent market with demonstrations: Catford",
           "zine fair: East Dulwich",
           "repair café or tool library: Brockley",
-          "community ticket page: Forest Hill"
+          "community ticket page: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -47,35 +47,35 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
-            "url": "find the official page"
-          },
-          {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
             "name": "Beckenham Library",
             "area": "Beckenham",
             "url": "find the official page"
+          },
+          {
+            "name": "Camberwell Arts",
+            "area": "Camberwell",
+            "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Brewery",
-            "area": "Brockley",
+            "name": "The Dolphin",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -99,12 +99,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -114,7 +114,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -138,7 +138,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -153,7 +155,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -162,7 +164,7 @@
           "live-scored silent film: Catford",
           "listening session or sound art: East Dulwich",
           "short film night with film-makers: Brockley",
-          "community cinema screening: Forest Hill"
+          "community cinema screening: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -191,35 +193,35 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "Brockley Brewery",
-            "area": "Brockley",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Matchstick Piehouse community programme",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Beckenham Theatre Centre",
-            "area": "Beckenham",
-            "url": "find the official page"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           }
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -243,12 +245,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -258,7 +260,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -282,7 +284,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -297,22 +301,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -336,12 +340,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -351,7 +355,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -375,7 +379,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -392,7 +398,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -401,7 +407,7 @@
           "community centre programme: Catford",
           "church hall event: East Dulwich",
           "allotment or community garden open day: Brockley",
-          "residents' society talk: Forest Hill"
+          "residents' society talk: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -430,8 +436,8 @@
             "url": "find the official page"
           },
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
@@ -447,18 +453,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "The Dolphin",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -482,12 +488,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -497,7 +503,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -521,7 +527,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -536,7 +544,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -545,7 +553,7 @@
           "open studio weekend: Catford",
           "natural dyeing, weaving or lace: East Dulwich",
           "artist-led walk: Brockley",
-          "artist-run gallery opening: Forest Hill"
+          "artist-run gallery opening: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -574,11 +582,6 @@
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
-            "url": "find the official page"
-          },
-          {
             "name": "Camberwell Arts",
             "area": "Camberwell",
             "url": "find the official page"
@@ -587,22 +590,27 @@
             "name": "Camberwell College of Arts public events",
             "area": "Camberwell",
             "url": "find the official page"
+          },
+          {
+            "name": "Copeland Gallery",
+            "area": "Peckham",
+            "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -626,12 +634,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -641,7 +649,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -665,7 +673,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -680,22 +690,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -719,12 +729,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -734,7 +744,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -758,7 +768,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -775,7 +787,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -784,7 +796,7 @@
           "cemetery or chapel opening: Catford",
           "underground space or air raid shelter visit: East Dulwich",
           "architect-led walk: Brockley",
-          "railway or industrial archaeology walk: Forest Hill"
+          "railway or industrial archaeology walk: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -813,13 +825,13 @@
             "url": "find the official page"
           },
           {
-            "name": "Dulwich Park Friends",
-            "area": "Dulwich",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Friends of Crystal Palace Dinosaurs",
-            "area": "Crystal Palace",
+            "name": "Dulwich Park Friends",
+            "area": "Dulwich",
             "url": "find the official page"
           },
           {
@@ -830,18 +842,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "The Dolphin",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -865,12 +877,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -880,7 +892,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -904,7 +916,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -919,7 +933,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -928,7 +942,7 @@
           "scratch night: Catford",
           "puppetry or object theatre: East Dulwich",
           "live podcast or improvised show: Brockley",
-          "Edinburgh preview: Forest Hill"
+          "Edinburgh preview: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -974,18 +988,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -1009,12 +1023,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -1024,7 +1038,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1048,7 +1062,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1063,22 +1079,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Forest Hill"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Forest Hill Library",
-            "area": "Forest Hill",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Canvas & Cream",
-            "area": "Forest Hill",
+            "name": "Sydenham Library",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -1102,12 +1118,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -1117,7 +1133,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1141,7 +1157,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1206,26 +1224,26 @@
             "url": "find the official page"
           },
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Beckenham Library",
+            "area": "Beckenham",
             "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Brewery",
-            "area": "Brockley",
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
             "url": "find the official page"
           },
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -1248,12 +1266,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -1263,7 +1281,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1287,7 +1305,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1340,27 +1360,22 @@
             "url": "find the official page"
           },
           {
-            "name": "Brockley Brewery",
-            "area": "Brockley",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Matchstick Piehouse community programme",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Beckenham Theatre Centre",
-            "area": "Beckenham",
-            "url": "find the official page"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           }
         ],
         "neverVisited": [
-          {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
-            "url": "find the official page"
-          },
           {
             "name": "Friends of Crystal Palace Dinosaurs",
             "area": "Crystal Palace",
@@ -1369,6 +1384,11 @@
           {
             "name": "Crystal Palace Food Market",
             "area": "Crystal Palace",
+            "url": "find the official page"
+          },
+          {
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -1392,12 +1412,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -1407,7 +1427,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1431,7 +1451,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1450,18 +1472,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Park community noticeboards",
-            "area": "Honor Oak",
+            "name": "Friends of Crystal Palace Dinosaurs",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Max",
-            "area": "Brockley",
+            "name": "Crystal Palace Food Market",
+            "area": "Crystal Palace",
             "url": "find the official page"
           },
           {
-            "name": "Brockley Brewery",
-            "area": "Brockley",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -1485,12 +1507,12 @@
           "record fair flea market makers market Crystal Palace Peckham Deptford",
           "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
           "Blood on the Clocktower library game Sydenham",
-          "silver ring making jewellery workshop Forest Hill Honor Oak SE23",
-          "artist-run gallery East Dulwich SE22 exhibition private view",
-          "Brockley SE4 pottery printmaking ceramics studio workshop",
-          "Catford SE6 weaving natural dye textile workshop",
-          "Crystal Palace SE19 stained glass silversmithing ceramics workshop",
-          "Lordship Lane shop studio craft workshop evening ceramics embroidery"
+          "Forest Hill SE23 community film club screening",
+          "Jazz On The Line Canvas and Cream",
+          "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+          "live score silent film Catford Lewisham",
+          "Sister Midnight Catford venue Brookdale Club",
+          "Catford Broadway Theatre studio music film live band"
         ],
         "searchesThatWorked": [
           "folk session singaround pub East Dulwich",
@@ -1500,7 +1522,7 @@
           "Blackheath village community talk concert society",
           "Mycenae House folk jazz talk",
           "Blood on the Clocktower library game Sydenham",
-          "Deptford Peckham gallery opening private view artist-run space"
+          "Jazz On The Line Canvas and Cream"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1524,7 +1546,9 @@
             "Film"
           ]
         },
-        "scoreThese": [],
+        "scoreThese": [
+          "Repair Hub: Electrics and Electronics"
+        ],
         "recheck": [
           "Ska Vinyl Social"
         ],

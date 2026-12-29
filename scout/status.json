@@ -1,62 +1,64 @@
 {
   "updated": "2026-12-29",
   "windowEnd": "2027-01-18",
-  "catalogueCount": 95,
-  "newCount": 5,
-  "filteredInputRecords": 46,
+  "catalogueCount": 99,
+  "newCount": 9,
+  "filteredInputRecords": 47,
   "top20Count": 20,
   "top20HiddenGems": 12,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 95,
+    "checkedEvents": 99,
     "quirkyPicks": 12,
     "establishedPicks": 2,
     "areasCovered": 18,
     "emptyAreas": [],
-    "venues": 48,
+    "venues": 51,
     "biggestVenueShare": 0.08,
     "categories": 8,
-    "foundByDiscovery": 0.77,
-    "newSourcesThisWeek": 27,
+    "foundByDiscovery": 0.75,
+    "newSourcesThisWeek": 33,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Repair Hub: Electrics and Electronics"
+    ],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
     "updateDaysThisWeek": 4
   },
   "areas": {
-    "Forest Hill": 3,
+    "Forest Hill": 4,
     "Dulwich": 12,
     "Greenwich": 14,
     "Beckenham": 4,
-    "Peckham": 6,
+    "Peckham": 7,
     "Catford": 2,
     "Camberwell": 6,
     "Sydenham": 3,
     "Brockley": 1,
     "Lewisham": 8,
     "New Cross": 1,
+    "Crofton Park": 6,
     "Ladywell": 2,
-    "Deptford": 9,
+    "Deptford": 10,
     "Crystal Palace": 3,
     "Herne Hill": 1,
     "West Norwood": 4,
     "Honor Oak": 1,
     "Nunhead": 4,
     "Blackheath": 2,
-    "Crofton Park": 5,
     "Bankside": 1,
     "East Dulwich": 2,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 29,
+    "Art": 30,
     "Oddities": 17,
     "Theatre": 11,
     "Comedy": 6,
-    "Jazz": 4,
-    "Music": 17,
+    "Jazz": 5,
+    "Music": 19,
     "Heritage": 10,
     "Film": 1
   },
@@ -69,7 +71,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2026-12-28",
+      "lastRun": "2026-12-29",
       "by": "claude",
       "overdue": false
     },
@@ -161,9 +163,10 @@
       "area": "Greenwich",
       "worker": "performance",
       "url": "https://greenwichtheatre.org.uk/whats-on/all/",
-      "pages": 13,
+      "pages": 11,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed"
+      "status": "no eligible structured events; editorial search needed",
+      "detailErrors": 2
     },
     {
       "name": "Sydenham Society",
@@ -313,7 +316,7 @@
       "name": "Canvas & Cream",
       "area": "Forest Hill",
       "worker": "makers",
-      "url": "",
+      "url": "https://jazzontheline.co.uk",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -448,7 +451,7 @@
       "name": "Brockley Max",
       "area": "Brockley",
       "worker": "performance",
-      "url": "",
+      "url": "https://brockleymax.co.uk/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -457,7 +460,7 @@
       "name": "Brockley Brewery",
       "area": "Brockley",
       "worker": "performance",
-      "url": "",
+      "url": "https://wegottickets.com/location/27805",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -547,7 +550,7 @@
       "name": "Peckham Levels",
       "area": "Peckham",
       "worker": "performance",
-      "url": "",
+      "url": "https://peckhamlevels.org/whats-on",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1300,6 +1303,60 @@
       "status": "manual research"
     },
     {
+      "name": "Goldsmiths events calendar",
+      "area": "Deptford",
+      "worker": "claude",
+      "url": "https://www.gold.ac.uk/calendar/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Pitchblend",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/pitchblend",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "IKLECTIK",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://www.iklectik.org",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Staffordshire St",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/staffordshirestcic",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Nunhead Community Cinema",
+      "area": "Nunhead",
+      "worker": "claude",
+      "url": "https://mycommunitycinema.org.uk/cinema/nunhead-community-cinema/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Christ's Chapel organ recitals",
+      "area": "Dulwich",
+      "worker": "claude",
+      "url": "https://www.stbarnabasdulwich.org/christs-chapel-organ-recitals/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1528,213 +1585,141 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2026-12-28",
-      "count": 53,
-      "report": "Eight new events for artists and makers, including the first in Honor Oak, from Adult Learning Lewisham's Brockley Rise Centre. East Dulwich and Catford produced nothing dated for January. Twelve new events, mostly small-theatre comedy and drama in Camberwell, West Norwood and Crofton Park. The pub comedy nights in East Dulwich, Honor Oak and Forest Hill have no dated January shows yet.",
+      "researchedAt": "2026-12-29",
+      "count": 58,
+      "report": "Five new events for unusual music and film, led by a Georgian singing workshop and feast in Peckham. Community cinemas in Forest Hill, Catford, Brockley and Crystal Palace list nothing for January, and the festival screening in Nunhead has sold out.",
       "coverage": [
         {
-          "area": "Brockley",
-          "source": "Beker Studio",
+          "area": "Forest Hill",
+          "source": "Canvas & Cream",
           "outcome": "found",
-          "result": "monthly screen printing day, 23 January and 13 February"
+          "result": "Jazz On The Line, 13 January; next night 10 February is beyond five weeks"
         },
         {
-          "area": "Deptford",
-          "source": "APT Gallery",
+          "area": "Crofton Park",
+          "source": "The Rivoli Ballroom",
           "outcome": "found",
-          "result": "one January exhibition"
-        },
-        {
-          "area": "Brockley",
-          "source": "Brockley Open Studios",
-          "outcome": "nothing",
-          "result": "annual July weekend; nothing in January"
-        },
-        {
-          "area": "Catford",
-          "source": "Catford Arts Trail",
-          "outcome": "nothing",
-          "result": "annual October trail; 2027 applications open in May"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Artists' Open House",
-          "outcome": "failed",
-          "result": "no official page found"
-        },
-        {
-          "area": "East Dulwich",
-          "source": "Dulwich Art Group and School",
-          "outcome": "failed",
-          "result": "Meetup and Eventbrite pages opened but upcoming dates could not be read"
-        },
-        {
-          "area": "East Dulwich",
-          "source": "Lordship Lane independent shops and studios",
-          "outcome": "nothing",
-          "result": "no single official page and no dated January workshop found"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Art Society",
-          "outcome": "nothing",
-          "result": "winter exhibition ended 18 December"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "Adult Learning Lewisham",
-          "outcome": "found",
-          "result": "five courses and tasters at Brockley Rise and Granville Park"
-        },
-        {
-          "area": "Peckham",
-          "source": "Hannah Barry Gallery",
-          "outcome": "found",
-          "result": "one exhibition to 23 January"
-        },
-        {
-          "area": "East Dulwich",
-          "source": "Jeannie Avent Gallery",
-          "outcome": "failed",
-          "result": "home page gave December shows only; January schedule not readable"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Lewisham Arthouse",
-          "outcome": "failed",
-          "result": "only an old copy of the programme was available"
-        },
-        {
-          "area": "Deptford",
-          "source": "Cockpit Deptford",
-          "outcome": "nothing",
-          "result": "only online courses listed for January"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Upper Norwood Library Hub",
-          "outcome": "nothing",
-          "result": "Monday life drawing runs, but individual dates are not shown"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Thames-Side Studios Gallery",
-          "outcome": "nothing",
-          "result": "Material Trace runs 16 to 31 January in Woolwich, outside the area"
-        },
-        {
-          "area": "Dulwich",
-          "source": "Bell House upcoming events",
-          "outcome": "found",
-          "result": "two further dates for the lino workshop"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Historical Association Beckenham and Bromley",
-          "outcome": "nothing",
-          "result": "not re-read: already checked today by the Hyperlocal Scout"
-        },
-        {
-          "area": "Catford",
-          "source": "Broadway Theatre Catford",
-          "outcome": "nothing",
-          "result": "only Cinderella, already listed, until February"
-        },
-        {
-          "area": "Brockley",
-          "source": "London Pub Theatres",
-          "outcome": "found",
-          "result": "confirmed the Jack Studio season and gave Golden Goose synopses"
-        },
-        {
-          "area": "Deptford",
-          "source": "The Albany and Deptford Lounge",
-          "outcome": "found",
-          "result": "Just Write It! added; Deptford Scratch rechecked"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Greenwich Theatre",
-          "outcome": "found",
-          "result": "Christopher Biggins added"
+          "result": "one new event, 30 December; the January nights were already listed"
         },
         {
           "area": "Camberwell",
-          "source": "Golden Goose Theatre",
+          "source": "Jazzlive at the Crypt",
           "outcome": "found",
-          "result": "five shows added; start times are not on its pages"
+          "result": "8 January album launch confirmed, already listed"
         },
         {
-          "area": "Crofton Park",
-          "source": "Jack Studio Theatre",
+          "area": "Deptford",
+          "source": "Goldsmiths events calendar",
           "outcome": "found",
-          "result": "3 Minutes Inside My Brain added"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "Jack Studio Theatre official pages",
-          "outcome": "found",
-          "result": "Jarman and Ghost Light rechecked"
-        },
-        {
-          "area": "West Norwood",
-          "source": "South London Theatre",
-          "outcome": "found",
-          "result": "open evening and youth show added"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Bridge House Theatre",
-          "outcome": "found",
-          "result": "Robyn Hood until 9 January; drag bingo has no 2027 dates yet"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Society",
-          "outcome": "found",
-          "result": "Raj talk confirmed on the Historical Association page for 7 January"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Adult Learning Lewisham",
-          "outcome": "found",
-          "result": "upholstery taster confirmed for 14 January"
+          "result": "textile exhibition and curator drop-in"
         },
         {
           "area": "Peckham",
-          "source": "Theatre Peckham",
-          "outcome": "nothing",
-          "result": "no January or February shows on its home page"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "Honor Oak pub event calendar",
-          "outcome": "nothing",
-          "result": "Good Ship Comedy lists no 2027 dates at The Honor Oak"
-        },
-        {
-          "area": "Forest Hill",
-          "source": "The Signal",
-          "outcome": "nothing",
-          "result": "monthly improv night, but the page shows no dates"
+          "source": "Pitchblend",
+          "outcome": "found",
+          "result": "Georgian ensemble at the Copleston Centre, 12 January"
         },
         {
           "area": "East Dulwich",
-          "source": "EDT Comedy",
+          "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "second and fourth Thursdays in general, but no dated 2027 shows"
+          "result": "general releases and regular clubs only; no dated special events"
         },
         {
-          "area": "Sydenham",
-          "source": "Sydenham Arts",
+          "area": "Catford",
+          "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "film club page still shows autumn films"
+          "result": "no Catford programme found; the Castle Cinema calendar shows only Hackney and names Sidcup"
+        },
+        {
+          "area": "West Norwood",
+          "source": "Portico Gallery",
+          "outcome": "nothing",
+          "result": "no official programme found; ticket listing is empty"
+        },
+        {
+          "area": "Brockley",
+          "source": "Brockley Brewery",
+          "outcome": "nothing",
+          "result": "ticket page lists no events"
+        },
+        {
+          "area": "Brockley",
+          "source": "Brockley Max",
+          "outcome": "nothing",
+          "result": "festival is 4 to 12 June 2027"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Theatre Centre",
+          "outcome": "nothing",
+          "result": "no official website or January production found"
+        },
+        {
+          "area": "Honor Oak",
+          "source": "Honor Oak Park community noticeboards",
+          "outcome": "nothing",
+          "result": "no noticeboard page found; St Augustine's calendar has services but no concerts"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Forest Hill Library",
+          "outcome": "nothing",
+          "result": "stored copy of the borough library page showed no dated arts event there"
         },
         {
           "area": "Lewisham",
-          "source": "Lewisham Libraries",
+          "source": "Fox & Firkin",
           "outcome": "failed",
-          "result": "events site would not open, so Deptford Library Cinema Club is unverified"
+          "result": "venue calendar and the Ska Vinyl Social page could not be read"
+        },
+        {
+          "area": "Catford",
+          "source": "Broadway Theatre",
+          "outcome": "nothing",
+          "result": "no new January events; next is 14 February"
+        },
+        {
+          "area": "Nunhead",
+          "source": "London Short Film Festival",
+          "outcome": "found",
+          "result": "London Lives at Nunhead Community Cinema on 30 January is sold out; Ivy House screening confirmed"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Sydenham Arts Film Club",
+          "outcome": "nothing",
+          "result": "no upcoming screenings listed"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Community Cinema",
+          "outcome": "nothing",
+          "result": "no events currently listed"
+        },
+        {
+          "area": "Peckham",
+          "source": "IKLECTIK",
+          "outcome": "nothing",
+          "result": "now at Peckham Levels; no upcoming events listed"
+        },
+        {
+          "area": "Peckham",
+          "source": "Peckham Levels",
+          "outcome": "nothing",
+          "result": "no dated events; new venue opens March 2027"
+        },
+        {
+          "area": "Peckham",
+          "source": "Staffordshire St",
+          "outcome": "nothing",
+          "result": "film club has no upcoming dates"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Christ's Chapel organ recitals",
+          "outcome": "nothing",
+          "result": "last listed recital was 20 December"
         }
       ]
     },

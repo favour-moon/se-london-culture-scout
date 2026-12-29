@@ -290,7 +290,7 @@
     "scout-87d0ccffbe58d833": {
       "source": null,
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2026-12-29",
       "distinctive": false,
       "foundBy": null
     },
@@ -773,7 +773,7 @@
     "scout-08caa82c8d1ba2b0": {
       "source": "Golden Goose Theatre",
       "firstSeen": "2026-12-28",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "distinctive": false,
       "foundBy": "harvest"
     },
@@ -860,6 +860,34 @@
       "checked": "2026-12-28",
       "distinctive": false,
       "foundBy": "harvest"
+    },
+    "scout-fec80e371ce740cf": {
+      "source": "The Rivoli Ballroom",
+      "firstSeen": "2026-12-29",
+      "checked": "2026-12-21",
+      "distinctive": false,
+      "foundBy": "harvest"
+    },
+    "scout-4b088526891169a6": {
+      "source": "Goldsmiths events calendar",
+      "firstSeen": "2026-12-29",
+      "checked": "2026-12-29",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-6fd2718bdf2f0704": {
+      "source": null,
+      "firstSeen": "2026-12-29",
+      "checked": "2026-12-29",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-40928d0820810dcc": {
+      "source": null,
+      "firstSeen": "2026-12-29",
+      "checked": "2026-12-29",
+      "distinctive": false,
+      "foundBy": "harvest"
     }
   },
   "sources": {
@@ -932,9 +960,9 @@
       "area": "Lewisham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-26",
-      "lastFailed": null,
+      "lastFailed": "2026-12-29",
       "verified": 15,
       "distinctive": 1,
       "machineReadable": false,
@@ -1101,7 +1129,7 @@
       "area": "Honor Oak",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1166,7 +1194,7 @@
       "area": "Forest Hill",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -1179,8 +1207,8 @@
       "area": "Forest Hill",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-29",
+      "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1218,7 +1246,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -1374,7 +1402,7 @@
       "area": "Brockley",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1387,7 +1415,7 @@
       "area": "Brockley",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1442,7 +1470,7 @@
       "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 2,
@@ -1517,7 +1545,7 @@
       "area": "Peckham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1713,7 +1741,7 @@
       "specialism": "Music",
       "firstSeen": null,
       "lastSearched": "2026-12-29",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 2,
       "distinctive": 0,
@@ -2219,7 +2247,7 @@
       "area": "Beckenham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2389,7 +2417,7 @@
       "specialism": "Theatre",
       "firstSeen": null,
       "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 3,
       "distinctive": 0,
@@ -2453,8 +2481,8 @@
       "area": "Nunhead",
       "specialism": "Film",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": null,
+      "lastSearched": "2026-12-29",
+      "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2596,7 +2624,85 @@
       "area": "Sydenham",
       "specialism": "community cinema",
       "firstSeen": "2026-12-28",
+      "lastSearched": "2026-12-29",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Goldsmiths events calendar": {
+      "area": "Deptford",
+      "specialism": "textiles, new music and free public events",
+      "firstSeen": "2026-12-29",
+      "lastSearched": "2026-12-29",
+      "lastSuccess": "2026-12-29",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Pitchblend": {
+      "area": "Peckham",
+      "specialism": "Georgian and other polyphonic singing",
+      "firstSeen": "2026-12-29",
+      "lastSearched": "2026-12-29",
+      "lastSuccess": "2026-12-29",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "IKLECTIK": {
+      "area": "Peckham",
+      "specialism": "experimental music and sound art",
+      "firstSeen": "2026-12-29",
+      "lastSearched": "2026-12-29",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Staffordshire St": {
+      "area": "Peckham",
+      "specialism": "artist film club",
+      "firstSeen": "2026-12-29",
+      "lastSearched": "2026-12-29",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Nunhead Community Cinema": {
+      "area": "Nunhead",
+      "specialism": "community cinema",
+      "firstSeen": "2026-12-29",
       "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Christ's Chapel organ recitals": {
+      "area": "Dulwich",
+      "specialism": "organ recitals",
+      "firstSeen": "2026-12-29",
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2817,7 +2923,7 @@
       "area": "Crystal Palace",
       "specialism": "community",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-29",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3753,6 +3859,132 @@
       "area": "Sydenham",
       "last": "2026-12-29",
       "found": 1
+    },
+    "forest hill se23 community film club screening": {
+      "query": "Forest Hill SE23 community film club screening",
+      "area": "Forest Hill",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "jazz on the line canvas and cream": {
+      "query": "Jazz On The Line Canvas and Cream",
+      "area": "Forest Hill",
+      "last": "2026-12-29",
+      "found": 1
+    },
+    "jazz supper club jam trio quartet forest hill sydenham crystal palace": {
+      "query": "jazz supper club jam trio quartet Forest Hill Sydenham Crystal Palace",
+      "area": "Forest Hill",
+      "last": "2026-12-29",
+      "found": 1
+    },
+    "live score silent film catford lewisham": {
+      "query": "live score silent film Catford Lewisham",
+      "area": "Catford",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "sister midnight catford venue brookdale club": {
+      "query": "Sister Midnight Catford venue Brookdale Club",
+      "area": "Catford",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "catford broadway theatre studio music film live band": {
+      "query": "Catford Broadway Theatre studio music film live band",
+      "area": "Catford",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "brockley short film night filmmakers q a se4": {
+      "query": "Brockley short film night filmmakers Q&A SE4",
+      "area": "Brockley",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "east dulwich deep listening sound bath sound art early music": {
+      "query": "East Dulwich deep listening sound bath sound art early music",
+      "area": "East Dulwich",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "organ recital lunchtime concert dulwich christ s chapel st john s east dulwich": {
+      "query": "organ recital lunchtime concert Dulwich Christ's Chapel St John's East Dulwich",
+      "area": "East Dulwich",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "honor oak crofton park community cinema st augustine s": {
+      "query": "Honor Oak Crofton Park community cinema St Augustine's",
+      "area": "Honor Oak",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "community choir gamelan samba ukulele workshop honor oak brockley forest hill": {
+      "query": "community choir gamelan samba ukulele workshop Honor Oak Brockley Forest Hill",
+      "area": "Honor Oak",
+      "last": "2026-12-29",
+      "found": 1
+    },
+    "theremin modular synth hurdy gurdy workshop lewisham deptford peckham": {
+      "query": "theremin modular synth hurdy-gurdy workshop Lewisham Deptford Peckham",
+      "area": "Peckham",
+      "last": "2026-12-29",
+      "found": 1
+    },
+    "copleston centre peckham world music singing workshop": {
+      "query": "Copleston Centre Peckham world music singing workshop",
+      "area": "Peckham",
+      "last": "2026-12-29",
+      "found": 1
+    },
+    "improvised music free improvisation gig peckham deptford": {
+      "query": "improvised music free improvisation gig Peckham Deptford",
+      "area": "Peckham",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "iklectik experimental sound event peckham deptford": {
+      "query": "IKLECTIK experimental sound event Peckham Deptford",
+      "area": "Peckham",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "shape note sacred harp singing south london": {
+      "query": "shape note Sacred Harp singing south London",
+      "area": "Camberwell",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "16mm super 8 expanded cinema deptford new cross": {
+      "query": "16mm Super 8 expanded cinema Deptford New Cross",
+      "area": "Deptford",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "goldsmiths music concert great hall new cross": {
+      "query": "Goldsmiths Music concert Great Hall New Cross",
+      "area": "Deptford",
+      "last": "2026-12-29",
+      "found": 2
+    },
+    "harpsichord baroque lute viol concert dulwich sydenham blackheath": {
+      "query": "harpsichord baroque lute viol concert Dulwich Sydenham Blackheath",
+      "area": "Sydenham",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "burns night ceilidh live band brockley catford dulwich peckham": {
+      "query": "Burns Night ceilidh live band Brockley Catford Dulwich Peckham",
+      "area": "Dulwich",
+      "last": "2026-12-29",
+      "found": 0
+    },
+    "nunhead community cinema screening": {
+      "query": "Nunhead Community Cinema screening",
+      "area": "Nunhead",
+      "last": "2026-12-29",
+      "found": 0
     }
   },
   "areas": {
@@ -3764,13 +3996,13 @@
     "Deptford": "2026-12-29",
     "Blackheath": "2026-12-29",
     "Crystal Palace": "2026-12-28",
-    "Dulwich": "2026-12-26",
+    "Dulwich": "2026-12-29",
     "West Norwood": "2026-12-28",
-    "Forest Hill": "2026-12-28",
+    "Forest Hill": "2026-12-29",
     "Brockley": "2026-12-29",
     "Crofton Park": "2026-12-28",
-    "Nunhead": "2026-12-26",
-    "Camberwell": "2026-12-28",
+    "Nunhead": "2026-12-29",
+    "Camberwell": "2026-12-29",
     "Sydenham": "2026-12-29",
     "Greenwich": "2026-12-28",
     "Lewisham": "2026-12-26"
@@ -3949,15 +4181,15 @@
       "updateDaysThisWeek": 3
     },
     "2026-12-29": {
-      "checkedEvents": 95,
+      "checkedEvents": 99,
       "quirkyPicks": 12,
       "establishedPicks": 2,
       "areasCovered": 18,
-      "venues": 48,
+      "venues": 51,
       "biggestVenueShare": 0.08,
       "categories": 8,
-      "foundByDiscovery": 0.77,
-      "newSourcesThisWeek": 27,
+      "foundByDiscovery": 0.75,
+      "newSourcesThisWeek": 33,
       "possibleDuplicates": 0,
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,
