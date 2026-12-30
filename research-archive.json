@@ -3,6 +3,47 @@
   "source": "Andys_SE_London_Culture_Scout_7-29_Nov_2026.pdf and follow-up comedy searches",
   "pastEvents": [
     {
+      "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
+      "date": "2026-12-29",
+      "title": "The Filthy Six — A Filthy Soul Christmas",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Jazz",
+      "price": "£10 plus booking fee",
+      "url": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+      "sourceUrl": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
+      "description": "Horn-led soul jazz with organ, funk, blues and Latin boogaloo, plus a DJ playing soul 45s.",
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "family": false,
+      "minAge": null,
+      "featured": true,
+      "hiddenGem": false,
+      "newThisEdition": false,
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "imageKind": "category",
+      "imageAlt": "Jazz illustration",
+      "imageCaption": "Category illustration · event photo unavailable",
+      "editorRank": null,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 3,
+        "local": 2,
+        "teens": 0,
+        "why": ""
+      },
+      "sessions": [
+        {
+          "date": "2026-12-29",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        }
+      ],
+      "foundBy": "harvest",
+      "endDate": "2026-12-29"
+    },
+    {
       "id": "2026-12-27-the-john-holt-tribute-show",
       "date": "2026-12-27",
       "title": "The John Holt Tribute Show",

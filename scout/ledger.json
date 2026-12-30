@@ -850,7 +850,7 @@
     "scout-43ea43d737f70e42": {
       "source": "The Rivoli Ballroom",
       "firstSeen": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "distinctive": false,
       "foundBy": "harvest"
     },
@@ -888,6 +888,48 @@
       "checked": "2026-12-29",
       "distinctive": false,
       "foundBy": "harvest"
+    },
+    "scout-247624bde382ca64": {
+      "source": "Crofton Park Library",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-92f996fe32150591": {
+      "source": "The Arts Society Dulwich",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-7a683eae5645ffe8": {
+      "source": null,
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-c2420f57d46921f1": {
+      "source": "Sydenham Library",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-15",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-f1086eff4055aaa2": {
+      "source": "Golden Goose Theatre",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": "harvest"
+    },
+    "scout-dbd93eda5ae0b871": {
+      "source": "Jack Studio Theatre",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-28",
+      "distinctive": false,
+      "foundBy": null
     }
   },
   "sources": {
@@ -960,9 +1002,9 @@
       "area": "Lewisham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-30",
       "lastSuccess": "2026-12-26",
-      "lastFailed": "2026-12-29",
+      "lastFailed": "2026-12-30",
       "verified": 15,
       "distinctive": 1,
       "machineReadable": false,
@@ -1106,7 +1148,7 @@
       "lastSearched": "2026-12-28",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1285,7 +1327,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1324,10 +1366,10 @@
       "area": "Sydenham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": "2026-12-25",
       "lastFailed": null,
-      "verified": 2,
+      "verified": 3,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1337,7 +1379,7 @@
       "area": "Sydenham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1442,9 +1484,9 @@
       "specialism": "Oddities",
       "firstSeen": null,
       "lastSearched": null,
-      "lastSuccess": null,
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1467,8 +1509,8 @@
       "area": "Crofton Park",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -1636,7 +1678,7 @@
       "area": "East Dulwich",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1740,7 +1782,7 @@
       "area": "Camberwell",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-30",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 2,
@@ -1766,7 +1808,7 @@
       "area": "Camberwell",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2143,9 +2185,9 @@
       "area": "Crystal Palace",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-30",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2195,7 +2237,7 @@
       "area": "Crystal Palace",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2234,7 +2276,7 @@
       "area": "Beckenham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2286,7 +2328,7 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": "2026-12-29",
       "verified": 0,
@@ -2338,8 +2380,8 @@
       "area": "West Norwood",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
-      "lastSuccess": null,
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2419,7 +2461,7 @@
       "lastSearched": "2026-12-28",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -2715,7 +2757,7 @@
       "area": "Dulwich",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-30",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -2937,6 +2979,97 @@
       "specialism": "craft",
       "firstSeen": "2026-12-29",
       "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "The Arts Society Dulwich": {
+      "area": "East Dulwich",
+      "specialism": "talks",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Make Mee Studio": {
+      "area": "Crofton Park",
+      "specialism": "craft",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "South London Urban Growers": {
+      "area": "East Dulwich",
+      "specialism": "community",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Pints of Knowledge": {
+      "area": "Herne Hill",
+      "specialism": "talks",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Friends of Brockley and Ladywell Cemeteries": {
+      "area": "Brockley",
+      "specialism": "heritage",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Norwood Forum": {
+      "area": "West Norwood",
+      "specialism": "community",
+      "firstSeen": "2026-12-30",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "St John's East Dulwich": {
+      "area": "East Dulwich",
+      "specialism": "music",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3985,21 +4118,153 @@
       "area": "Nunhead",
       "last": "2026-12-29",
       "found": 0
+    },
+    "friends of one tree hill honor oak walk": {
+      "query": "Friends of One Tree Hill Honor Oak walk",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "astronomy geology beekeeping horticultural society forest hill honor oak": {
+      "query": "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "honor oak se23 pottery print workshop": {
+      "query": "Honor Oak SE23 pottery print workshop",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "christ church st saviour honor oak park concert quiz film": {
+      "query": "Christ Church St Saviour Honor Oak Park concert quiz film",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "stanstead lodge rushey green corbett community library talk": {
+      "query": "Stanstead Lodge Rushey Green Corbett Community Library talk",
+      "area": "Catford",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "st laurence church catford community centre dance drama craft": {
+      "query": "St Laurence Church Catford community centre dance drama craft",
+      "area": "Catford",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "catford bookshop author event": {
+      "query": "Catford bookshop author event",
+      "area": "Catford",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "dulwich society arts society lecture": {
+      "query": "Dulwich Society Arts Society lecture",
+      "area": "East Dulwich",
+      "last": "2026-12-30",
+      "found": 1
+    },
+    "organ recital chamber concert st barnabas st john east dulwich": {
+      "query": "organ recital chamber concert St Barnabas St John East Dulwich",
+      "area": "East Dulwich",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "clothes swap seed swap terrarium workshop honor oak brockley catford": {
+      "query": "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
+      "area": "East Dulwich",
+      "last": "2026-12-30",
+      "found": 1
+    },
+    "brockley community garden orchard wassail": {
+      "query": "Brockley community garden orchard wassail",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "crofton park library brockley social club st peter event": {
+      "query": "Crofton Park Library Brockley Social Club St Peter event",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 2
+    },
+    "friends of brockley and ladywell cemeteries tour": {
+      "query": "Friends of Brockley and Ladywell Cemeteries tour",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "science philosophy talk in a pub brockley catford east dulwich": {
+      "query": "science philosophy talk in a pub Brockley Catford East Dulwich",
+      "area": null,
+      "last": "2026-12-30",
+      "found": 1
+    },
+    "crystal palace subway museum foundation talk tour": {
+      "query": "Crystal Palace Subway Museum Foundation talk tour",
+      "area": "Crystal Palace",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "friends of crystal palace dinosaurs tour": {
+      "query": "Friends of Crystal Palace Dinosaurs tour",
+      "area": "Crystal Palace",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "mending basketry weaving workshop se19": {
+      "query": "mending basketry weaving workshop SE19",
+      "area": "Crystal Palace",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "herne hill peckham norwood sydenham society talk": {
+      "query": "Herne Hill Peckham Norwood Sydenham Society talk",
+      "area": "Crystal Palace",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "storytelling folk tales for adults crystal palace brockley nunhead": {
+      "query": "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
+      "area": "Crystal Palace",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "model railway toy fair board games day dulwich beckenham catford": {
+      "query": "model railway toy fair board games day Dulwich Beckenham Catford",
+      "area": "Beckenham",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "bird walk tree walk sydenham hill wood peckham rye": {
+      "query": "bird walk tree walk Sydenham Hill Wood Peckham Rye",
+      "area": "Dulwich",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "burns night ceilidh catford brockley forest hill herne hill": {
+      "query": "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
+      "area": "Forest Hill",
+      "last": "2026-12-30",
+      "found": 0
     }
   },
   "areas": {
-    "Honor Oak": "2026-12-29",
-    "Catford": "2026-12-29",
+    "Honor Oak": "2026-12-30",
+    "Catford": "2026-12-30",
     "Peckham": "2026-12-29",
-    "East Dulwich": "2026-12-29",
-    "Beckenham": "2026-12-29",
+    "East Dulwich": "2026-12-30",
+    "Beckenham": "2026-12-30",
     "Deptford": "2026-12-29",
     "Blackheath": "2026-12-29",
-    "Crystal Palace": "2026-12-28",
-    "Dulwich": "2026-12-29",
+    "Crystal Palace": "2026-12-30",
+    "Dulwich": "2026-12-30",
     "West Norwood": "2026-12-28",
-    "Forest Hill": "2026-12-29",
-    "Brockley": "2026-12-29",
+    "Forest Hill": "2026-12-30",
+    "Brockley": "2026-12-30",
     "Crofton Park": "2026-12-28",
     "Nunhead": "2026-12-29",
     "Camberwell": "2026-12-29",
@@ -4194,6 +4459,21 @@
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,
       "updateDaysThisWeek": 4
+    },
+    "2026-12-30": {
+      "checkedEvents": 104,
+      "quirkyPicks": 12,
+      "establishedPicks": 2,
+      "areasCovered": 18,
+      "venues": 54,
+      "biggestVenueShare": 0.08,
+      "categories": 8,
+      "foundByDiscovery": 0.76,
+      "newSourcesThisWeek": 40,
+      "possibleDuplicates": 0,
+      "estimatedRecall": 0.75,
+      "auditErrorRate": 0.11,
+      "updateDaysThisWeek": 5
     }
   }
 }

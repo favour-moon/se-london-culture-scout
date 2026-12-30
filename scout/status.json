@@ -1,31 +1,34 @@
 {
-  "updated": "2026-12-29",
-  "windowEnd": "2027-01-18",
-  "catalogueCount": 99,
-  "newCount": 9,
-  "filteredInputRecords": 47,
+  "updated": "2026-12-30",
+  "windowEnd": "2027-01-19",
+  "catalogueCount": 104,
+  "newCount": 6,
+  "filteredInputRecords": 49,
   "top20Count": 20,
   "top20HiddenGems": 12,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 99,
+    "checkedEvents": 104,
     "quirkyPicks": 12,
     "establishedPicks": 2,
     "areasCovered": 18,
     "emptyAreas": [],
-    "venues": 51,
+    "venues": 54,
     "biggestVenueShare": 0.08,
     "categories": 8,
-    "foundByDiscovery": 0.75,
-    "newSourcesThisWeek": 33,
+    "foundByDiscovery": 0.76,
+    "newSourcesThisWeek": 40,
     "possibleDuplicates": 0,
     "notScored": [
-      "Repair Hub: Electrics and Electronics"
+      "Jasmine Quartet: Beethoven, Smith & Shaw",
+      "Make a card that pops: pop-up paper design",
+      "BA3 Contemporary Dance: Choreography Show",
+      "Ghost Light"
     ],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
-    "updateDaysThisWeek": 4
+    "updateDaysThisWeek": 5
   },
   "areas": {
     "Forest Hill": 4,
@@ -34,38 +37,38 @@
     "Beckenham": 4,
     "Peckham": 7,
     "Catford": 2,
-    "Camberwell": 6,
-    "Sydenham": 3,
+    "Camberwell": 7,
+    "Sydenham": 4,
     "Brockley": 1,
-    "Lewisham": 8,
     "New Cross": 1,
-    "Crofton Park": 6,
+    "Crofton Park": 8,
     "Ladywell": 2,
-    "Deptford": 10,
+    "Deptford": 11,
     "Crystal Palace": 3,
     "Herne Hill": 1,
+    "Lewisham": 7,
     "West Norwood": 4,
     "Honor Oak": 1,
     "Nunhead": 4,
     "Blackheath": 2,
     "Bankside": 1,
-    "East Dulwich": 2,
+    "East Dulwich": 3,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 30,
-    "Oddities": 17,
-    "Theatre": 11,
+    "Art": 31,
+    "Oddities": 18,
+    "Theatre": 14,
+    "Music": 20,
     "Comedy": 6,
-    "Jazz": 5,
-    "Music": 19,
     "Heritage": 10,
-    "Film": 1
+    "Film": 1,
+    "Jazz": 4
   },
   "health": [
     {
       "worker": "claude-hyperlocal",
-      "lastRun": "2026-12-29",
+      "lastRun": "2026-12-30",
       "by": "claude",
       "overdue": false
     },
@@ -117,7 +120,7 @@
       "area": "Camberwell",
       "worker": "makers",
       "url": "https://www.southlondongallery.org/whats-on/",
-      "pages": 8,
+      "pages": 9,
       "events": 0,
       "status": "no eligible structured events; editorial search needed"
     },
@@ -163,10 +166,9 @@
       "area": "Greenwich",
       "worker": "performance",
       "url": "https://greenwichtheatre.org.uk/whats-on/all/",
-      "pages": 11,
+      "pages": 13,
       "events": 0,
-      "status": "no eligible structured events; editorial search needed",
-      "detailErrors": 2
+      "status": "no eligible structured events; editorial search needed"
     },
     {
       "name": "Sydenham Society",
@@ -397,7 +399,7 @@
       "name": "Sydenham Library",
       "area": "Sydenham",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.tickettailor.com/events/calico",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -406,7 +408,7 @@
       "name": "The Dolphin",
       "area": "Sydenham",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.thedolphinsydenham.com/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -703,7 +705,7 @@
       "name": "Camberwell Library",
       "area": "Camberwell",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.southwark.gov.uk/culture-and-sport/libraries/find-library/camberwell-library",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -964,7 +966,7 @@
       "name": "Friends of Crystal Palace Dinosaurs",
       "area": "Crystal Palace",
       "worker": "heritage",
-      "url": "",
+      "url": "https://cpdinosaurs.org/events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1027,7 +1029,7 @@
       "name": "Beckenham Library",
       "area": "Beckenham",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.better.org.uk/library/london/bromley/beckenham-library/whats-on",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1099,7 +1101,7 @@
       "name": "Portico Gallery",
       "area": "West Norwood",
       "worker": "makers",
-      "url": "",
+      "url": "https://www.theportico.uk/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1519,6 +1521,69 @@
       "status": "manual research"
     },
     {
+      "name": "The Arts Society Dulwich",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.theartssocietydulwich.org.uk/programme/lectures",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Make Mee Studio",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "url": "https://makemeestudio.live.baluu.co.uk/timetable",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "South London Urban Growers",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.tickettailor.com/events/southlondonurbangrowers",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Pints of Knowledge",
+      "area": "Herne Hill",
+      "worker": "hyperlocal",
+      "url": "https://www.tickettailor.com/events/pintsofknowledge",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Friends of Brockley and Ladywell Cemeteries",
+      "area": "Brockley",
+      "worker": "hyperlocal",
+      "url": "https://foblc.org.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Norwood Forum",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "url": "https://norwoodforum.org/events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "St John's East Dulwich",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.stjohnseastdulwich.org/music-and-choir/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1787,10 +1852,16 @@
     },
     {
       "worker": "claude-hyperlocal",
-      "researchedAt": "2026-12-29",
-      "count": 38,
-      "report": "Thirteen new events, led by a monthly singaround in East Dulwich, a bring-your-own-vinyl afternoon at Catford Library and JJJJJerome Ellis at Goldsmiths CCA. East Dulwich is no longer empty. Honor Oak, Brockley and film gave nothing new with a confirmed date.",
+      "researchedAt": "2026-12-30",
+      "count": 44,
+      "report": "Six new events, led by a hot-bed growing workshop in East Dulwich, a cyberpunk talk in a Herne Hill railway arch and sewing meetups in Crofton Park's library. Honor Oak, Catford and Crystal Palace gave nothing new that could be fully confirmed.",
       "coverage": [
+        {
+          "area": "Crofton Park",
+          "source": "The Rivoli Ballroom",
+          "outcome": "found",
+          "result": "three listed January nights reconfirmed; two February nights fall just beyond five weeks"
+        },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
@@ -1798,112 +1869,112 @@
           "result": "no official events page found"
         },
         {
-          "area": "West Norwood",
-          "source": "Portico Gallery",
-          "outcome": "nothing",
-          "result": "no official programme found; one unconfirmed Natty Bo listing would not open"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "The Rivoli Ballroom",
-          "outcome": "found",
-          "result": "three new nights"
-        },
-        {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "only regular strands and new releases"
+          "result": "routine film programme and children's club only"
         },
         {
           "area": "Camberwell",
           "source": "Jazzlive at the Crypt",
           "outcome": "nothing",
-          "result": "only the 8 January concert, already listed"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Library",
-          "outcome": "nothing",
-          "result": "only past events on the library site"
-        },
-        {
-          "area": "Catford",
-          "source": "Gallery SE6",
-          "outcome": "nothing",
-          "result": "monthly displays; the current show is already listed"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "Hattush and local cafe noticeboards",
-          "outcome": "nothing",
-          "result": "no official page or dated events found"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Trinity Laban",
-          "outcome": "found",
-          "result": "three free nights at the Fox & Firkin; its other dates are already listed"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "Good Ship Comedy",
-          "outcome": "nothing",
-          "result": "shows are now at the Grafton Arms, outside our area, until Brockwell Hall on 20 March"
-        },
-        {
-          "area": "Brockley",
-          "source": "Collywobblers Comedy",
-          "outcome": "nothing",
-          "result": "ticket page lists no events"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Halls",
-          "outcome": "found",
-          "result": "one lunchtime recital; Burns Night is sold out"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Society",
-          "outcome": "nothing",
-          "result": "only an online talk in January"
-        },
-        {
-          "area": "Lewisham",
-          "source": "We Are Lewisham",
-          "outcome": "found",
-          "result": "vinyl afternoon, author talk and Goldsmiths CCA exhibition"
-        },
-        {
-          "area": "East Dulwich",
-          "source": "EDT Comedy",
-          "outcome": "found",
-          "result": "second and fourth Thursdays"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Upper Norwood Library Hub",
-          "outcome": "nothing",
-          "result": "Monday life drawing, but no dates on the page"
+          "result": "only the already-listed 8 January concert"
         },
         {
           "area": "West Norwood",
-          "source": "Norwood Society",
-          "outcome": "failed",
-          "result": "talks page came back empty"
+          "source": "Portico Gallery",
+          "outcome": "found",
+          "result": "official page found; Burns ceilidh on 29 January"
         },
         {
-          "area": "East Dulwich",
-          "source": "East Dulwich Forum",
+          "area": "Crystal Palace",
+          "source": "Crystal Palace Food Market",
           "outcome": "nothing",
-          "result": "events page is an old copy"
+          "result": "no official page or dated event found"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Library",
+          "outcome": "nothing",
+          "result": "official page has regular clubs without dates"
+        },
+        {
+          "area": "Camberwell",
+          "source": "Camberwell Library",
+          "outcome": "nothing",
+          "result": "official page has regular clubs only"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Friends of Crystal Palace Dinosaurs",
+          "outcome": "failed",
+          "result": "home page has no events; the events page would not open"
         },
         {
           "area": "Sydenham",
-          "source": "Sydenham Arts",
+          "source": "Sydenham Library",
           "outcome": "nothing",
-          "result": "no upcoming screenings listed"
+          "result": "ticket page checked; everything in range is already listed"
+        },
+        {
+          "area": "Sydenham",
+          "source": "The Dolphin",
+          "outcome": "nothing",
+          "result": "official site opened; no dated events shown"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Fox & Firkin",
+          "outcome": "failed",
+          "result": "Ska Vinyl Social page would not open for a recheck"
+        },
+        {
+          "area": "Dulwich",
+          "source": "The Arts Society Dulwich",
+          "outcome": "found",
+          "result": "one January lecture open to guests"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "Norwood Society",
+          "outcome": "nothing",
+          "result": "21 January talk on Harold Road houses found, but its venue is not stated and the booking page would not open"
+        },
+        {
+          "area": "Dulwich",
+          "source": "London Wildlife Trust",
+          "outcome": "nothing",
+          "result": "31 January folklore walk is for named local addresses only"
+        },
+        {
+          "area": "Brockley",
+          "source": "Friends of Brockley and Ladywell Cemeteries",
+          "outcome": "nothing",
+          "result": "no 2027 tours posted yet"
+        },
+        {
+          "area": "Crofton Park",
+          "source": "Make Mee Studio",
+          "outcome": "found",
+          "result": "sewing meetup and a bra-altering workshop"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "South London Urban Growers",
+          "outcome": "found",
+          "result": "one January workshop"
+        },
+        {
+          "area": "Herne Hill",
+          "source": "Pints of Knowledge",
+          "outcome": "found",
+          "result": "one bookable talk; 11 and 18 January are sold out"
+        },
+        {
+          "area": "East Dulwich",
+          "source": "St John's East Dulwich",
+          "outcome": "nothing",
+          "result": "2027 recitals begin in May; January music list would not open"
         }
       ]
     },

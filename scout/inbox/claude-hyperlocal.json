@@ -1,7 +1,13 @@
 {
   "worker": "claude-hyperlocal",
-  "researchedAt": "2026-12-29",
+  "researchedAt": "2026-12-30",
   "coverage": [
+    {
+      "area": "Crofton Park",
+      "source": "The Rivoli Ballroom",
+      "outcome": "found",
+      "result": "three listed January nights reconfirmed; two February nights fall just beyond five weeks"
+    },
     {
       "area": "Catford",
       "source": "Catford Mews community listings",
@@ -9,112 +15,112 @@
       "result": "no official events page found"
     },
     {
-      "area": "West Norwood",
-      "source": "Portico Gallery",
-      "outcome": "nothing",
-      "result": "no official programme found; one unconfirmed Natty Bo listing would not open"
-    },
-    {
-      "area": "Crofton Park",
-      "source": "The Rivoli Ballroom",
-      "outcome": "found",
-      "result": "three new nights"
-    },
-    {
       "area": "East Dulwich",
       "source": "East Dulwich Picturehouse",
       "outcome": "nothing",
-      "result": "only regular strands and new releases"
+      "result": "routine film programme and children's club only"
     },
     {
       "area": "Camberwell",
       "source": "Jazzlive at the Crypt",
       "outcome": "nothing",
-      "result": "only the 8 January concert, already listed"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Library",
-      "outcome": "nothing",
-      "result": "only past events on the library site"
-    },
-    {
-      "area": "Catford",
-      "source": "Gallery SE6",
-      "outcome": "nothing",
-      "result": "monthly displays; the current show is already listed"
-    },
-    {
-      "area": "Honor Oak",
-      "source": "Hattush and local cafe noticeboards",
-      "outcome": "nothing",
-      "result": "no official page or dated events found"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Trinity Laban",
-      "outcome": "found",
-      "result": "three free nights at the Fox & Firkin; its other dates are already listed"
-    },
-    {
-      "area": "Honor Oak",
-      "source": "Good Ship Comedy",
-      "outcome": "nothing",
-      "result": "shows are now at the Grafton Arms, outside our area, until Brockwell Hall on 20 March"
-    },
-    {
-      "area": "Brockley",
-      "source": "Collywobblers Comedy",
-      "outcome": "nothing",
-      "result": "ticket page lists no events"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Halls",
-      "outcome": "found",
-      "result": "one lunchtime recital; Burns Night is sold out"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Society",
-      "outcome": "nothing",
-      "result": "only an online talk in January"
-    },
-    {
-      "area": "Lewisham",
-      "source": "We Are Lewisham",
-      "outcome": "found",
-      "result": "vinyl afternoon, author talk and Goldsmiths CCA exhibition"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "EDT Comedy",
-      "outcome": "found",
-      "result": "second and fourth Thursdays"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Upper Norwood Library Hub",
-      "outcome": "nothing",
-      "result": "Monday life drawing, but no dates on the page"
+      "result": "only the already-listed 8 January concert"
     },
     {
       "area": "West Norwood",
-      "source": "Norwood Society",
-      "outcome": "failed",
-      "result": "talks page came back empty"
+      "source": "Portico Gallery",
+      "outcome": "found",
+      "result": "official page found; Burns ceilidh on 29 January"
     },
     {
-      "area": "East Dulwich",
-      "source": "East Dulwich Forum",
+      "area": "Crystal Palace",
+      "source": "Crystal Palace Food Market",
       "outcome": "nothing",
-      "result": "events page is an old copy"
+      "result": "no official page or dated event found"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Beckenham Library",
+      "outcome": "nothing",
+      "result": "official page has regular clubs without dates"
+    },
+    {
+      "area": "Camberwell",
+      "source": "Camberwell Library",
+      "outcome": "nothing",
+      "result": "official page has regular clubs only"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Friends of Crystal Palace Dinosaurs",
+      "outcome": "failed",
+      "result": "home page has no events; the events page would not open"
     },
     {
       "area": "Sydenham",
-      "source": "Sydenham Arts",
+      "source": "Sydenham Library",
       "outcome": "nothing",
-      "result": "no upcoming screenings listed"
+      "result": "ticket page checked; everything in range is already listed"
+    },
+    {
+      "area": "Sydenham",
+      "source": "The Dolphin",
+      "outcome": "nothing",
+      "result": "official site opened; no dated events shown"
+    },
+    {
+      "area": "Lewisham",
+      "source": "Fox & Firkin",
+      "outcome": "failed",
+      "result": "Ska Vinyl Social page would not open for a recheck"
+    },
+    {
+      "area": "Dulwich",
+      "source": "The Arts Society Dulwich",
+      "outcome": "found",
+      "result": "one January lecture open to guests"
+    },
+    {
+      "area": "Crystal Palace",
+      "source": "Norwood Society",
+      "outcome": "nothing",
+      "result": "21 January talk on Harold Road houses found, but its venue is not stated and the booking page would not open"
+    },
+    {
+      "area": "Dulwich",
+      "source": "London Wildlife Trust",
+      "outcome": "nothing",
+      "result": "31 January folklore walk is for named local addresses only"
+    },
+    {
+      "area": "Brockley",
+      "source": "Friends of Brockley and Ladywell Cemeteries",
+      "outcome": "nothing",
+      "result": "no 2027 tours posted yet"
+    },
+    {
+      "area": "Crofton Park",
+      "source": "Make Mee Studio",
+      "outcome": "found",
+      "result": "sewing meetup and a bra-altering workshop"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "South London Urban Growers",
+      "outcome": "found",
+      "result": "one January workshop"
+    },
+    {
+      "area": "Herne Hill",
+      "source": "Pints of Knowledge",
+      "outcome": "found",
+      "result": "one bookable talk; 11 and 18 January are sold out"
+    },
+    {
+      "area": "East Dulwich",
+      "source": "St John's East Dulwich",
+      "outcome": "nothing",
+      "result": "2027 recitals begin in May; January music list would not open"
     }
   ],
   "events": [
@@ -923,7 +929,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
       "price": "From £11",
       "note": "18+. ID may be required. Runs until midnight.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -945,7 +951,7 @@
       "sourceUrl": "https://northern-soul-at-the-rivoli-ballroom.designmynight.com/6aedbb3790d94b410c0fe21d/northern-soul-at-the-rivoli-ballroom-with-london-soul-stompers-3",
       "price": "From £14.30",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -968,7 +974,7 @@
       "sourceUrl": "https://rouges-70s-80s-disco-and-funk.designmynight.com/6aee4fe52a41fa34367168df/70s-80s-disco-at-the-rivoli-ballroom",
       "price": "From £17.60",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -978,6 +984,156 @@
       "startTime": "20:00",
       "endTime": "01:00",
       "minAge": 18
+    },
+    {
+      "title": "Bach and Handel: Separated at Birth",
+      "date": "2027-01-14",
+      "venue": "The Arts Society Dulwich at JAGS",
+      "area": "East Dulwich",
+      "category": "Music",
+      "description": "Patrick Craig follows two composers born a month apart in 1685 who never met, with the focus on their vocal music.",
+      "url": "https://www.theartssocietydulwich.org.uk/programme/lectures",
+      "sourceUrl": "https://www.theartssocietydulwich.org.uk/programme/lectures",
+      "price": "£10 guests; £5 under 30",
+      "note": "Guests welcome without booking; pay at the door. Doors 7:30pm. Entrance off Green Dale, at the James Allen's Girls' School Sixth Form Centre. Age guidance not stated.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "20:00"
+    },
+    {
+      "title": "Cyberpunk: The 1980s Science Fiction That Nailed the 2020s",
+      "date": "2027-02-01",
+      "venue": "Bird House Brewery",
+      "area": "Herne Hill",
+      "category": "Oddities",
+      "description": "Jared Shurin, editor of The Big Book of Cyberpunk, asks what Neuromancer and Blade Runner got right, in a railway-arch brewery.",
+      "url": "https://www.tickettailor.com/events/pintsofknowledge/2599191",
+      "sourceUrl": "https://www.tickettailor.com/events/pintsofknowledge/2599191",
+      "price": "Price not stated on the event page",
+      "note": "Age guidance not stated. Book online beforehand: other January talks here have sold out. Doors 7pm, talk 7:30pm.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:30",
+      "endTime": "20:30"
+    },
+    {
+      "title": "Burns Ceilidh with Ceilidh Tree",
+      "date": "2027-01-29",
+      "venue": "Portico Gallery",
+      "area": "West Norwood",
+      "category": "Music",
+      "description": "A called Burns ceilidh with Ceilidh Tree and caller Chris Faulkner, raising money to help schoolchildren learn an instrument.",
+      "url": "https://www.theportico.uk/events",
+      "sourceUrl": "https://www.theportico.uk/events",
+      "price": "Price not stated on the venue page",
+      "note": "Age guidance not stated. Tickets are sold by Folkstars, linked from the venue page; that ticket page could not be opened to check price or availability.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:00"
+    },
+    {
+      "title": "Hot Bed Growing Workshop",
+      "date": "2027-01-30",
+      "venue": "St. Francis Food Forest",
+      "area": "East Dulwich",
+      "category": "Oddities",
+      "description": "Build a hot bed, which uses the heat of rotting compost to grow food through much of the year, at a community food forest.",
+      "url": "https://www.tickettailor.com/events/southlondonurbangrowers/2511440",
+      "sourceUrl": "https://www.tickettailor.com/events/southlondonurbangrowers/2511440",
+      "price": "Pay what you can",
+      "note": "Age guidance not stated. Just inside the Abbotswood Road entrance to St Francis Park. Tools, tea and snacks provided; wear sturdy shoes. No running water on site.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "11:00",
+      "endTime": "14:00"
+    },
+    {
+      "title": "The Sewcial: casual sewing and mending meetup",
+      "date": "2027-01-07",
+      "venue": "Crofton Park Library",
+      "area": "Crofton Park",
+      "category": "Art",
+      "description": "Bring something to sew, mend, knit or weave and use Make Mee Studio's machines, with teachers on hand.",
+      "url": "https://makemeestudio.live.baluu.co.uk/event/the-sewcial-1620766979",
+      "sourceUrl": "https://makemeestudio.live.baluu.co.uk/timetable",
+      "price": "From £15; free and low-cost places available",
+      "note": "Age guidance not stated. Booking needed; spaces are limited. Dates and times are on the studio's timetable.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "recurring": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "date": "2027-01-19",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "date": "2027-01-26",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        },
+        {
+          "date": "2027-02-02",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      ]
+    },
+    {
+      "title": "Bra Doctor: hack your bra to fit",
+      "date": "2027-01-28",
+      "venue": "Crofton Park Library",
+      "area": "Crofton Park",
+      "category": "Oddities",
+      "description": "Take apart one or two ill-fitting bras and rebuild them to fit, guided by underwear expert Sam.",
+      "url": "https://makemeestudio.live.baluu.co.uk/event/bra-doctor-workshop-1796820961",
+      "sourceUrl": "https://makemeestudio.live.baluu.co.uk/event/bra-doctor-workshop-1796820961",
+      "price": "£25",
+      "note": "Age guidance not stated. Six spaces showed on the studio's timetable. Bring one or two bras.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "21:00"
     }
   ],
   "venues": {
@@ -1211,6 +1367,41 @@
         -0.07506
       ],
       "address": "East Dulwich Tavern, 1 Lordship Lane, London SE22 8EW"
+    },
+    "The Arts Society Dulwich at JAGS": {
+      "coordinates": [
+        51.45657,
+        -0.08657
+      ],
+      "address": "James Allen's Girls' School Sixth Form Centre, 144 East Dulwich Grove, London SE22 8TE"
+    },
+    "Bird House Brewery": {
+      "coordinates": [
+        51.45207,
+        -0.10098
+      ],
+      "address": "Arch 1127, Bath Factory Estate, 41 Norwood Road, London SE24 9AJ"
+    },
+    "Portico Gallery": {
+      "coordinates": [
+        51.43096,
+        -0.10419
+      ],
+      "address": "23a Knight's Hill, West Norwood, London SE27 0HS"
+    },
+    "St. Francis Food Forest": {
+      "coordinates": [
+        51.46181,
+        -0.08241
+      ],
+      "address": "St Francis Park, Abbotswood Road entrance, London SE22 8DB"
+    },
+    "Crofton Park Library": {
+      "coordinates": [
+        51.45542,
+        -0.03637
+      ],
+      "address": "375 Brockley Road, London SE4 2AG"
     }
   },
   "newSources": [
@@ -1528,10 +1719,114 @@
       "category": "Oddities",
       "specialism": "community",
       "url": "https://libraries.lewisham.gov.uk/digital-content/libraries/blackheath-village-community-library"
+    },
+    {
+      "name": "Portico Gallery",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Music",
+      "specialism": "community",
+      "url": "https://www.theportico.uk/events"
+    },
+    {
+      "name": "Beckenham Library",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community",
+      "url": "https://www.better.org.uk/library/london/bromley/beckenham-library/whats-on"
+    },
+    {
+      "name": "Camberwell Library",
+      "area": "Camberwell",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community",
+      "url": "https://www.southwark.gov.uk/culture-and-sport/libraries/find-library/camberwell-library"
+    },
+    {
+      "name": "Friends of Crystal Palace Dinosaurs",
+      "area": "Crystal Palace",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "heritage",
+      "url": "https://cpdinosaurs.org/events/"
+    },
+    {
+      "name": "Sydenham Library",
+      "area": "Sydenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community",
+      "url": "https://www.tickettailor.com/events/calico"
+    },
+    {
+      "name": "The Dolphin",
+      "area": "Sydenham",
+      "worker": "hyperlocal",
+      "category": "Music",
+      "specialism": "community",
+      "url": "https://www.thedolphinsydenham.com/"
+    },
+    {
+      "name": "The Arts Society Dulwich",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "specialism": "talks",
+      "url": "https://www.theartssocietydulwich.org.uk/programme/lectures"
+    },
+    {
+      "name": "Make Mee Studio",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "specialism": "craft",
+      "url": "https://makemeestudio.live.baluu.co.uk/timetable"
+    },
+    {
+      "name": "South London Urban Growers",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community",
+      "url": "https://www.tickettailor.com/events/southlondonurbangrowers"
+    },
+    {
+      "name": "Pints of Knowledge",
+      "area": "Herne Hill",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "talks",
+      "url": "https://www.tickettailor.com/events/pintsofknowledge"
+    },
+    {
+      "name": "Friends of Brockley and Ladywell Cemeteries",
+      "area": "Brockley",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "heritage",
+      "url": "https://foblc.org.uk/"
+    },
+    {
+      "name": "Norwood Forum",
+      "area": "West Norwood",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community",
+      "url": "https://norwoodforum.org/events"
+    },
+    {
+      "name": "St John's East Dulwich",
+      "area": "East Dulwich",
+      "worker": "hyperlocal",
+      "category": "Music",
+      "specialism": "music",
+      "url": "https://www.stjohnseastdulwich.org/music-and-choir/"
     }
   ],
   "withdraw": [],
-  "report": "Thirteen new events, led by a monthly singaround in East Dulwich, a bring-your-own-vinyl afternoon at Catford Library and JJJJJerome Ellis at Goldsmiths CCA. East Dulwich is no longer empty. Honor Oak, Brockley and film gave nothing new with a confirmed date.",
+  "report": "Six new events, led by a hot-bed growing workshop in East Dulwich, a cyberpunk talk in a Herne Hill railway arch and sewing meetups in Crofton Park's library. Honor Oak, Catford and Crystal Palace gave nothing new that could be fully confirmed.",
   "scores": [
     {
       "title": "Bethlem History Walk: What Was Here Before?",
@@ -1710,28 +2005,6 @@
       "scoredAt": "2026-12-28"
     },
     {
-      "title": "Jasmine Quartet: Beethoven, Smith & Shaw",
-      "venue": "Bell House",
-      "originality": 3,
-      "culture": 4,
-      "rarity": 4,
-      "local": 2,
-      "teens": 2,
-      "why": "Beethoven's Serioso sits beside Gabriella Smith's Carrot Revolution and Caroline Shaw's Plan & Elevation.",
-      "scoredAt": "2026-12-28"
-    },
-    {
-      "title": "Make a card that pops: pop-up paper design",
-      "venue": "Bell House",
-      "originality": 3,
-      "culture": 3,
-      "rarity": 4,
-      "local": 3,
-      "teens": 4,
-      "why": "Six to eight people learn one paper mechanism, a turning wheel, and build it into a card.",
-      "scoredAt": "2026-12-28"
-    },
-    {
       "title": "Nunhead Cemetery: Cemetery Symbols Tour",
       "venue": "Nunhead Cemetery",
       "originality": 3,
@@ -1884,103 +2157,195 @@
       "teens": 0,
       "why": "Disco in a listed ballroom with its 1950s and 1960s bars intact.",
       "scoredAt": "2026-12-29"
+    },
+    {
+      "title": "Bach and Handel: Separated at Birth",
+      "venue": "The Arts Society Dulwich at JAGS",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 4,
+      "local": 2,
+      "teens": 2,
+      "why": "Two composers born a month apart in 1685 who never met, compared through their vocal music.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Cyberpunk: The 1980s Science Fiction That Nailed the 2020s",
+      "venue": "Bird House Brewery",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 4,
+      "local": 2,
+      "teens": 4,
+      "why": "The editor of The Big Book of Cyberpunk tests 1980s science fiction against the present, in a brewery under the railway.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Burns Ceilidh with Ceilidh Tree",
+      "venue": "Portico Gallery",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 4,
+      "local": 3,
+      "teens": 4,
+      "why": "A called ceilidh whose proceeds help schoolchildren learn an instrument.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Hot Bed Growing Workshop",
+      "venue": "St. Francis Food Forest",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 4,
+      "local": 4,
+      "teens": 3,
+      "why": "You learn to use the heat of composting to grow food through much of the year, at a community food forest.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "The Sewcial: casual sewing and mending meetup",
+      "venue": "Crofton Park Library",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 1,
+      "local": 4,
+      "teens": 3,
+      "why": "A sewing and mending meetup in a community library where machines and teachers are shared.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Bra Doctor: hack your bra to fit",
+      "venue": "Crofton Park Library",
+      "originality": 4,
+      "culture": 3,
+      "rarity": 4,
+      "local": 3,
+      "teens": 1,
+      "why": "You dismantle and rebuild your own bras with an underwear expert.",
+      "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Repair Hub: Electrics and Electronics",
+      "venue": "Bell House",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 2,
+      "local": 4,
+      "teens": 3,
+      "why": "Visitors learn to test and mend their own broken electricals with volunteers.",
+      "scoredAt": "2026-12-30"
     }
   ],
   "searches": [
     {
-      "query": "folk session singaround pub East Dulwich",
-      "area": "East Dulwich",
-      "found": 1
-    },
-    {
-      "query": "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-      "area": "East Dulwich",
-      "found": 1
-    },
-    {
-      "query": "Catford community arts workshop SE6",
-      "area": "Catford",
-      "found": 0
-    },
-    {
-      "query": "We Are Lewisham events Catford workshop talk performance",
-      "area": "Catford",
-      "found": 3
-    },
-    {
-      "query": "zine fair zine making workshop Peckham Deptford Lewisham",
-      "area": "Deptford",
-      "found": 0
-    },
-    {
-      "query": "Brockley repair cafe tool library SE4",
-      "area": "Brockley",
-      "found": 0
-    },
-    {
-      "query": "Brockley pub quiz folk session jazz jam Ladywell",
-      "area": "Brockley",
-      "found": 1
-    },
-    {
-      "query": "Jazz in Brockley Waterintobeer",
-      "area": "Brockley",
-      "found": 0
-    },
-    {
-      "query": "Blackheath village community talk concert society",
-      "area": "Blackheath",
-      "found": 1
-    },
-    {
-      "query": "Mycenae House folk jazz talk",
-      "area": "Blackheath",
-      "found": 1
-    },
-    {
-      "query": "Honor Oak Park community centre life drawing quiz supper club",
+      "query": "Friends of One Tree Hill Honor Oak walk",
       "area": "Honor Oak",
       "found": 0
     },
     {
-      "query": "Blythe Hill Tavern traditional Irish music session",
+      "query": "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
       "area": "Honor Oak",
       "found": 0
     },
     {
-      "query": "community cinema film club Sydenham Nunhead Herne Hill Peckham",
-      "area": "Peckham",
+      "query": "Honor Oak SE23 pottery print workshop",
+      "area": "Honor Oak",
       "found": 0
     },
     {
-      "query": "Penge Art Club linocut life drawing",
+      "query": "Christ Church St Saviour Honor Oak Park concert quiz film",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Stanstead Lodge Rushey Green Corbett Community Library talk",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "St Laurence Church Catford community centre dance drama craft",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Catford bookshop author event",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Dulwich Society Arts Society lecture",
+      "area": "East Dulwich",
+      "found": 1
+    },
+    {
+      "query": "organ recital chamber concert St Barnabas St John East Dulwich",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
+      "area": "East Dulwich",
+      "found": 1
+    },
+    {
+      "query": "Brockley community garden orchard wassail",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "Crofton Park Library Brockley Social Club St Peter event",
+      "area": "Brockley",
+      "found": 2
+    },
+    {
+      "query": "Friends of Brockley and Ladywell Cemeteries tour",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "science philosophy talk in a pub Brockley Catford East Dulwich",
+      "area": "Herne Hill",
+      "found": 1
+    },
+    {
+      "query": "Crystal Palace Subway Museum Foundation talk tour",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Friends of Crystal Palace Dinosaurs tour",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "mending basketry weaving workshop SE19",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Herne Hill Peckham Norwood Sydenham Society talk",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "model railway toy fair board games day Dulwich Beckenham Catford",
       "area": "Beckenham",
       "found": 0
     },
     {
-      "query": "ceilidh barn dance mummers Blackheath Greenwich Dulwich",
-      "area": "Blackheath",
+      "query": "bird walk tree walk Sydenham Hill Wood Peckham Rye",
+      "area": "Dulwich",
       "found": 0
     },
     {
-      "query": "Lewisham local history society talk",
-      "area": "Catford",
+      "query": "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
+      "area": "Forest Hill",
       "found": 0
-    },
-    {
-      "query": "record fair flea market makers market Crystal Palace Peckham Deptford",
-      "area": "Peckham",
-      "found": 0
-    },
-    {
-      "query": "church concert St Hilda St Augustine St Saviour Brockley Honor Oak",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "Blood on the Clocktower library game Sydenham",
-      "area": "Sydenham",
-      "found": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "issue": "29 December 2026 · SE London Culture Scout",
-  "range": "29 December 2026 – 18 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 29 December. 99 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "issue": "30 December 2026 · SE London Culture Scout",
+  "range": "30 December 2026 – 19 January 2027",
+  "notice": "Rolling 21-day catalogue compiled 30 December. 104 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "title": "British Wildlife Photography Awards",
@@ -614,7 +614,7 @@
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "title": "A Christmas Carol",
       "venue": "Jack Studio Theatre",
       "area": "Brockley",
@@ -635,10 +635,6 @@
       "verdict": "A smaller-scale production worth seeking out.",
       "linkStatus": "details",
       "sessions": [
-        {
-          "date": "2026-12-29",
-          "startTime": "19:30"
-        },
         {
           "date": "2026-12-30",
           "startTime": "15:00"
@@ -672,16 +668,8 @@
     {
       "title": "Cinderella",
       "category": "Theatre",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "sessions": [
-        {
-          "date": "2026-12-29",
-          "startTime": "13:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "17:00"
-        },
         {
           "date": "2026-12-30",
           "startTime": "13:00"
@@ -722,7 +710,7 @@
     {
       "id": "scout-jack-and-the-beanstalk",
       "title": "Jack and the Beanstalk",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "endDate": "2027-01-10",
       "venue": "Greenwich Theatre",
       "area": "Greenwich",
@@ -748,14 +736,6 @@
       "linkVerifiedAt": "2026-11-21",
       "editorRank": null,
       "sessions": [
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "19:00"
-        },
         {
           "date": "2026-12-30",
           "startTime": "14:00"
@@ -818,92 +798,6 @@
         "teens": 2,
         "why": ""
       }
-    },
-    {
-      "title": "The Big Cheese",
-      "date": "2026-12-29",
-      "venue": "Golden Goose Theatre",
-      "area": "Camberwell",
-      "category": "Comedy",
-      "description": "A failed artist living with her mother gets a trial shift at a posh cheese shop, and the day spirals into farce.",
-      "url": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
-      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
-      "price": "Check organiser",
-      "note": "Returns after Lambeth Fringe. Themes include alcoholism. Start times and age guidance not stated on the theatre's page.",
-      "verifiedAt": "2026-12-29",
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "harvest",
-      "sessionsComplete": true,
-      "sessions": [
-        {
-          "date": "2026-12-29"
-        },
-        {
-          "date": "2026-12-30"
-        },
-        {
-          "date": "2027-01-31"
-        }
-      ],
-      "endDate": "2027-01-31",
-      "id": "scout-08caa82c8d1ba2b0",
-      "hiddenGem": false,
-      "editorial": {
-        "originality": 3,
-        "culture": 3,
-        "rarity": 3,
-        "local": 3,
-        "teens": 1,
-        "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop."
-      },
-      "editorRank": 19,
-      "addedAt": "2026-12-28",
-      "newThisEdition": false
-    },
-    {
-      "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
-      "date": "2026-12-29",
-      "title": "The Filthy Six — A Filthy Soul Christmas",
-      "venue": "Fox & Firkin",
-      "area": "Lewisham",
-      "category": "Jazz",
-      "price": "£10 plus booking fee",
-      "url": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
-      "sourceUrl": "https://foxfirkin.com/event/the-filthy-six-present-a-filthy-soul-christmas-29th-december-2026/",
-      "description": "Horn-led soul jazz with organ, funk, blues and Latin boogaloo, plus a DJ playing soul 45s.",
-      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
-      "family": false,
-      "minAge": null,
-      "featured": true,
-      "hiddenGem": false,
-      "newThisEdition": false,
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "imageKind": "category",
-      "imageAlt": "Jazz illustration",
-      "imageCaption": "Category illustration · event photo unavailable",
-      "editorRank": null,
-      "editorial": {
-        "originality": 2,
-        "culture": 3,
-        "rarity": 3,
-        "local": 2,
-        "teens": 0,
-        "why": ""
-      },
-      "sessions": [
-        {
-          "date": "2026-12-29",
-          "startTime": "19:00",
-          "endTime": "23:00"
-        }
-      ],
-      "foundBy": "harvest",
-      "endDate": "2026-12-29"
     },
     {
       "title": "Peckham Chess Club",
@@ -999,7 +893,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "harvest",
-      "startTime": "19:30",
       "minAge": 18,
       "id": "scout-fec80e371ce740cf",
       "hiddenGem": false,
@@ -1013,7 +906,56 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2026-12-30"
+    },
+    {
+      "title": "The Big Cheese",
+      "date": "2026-12-30",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Comedy",
+      "description": "A failed artist living with her mother gets a trial shift at a posh cheese shop, and the day spirals into farce.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
+      "price": "Check organiser",
+      "note": "Returns after Lambeth Fringe. Themes include alcoholism. Start times and age guidance not stated on the theatre's page.",
+      "verifiedAt": "2026-12-29",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2026-12-30"
+        },
+        {
+          "date": "2027-01-31"
+        }
+      ],
+      "endDate": "2027-01-31",
+      "id": "scout-08caa82c8d1ba2b0",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 3,
+        "local": 3,
+        "teens": 1,
+        "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop."
+      },
+      "editorRank": 19,
+      "addedAt": "2026-12-28",
+      "newThisEdition": false
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -1643,7 +1585,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Page of Wands Writers' Collective",
@@ -1844,7 +1786,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Meteor, Incoming!",
@@ -2174,6 +2116,67 @@
         "teens": 2,
         "why": ""
       }
+    },
+    {
+      "title": "The Sewcial: casual sewing and mending meetup",
+      "date": "2027-01-07",
+      "venue": "Crofton Park Library",
+      "area": "Crofton Park",
+      "category": "Art",
+      "description": "Bring something to sew, mend, knit or weave and use Make Mee Studio's machines, with teachers on hand.",
+      "url": "https://makemeestudio.live.baluu.co.uk/event/the-sewcial-1620766979",
+      "sourceUrl": "https://makemeestudio.live.baluu.co.uk/timetable",
+      "price": "From £15; free and low-cost places available",
+      "note": "Age guidance not stated. Booking needed; spaces are limited. Dates and times are on the studio's timetable.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "recurring": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "date": "2027-01-19",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "date": "2027-01-26",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        },
+        {
+          "date": "2027-02-02",
+          "startTime": "10:00",
+          "endTime": "12:00"
+        }
+      ],
+      "endDate": "2027-02-02",
+      "id": "scout-247624bde382ca64",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 1,
+        "local": 4,
+        "teens": 3,
+        "why": "A sewing and mending meetup in a community library where machines and teachers are shared."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
     },
     {
       "title": "Dreamweavers: Citadel",
@@ -2877,7 +2880,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-10",
@@ -3190,8 +3193,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "18:30",
-      "endTime": "22:00",
       "id": "scout-6fd2718bdf2f0704",
       "hiddenGem": true,
       "editorial": {
@@ -3204,7 +3205,15 @@
       },
       "editorRank": 2,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "startTime": "18:30",
+          "endTime": "22:00"
+        }
+      ],
+      "endDate": "2027-01-12"
     },
     {
       "title": "New Lands: Frank Lloyd Wleft + minesafe",
@@ -3453,8 +3462,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "harvest",
-      "startTime": "20:00",
-      "endTime": "22:30",
       "minAge": 18,
       "id": "scout-40928d0820810dcc",
       "hiddenGem": false,
@@ -3468,7 +3475,15 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "startTime": "20:00",
+          "endTime": "22:30"
+        }
+      ],
+      "endDate": "2027-01-13"
     },
     {
       "title": "Introductory Lino workshop",
@@ -3692,6 +3707,39 @@
       }
     },
     {
+      "title": "Bach and Handel: Separated at Birth",
+      "date": "2027-01-14",
+      "venue": "The Arts Society Dulwich at JAGS",
+      "area": "East Dulwich",
+      "category": "Music",
+      "description": "Patrick Craig follows two composers born a month apart in 1685 who never met, with the focus on their vocal music.",
+      "url": "https://www.theartssocietydulwich.org.uk/programme/lectures",
+      "sourceUrl": "https://www.theartssocietydulwich.org.uk/programme/lectures",
+      "price": "£10 guests; £5 under 30",
+      "note": "Guests welcome without booking; pay at the door. Doors 7:30pm. Entrance off Green Dale, at the James Allen's Girls' School Sixth Form Centre. Age guidance not stated.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "programme",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "20:00",
+      "id": "scout-92f996fe32150591",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 4,
+        "local": 2,
+        "teens": 2,
+        "why": "Two composers born a month apart in 1685 who never met, compared through their vocal music."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
       "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
       "date": "2027-01-14",
       "venue": "Prince Philip Maritime Collections Centre",
@@ -3813,7 +3861,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Getting started with a first upholstery project",
@@ -3983,7 +4031,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
       "price": "From £11",
       "note": "18+. ID may be required. Runs until midnight.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -4003,7 +4051,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-15",
@@ -4238,7 +4286,15 @@
           "endTime": "16:00"
         }
       ],
-      "endDate": "2027-01-16"
+      "endDate": "2027-01-16",
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 2,
+        "local": 4,
+        "teens": 3,
+        "why": "Visitors learn to test and mend their own broken electricals with volunteers."
+      }
     },
     {
       "title": "Unboxing the Universe",
@@ -4358,15 +4414,7 @@
           "endTime": "17:30"
         }
       ],
-      "endDate": "2027-01-17",
-      "editorial": {
-        "originality": 3,
-        "culture": 4,
-        "rarity": 4,
-        "local": 2,
-        "teens": 2,
-        "why": "Beethoven's Serioso sits beside Gabriella Smith's Carrot Revolution and Caroline Shaw's Plan & Elevation."
-      }
+      "endDate": "2027-01-17"
     },
     {
       "title": "Make a card that pops: pop-up paper design",
@@ -4397,15 +4445,7 @@
           "endTime": "15:00"
         }
       ],
-      "endDate": "2027-01-17",
-      "editorial": {
-        "originality": 3,
-        "culture": 3,
-        "rarity": 4,
-        "local": 3,
-        "teens": 4,
-        "why": "Six to eight people learn one paper mechanism, a turning wheel, and build it into a card."
-      }
+      "endDate": "2027-01-17"
     },
     {
       "title": "Nunhead Cemetery: Cemetery Symbols Tour",
@@ -4476,7 +4516,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-29",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-18",
@@ -4484,6 +4524,165 @@
         }
       ],
       "endDate": "2027-01-18"
+    },
+    {
+      "title": "BA3 Contemporary Dance: Choreography Show",
+      "date": "2027-01-19",
+      "venue": "Laban Theatre",
+      "area": "Deptford",
+      "category": "Theatre",
+      "description": "Original choreography by final-year dance students, an early look at new makers.",
+      "url": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
+      "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-choreography-show/",
+      "price": "£10 / £5 concessions",
+      "note": "Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": false,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:30",
+      "id": "scout-7a683eae5645ffe8",
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
+      "title": "Blood on the Clocktower",
+      "date": "2027-01-19",
+      "venue": "Sydenham Library",
+      "area": "Sydenham",
+      "category": "Oddities",
+      "description": "A game of bluffing for up to 20 people in a circle: the good players share clues to find the demon while the evil ones lie. A Storyteller teaches beginners the rules.",
+      "url": "https://www.tickettailor.com/events/calico/2042311",
+      "sourceUrl": "https://www.tickettailor.com/events/calico/2042311",
+      "price": "Free, donations welcome",
+      "note": "18+. Date worked out from the standing rule, the third Tuesday of the month; check the ticket page first. Bring your own food and drink.",
+      "verifiedAt": "2026-12-15",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "recurring": true,
+      "minAge": 18,
+      "id": "scout-c2420f57d46921f1",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 2,
+        "rarity": 1,
+        "local": 3,
+        "teens": 0,
+        "why": "A library turns into a village of liars and truth-tellers once a month."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
+      "title": "Four's A Party",
+      "date": "2027-01-19",
+      "venue": "Golden Goose Theatre",
+      "area": "Camberwell",
+      "category": "Theatre",
+      "description": "Handwritten Theatre's comedy-drama about two exes, an old friend and a Tinder date in one flat.",
+      "url": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/fours-a-party",
+      "price": "Check organiser",
+      "note": "Adult subject matter; age guidance not stated. Start time not on the theatre's page; ticket listings show 7.30pm, so check when booking.",
+      "verifiedAt": "2026-12-28",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "sessionsComplete": true,
+      "sessions": [
+        {
+          "date": "2027-01-19"
+        },
+        {
+          "date": "2027-01-20"
+        },
+        {
+          "date": "2027-01-21"
+        },
+        {
+          "date": "2027-01-22"
+        },
+        {
+          "date": "2027-01-23"
+        }
+      ],
+      "endDate": "2027-01-23",
+      "id": "scout-f1086eff4055aaa2",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 3,
+        "rarity": 3,
+        "local": 2,
+        "teens": 0,
+        "why": "A comedy-drama about four people whose plans in one flat go awkwardly wrong."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
+      "title": "Ghost Light",
+      "date": "2027-01-19",
+      "venue": "Jack Studio Theatre",
+      "area": "Crofton Park",
+      "category": "Theatre",
+      "description": "An 1865 ghost story lit almost entirely by hand-held lanterns.",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+      "price": "£17 / £15 concessions",
+      "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
+      "verifiedAt": "2026-12-28",
+      "hiddenGem": false,
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 14,
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-20",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "19:30"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2027-01-23",
+      "id": "scout-dbd93eda5ae0b871",
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
     }
   ],
   "venues": {
@@ -5161,6 +5360,41 @@
         -0.07506
       ],
       "address": "East Dulwich Tavern, 1 Lordship Lane, London SE22 8EW"
+    },
+    "The Arts Society Dulwich at JAGS": {
+      "coordinates": [
+        51.45657,
+        -0.08657
+      ],
+      "address": "James Allen's Girls' School Sixth Form Centre, 144 East Dulwich Grove, London SE22 8TE"
+    },
+    "Bird House Brewery": {
+      "coordinates": [
+        51.45207,
+        -0.10098
+      ],
+      "address": "Arch 1127, Bath Factory Estate, 41 Norwood Road, London SE24 9AJ"
+    },
+    "Portico Gallery": {
+      "coordinates": [
+        51.43096,
+        -0.10419
+      ],
+      "address": "23a Knight's Hill, West Norwood, London SE27 0HS"
+    },
+    "St. Francis Food Forest": {
+      "coordinates": [
+        51.46181,
+        -0.08241
+      ],
+      "address": "St Francis Park, Abbotswood Road entrance, London SE22 8DB"
+    },
+    "Crofton Park Library": {
+      "coordinates": [
+        51.45542,
+        -0.03637
+      ],
+      "address": "375 Brockley Road, London SE4 2AG"
     }
   },
   "editorPicks": [
@@ -5185,6 +5419,6 @@
     "scout-08caa82c8d1ba2b0",
     "scout-f19e147d15cc8cbd"
   ],
-  "updatedAt": "2026-12-29",
-  "compiledAt": "2026-12-29T08:39:39.404786+00:00"
+  "updatedAt": "2026-12-30",
+  "compiledAt": "2026-12-30T07:44:36.876039+00:00"
 }
