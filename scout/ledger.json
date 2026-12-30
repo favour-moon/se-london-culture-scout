@@ -725,7 +725,7 @@
       "source": "Bell House",
       "firstSeen": "2026-12-28",
       "checked": "2026-12-26",
-      "distinctive": false,
+      "distinctive": true,
       "foundBy": null
     },
     "scout-03b2ad91c4587088": {
@@ -864,7 +864,7 @@
     "scout-fec80e371ce740cf": {
       "source": "The Rivoli Ballroom",
       "firstSeen": "2026-12-29",
-      "checked": "2026-12-21",
+      "checked": "2026-12-30",
       "distinctive": false,
       "foundBy": "harvest"
     },
@@ -928,8 +928,43 @@
       "source": "Jack Studio Theatre",
       "firstSeen": "2026-12-30",
       "checked": "2026-12-28",
-      "distinctive": false,
+      "distinctive": true,
       "foundBy": null
+    },
+    "scout-949652afd9975b08": {
+      "source": "hARTslane",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-ca4d12c4df31f385": {
+      "source": "Cockpit Deptford",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-ff8c0cefb82684b5": {
+      "source": "hARTslane",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-52992703738e02f9": {
+      "source": "Arcade",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-30",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-ea90f6e1b975140c": {
+      "source": "Cockpit Deptford",
+      "firstSeen": "2026-12-30",
+      "checked": "2026-12-23",
+      "distinctive": false,
+      "foundBy": "discovery"
     }
   },
   "sources": {
@@ -1080,7 +1115,7 @@
       "area": "Lewisham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1123,7 +1158,7 @@
       "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 8,
-      "distinctive": 1,
+      "distinctive": 2,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -1149,7 +1184,7 @@
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 4,
-      "distinctive": 0,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -1626,8 +1661,8 @@
       "area": "Peckham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1795,7 +1830,7 @@
       "area": "Camberwell",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1834,7 +1869,7 @@
       "area": "Camberwell",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1899,10 +1934,10 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": null,
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 2,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1951,7 +1986,7 @@
       "area": "Lewisham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1964,7 +1999,7 @@
       "area": "Lewisham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": "2026-12-28",
       "verified": 0,
@@ -1990,7 +2025,7 @@
       "area": "Lewisham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-30",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2745,6 +2780,71 @@
       "specialism": "organ recitals",
       "firstSeen": "2026-12-29",
       "lastSearched": "2026-12-29",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "hARTslane": {
+      "area": "Deptford",
+      "specialism": "artist-run exhibitions and workshops",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 2,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Arcade": {
+      "area": "Peckham",
+      "specialism": "independent contemporary gallery",
+      "firstSeen": "2026-12-30",
+      "lastSearched": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "The Kiln Rooms": {
+      "area": "Peckham",
+      "specialism": "ceramics talks and workshops",
+      "firstSeen": "2026-12-30",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Charlotte Grierson weaving workshops": {
+      "area": "Deptford",
+      "specialism": "handweaving",
+      "firstSeen": "2026-12-30",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Enclave Projects": {
+      "area": "Deptford",
+      "specialism": "artist-run galleries",
+      "firstSeen": "2026-12-30",
+      "lastSearched": null,
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -4250,15 +4350,117 @@
       "area": "Forest Hill",
       "last": "2026-12-30",
       "found": 0
+    },
+    "natural dyeing or weaving workshop east dulwich": {
+      "query": "natural dyeing or weaving workshop East Dulwich",
+      "area": "East Dulwich",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "catford artist studios exhibition private view": {
+      "query": "Catford artist studios exhibition private view",
+      "area": "Catford",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "stained glass mosaic or enamelling workshop brockley honor oak lewisham": {
+      "query": "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "artist run gallery lewisham new cross exhibition opening": {
+      "query": "artist-run gallery Lewisham New Cross exhibition opening",
+      "area": "Lewisham",
+      "last": "2026-12-30",
+      "found": 2
+    },
+    "artist led drawing walk brockley deptford": {
+      "query": "artist-led drawing walk Brockley Deptford",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "spoon carving green woodworking or letterpress peckham camberwell sydenham": {
+      "query": "spoon carving, green woodworking or letterpress Peckham Camberwell Sydenham",
+      "area": "Camberwell",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "pottery ceramics or kintsugi workshop peckham brockley catford": {
+      "query": "pottery, ceramics or kintsugi workshop Peckham Brockley Catford",
+      "area": "Peckham",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "cockpit deptford craft studio workshop": {
+      "query": "Cockpit Deptford craft studio workshop",
+      "area": "Deptford",
+      "last": "2026-12-30",
+      "found": 3
+    },
+    "artist exhibition cafe gallery honor oak crofton park": {
+      "query": "artist exhibition cafe gallery Honor Oak Crofton Park",
+      "area": "Honor Oak",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "experimental life drawing brockley ladywell hither green": {
+      "query": "experimental life drawing Brockley Ladywell Hither Green",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "cyanotype darkroom or pinhole photography workshop deptford lewisham": {
+      "query": "cyanotype, darkroom or pinhole photography workshop Deptford Lewisham",
+      "area": "Lewisham",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "zine making risograph workshop peckham deptford new cross": {
+      "query": "zine making risograph workshop Peckham Deptford New Cross",
+      "area": "Deptford",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "gallery peckham camberwell solo show opens january": {
+      "query": "gallery Peckham Camberwell solo show opens January",
+      "area": "Peckham",
+      "last": "2026-12-30",
+      "found": 1
+    },
+    "marbling papermaking puppet or automata making workshop": {
+      "query": "marbling, papermaking, puppet or automata making workshop",
+      "area": "Lewisham",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "artist collective open studios hither green lee": {
+      "query": "artist collective open studios Hither Green Lee",
+      "area": "Lewisham",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "brockley ladywell printmaker potter illustrator talk workshop": {
+      "query": "Brockley Ladywell printmaker potter illustrator talk workshop",
+      "area": "Brockley",
+      "last": "2026-12-30",
+      "found": 0
+    },
+    "east dulwich honor oak artist talk print fair makers market": {
+      "query": "East Dulwich Honor Oak artist talk print fair makers market",
+      "area": "East Dulwich",
+      "last": "2026-12-30",
+      "found": 0
     }
   },
   "areas": {
     "Honor Oak": "2026-12-30",
     "Catford": "2026-12-30",
-    "Peckham": "2026-12-29",
+    "Peckham": "2026-12-30",
     "East Dulwich": "2026-12-30",
     "Beckenham": "2026-12-30",
-    "Deptford": "2026-12-29",
+    "Deptford": "2026-12-30",
     "Blackheath": "2026-12-29",
     "Crystal Palace": "2026-12-30",
     "Dulwich": "2026-12-30",
@@ -4267,10 +4469,10 @@
     "Brockley": "2026-12-30",
     "Crofton Park": "2026-12-28",
     "Nunhead": "2026-12-29",
-    "Camberwell": "2026-12-29",
+    "Camberwell": "2026-12-30",
     "Sydenham": "2026-12-29",
     "Greenwich": "2026-12-28",
-    "Lewisham": "2026-12-26"
+    "Lewisham": "2026-12-30"
   },
   "audits": {
     "2026-12-28": {
@@ -4461,15 +4663,15 @@
       "updateDaysThisWeek": 4
     },
     "2026-12-30": {
-      "checkedEvents": 104,
+      "checkedEvents": 109,
       "quirkyPicks": 12,
       "establishedPicks": 2,
       "areasCovered": 18,
-      "venues": 54,
-      "biggestVenueShare": 0.08,
+      "venues": 57,
+      "biggestVenueShare": 0.07,
       "categories": 8,
-      "foundByDiscovery": 0.76,
-      "newSourcesThisWeek": 40,
+      "foundByDiscovery": 0.78,
+      "newSourcesThisWeek": 45,
       "possibleDuplicates": 0,
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,

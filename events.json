@@ -1,7 +1,7 @@
 {
   "issue": "30 December 2026 · SE London Culture Scout",
   "range": "30 December 2026 – 19 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 30 December. 104 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "notice": "Rolling 21-day catalogue compiled 30 December. 109 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "title": "British Wildlife Photography Awards",
@@ -886,7 +886,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
       "price": "From £11",
       "note": "Over 18s only; ID may be required.",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-30",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -953,7 +953,7 @@
         "teens": 1,
         "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop."
       },
-      "editorRank": 19,
+      "editorRank": 20,
       "addedAt": "2026-12-28",
       "newThisEdition": false
     },
@@ -1684,7 +1684,7 @@
       "note": "For beginners; everything is provided. Age guidance not stated.",
       "imageKind": "category",
       "id": "scout-7108ca558d9cd470",
-      "editorRank": 14,
+      "editorRank": null,
       "newThisEdition": false,
       "sessions": [
         {
@@ -1954,7 +1954,7 @@
         "teens": 0,
         "why": "A look round a working theatre in a former fire station, for people who might join it."
       },
-      "editorRank": 16,
+      "editorRank": 18,
       "addedAt": "2026-12-28",
       "newThisEdition": false,
       "sessions": [
@@ -2004,6 +2004,62 @@
         "teens": 2,
         "why": ""
       }
+    },
+    {
+      "title": "96 Hours",
+      "venue": "hARTslane",
+      "area": "Deptford",
+      "url": "https://www.artrabbit.com/events/96-hours",
+      "price": "Free",
+      "featured": true,
+      "description": "Two artists fill a New Cross gallery with five cardboard structures about three metres tall, and visitors add their own ideas and artworks. Free workshops include letters to homes you no longer live in and drawing a place together.",
+      "note": "Workshops from Thursday to Saturday are free, for ages 16+, and need booking on Eventbrite. Tea with the artists on Sunday, 2pm to 5pm. No age limit is stated for the exhibition itself.",
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "startTime": "12:00",
+          "endTime": "19:30"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "12:00",
+          "endTime": "19:30"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "12:00",
+          "endTime": "19:30"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "12:00",
+          "endTime": "19:30"
+        }
+      ],
+      "sourceUrl": "https://www.artrabbit.com/events/96-hours",
+      "verifiedAt": "2026-12-30",
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "category": "Art",
+      "date": "2027-01-07",
+      "sessionsComplete": true,
+      "endDate": "2027-01-10",
+      "id": "scout-949652afd9975b08",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 5,
+        "local": 4,
+        "teens": 4,
+        "why": "Visitors help finish a city of three-metre cardboard structures that stands for only four days."
+      },
+      "editorRank": 8,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -2451,7 +2507,7 @@
         "teens": 5,
         "why": "Amateur astronomers set up telescopes on the open heath at night and share them with anyone who turns up."
       },
-      "editorRank": 20,
+      "editorRank": null,
       "addedAt": "2026-12-28",
       "newThisEdition": false,
       "sessions": [
@@ -2492,7 +2548,7 @@
         "teens": 1,
         "why": "Curators' stories of early Moon maps are followed by real observing through the Royal Observatory's telescopes."
       },
-      "editorRank": 9,
+      "editorRank": 11,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "sessions": [
@@ -2523,7 +2579,7 @@
       "note": "Suitable for adults and children with grown-ups, according to library listing; exact minimum age not stated. Book each participant.",
       "imageKind": "category",
       "id": "scout-89f75286693eac5a",
-      "editorRank": 12,
+      "editorRank": 14,
       "newThisEdition": false,
       "sessions": [
         {
@@ -2562,7 +2618,7 @@
       "imageKind": "category",
       "minAge": 16,
       "id": "scout-f05b7800061e9f94",
-      "editorRank": 10,
+      "editorRank": null,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2659,6 +2715,40 @@
       }
     },
     {
+      "title": "Weaving Workshop for Beginners",
+      "venue": "Cockpit Deptford",
+      "area": "Deptford",
+      "url": "https://www.charlottegrierson.com/workshops/p/weaving-workshop-for-beginners",
+      "price": "£150",
+      "description": "Spend a day at a loom that is ready to go, learning the basic weaves and making your own piece with weaver Charlotte Grierson.",
+      "note": "Also runs on 27 February, 20 March and 17 April. Age guidance not stated.",
+      "date": "2027-01-09",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "sourceUrl": "https://www.charlottegrierson.com/workshops/p/weaving-workshop-for-beginners",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "category": "Art",
+      "id": "scout-ca4d12c4df31f385",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 2,
+        "why": "A day at a ready-threaded shaft loom with a weaver of 30 years' experience."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
       "title": "BSL Tour: Kang Seung Lee",
       "date": "2027-01-10",
       "venue": "South London Gallery",
@@ -2715,7 +2805,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-6df84fdeac6aa5bc",
-      "editorRank": 11,
+      "editorRank": 12,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2761,7 +2851,7 @@
       "id": "scout-0ff98b6bbac92eed",
       "imageKind": "category",
       "hiddenGem": false,
-      "editorRank": 15,
+      "editorRank": 16,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "editorial": {
@@ -2845,7 +2935,7 @@
         "teens": 0,
         "why": "A one-night dress-up party to save a New Cross costume studio that may close."
       },
-      "editorRank": 8,
+      "editorRank": 10,
       "addedAt": "2026-12-26",
       "newThisEdition": false
     },
@@ -3724,7 +3814,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "20:00",
       "id": "scout-92f996fe32150591",
       "hiddenGem": false,
       "editorial": {
@@ -3737,7 +3826,14 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "20:00"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Behind-the-scenes tour: Prince Philip Maritime Collections Centre",
@@ -4062,6 +4158,105 @@
       "endDate": "2027-01-15"
     },
     {
+      "title": "Olga Twighlight: Transformation Vol. 1",
+      "venue": "hARTslane",
+      "area": "Deptford",
+      "url": "https://www.artrabbit.com/events/olga-twighlight-transformation-vol-1",
+      "price": "Free",
+      "description": "A three-day video installation about migration and changing identity, linked by water, with no fixed route through it. Artist talk on Saturday at 5pm.",
+      "note": "Opening reception on Friday and closing reception on Sunday, both 5pm to 8pm. Some Saturday and Sunday sessions need registration. Age guidance not stated.",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "startTime": "10:00",
+          "endTime": "20:00"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "10:00",
+          "endTime": "18:00"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "10:00",
+          "endTime": "20:00"
+        }
+      ],
+      "sourceUrl": "https://www.artrabbit.com/events/olga-twighlight-transformation-vol-1",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "category": "Art",
+      "date": "2027-01-15",
+      "sessionsComplete": true,
+      "endDate": "2027-01-17",
+      "id": "scout-ff8c0cefb82684b5",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 3,
+        "rarity": 5,
+        "local": 3,
+        "teens": 2,
+        "why": "A three-day video installation in which visitors choose their own route."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
+      "title": "Phil Coy: Red House",
+      "venue": "Arcade",
+      "area": "Peckham",
+      "url": "https://thisisarcade.art/exhibition/phil-coy-red-house/",
+      "price": "Free",
+      "featured": true,
+      "description": "A Jimi Hendrix solo from 1969 is slowed down and played by satellite pictures of San Francisco Bay: each pixel's colour triggers a note. Shown with new screen prints.",
+      "note": "At 64 Hatcham Road, on the South Bermondsey side of Peckham. Preview on Thursday 14 January, 6pm to 9pm, then Thursday to Saturday, 12pm to 6pm. Age guidance not stated.",
+      "date": "2027-01-15",
+      "endDate": "2027-02-20",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "openDays": [
+        4,
+        5,
+        6
+      ],
+      "sourceUrl": "https://thisisarcade.art/exhibition/phil-coy-red-house/",
+      "verifiedAt": "2026-12-30",
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "category": "Art",
+      "id": "scout-52992703738e02f9",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 2,
+        "local": 3,
+        "teens": 3,
+        "why": "Satellite pictures of San Francisco Bay play a slowed-down Hendrix solo, pixel by pixel."
+      },
+      "ownHours": {
+        "openDays": [
+          4,
+          5,
+          6
+        ]
+      },
+      "closedDates": [],
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
+    },
+    {
       "title": "Bethlem History Walk: What Was Here Before?",
       "date": "2027-01-16",
       "venue": "Bethlem Museum of the Mind",
@@ -4089,7 +4284,7 @@
         "teens": 2,
         "why": "A guided walk through the grounds of the working Bethlem Royal Hospital that asks what was there before it arrived in 1930."
       },
-      "editorRank": 13,
+      "editorRank": 15,
       "addedAt": "2026-12-27",
       "newThisEdition": false,
       "sessions": [
@@ -4136,7 +4331,7 @@
         "teens": 0,
         "why": ""
       },
-      "editorRank": 18,
+      "editorRank": 19,
       "addedAt": "2026-12-28",
       "newThisEdition": false
     },
@@ -4217,6 +4412,52 @@
         "teens": 0,
         "why": "The gallery's own Head Gardener teaches Japanese flower arranging with seasonal materials."
       }
+    },
+    {
+      "title": "Learn to Weave on 8 Shafts",
+      "venue": "Cockpit Deptford",
+      "area": "Deptford",
+      "url": "https://cockpitstudios.org/event/learn-to-weave-on-8-shafts/",
+      "verifiedAt": "2026-12-23",
+      "price": "£290",
+      "description": "A two-day course in setting up a loom from scratch: make the warp, thread it, then weave a set of samples to keep.",
+      "note": "One course over both days, for beginners and returning weavers. Materials included. Check places with the tutor. Age guidance not stated.",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        }
+      ],
+      "sourceUrl": "https://cockpitstudios.org/event/learn-to-weave-on-8-shafts/",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "category": "Art",
+      "date": "2027-01-16",
+      "sessionsComplete": true,
+      "endDate": "2027-01-17",
+      "id": "scout-ea90f6e1b975140c",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 1,
+        "why": "You learn to set up the loom yourself, which one-day tasters leave out."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": true
     },
     {
       "title": "Legacy of Qawwali feat. Chand Ali Khan",
@@ -4414,7 +4655,15 @@
           "endTime": "17:30"
         }
       ],
-      "endDate": "2027-01-17"
+      "endDate": "2027-01-17",
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 5,
+        "local": 3,
+        "teens": 2,
+        "why": "Beethoven's Serioso shares a programme with Caroline Shaw and Gabriella Smith's Carrot Revolution."
+      }
     },
     {
       "title": "Make a card that pops: pop-up paper design",
@@ -4428,7 +4677,7 @@
       "price": "£20.60",
       "note": "Six to eight people. Age guidance not stated, so ask about teenagers.",
       "verifiedAt": "2026-12-26",
-      "hiddenGem": false,
+      "hiddenGem": true,
       "featured": true,
       "family": false,
       "linkStatus": "details",
@@ -4445,7 +4694,15 @@
           "endTime": "15:00"
         }
       ],
-      "endDate": "2027-01-17"
+      "endDate": "2027-01-17",
+      "editorial": {
+        "originality": 4,
+        "culture": 3,
+        "rarity": 4,
+        "local": 3,
+        "teens": 4,
+        "why": "Paper engineering, taught through one moving mechanism you take home."
+      }
     },
     {
       "title": "Nunhead Cemetery: Cemetery Symbols Tour",
@@ -4466,7 +4723,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-03b2ad91c4587088",
-      "editorRank": 7,
+      "editorRank": 9,
       "addedAt": "2026-12-28",
       "newThisEdition": false,
       "sessions": [
@@ -4543,11 +4800,25 @@
       "linkStatus": "details",
       "origin": "editorial",
       "imageKind": "category",
-      "startTime": "19:30",
       "id": "scout-7a683eae5645ffe8",
-      "editorRank": null,
+      "editorRank": 13,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2027-01-19",
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 5,
+        "local": 4,
+        "teens": 3,
+        "why": "Final-year dancers show choreography of their own."
+      }
     },
     {
       "title": "Blood on the Clocktower",
@@ -4567,8 +4838,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "19:00",
-      "endTime": "22:00",
       "recurring": true,
       "minAge": 18,
       "id": "scout-c2420f57d46921f1",
@@ -4583,7 +4852,15 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "startTime": "19:00",
+          "endTime": "22:00"
+        }
+      ],
+      "endDate": "2027-01-19"
     },
     {
       "title": "Four's A Party",
@@ -4648,7 +4925,7 @@
       "price": "£17 / £15 concessions",
       "note": "14+. About 70 minutes. Box office opens 7.15pm; no latecomers.",
       "verifiedAt": "2026-12-28",
-      "hiddenGem": false,
+      "hiddenGem": true,
       "featured": true,
       "family": false,
       "linkStatus": "details",
@@ -4680,9 +4957,17 @@
       "sessionsComplete": true,
       "endDate": "2027-01-23",
       "id": "scout-dbd93eda5ae0b871",
-      "editorRank": null,
+      "editorRank": 7,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 3,
+        "local": 3,
+        "teens": 4,
+        "why": "An 1865 ghost story lit almost entirely by hand-held lanterns."
+      }
     }
   ],
   "venues": {
@@ -5404,21 +5689,21 @@
     "scout-81b933f21e4b8cb0",
     "scout-4df8d7b66884b688",
     "scout-3934332f968c9a17",
+    "scout-dbd93eda5ae0b871",
+    "scout-949652afd9975b08",
     "scout-03b2ad91c4587088",
     "scout-19424cc170c947e5",
     "scout-f78e1ebd49b0bee7",
-    "scout-f05b7800061e9f94",
     "scout-6df84fdeac6aa5bc",
+    "scout-7a683eae5645ffe8",
     "scout-89f75286693eac5a",
     "scout-ea6be63ca7032f55",
-    "scout-7108ca558d9cd470",
     "scout-0ff98b6bbac92eed",
-    "scout-9346f8f792427a10",
     "scout-87d0ccffbe58d833",
+    "scout-9346f8f792427a10",
     "scout-38e55052703c711a",
-    "scout-08caa82c8d1ba2b0",
-    "scout-f19e147d15cc8cbd"
+    "scout-08caa82c8d1ba2b0"
   ],
   "updatedAt": "2026-12-30",
-  "compiledAt": "2026-12-30T07:44:36.876039+00:00"
+  "compiledAt": "2026-12-30T08:39:52.015054+00:00"
 }

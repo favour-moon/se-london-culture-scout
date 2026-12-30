@@ -9,7 +9,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -18,13 +18,13 @@
           "community centre programme: Catford",
           "church hall event: East Dulwich",
           "allotment or community garden open day: Brockley",
-          "residents' society talk: Lewisham"
+          "residents' society talk: Blackheath"
         ],
         "harvestThese": [
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -47,36 +47,36 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Norwood Forum",
+            "area": "West Norwood",
+            "url": "https://norwoodforum.org/events"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Nunhead Library",
+            "area": "Nunhead",
             "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham History Society",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "South London Makerspace",
-            "area": "West Norwood",
-            "url": "find the official page"
+            "name": "Sydenham Society",
+            "area": "Sydenham",
+            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
           },
           {
-            "name": "West Norwood Picturehouse",
-            "area": "West Norwood",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -102,27 +102,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -138,12 +138,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -158,7 +153,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -167,13 +162,13 @@
           "open studio weekend: Catford",
           "natural dyeing, weaving or lace: East Dulwich",
           "artist-led walk: Brockley",
-          "artist-run gallery opening: Lewisham"
+          "artist-run gallery opening: Blackheath"
         ],
         "harvestThese": [
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -196,36 +191,36 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "Camberwell Arts",
-            "area": "Camberwell",
+            "name": "Charlotte Grierson weaving workshops",
+            "area": "Deptford",
+            "url": "https://www.charlottegrierson.com/workshops"
+          },
+          {
+            "name": "Deptford X",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Camberwell College of Arts public events",
-            "area": "Camberwell",
-            "url": "find the official page"
-          },
-          {
-            "name": "Copeland Gallery",
-            "area": "Peckham",
+            "name": "Dulwich Festival",
+            "area": "Dulwich",
             "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Sydenham Society",
+            "area": "Sydenham",
+            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -251,27 +246,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -287,12 +282,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -307,23 +297,23 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Sydenham Society",
+            "area": "Sydenham",
+            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -349,27 +339,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -385,12 +375,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -407,7 +392,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -416,7 +401,7 @@
           "cemetery or chapel opening: Catford",
           "underground space or air raid shelter visit: East Dulwich",
           "architect-led walk: Brockley",
-          "railway or industrial archaeology walk: Lewisham"
+          "railway or industrial archaeology walk: Blackheath"
         ],
         "harvestThese": [
           {
@@ -427,7 +412,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -445,13 +430,13 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Lewisham History Society",
-            "area": "Lewisham",
+            "name": "Dulwich Park Friends",
+            "area": "Dulwich",
             "url": "find the official page"
           },
           {
-            "name": "Dulwich Park Friends",
-            "area": "Dulwich",
+            "name": "Lewisham History Society",
+            "area": "Lewisham",
             "url": "find the official page"
           },
           {
@@ -462,19 +447,19 @@
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -500,27 +485,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -536,12 +521,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -556,7 +536,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -565,7 +545,7 @@
           "scratch night: Catford",
           "puppetry or object theatre: East Dulwich",
           "live podcast or improvised show: Brockley",
-          "Edinburgh preview: Lewisham"
+          "Edinburgh preview: Blackheath"
         ],
         "harvestThese": [
           {
@@ -576,7 +556,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -611,19 +591,19 @@
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -649,27 +629,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -685,12 +665,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -705,23 +680,23 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Southwark Presents",
+            "area": "Peckham",
+            "url": "https://www.southwark.gov.uk/southwark-presents"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -747,27 +722,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -783,12 +758,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -805,7 +775,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -814,7 +784,7 @@
           "astronomy evening: Catford",
           "bouldering, skate or BMX session for beginners: East Dulwich",
           "game design, comics or animation workshop: Brockley",
-          "teen maker or coding workshop: Lewisham"
+          "teen maker or coding workshop: Blackheath"
         ],
         "harvestThese": [
           {
@@ -825,7 +795,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -843,36 +813,36 @@
             "url": "https://www.theportico.uk/events"
           },
           {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "Dulwich Park Friends",
+            "area": "Dulwich",
+            "url": "find the official page"
+          },
+          {
             "name": "Lewisham History Society",
             "area": "Lewisham",
             "url": "find the official page"
-          },
-          {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
-          },
-          {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
+          },
+          {
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
+          },
+          {
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
-          },
-          {
-            "name": "The Goose Is Out!",
-            "area": "Nunhead",
-            "url": "https://www.wegottickets.com/thegooseisout"
-          },
-          {
-            "name": "The Forest Improv Comedy",
-            "area": "Forest Hill",
-            "url": "https://www.tickettailor.com/events/theforest"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -898,27 +868,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -934,12 +904,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -954,7 +919,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -963,7 +928,7 @@
           "listening session or sound art: Catford",
           "short film night with film-makers: East Dulwich",
           "early music in a church: Brockley",
-          "live-scored silent film: Lewisham"
+          "live-scored silent film: Blackheath"
         ],
         "harvestThese": [
           {
@@ -974,7 +939,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -992,6 +957,11 @@
             "url": "https://www.theportico.uk/events"
           },
           {
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
+          },
+          {
             "name": "Deptford Cinema community screenings",
             "area": "Deptford",
             "url": "find the official page"
@@ -1000,27 +970,22 @@
             "name": "Matchstick Piehouse community programme",
             "area": "Deptford",
             "url": "find the official page"
-          },
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
             "url": "find the official page"
           }
         ],
@@ -1047,27 +1012,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1083,12 +1048,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1103,22 +1063,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
-            "url": "find the official page"
+            "name": "Bell House",
+            "area": "Dulwich",
+            "url": "https://www.bellhouse.co.uk/events"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           }
         ],
@@ -1145,27 +1105,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1181,12 +1141,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1203,7 +1158,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -1212,7 +1167,7 @@
           "repair café or tool library: Catford",
           "local newsletter events January: East Dulwich",
           "record, book or plant swap: Brockley",
-          "zine fair: Lewisham"
+          "zine fair: Blackheath"
         ],
         "harvestThese": [
           {
@@ -1223,7 +1178,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -1241,36 +1196,36 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
+            "name": "Charlotte Grierson weaving workshops",
+            "area": "Deptford",
+            "url": "https://www.charlottegrierson.com/workshops"
+          },
+          {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
-          },
-          {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Deptford X",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham History Society",
-            "area": "Lewisham",
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
+          },
+          {
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "The Goose Is Out!",
-            "area": "Nunhead",
-            "url": "https://www.wegottickets.com/thegooseisout"
-          },
-          {
-            "name": "The Forest Improv Comedy",
-            "area": "Forest Hill",
-            "url": "https://www.tickettailor.com/events/theforest"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -1296,27 +1251,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1332,12 +1287,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1352,7 +1302,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -1361,7 +1311,7 @@
           "natural dyeing, weaving or lace: Catford",
           "artist-led walk: East Dulwich",
           "experimental printmaking or lithography: Brockley",
-          "open studio weekend: Lewisham"
+          "open studio weekend: Blackheath"
         ],
         "harvestThese": [
           {
@@ -1372,7 +1322,7 @@
           {
             "name": "Catford Mews community listings",
             "area": "Catford",
-            "url": "find the official page"
+            "url": "https://castlecatford.com"
           },
           {
             "name": "East Dulwich Picturehouse",
@@ -1390,35 +1340,35 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Camberwell Arts",
-            "area": "Camberwell",
+            "name": "Charlotte Grierson weaving workshops",
+            "area": "Deptford",
+            "url": "https://www.charlottegrierson.com/workshops"
+          },
+          {
+            "name": "Deptford X",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Camberwell College of Arts public events",
-            "area": "Camberwell",
-            "url": "find the official page"
-          },
-          {
-            "name": "Copeland Gallery",
-            "area": "Peckham",
+            "name": "Dulwich Festival",
+            "area": "Dulwich",
             "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
             "url": "find the official page"
           }
         ],
@@ -1445,27 +1395,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1481,12 +1431,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
@@ -1501,22 +1446,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Lewisham"
+          "Blackheath"
         ],
         "neverVisited": [
           {
-            "name": "Lewisham News",
-            "area": "Lewisham",
-            "url": "https://www.lewishamnews.co.uk/whats-on-lewisham-this-month/"
+            "name": "Mycenae House",
+            "area": "Blackheath",
+            "url": "https://wegottickets.com/location/13865"
           },
           {
-            "name": "Lewisham Local",
-            "area": "Lewisham",
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham borough youth arts and workshops",
-            "area": "Lewisham",
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
             "url": "find the official page"
           }
         ],
@@ -1543,27 +1488,27 @@
           "model railway toy fair board games day Dulwich Beckenham Catford",
           "bird walk tree walk Sydenham Hill Wood Peckham Rye",
           "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "Catford community arts workshop SE6"
+          "natural dyeing or weaving workshop East Dulwich",
+          "Catford artist studios exhibition private view",
+          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
         ],
         "searchesThatWorked": [
           "Dulwich Society Arts Society lecture",
           "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
           "Crofton Park Library Brockley Social Club St Peter event",
           "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "folk session singaround pub East Dulwich",
-          "East Dulwich life drawing comedy pub upstairs Lordship Lane",
-          "We Are Lewisham events Catford workshop talk performance",
-          "Brockley pub quiz folk session jazz jam Ladywell"
+          "artist-run gallery Lewisham New Cross exhibition opening",
+          "Cockpit Deptford craft studio workshop",
+          "gallery Peckham Camberwell solo show opens January",
+          "folk session singaround pub East Dulwich"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
+          "Bell House",
           "Bethlem Museum of the Mind",
           "Fox & Firkin",
-          "SET Social",
-          "Bell House"
+          "SET Social"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1579,12 +1524,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jasmine Quartet: Beethoven, Smith & Shaw",
-          "Make a card that pops: pop-up paper design",
-          "BA3 Contemporary Dance: Choreography Show",
-          "Ghost Light"
-        ],
+        "scoreThese": [],
         "recheck": [
           "Ska Vinyl Social"
         ],
