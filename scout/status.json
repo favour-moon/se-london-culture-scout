@@ -1,37 +1,34 @@
 {
   "updated": "2026-12-31",
   "windowEnd": "2027-01-20",
-  "catalogueCount": 109,
-  "newCount": 7,
-  "filteredInputRecords": 63,
+  "catalogueCount": 115,
+  "newCount": 13,
+  "filteredInputRecords": 60,
   "top20Count": 20,
   "top20HiddenGems": 13,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 109,
+    "checkedEvents": 115,
     "quirkyPicks": 13,
-    "establishedPicks": 2,
+    "establishedPicks": 3,
     "areasCovered": 17,
     "emptyAreas": [
       "Brockley"
     ],
-    "venues": 59,
+    "venues": 61,
     "biggestVenueShare": 0.07,
     "categories": 8,
-    "foundByDiscovery": 0.81,
-    "newSourcesThisWeek": 53,
+    "foundByDiscovery": 0.8,
+    "newSourcesThisWeek": 55,
     "possibleDuplicates": 0,
-    "notScored": [
-      "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-      "Southside Players: Shakespeare in Love"
-    ],
+    "notScored": [],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
     "updateDaysThisWeek": 6
   },
   "areas": {
-    "Forest Hill": 4,
+    "Forest Hill": 5,
     "Dulwich": 13,
     "Greenwich": 15,
     "Beckenham": 4,
@@ -40,13 +37,13 @@
     "Camberwell": 6,
     "Sydenham": 4,
     "Ladywell": 2,
-    "Deptford": 16,
+    "Deptford": 20,
     "Crystal Palace": 3,
     "Herne Hill": 1,
     "West Norwood": 5,
     "Lewisham": 6,
     "Honor Oak": 1,
-    "Nunhead": 4,
+    "Nunhead": 5,
     "Crofton Park": 7,
     "Blackheath": 3,
     "Rotherhithe": 1,
@@ -57,12 +54,12 @@
   "categories": {
     "Art": 37,
     "Oddities": 17,
-    "Theatre": 14,
-    "Music": 18,
+    "Theatre": 16,
+    "Music": 19,
     "Heritage": 12,
     "Film": 1,
-    "Jazz": 5,
-    "Comedy": 5
+    "Jazz": 6,
+    "Comedy": 7
   },
   "health": [
     {
@@ -73,7 +70,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2026-12-30",
+      "lastRun": "2026-12-31",
       "by": "claude",
       "overdue": false
     },
@@ -330,7 +327,7 @@
       "name": "The Signal",
       "area": "Forest Hill",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.designmynight.com/london/pubs/forest-hill/signal",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -474,7 +471,7 @@
       "name": "Crofton Park Library",
       "area": "Crofton Park",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://libraries.lewisham.gov.uk/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -780,7 +777,7 @@
       "name": "Matchstick Piehouse community programme",
       "area": "Deptford",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.outsavvy.com/hashtag/piehousecoop",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1140,7 +1137,7 @@
       "name": "Theatre Peckham",
       "area": "Peckham",
       "worker": "performance",
-      "url": "https://www.theatrepeckham.co.uk/",
+      "url": "https://theatrepeckham.co.uk/shows-events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1393,6 +1390,33 @@
       "area": "Deptford",
       "worker": "claude",
       "url": "https://enclaveprojects.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "First Timers Fest",
+      "area": "Deptford",
+      "worker": "claude",
+      "url": "https://outsavvy.com/organiser/first-timers-fest",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Good Fun Comedy",
+      "area": "Forest Hill",
+      "worker": "claude",
+      "url": "https://www.canvasandcream.com/post/good-fun-comedy",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Honor Oak Shanty Choir",
+      "area": "Honor Oak",
+      "worker": "claude",
+      "url": "https://outsavvy.com/event/25791/honor-oak-shanty-choir",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1668,15 +1692,6 @@
       "status": "manual research"
     },
     {
-      "name": "Honor Oak Shanty Choir",
-      "area": "Honor Oak",
-      "worker": "hyperlocal",
-      "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/",
-      "pages": 0,
-      "events": 0,
-      "status": "manual research"
-    },
-    {
       "name": "Lee Manor Society",
       "area": "Lewisham",
       "worker": "hyperlocal",
@@ -1761,21 +1776,45 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2026-12-30",
-      "count": 65,
-      "report": "Seven new events from artists and makers, led by a cardboard city in New Cross that visitors help to finish and a gallery show where satellite pictures play Hendrix. Nothing new turned up in Honor Oak, Catford, East Dulwich or Brockley, and Catford's reopening cinema has no programme yet.",
+      "researchedAt": "2026-12-31",
+      "count": 73,
+      "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park.",
       "coverage": [
+        {
+          "area": "Deptford",
+          "source": "Matchstick Piehouse community programme",
+          "outcome": "found",
+          "result": "four new events; now Piehouse Co-Op. leather.head left out: sources disagree on 30 or 31 January"
+        },
+        {
+          "area": "Peckham",
+          "source": "Theatre Peckham",
+          "outcome": "found",
+          "result": "two new events; Touch Grass on 8 February is beyond the window"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "The Forest Improv Comedy",
+          "outcome": "found",
+          "result": "20 January"
+        },
+        {
+          "area": "Nunhead",
+          "source": "The Ivy House programme",
+          "outcome": "found",
+          "result": "two new listings; three earlier ones rechecked"
+        },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "now The Castle Catford; its site still says it is working towards opening and lists no events"
+          "result": "the Castle is still not open and lists no events"
         },
         {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "mainstream releases and a children's club only"
+          "result": "no showtime confirmed for the 7 January Werwulf Q&A broadcast"
         },
         {
           "area": "Camberwell",
@@ -1786,80 +1825,80 @@
         {
           "area": "West Norwood",
           "source": "Portico Gallery",
-          "outcome": "nothing",
-          "result": "only the Burns ceilidh on 29 January, already listed"
+          "outcome": "failed",
+          "result": "site could not be read"
         },
         {
           "area": "Crofton Park",
           "source": "The Rivoli Ballroom",
           "outcome": "nothing",
-          "result": "six nights to 30 January, all already listed"
+          "result": "programme already covered by the Hyperlocal Scout"
         },
         {
-          "area": "Camberwell",
-          "source": "Camberwell Arts",
+          "area": "Crofton Park",
+          "source": "Jack Studio Theatre",
           "outcome": "nothing",
-          "result": "only an old stored copy of the site, with no 2027 events"
+          "result": "all January and early February shows already listed"
         },
         {
-          "area": "Camberwell",
-          "source": "Camberwell College of Arts public events",
+          "area": "Greenwich",
+          "source": "Up the Creek programme",
           "outcome": "nothing",
-          "result": "no dated events beyond the Camberwell Space show already listed"
+          "result": "regular weekend and new-act nights; page only loads to 16 January"
         },
         {
-          "area": "Peckham",
-          "source": "Copeland Gallery",
-          "outcome": "found",
-          "result": "one talk in Copeland Park; the gallery itself reopens with Peril on 4 to 7 February"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Lewisham News",
+          "area": "Honor Oak",
+          "source": "Honor Oak Shanty Choir",
           "outcome": "nothing",
-          "result": "a useful local list, but every suitable event was already listed or sold out"
+          "result": "alternate Mondays, but no January dates published and tickets off sale"
         },
         {
-          "area": "Lewisham",
-          "source": "Lewisham Local",
+          "area": "Honor Oak",
+          "source": "The Herne Tavern",
           "outcome": "nothing",
-          "result": "training and fundraising events only"
+          "result": "no dated events for January"
         },
         {
-          "area": "Lewisham",
-          "source": "Lewisham borough youth arts and workshops",
+          "area": "Crofton Park",
+          "source": "Crofton Park Library",
           "outcome": "nothing",
-          "result": "leads to We Are Lewisham; everything suitable was already listed"
+          "result": "only a past story time could be read"
         },
         {
-          "area": "Deptford",
-          "source": "Cockpit Deptford",
-          "outcome": "found",
-          "result": "three weaving workshops"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Lewisham Arthouse",
-          "outcome": "nothing",
-          "result": "no January exhibition listed; class dates are from last autumn"
-        },
-        {
-          "area": "Deptford",
-          "source": "hARTslane",
-          "outcome": "found",
-          "result": "two short exhibitions"
-        },
-        {
-          "area": "Peckham",
-          "source": "Arcade",
-          "outcome": "found",
-          "result": "one exhibition from 15 January"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Fox & Firkin",
+          "area": "Forest Hill",
+          "source": "Good Fun Comedy",
           "outcome": "failed",
-          "result": "Ska Vinyl Social on 2 January could not be confirmed: its page would not load and the venue's calendar did not show it"
+          "result": "6 January seen on an aggregator only; its Eventbrite page could not be read"
+        },
+        {
+          "area": "Catford",
+          "source": "Broadway Theatre",
+          "outcome": "nothing",
+          "result": "no new shows until 14 February"
+        },
+        {
+          "area": "West Norwood",
+          "source": "South London Theatre",
+          "outcome": "nothing",
+          "result": "all four shows already listed"
+        },
+        {
+          "area": "Brockley",
+          "source": "Collywobblers Comedy",
+          "outcome": "nothing",
+          "result": "no south-east London nights listed"
+        },
+        {
+          "area": "Beckenham",
+          "source": "Beckenham Comedy Cabaret",
+          "outcome": "nothing",
+          "result": "29 January already listed"
+        },
+        {
+          "area": "Deptford",
+          "source": "The Albany and Deptford Lounge",
+          "outcome": "failed",
+          "result": "what's-on page could not be read"
         }
       ]
     },

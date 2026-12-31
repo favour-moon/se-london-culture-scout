@@ -9,7 +9,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -18,7 +18,7 @@
           "cemetery or chapel opening: Catford",
           "underground space or air raid shelter visit: East Dulwich",
           "architect-led walk: Brockley",
-          "railway or industrial archaeology walk: Crofton Park"
+          "railway or industrial archaeology walk: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -57,25 +57,25 @@
             "url": "find the official page"
           },
           {
-            "name": "Blackheath Morris Men",
-            "area": "Blackheath",
-            "url": "https://www.blackheathmorris.com/"
+            "name": "Crystal Palace Subway",
+            "area": "Crystal Palace",
+            "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -113,8 +113,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -140,10 +140,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -156,7 +153,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -165,7 +162,7 @@
           "scratch night: Catford",
           "puppetry or object theatre: East Dulwich",
           "live podcast or improvised show: Brockley",
-          "Edinburgh preview: Crofton Park"
+          "Edinburgh preview: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -194,35 +191,35 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "The Forest Improv Comedy",
-            "area": "Forest Hill",
-            "url": "https://www.tickettailor.com/events/theforest"
+            "name": "Broadway Theatre Catford",
+            "area": "Catford",
+            "url": "https://www.broadwaytheatre.org.uk/whats-on"
           },
           {
-            "name": "Jack Studio Theatre",
-            "area": "Crofton Park",
-            "url": "find the official page"
+            "name": "Hamlet Comedy",
+            "area": "East Dulwich",
+            "url": "https://www.designmynight.com/london/whats-on/comedy/hamlet-comedy"
           },
           {
-            "name": "Up the Creek programme",
-            "area": "Greenwich",
-            "url": "https://up-the-creek.com/whats-on.php"
+            "name": "London Pub Theatres",
+            "area": "Brockley",
+            "url": "https://londonpubtheatres.com/whats-on-jack-studio"
           }
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -260,8 +257,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -287,10 +284,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -303,22 +297,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -356,8 +350,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -383,10 +377,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -401,7 +392,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -410,7 +401,7 @@
           "astronomy evening: Catford",
           "bouldering, skate or BMX session for beginners: East Dulwich",
           "game design, comics or animation workshop: Brockley",
-          "teen maker or coding workshop: Crofton Park"
+          "teen maker or coding workshop: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -456,18 +447,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -505,8 +496,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -532,10 +523,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -548,7 +536,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -557,7 +545,7 @@
           "listening session or sound art: Catford",
           "short film night with film-makers: East Dulwich",
           "early music in a church: Brockley",
-          "live-scored silent film: Crofton Park"
+          "live-scored silent film: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -586,36 +574,36 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
-          },
-          {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
-          },
-          {
             "name": "Deptford Cinema community screenings",
             "area": "Deptford",
             "url": "find the official page"
+          },
+          {
+            "name": "First Timers Fest",
+            "area": "Deptford",
+            "url": "https://outsavvy.com/organiser/first-timers-fest"
+          },
+          {
+            "name": "Nunhead Community Cinema",
+            "area": "Nunhead",
+            "url": "https://mycommunitycinema.org.uk/cinema/nunhead-community-cinema/"
           }
         ],
         "neverVisited": [
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Home Deptford",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "Crofton Park and Honor Oak Park community groups",
-            "area": "Crofton Park",
+            "name": "Deptford X",
+            "area": "Deptford",
             "url": "find the official page"
           },
           {
-            "name": "The Forest Improv Comedy",
-            "area": "Forest Hill",
-            "url": "https://www.tickettailor.com/events/theforest"
+            "name": "Up the Creek",
+            "area": "Greenwich",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
@@ -652,8 +640,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -679,10 +667,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -695,22 +680,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -748,8 +733,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -775,10 +760,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -793,7 +775,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -802,7 +784,7 @@
           "repair café or tool library: Catford",
           "local newsletter events January: East Dulwich",
           "record, book or plant swap: Brockley",
-          "zine fair: Crofton Park"
+          "zine fair: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -831,14 +813,14 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Crofton Park and Honor Oak Park community groups",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          },
-          {
             "name": "Charlotte Grierson weaving workshops",
             "area": "Deptford",
             "url": "https://www.charlottegrierson.com/workshops"
+          },
+          {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
           },
           {
             "name": "Deptford X",
@@ -848,18 +830,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Up the Creek",
+            "area": "Greenwich",
             "url": "find the official page"
           }
         ],
@@ -897,8 +879,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -924,10 +906,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -940,7 +919,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -949,7 +928,7 @@
           "natural dyeing, weaving or lace: Catford",
           "artist-led walk: East Dulwich",
           "experimental printmaking or lithography: Brockley",
-          "open studio weekend: Crofton Park"
+          "open studio weekend: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -995,18 +974,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Up the Creek",
+            "area": "Greenwich",
             "url": "find the official page"
           }
         ],
@@ -1044,8 +1023,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1071,10 +1050,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -1087,22 +1063,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Home Deptford",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
             "url": "find the official page"
           }
         ],
@@ -1140,8 +1116,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1167,10 +1143,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -1185,7 +1158,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -1194,7 +1167,7 @@
           "church hall event: Catford",
           "allotment or community garden open day: East Dulwich",
           "tenants' hall workshop: Brockley",
-          "community centre programme: Crofton Park"
+          "community centre programme: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -1240,18 +1213,18 @@
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Up the Creek",
+            "area": "Greenwich",
             "url": "find the official page"
           }
         ],
@@ -1289,8 +1262,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1316,10 +1289,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -1332,7 +1302,7 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
@@ -1341,7 +1311,7 @@
           "puppetry or object theatre: Catford",
           "live podcast or improvised show: East Dulwich",
           "spoken word or storytelling night: Brockley",
-          "scratch night: Crofton Park"
+          "scratch night: Crystal Palace"
         ],
         "harvestThese": [
           {
@@ -1370,35 +1340,35 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "The Forest Improv Comedy",
-            "area": "Forest Hill",
-            "url": "https://www.tickettailor.com/events/theforest"
-          },
-          {
-            "name": "Jack Studio Theatre",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          },
-          {
             "name": "Broadway Theatre Catford",
             "area": "Catford",
             "url": "https://www.broadwaytheatre.org.uk/whats-on"
+          },
+          {
+            "name": "Hamlet Comedy",
+            "area": "East Dulwich",
+            "url": "https://www.designmynight.com/london/whats-on/comedy/hamlet-comedy"
+          },
+          {
+            "name": "London Pub Theatres",
+            "area": "Brockley",
+            "url": "https://londonpubtheatres.com/whats-on-jack-studio"
           }
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Up the Creek",
+            "area": "Greenwich",
             "url": "find the official page"
           }
         ],
@@ -1436,8 +1406,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1463,10 +1433,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
@@ -1479,22 +1446,22 @@
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Crofton Park"
+          "Crystal Palace"
         ],
         "neverVisited": [
           {
-            "name": "Honor Oak Shanty Choir",
-            "area": "Honor Oak",
-            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "The Herne Tavern",
-            "area": "Honor Oak",
-            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
           },
           {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
+            "name": "Up the Creek",
+            "area": "Greenwich",
             "url": "find the official page"
           }
         ],
@@ -1532,8 +1499,8 @@
           "Mycenae House local history group programme",
           "forest bathing Peckham Dulwich history tour",
           "Fox and Firkin ska vinyl night",
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+          "Piehouse Co-op Deptford events",
+          "Dulwich Society Arts Society lecture"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
@@ -1559,10 +1526,7 @@
             "Film"
           ]
         },
-        "scoreThese": [
-          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
-          "Southside Players: Shakespeare in Love"
-        ],
+        "scoreThese": [],
         "recheck": [],
         "checkOpeningDays": [],
         "preferences": []

@@ -1,18 +1,42 @@
 {
  "worker": "claude-arts",
- "researchedAt": "2026-12-30",
+ "researchedAt": "2026-12-31",
  "coverage": [
+  {
+   "area": "Deptford",
+   "source": "Matchstick Piehouse community programme",
+   "outcome": "found",
+   "result": "four new events; now Piehouse Co-Op. leather.head left out: sources disagree on 30 or 31 January"
+  },
+  {
+   "area": "Peckham",
+   "source": "Theatre Peckham",
+   "outcome": "found",
+   "result": "two new events; Touch Grass on 8 February is beyond the window"
+  },
+  {
+   "area": "Forest Hill",
+   "source": "The Forest Improv Comedy",
+   "outcome": "found",
+   "result": "20 January"
+  },
+  {
+   "area": "Nunhead",
+   "source": "The Ivy House programme",
+   "outcome": "found",
+   "result": "two new listings; three earlier ones rechecked"
+  },
   {
    "area": "Catford",
    "source": "Catford Mews community listings",
    "outcome": "nothing",
-   "result": "now The Castle Catford; its site still says it is working towards opening and lists no events"
+   "result": "the Castle is still not open and lists no events"
   },
   {
    "area": "East Dulwich",
    "source": "East Dulwich Picturehouse",
    "outcome": "nothing",
-   "result": "mainstream releases and a children's club only"
+   "result": "no showtime confirmed for the 7 January Werwulf Q&A broadcast"
   },
   {
    "area": "Camberwell",
@@ -23,80 +47,80 @@
   {
    "area": "West Norwood",
    "source": "Portico Gallery",
-   "outcome": "nothing",
-   "result": "only the Burns ceilidh on 29 January, already listed"
+   "outcome": "failed",
+   "result": "site could not be read"
   },
   {
    "area": "Crofton Park",
    "source": "The Rivoli Ballroom",
    "outcome": "nothing",
-   "result": "six nights to 30 January, all already listed"
+   "result": "programme already covered by the Hyperlocal Scout"
   },
   {
-   "area": "Camberwell",
-   "source": "Camberwell Arts",
+   "area": "Crofton Park",
+   "source": "Jack Studio Theatre",
    "outcome": "nothing",
-   "result": "only an old stored copy of the site, with no 2027 events"
+   "result": "all January and early February shows already listed"
   },
   {
-   "area": "Camberwell",
-   "source": "Camberwell College of Arts public events",
+   "area": "Greenwich",
+   "source": "Up the Creek programme",
    "outcome": "nothing",
-   "result": "no dated events beyond the Camberwell Space show already listed"
+   "result": "regular weekend and new-act nights; page only loads to 16 January"
   },
   {
-   "area": "Peckham",
-   "source": "Copeland Gallery",
-   "outcome": "found",
-   "result": "one talk in Copeland Park; the gallery itself reopens with Peril on 4 to 7 February"
-  },
-  {
-   "area": "Lewisham",
-   "source": "Lewisham News",
+   "area": "Honor Oak",
+   "source": "Honor Oak Shanty Choir",
    "outcome": "nothing",
-   "result": "a useful local list, but every suitable event was already listed or sold out"
+   "result": "alternate Mondays, but no January dates published and tickets off sale"
   },
   {
-   "area": "Lewisham",
-   "source": "Lewisham Local",
+   "area": "Honor Oak",
+   "source": "The Herne Tavern",
    "outcome": "nothing",
-   "result": "training and fundraising events only"
+   "result": "no dated events for January"
   },
   {
-   "area": "Lewisham",
-   "source": "Lewisham borough youth arts and workshops",
+   "area": "Crofton Park",
+   "source": "Crofton Park Library",
    "outcome": "nothing",
-   "result": "leads to We Are Lewisham; everything suitable was already listed"
+   "result": "only a past story time could be read"
   },
   {
-   "area": "Deptford",
-   "source": "Cockpit Deptford",
-   "outcome": "found",
-   "result": "three weaving workshops"
-  },
-  {
-   "area": "Lewisham",
-   "source": "Lewisham Arthouse",
-   "outcome": "nothing",
-   "result": "no January exhibition listed; class dates are from last autumn"
-  },
-  {
-   "area": "Deptford",
-   "source": "hARTslane",
-   "outcome": "found",
-   "result": "two short exhibitions"
-  },
-  {
-   "area": "Peckham",
-   "source": "Arcade",
-   "outcome": "found",
-   "result": "one exhibition from 15 January"
-  },
-  {
-   "area": "Lewisham",
-   "source": "Fox & Firkin",
+   "area": "Forest Hill",
+   "source": "Good Fun Comedy",
    "outcome": "failed",
-   "result": "Ska Vinyl Social on 2 January could not be confirmed: its page would not load and the venue's calendar did not show it"
+   "result": "6 January seen on an aggregator only; its Eventbrite page could not be read"
+  },
+  {
+   "area": "Catford",
+   "source": "Broadway Theatre",
+   "outcome": "nothing",
+   "result": "no new shows until 14 February"
+  },
+  {
+   "area": "West Norwood",
+   "source": "South London Theatre",
+   "outcome": "nothing",
+   "result": "all four shows already listed"
+  },
+  {
+   "area": "Brockley",
+   "source": "Collywobblers Comedy",
+   "outcome": "nothing",
+   "result": "no south-east London nights listed"
+  },
+  {
+   "area": "Beckenham",
+   "source": "Beckenham Comedy Cabaret",
+   "outcome": "nothing",
+   "result": "29 January already listed"
+  },
+  {
+   "area": "Deptford",
+   "source": "The Albany and Deptford Lounge",
+   "outcome": "failed",
+   "result": "what's-on page could not be read"
   }
  ],
  "events": [
@@ -419,7 +443,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "£7",
    "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-   "verifiedAt": "2026-12-26",
+   "verifiedAt": "2026-12-30",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -459,7 +483,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "Free",
    "note": "Listed on the venue programme; no separate event page found.",
-   "verifiedAt": "2026-12-26",
+   "verifiedAt": "2026-12-30",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -664,7 +688,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "£7",
    "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-   "verifiedAt": "2026-12-26",
+   "verifiedAt": "2026-12-30",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -1396,7 +1420,7 @@
   },
   {
    "title": "The Big Cheese",
-   "date": "2026-12-29",
+   "date": "2027-01-31",
    "venue": "Golden Goose Theatre",
    "area": "Camberwell",
    "category": "Comedy",
@@ -1414,12 +1438,6 @@
    "foundBy": "harvest",
    "sessionsComplete": true,
    "sessions": [
-    {
-     "date": "2026-12-29"
-    },
-    {
-     "date": "2026-12-30"
-    },
     {
      "date": "2027-01-31"
     }
@@ -1555,7 +1573,7 @@
   },
   {
    "title": "Robyn Hood",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "venue": "Bridge House Theatre",
    "area": "Crystal Palace",
    "category": "Theatre",
@@ -1573,14 +1591,6 @@
    "foundBy": "discovery",
    "sessionsComplete": true,
    "sessions": [
-    {
-     "date": "2026-12-29",
-     "startTime": "18:30"
-    },
-    {
-     "date": "2026-12-30",
-     "startTime": "18:30"
-    },
     {
      "date": "2027-01-02",
      "startTime": "15:00"
@@ -1766,27 +1776,6 @@
    "foundBy": "discovery",
    "startTime": "14:00",
    "endTime": "16:00"
-  },
-  {
-   "title": "Pre-NYE House Party with DJ Carly Foxx",
-   "date": "2026-12-30",
-   "venue": "The Rivoli Ballroom",
-   "area": "Crofton Park",
-   "category": "Music",
-   "description": "Disco, soul, pop and guilty pleasures, with requests taken, the night before New Year’s Eve.",
-   "url": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
-   "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
-   "price": "From £11",
-   "note": "Over 18s only; ID may be required.",
-   "verifiedAt": "2026-12-30",
-   "featured": false,
-   "family": false,
-   "linkStatus": "details",
-   "origin": "editorial",
-   "imageKind": "category",
-   "foundBy": "harvest",
-   "startTime": "19:30",
-   "minAge": 18
   },
   {
    "title": "96 Hours",
@@ -1988,6 +1977,230 @@
    "imageKind": "category",
    "foundBy": "discovery",
    "category": "Art"
+  },
+  {
+   "title": "Jam on your Hands",
+   "date": "2027-01-10",
+   "venue": "Piehouse Co-Op",
+   "area": "Deptford",
+   "category": "Music",
+   "description": "Try drums, keys, bass, guitar and vocals in small groups, then learn an easy song and play it together. Run by First Timers Fest, where every band plays its first ever gig.",
+   "url": "https://www.eventbrite.co.uk/e/jam-on-your-hands-tickets-2003806273505",
+   "sourceUrl": "https://www.eventbrite.co.uk/e/jam-on-your-hands-tickets-2003806273505",
+   "price": "Donation",
+   "note": "No experience needed; no one turned away for lack of funds. Limited places. Step-free. Age guidance not stated.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "13:00",
+   "endTime": "17:00"
+  },
+  {
+   "title": "Sarathy Korwar x Solidarity Tapes",
+   "date": "2027-01-15",
+   "venue": "Piehouse Co-Op",
+   "area": "Deptford",
+   "category": "Jazz",
+   "description": "The drummer and composer, who joins Indian classical music to jazz and electronics, curates a night in a railway arch. It raises funds for the Southwark Day Centre for Asylum Seekers.",
+   "url": "https://www.outsavvy.com/event/42035/sarathy-korwar-x-solidarity-tapes-x-piehouse",
+   "sourceUrl": "https://www.outsavvy.com/event/42035/sarathy-korwar-x-solidarity-tapes-x-piehouse",
+   "price": "£6 / £10 / £15",
+   "note": "18+. Full line-up still to be announced. Step-free.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "19:00",
+   "endTime": "23:55",
+   "minAge": 18
+  },
+  {
+   "title": "INSPIR-ASIAN: An Act-Swap Cabaret",
+   "date": "2027-01-17",
+   "venue": "Piehouse Co-Op",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "Queer East and Southeast Asian drag and cabaret performers swap acts, lip-syncs and costumes, a joke on being mistaken for one another.",
+   "url": "https://www.outsavvy.com/event/42249/inspir-asian-an-act-swap-cabaret",
+   "sourceUrl": "https://www.outsavvy.com/event/42249/inspir-asian-an-act-swap-cabaret",
+   "price": "£12 / £15 plus booking fee",
+   "note": "18+. Doors 7pm, show 7.30pm. Cast to be announced. Step-free.",
+   "verifiedAt": "2026-12-21",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "19:30",
+   "endTime": "21:30",
+   "minAge": 18
+  },
+  {
+   "title": "Clown Jam Workshop",
+   "date": "2027-01-19",
+   "venue": "Piehouse Co-Op",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "A self-directed evening for anyone curious about clowning, from hobbyists to would-be professionals, with facilitators on hand to teach and guide.",
+   "url": "https://www.outsavvy.com/event/42314/clown-jam-workshop-january-2026",
+   "sourceUrl": "https://www.outsavvy.com/event/42314/clown-jam-workshop-january-2026",
+   "price": "Pay what you can from £1; £7 recommended",
+   "note": "16+. The booking page title says 2026, but its date is 19 January 2027. Step-free.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "minAge": 16
+  },
+  {
+   "title": "The Forest Improv Comedy",
+   "date": "2027-01-20",
+   "venue": "The Signal",
+   "area": "Forest Hill",
+   "category": "Comedy",
+   "description": "Three improv teams and a character comedian upstairs at a Forest Hill pub. An optional jam beforehand lets you have a go.",
+   "url": "https://www.tickettailor.com/events/theforest/1615587",
+   "sourceUrl": "https://www.tickettailor.com/events/theforest/1615587",
+   "price": "Pay what you want; jam £3.50",
+   "note": "Monthly. Jam 6.30pm, doors 7.50pm. Upstairs, not wheelchair accessible. Age guidance not stated.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "20:00",
+   "endTime": "21:45",
+   "recurring": true
+  },
+  {
+   "title": "Scummy Mummies: On The Edge (work in progress)",
+   "date": "2027-01-19",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Comedy",
+   "description": "Helen and Ellie, the Scummy Mummies, preview an hour of new songs, sketches and stand-up in a Nunhead pub.",
+   "url": "https://wegottickets.com/f/28531",
+   "sourceUrl": "https://wegottickets.com/f/28531",
+   "price": "£11",
+   "note": "18+. Two shows each night; doors 30 minutes before.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "minAge": 18,
+   "sessions": [
+    {
+     "date": "2027-01-19",
+     "startTime": "19:00",
+     "endTime": "20:00"
+    },
+    {
+     "date": "2027-01-19",
+     "startTime": "21:00",
+     "endTime": "22:00"
+    },
+    {
+     "date": "2027-01-21",
+     "startTime": "19:00",
+     "endTime": "20:00"
+    },
+    {
+     "date": "2027-01-21",
+     "startTime": "21:00",
+     "endTime": "22:00"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Wilshaw in the round",
+   "date": "2027-01-27",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Songwriter Kieran Alexander plays in the round, mixing home recordings with indie rock, for Independent Venue Week. Odina and Jackson Roy support.",
+   "url": "https://gel.now/events/1519",
+   "sourceUrl": "https://gel.now/events/1519",
+   "price": "£9",
+   "note": "Age guidance not stated.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "19:30",
+   "endTime": "23:00"
+  },
+  {
+   "title": "Poetry Foyer: First Draft",
+   "date": "2027-01-28",
+   "venue": "Theatre Peckham",
+   "area": "Peckham",
+   "category": "Theatre",
+   "description": "An open mic for new poets on the theme \"Dear 2027…\", run with Poetic Unity. Read something or just listen.",
+   "url": "https://theatrepeckham.co.uk/show/poetry-foyer-first-draft/",
+   "sourceUrl": "https://theatrepeckham.co.uk/show/poetry-foyer-first-draft/",
+   "price": "Free",
+   "note": "Limited free tickets. Doors 6.30pm; open mic sign-up online or at the door. Age guidance not stated.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "19:00",
+   "endTime": "21:30"
+  },
+  {
+   "title": "The Barber of Seville",
+   "date": "2027-01-30",
+   "venue": "Theatre Peckham",
+   "area": "Peckham",
+   "category": "Music",
+   "description": "Rossini's comic opera sung in English by the Merry Opera Company, in a neighbourhood theatre rather than an opera house.",
+   "url": "https://theatrepeckham.co.uk/show/the-barber-of-seville/",
+   "sourceUrl": "https://theatrepeckham.co.uk/show/the-barber-of-seville/",
+   "price": "See venue page",
+   "note": "11+. 2 hours 20 minutes with interval. The theatre says 7pm; the company's site says 7.30pm, so check your ticket.",
+   "verifiedAt": "2026-12-31",
+   "hiddenGem": false,
+   "featured": true,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "harvest",
+   "startTime": "19:00",
+   "minAge": 11
   }
  ],
  "venues": {
@@ -2136,6 +2349,16 @@
   },
   "Cockpit Deptford": {
    "address": "Cockpit Deptford, 18-22 Creekside, London SE8 3DZ"
+  },
+  "Piehouse Co-Op": {
+   "coordinates": [
+    51.4807,
+    -0.0314
+   ],
+   "address": "Piehouse Co-Op, 213-214 Edward Place, London SE8 5HD"
+  },
+  "The Signal": {
+   "address": "The Signal, 7 Devonshire Road, London SE23 3HE"
   }
  },
  "newSources": [
@@ -2172,7 +2395,7 @@
    "area": "Peckham",
    "worker": "performance",
    "category": "Theatre",
-   "url": "https://www.theatrepeckham.co.uk/"
+   "url": "https://theatrepeckham.co.uk/shows-events/"
   },
   {
    "name": "Golden Goose Theatre",
@@ -2513,6 +2736,48 @@
    "category": "Oddities",
    "specialism": "youth arts",
    "url": "https://www.wearelewisham.com/events/"
+  },
+  {
+   "name": "Matchstick Piehouse community programme",
+   "area": "Deptford",
+   "category": "Theatre",
+   "specialism": "workers' co-op: cabaret, clowning and experimental music, now called Piehouse Co-Op",
+   "url": "https://www.outsavvy.com/hashtag/piehousecoop"
+  },
+  {
+   "name": "First Timers Fest",
+   "area": "Deptford",
+   "category": "Music",
+   "specialism": "beginner band workshops",
+   "url": "https://outsavvy.com/organiser/first-timers-fest"
+  },
+  {
+   "name": "Good Fun Comedy",
+   "area": "Forest Hill",
+   "category": "Comedy",
+   "specialism": "professional comedians trying new material",
+   "url": "https://www.canvasandcream.com/post/good-fun-comedy"
+  },
+  {
+   "name": "Honor Oak Shanty Choir",
+   "area": "Honor Oak",
+   "category": "Music",
+   "specialism": "drop-in sea shanties",
+   "url": "https://outsavvy.com/event/25791/honor-oak-shanty-choir"
+  },
+  {
+   "name": "The Signal",
+   "area": "Forest Hill",
+   "category": "Comedy",
+   "specialism": "pub comedy",
+   "url": "https://www.designmynight.com/london/pubs/forest-hill/signal"
+  },
+  {
+   "name": "Crofton Park Library",
+   "area": "Crofton Park",
+   "category": "Heritage",
+   "specialism": "library events",
+   "url": "https://libraries.lewisham.gov.uk/events"
   }
  ],
  "withdraw": [
@@ -2527,7 +2792,7 @@
    "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
   }
  ],
- "report": "Seven new events from artists and makers, led by a cardboard city in New Cross that visitors help to finish and a gallery show where satellite pictures play Hendrix. Nothing new turned up in Honor Oak, Catford, East Dulwich or Brockley, and Catford's reopening cinema has no programme yet.",
+ "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park.",
  "scores": [
   {
    "title": "Anselm Kiefer: the power of materials",
@@ -2816,17 +3081,6 @@
    "scoredAt": "2026-12-29"
   },
   {
-   "title": "Pre-NYE House Party with DJ Carly Foxx",
-   "venue": "The Rivoli Ballroom",
-   "originality": 1,
-   "culture": 1,
-   "rarity": 3,
-   "local": 3,
-   "teens": 0,
-   "why": "",
-   "scoredAt": "2026-12-29"
-  },
-  {
    "title": "96 Hours",
    "venue": "hARTslane",
    "originality": 4,
@@ -2946,92 +3200,208 @@
    "teens": 4,
    "why": "An 1865 ghost story lit almost entirely by hand-held lanterns.",
    "scoredAt": "2026-12-30"
+  },
+  {
+   "title": "Jam on your Hands",
+   "venue": "Piehouse Co-Op",
+   "originality": 4,
+   "culture": 5,
+   "rarity": 4,
+   "local": 3,
+   "teens": 3,
+   "why": "Complete beginners try five instruments and play a song together by the end of the afternoon.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Sarathy Korwar x Solidarity Tapes",
+   "venue": "Piehouse Co-Op",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 3,
+   "teens": 0,
+   "why": "A noted drummer picks the line-up and the charity for the first night of a Deptford residency.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "INSPIR-ASIAN: An Act-Swap Cabaret",
+   "venue": "Piehouse Co-Op",
+   "originality": 5,
+   "culture": 3,
+   "rarity": 5,
+   "local": 3,
+   "teens": 0,
+   "why": "Asian drag performers swap acts and costumes, turning being mistaken for each other into the show.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Clown Jam Workshop",
+   "venue": "Piehouse Co-Op",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 3,
+   "local": 3,
+   "teens": 1,
+   "why": "A community of clowns practising together, open to people who have never tried it.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "The Forest Improv Comedy",
+   "venue": "The Signal",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 2,
+   "local": 4,
+   "teens": 1,
+   "why": "Three improv teams above a local pub, with a jam anyone can join first.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Scummy Mummies: On The Edge (work in progress)",
+   "venue": "The Ivy House",
+   "originality": 2,
+   "culture": 2,
+   "rarity": 3,
+   "local": 3,
+   "teens": 0,
+   "why": "Brand new material previewed to a small pub audience.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Wilshaw in the round",
+   "venue": "The Ivy House",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 4,
+   "local": 3,
+   "teens": 2,
+   "why": "Played in the round, with a single that has not been announced yet.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Poetry Foyer: First Draft",
+   "venue": "Theatre Peckham",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 3,
+   "local": 4,
+   "teens": 3,
+   "why": "New poets share work on the theme \"Dear 2027…\" at an open mic with Poetic Unity.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "The Barber of Seville",
+   "venue": "Theatre Peckham",
+   "originality": 3,
+   "culture": 5,
+   "rarity": 4,
+   "local": 2,
+   "teens": 3,
+   "why": "A full Rossini opera in English in a small Peckham theatre, for one night.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Southside Players: Shakespeare in Love",
+   "venue": "South London Theatre",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 3,
+   "local": 4,
+   "teens": 4,
+   "why": "A local company plays a comedy about theatre-making inside a Victorian fire station.",
+   "scoredAt": "2026-12-31"
+  },
+  {
+   "title": "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+   "venue": "Blackheath Halls",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 3,
+   "teens": 3,
+   "why": "Two student big bands, one devoted to Ellington, share a single evening.",
+   "scoredAt": "2026-12-31"
   }
  ],
  "searches": [
   {
-   "query": "natural dyeing or weaving workshop East Dulwich",
-   "area": "East Dulwich",
-   "found": 0
-  },
-  {
-   "query": "Catford artist studios exhibition private view",
+   "query": "scratch night new writing Catford Lewisham",
    "area": "Catford",
    "found": 0
   },
   {
-   "query": "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham",
+   "query": "comedy work in progress preview pub Honor Oak Crofton Park Brockley",
    "area": "Honor Oak",
    "found": 0
   },
   {
-   "query": "artist-run gallery Lewisham New Cross exhibition opening",
-   "area": "Lewisham",
-   "found": 2
-  },
-  {
-   "query": "artist-led drawing walk Brockley Deptford",
-   "area": "Brockley",
-   "found": 0
-  },
-  {
-   "query": "spoon carving, green woodworking or letterpress Peckham Camberwell Sydenham",
-   "area": "Camberwell",
-   "found": 0
-  },
-  {
-   "query": "pottery, ceramics or kintsugi workshop Peckham Brockley Catford",
-   "area": "Peckham",
-   "found": 0
-  },
-  {
-   "query": "Cockpit Deptford craft studio workshop",
-   "area": "Deptford",
-   "found": 3
-  },
-  {
-   "query": "artist exhibition cafe gallery Honor Oak Crofton Park",
-   "area": "Honor Oak",
-   "found": 0
-  },
-  {
-   "query": "experimental life drawing Brockley Ladywell Hither Green",
-   "area": "Brockley",
-   "found": 0
-  },
-  {
-   "query": "cyanotype, darkroom or pinhole photography workshop Deptford Lewisham",
-   "area": "Lewisham",
-   "found": 0
-  },
-  {
-   "query": "zine making risograph workshop Peckham Deptford New Cross",
-   "area": "Deptford",
-   "found": 0
-  },
-  {
-   "query": "gallery Peckham Camberwell solo show opens January",
-   "area": "Peckham",
-   "found": 1
-  },
-  {
-   "query": "marbling, papermaking, puppet or automata making workshop",
-   "area": "Lewisham",
-   "found": 0
-  },
-  {
-   "query": "artist collective open studios Hither Green Lee",
-   "area": "Lewisham",
-   "found": 0
-  },
-  {
-   "query": "Brockley Ladywell printmaker potter illustrator talk workshop",
-   "area": "Brockley",
-   "found": 0
-  },
-  {
-   "query": "East Dulwich Honor Oak artist talk print fair makers market",
+   "query": "puppetry object theatre East Dulwich Peckham",
    "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "live podcast or improvised show Brockley New Cross Deptford",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "Honor Oak Shanty Choir wassail",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "adult storytelling folk tales Forest Hill Sydenham East Dulwich",
+   "area": "Forest Hill",
+   "found": 0
+  },
+  {
+   "query": "clown cabaret alternative performance Peckham Camberwell Deptford",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "Piehouse Co-op Deptford events",
+   "area": "Deptford",
+   "found": 4
+  },
+  {
+   "query": "drag burlesque variety cabaret Lewisham Forest Hill Crystal Palace",
+   "area": "Forest Hill",
+   "found": 0
+  },
+  {
+   "query": "amateur drama play reading Brockley Ladywell Telegraph Hill",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "Good Ship Comedy Honor Oak West Norwood Herne Hill",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "community cinema screening Brockley New Cross Hither Green",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "silent film live score short film night Peckham Camberwell Deptford",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "live art performance night artist-run Peckham New Cross",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "improv or clown workshop beginners Honor Oak Brockley Catford",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "pub comedy cabaret Crofton Park Honor Oak Catford",
+   "area": "Crofton Park",
    "found": 0
   }
  ]

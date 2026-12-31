@@ -416,7 +416,7 @@
     "scout-cf85b788aca40aa2": {
       "source": "The Ivy House",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2026-12-30",
       "distinctive": true,
       "foundBy": null
     },
@@ -1014,6 +1014,48 @@
       "checked": "2026-12-26",
       "distinctive": false,
       "foundBy": null
+    },
+    "scout-65dda4ee49832bc4": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-ff2dbc3fcad938ac": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-f123fd9935fb5577": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-21",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-2e220471c342ad4e": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-4812fbf85a8f8724": {
+      "source": "The Ivy House",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": false,
+      "foundBy": "harvest"
+    },
+    "scout-8455c1783927be59": {
+      "source": "The Signal",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": false,
+      "foundBy": "harvest"
     }
   },
   "sources": {
@@ -1216,7 +1258,7 @@
       "area": "West Norwood",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 4,
@@ -1229,7 +1271,7 @@
       "area": "Crofton Park",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 4,
@@ -1360,9 +1402,9 @@
       "specialism": "Music",
       "firstSeen": null,
       "lastSearched": "2026-12-28",
-      "lastSuccess": null,
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1372,7 +1414,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -1567,7 +1609,7 @@
       "area": "Crofton Park",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-30",
       "lastFailed": null,
       "verified": 1,
@@ -1620,9 +1662,9 @@
       "specialism": "Music",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-26",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
-      "verified": 4,
+      "verified": 5,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -2009,8 +2051,8 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2490,8 +2532,8 @@
       "area": "Nunhead",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": null,
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2529,8 +2571,8 @@
       "area": "Peckham",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-26",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2555,9 +2597,9 @@
       "area": "Deptford",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-28",
-      "lastFailed": null,
+      "lastFailed": "2026-12-31",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2581,7 +2623,7 @@
       "area": "Greenwich",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2620,7 +2662,7 @@
       "area": "Beckenham",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": "2026-12-27",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
@@ -2724,8 +2766,8 @@
       "area": "Forest Hill",
       "specialism": "improvised comedy",
       "firstSeen": "2026-12-28",
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2737,7 +2779,7 @@
       "area": "Brockley",
       "specialism": "stand-up in a brewery taproom",
       "firstSeen": "2026-12-28",
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2894,6 +2936,45 @@
       "specialism": "artist-run galleries",
       "firstSeen": "2026-12-30",
       "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "First Timers Fest": {
+      "area": "Deptford",
+      "specialism": "beginner band workshops",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Good Fun Comedy": {
+      "area": "Forest Hill",
+      "specialism": "professional comedians trying new material",
+      "firstSeen": "2026-12-31",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": null,
+      "lastFailed": "2026-12-31",
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Honor Oak Shanty Choir": {
+      "area": "Honor Oak",
+      "specialism": "drop-in sea shanties",
+      "firstSeen": "2026-12-31",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3292,19 +3373,6 @@
       "auditCatches": 0,
       "needsInterpreting": true
     },
-    "Honor Oak Shanty Choir": {
-      "area": "Honor Oak",
-      "specialism": "singing",
-      "firstSeen": "2026-12-31",
-      "lastSearched": null,
-      "lastSuccess": null,
-      "lastFailed": null,
-      "verified": 0,
-      "distinctive": 0,
-      "machineReadable": false,
-      "auditCatches": 0,
-      "needsInterpreting": true
-    },
     "Lee Manor Society": {
       "area": "Lewisham",
       "specialism": "underground spaces",
@@ -3322,7 +3390,7 @@
       "area": "Honor Oak",
       "specialism": "pub jazz",
       "firstSeen": "2026-12-31",
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -4761,6 +4829,102 @@
       "area": "Honor Oak",
       "last": "2026-12-31",
       "found": 0
+    },
+    "scratch night new writing catford lewisham": {
+      "query": "scratch night new writing Catford Lewisham",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "comedy work in progress preview pub honor oak crofton park brockley": {
+      "query": "comedy work in progress preview pub Honor Oak Crofton Park Brockley",
+      "area": "Honor Oak",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "puppetry object theatre east dulwich peckham": {
+      "query": "puppetry object theatre East Dulwich Peckham",
+      "area": "East Dulwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "live podcast or improvised show brockley new cross deptford": {
+      "query": "live podcast or improvised show Brockley New Cross Deptford",
+      "area": "Brockley",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "honor oak shanty choir wassail": {
+      "query": "Honor Oak Shanty Choir wassail",
+      "area": "Honor Oak",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "adult storytelling folk tales forest hill sydenham east dulwich": {
+      "query": "adult storytelling folk tales Forest Hill Sydenham East Dulwich",
+      "area": "Forest Hill",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "clown cabaret alternative performance peckham camberwell deptford": {
+      "query": "clown cabaret alternative performance Peckham Camberwell Deptford",
+      "area": "Deptford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "piehouse co op deptford events": {
+      "query": "Piehouse Co-op Deptford events",
+      "area": "Deptford",
+      "last": "2026-12-31",
+      "found": 4
+    },
+    "drag burlesque variety cabaret lewisham forest hill crystal palace": {
+      "query": "drag burlesque variety cabaret Lewisham Forest Hill Crystal Palace",
+      "area": "Forest Hill",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "amateur drama play reading brockley ladywell telegraph hill": {
+      "query": "amateur drama play reading Brockley Ladywell Telegraph Hill",
+      "area": "Brockley",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "good ship comedy honor oak west norwood herne hill": {
+      "query": "Good Ship Comedy Honor Oak West Norwood Herne Hill",
+      "area": "Honor Oak",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "community cinema screening brockley new cross hither green": {
+      "query": "community cinema screening Brockley New Cross Hither Green",
+      "area": "Brockley",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "silent film live score short film night peckham camberwell deptford": {
+      "query": "silent film live score short film night Peckham Camberwell Deptford",
+      "area": "Peckham",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "live art performance night artist run peckham new cross": {
+      "query": "live art performance night artist-run Peckham New Cross",
+      "area": "Peckham",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "improv or clown workshop beginners honor oak brockley catford": {
+      "query": "improv or clown workshop beginners Honor Oak Brockley Catford",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "pub comedy cabaret crofton park honor oak catford": {
+      "query": "pub comedy cabaret Crofton Park Honor Oak Catford",
+      "area": "Crofton Park",
+      "last": "2026-12-31",
+      "found": 0
     }
   },
   "areas": {
@@ -4774,9 +4938,9 @@
     "Crystal Palace": "2026-12-31",
     "Dulwich": "2026-12-31",
     "West Norwood": "2026-12-28",
-    "Forest Hill": "2026-12-30",
+    "Forest Hill": "2026-12-31",
     "Brockley": "2026-12-31",
-    "Crofton Park": "2026-12-28",
+    "Crofton Park": "2026-12-31",
     "Nunhead": "2026-12-29",
     "Camberwell": "2026-12-31",
     "Sydenham": "2026-12-29",
@@ -4987,15 +5151,15 @@
       "updateDaysThisWeek": 5
     },
     "2026-12-31": {
-      "checkedEvents": 109,
+      "checkedEvents": 115,
       "quirkyPicks": 13,
-      "establishedPicks": 2,
+      "establishedPicks": 3,
       "areasCovered": 17,
-      "venues": 59,
+      "venues": 61,
       "biggestVenueShare": 0.07,
       "categories": 8,
-      "foundByDiscovery": 0.81,
-      "newSourcesThisWeek": 53,
+      "foundByDiscovery": 0.8,
+      "newSourcesThisWeek": 55,
       "possibleDuplicates": 0,
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,
