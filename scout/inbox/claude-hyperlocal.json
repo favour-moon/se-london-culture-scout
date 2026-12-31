@@ -1,126 +1,120 @@
 {
   "worker": "claude-hyperlocal",
-  "researchedAt": "2026-12-30",
+  "researchedAt": "2026-12-31",
   "coverage": [
     {
       "area": "Crofton Park",
       "source": "The Rivoli Ballroom",
       "outcome": "found",
-      "result": "three listed January nights reconfirmed; two February nights fall just beyond five weeks"
+      "result": "listed January nights reconfirmed; February nights fall just beyond five weeks"
     },
     {
       "area": "Catford",
       "source": "Catford Mews community listings",
       "outcome": "nothing",
-      "result": "no official events page found"
+      "result": "new cinema has announced no events or opening date"
     },
     {
       "area": "East Dulwich",
       "source": "East Dulwich Picturehouse",
       "outcome": "nothing",
-      "result": "routine film programme and children's club only"
+      "result": "Werwulf Q&A broadcast on 7 January is advertised but has no showtime to confirm"
     },
     {
       "area": "Camberwell",
       "source": "Jazzlive at the Crypt",
       "outcome": "nothing",
-      "result": "only the already-listed 8 January concert"
+      "result": "only the already listed 8 January concert"
     },
     {
       "area": "West Norwood",
       "source": "Portico Gallery",
-      "outcome": "found",
-      "result": "official page found; Burns ceilidh on 29 January"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Crystal Palace Food Market",
-      "outcome": "nothing",
-      "result": "no official page or dated event found"
-    },
-    {
-      "area": "Beckenham",
-      "source": "Beckenham Library",
-      "outcome": "nothing",
-      "result": "official page has regular clubs without dates"
-    },
-    {
-      "area": "Camberwell",
-      "source": "Camberwell Library",
-      "outcome": "nothing",
-      "result": "official page has regular clubs only"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Friends of Crystal Palace Dinosaurs",
       "outcome": "failed",
-      "result": "home page has no events; the events page would not open"
+      "result": "site could not be read"
     },
     {
-      "area": "Sydenham",
-      "source": "Sydenham Library",
+      "area": "Dulwich",
+      "source": "Dulwich Park Friends",
       "outcome": "nothing",
-      "result": "ticket page checked; everything in range is already listed"
+      "result": "official page found; nothing dated before spring"
     },
     {
-      "area": "Sydenham",
-      "source": "The Dolphin",
+      "area": "Lewisham",
+      "source": "Lewisham History Society",
+      "outcome": "failed",
+      "result": "official page found but could not be read; meets last Thursdays in Catford"
+    },
+    {
+      "area": "West Norwood",
+      "source": "South London Botanical Institute",
       "outcome": "nothing",
-      "result": "official site opened; no dated events shown"
+      "result": "says there are no upcoming events"
+    },
+    {
+      "area": "Blackheath",
+      "source": "Mycenae House",
+      "outcome": "found",
+      "result": "stargazing course; Burns Night already listed"
+    },
+    {
+      "area": "Peckham",
+      "source": "Southwark Presents",
+      "outcome": "nothing",
+      "result": "first page of a very long listing shows only 31 December and recurring sessions"
+    },
+    {
+      "area": "Dulwich",
+      "source": "Bell House",
+      "outcome": "nothing",
+      "result": "events page stops at December; January talk reconfirmed on its ticket page"
     },
     {
       "area": "Lewisham",
       "source": "Fox & Firkin",
-      "outcome": "failed",
-      "result": "Ska Vinyl Social page would not open for a recheck"
+      "outcome": "found",
+      "result": "four new nights; one party moved date and one night has gone from the calendar"
     },
     {
-      "area": "Dulwich",
-      "source": "The Arts Society Dulwich",
+      "area": "Nunhead",
+      "source": "Friends of Nunhead Cemetery",
       "outcome": "found",
-      "result": "one January lecture open to guests"
+      "result": "both January tours reconfirmed"
     },
     {
       "area": "Crystal Palace",
       "source": "Norwood Society",
-      "outcome": "nothing",
-      "result": "21 January talk on Harold Road houses found, but its venue is not stated and the booking page would not open"
-    },
-    {
-      "area": "Dulwich",
-      "source": "London Wildlife Trust",
-      "outcome": "nothing",
-      "result": "31 January folklore walk is for named local addresses only"
-    },
-    {
-      "area": "Brockley",
-      "source": "Friends of Brockley and Ladywell Cemeteries",
-      "outcome": "nothing",
-      "result": "no 2027 tours posted yet"
-    },
-    {
-      "area": "Crofton Park",
-      "source": "Make Mee Studio",
       "outcome": "found",
-      "result": "sewing meetup and a bra-altering workshop"
+      "result": "one January talk"
     },
     {
-      "area": "East Dulwich",
-      "source": "South London Urban Growers",
-      "outcome": "found",
-      "result": "one January workshop"
-    },
-    {
-      "area": "Herne Hill",
-      "source": "Pints of Knowledge",
-      "outcome": "found",
-      "result": "one bookable talk; 11 and 18 January are sold out"
-    },
-    {
-      "area": "East Dulwich",
-      "source": "St John's East Dulwich",
+      "area": "Blackheath",
+      "source": "Blackheath Society",
       "outcome": "nothing",
-      "result": "2027 recitals begin in May; January music list would not open"
+      "result": "January talk is online only"
+    },
+    {
+      "area": "Greenwich",
+      "source": "Greenwich Historical Society",
+      "outcome": "nothing",
+      "result": "no 2027 programme on the pages read"
+    },
+    {
+      "area": "Lewisham",
+      "source": "Lewisham Libraries",
+      "outcome": "nothing",
+      "result": "January events already listed; reading group is online only"
+    },
+    {
+      "area": "Greenwich",
+      "source": "St Alfege Church tours",
+      "outcome": "found",
+      "result": "crypt tour on 16 January"
+    },
+    {
+      "area": "Charlton",
+      "source": "Charlton House",
+      "outcome": "nothing",
+      "result": "Friday tours advertised but no January date confirmed"
     }
   ],
   "events": [
@@ -135,7 +129,7 @@
       "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
       "price": "Free (donation suggested)",
       "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": true,
       "featured": true,
       "family": true,
@@ -161,7 +155,7 @@
       "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
       "price": "Free (donation suggested)",
       "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": true,
       "featured": true,
       "family": true,
@@ -284,7 +278,7 @@
       "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
       "price": "From £5 (£5.60 online)",
       "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -509,7 +503,7 @@
       "sourceUrl": "https://www.friendsofbrockwellpark.org/events/event-one-cgjxf-wys5c-63z6s-r4pha",
       "price": "Price not stated",
       "note": "No booking. Everyone welcome and you can leave when you like. Meet at the Clock Tower near Brockwell Hall; ends at the Herne Hill Gate. Age guidance not stated.",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "featured": true,
       "family": true,
       "linkStatus": "details",
@@ -929,7 +923,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
       "price": "From £11",
       "note": "18+. ID may be required. Runs until midnight.",
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -951,7 +945,7 @@
       "sourceUrl": "https://northern-soul-at-the-rivoli-ballroom.designmynight.com/6aedbb3790d94b410c0fe21d/northern-soul-at-the-rivoli-ballroom-with-london-soul-stompers-3",
       "price": "From £14.30",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -974,7 +968,7 @@
       "sourceUrl": "https://rouges-70s-80s-disco-and-funk.designmynight.com/6aee4fe52a41fa34367168df/70s-80s-disco-at-the-rivoli-ballroom",
       "price": "From £17.60",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1134,6 +1128,316 @@
       "foundBy": "discovery",
       "startTime": "19:00",
       "endTime": "21:00"
+    },
+    {
+      "title": "Hidden Spaces Tour: Galleries and Crypt",
+      "date": "2027-01-16",
+      "venue": "St Alfege Church",
+      "area": "Greenwich",
+      "category": "Heritage",
+      "description": "A small guided group goes down into the burial vaults beneath Greenwich's parish church, then up to the galleries for a close view of its suspended ceiling.",
+      "url": "https://www.eventbrite.co.uk/e/hidden-spaces-tours-of-st-alfege-church-galleries-crypt-tickets-219897478277",
+      "sourceUrl": "https://www.eventbrite.co.uk/o/st-alfege-church-12802228652",
+      "price": "About £9 plus booking fee; check organiser",
+      "note": "Booking essential; no refunds. Steep stairs and some bending, so not suitable for limited mobility. More dates are on the booking page. Age guidance not stated.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "11:45"
+        }
+      ],
+      "recurring": true
+    },
+    {
+      "title": "Guided tour of the Thames Tunnel Shaft",
+      "date": "2027-01-09",
+      "venue": "Brunel Museum",
+      "area": "Rotherhithe",
+      "category": "Heritage",
+      "description": "A 45-minute guided tour of the museum that goes into the great shaft from which the Brunels dug the Thames Tunnel.",
+      "url": "https://thebrunelmuseum.com/events/event/open-weekends-at-the-brunel-museum/",
+      "sourceUrl": "https://thebrunelmuseum.com/events/event/open-weekends-at-the-brunel-museum/",
+      "price": "£10; £7 concessions; £2.50 for SE16 and SE8 residents; under-16s free",
+      "note": "Recommended for ages 11 and over. Prebook a 12.30 weekend slot; tours depend on volunteer guides and can be cancelled at short notice. The shaft is reached by stairs.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-24",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-30",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        }
+      ],
+      "recurring": true
+    },
+    {
+      "title": "Three Houses and Their Residents from Harold Road",
+      "date": "2027-01-21",
+      "venue": "Phoenix Community Centre",
+      "area": "Crystal Palace",
+      "category": "Heritage",
+      "description": "Historian Stuart Hibberd traces a Wimbledon champion, a painter, an inventor and a government Under-Secretary through three Upper Norwood houses, with some photographs never shown in public before.",
+      "url": "https://www.eventbrite.com/e/three-houses-and-their-residents-in-harold-road-upper-norwood-tickets-2004182128698",
+      "sourceUrl": "https://www.norwoodsociety.co.uk/walks-and-talks",
+      "price": "£3",
+      "note": "Norwood Society talk; book on Eventbrite. Age guidance not stated.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-21",
+          "startTime": "19:30",
+          "endTime": "21:00"
+        }
+      ]
+    },
+    {
+      "title": "Stargazing for Beginners",
+      "date": "2027-02-04",
+      "venue": "Mycenae House",
+      "area": "Blackheath",
+      "category": "Oddities",
+      "description": "A two-evening introduction to the night sky: finding constellations and the North Star, telling planets from stars, and making sense of comets, nebulae and moons.",
+      "url": "https://www.stargazingforbeginners.co.uk",
+      "sourceUrl": "https://www.stargazingforbeginners.co.uk",
+      "price": "£15 for both evenings",
+      "note": "One booking covers 4 and 11 February. Often sells out. No equipment needed; bring a pad and pen. Age guidance not stated.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-02-04",
+          "startTime": "20:00",
+          "endTime": "21:00"
+        },
+        {
+          "date": "2027-02-11",
+          "startTime": "20:00",
+          "endTime": "21:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Forest Bathing: Nature's Hidden Patterns",
+      "date": "2027-01-03",
+      "venue": "Dulwich Park",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "A slow, silent guided walk with ParkBathe that uses all the senses to look for natural patterns in the park.",
+      "url": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-dulwich-park-tickets-2005499993467",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-dulwich-park-tickets-2005499993467",
+      "price": "Check organiser",
+      "note": "Book on Eventbrite and check the exact meeting point there. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00",
+          "endTime": "12:30"
+        }
+      ]
+    },
+    {
+      "title": "Kanda Bongo Man",
+      "date": "2027-01-15",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "The Congolese star who created kwasa kwasa and helped shape modern soukous plays a Lewisham pub with a seven-piece band, singing in Lingala and French.",
+      "url": "https://foxfirkin.com/event/kanda-bongo-man-15th-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/kanda-bongo-man-15th-january-2027/",
+      "price": "£17.50 plus 10% booking fee",
+      "note": "First release sold out; second release was on sale when checked. Age guidance not stated; check before bringing under-18s.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        }
+      ]
+    },
+    {
+      "title": "Tashkezar: Egyptian Psych, Baladi Funk, Cosmic Fusion",
+      "date": "2027-01-22",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "Psych guitar, funk bass and Balkan sax meet the Arabic vocals of Mariam Ali, once part of Cairo's underground scene, who writes about leaving Egypt.",
+      "url": "https://foxfirkin.com/event/tashkezar-egyptian-psych-baladi-funk-cosmic-fusion/",
+      "sourceUrl": "https://foxfirkin.com/event/tashkezar-egyptian-psych-baladi-funk-cosmic-fusion/",
+      "price": "£8 to £12.50; check current release",
+      "note": "Ages 18 and over.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "startTime": "19:00",
+          "endTime": "22:30"
+        }
+      ],
+      "minAge": 18
+    },
+    {
+      "title": "Deptford Dub Club 10th Anniversary",
+      "date": "2027-01-24",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "Ten years of a local dub night: Wassie One plays a Studio One tribute from ska to roots, with live horns and Prince Fatty on the mix.",
+      "url": "https://foxfirkin.com/event/d-d-c-10th-anniversary-24th-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/d-d-c-10th-anniversary-24th-january-2027/",
+      "price": "£3 in advance plus booking fee; £5 on the door",
+      "note": "Age guidance not stated; check before bringing under-18s.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-24",
+          "startTime": "18:00"
+        }
+      ]
+    },
+    {
+      "title": "Cutashine Burns Night Ceilidh",
+      "date": "2027-01-25",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "Three hours of called Scottish ceilidh dancing in a pub, open to all ages and abilities.",
+      "url": "https://foxfirkin.com/event/cutashine-burns-night-ceilidh/",
+      "sourceUrl": "https://foxfirkin.com/event/cutashine-burns-night-ceilidh/",
+      "price": "£10 to £15 plus booking fee",
+      "note": "Vigorous partner dancing with hand-holding; wear suitable shoes. The dances are for all ages, but check venue entry rules for under-18s.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-25",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        },
+        {
+          "date": "2027-01-26",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+      "date": "2027-01-31",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "DJs and serious dressing up to keep New Cross's Prangsta costume studio alive after nearly three decades. All ticket money goes to its appeal.",
+      "url": "https://foxfirkin.com/event/31-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+      "sourceUrl": "https://foxfirkin.com/event/31-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
+      "price": "£8 to £20 plus booking fee on most tickets",
+      "note": "Moved from 10 January to 31 January. Ages 18 and over. Costumes can be hired from Prangsta in advance.",
+      "verifiedAt": "2026-12-31",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-31",
+          "startTime": "19:00",
+          "endTime": "01:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "minAge": 18
     }
   ],
   "venues": {
@@ -1402,6 +1706,26 @@
         -0.03637
       ],
       "address": "375 Brockley Road, London SE4 2AG"
+    },
+    "Brunel Museum": {
+      "coordinates": [
+        51.5016,
+        -0.053
+      ],
+      "address": "Brunel Museum, Railway Avenue, London SE16 4LF",
+      "hours": {
+        "openDays": [
+          0,
+          5,
+          6
+        ],
+        "closedDates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "checkedAt": "2026-12-31"
+      }
     }
   },
   "newSources": [
@@ -1823,10 +2147,101 @@
       "category": "Music",
       "specialism": "music",
       "url": "https://www.stjohnseastdulwich.org/music-and-choir/"
+    },
+    {
+      "name": "Dulwich Park Friends",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "parks and gardens",
+      "url": "https://dulwichparkfriends.org.uk/events/"
+    },
+    {
+      "name": "Lewisham History Society",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "local history",
+      "url": "https://www.lewishamlocalhistorysociety.org.uk/programme"
+    },
+    {
+      "name": "Brunel Museum",
+      "area": "Rotherhithe",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "industrial heritage",
+      "url": "https://thebrunelmuseum.com/visiting-us/"
+    },
+    {
+      "name": "Stargazing for Beginners",
+      "area": "Blackheath",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "astronomy",
+      "url": "https://www.stargazingforbeginners.co.uk"
+    },
+    {
+      "name": "St Alfege Church tours",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "unusual access",
+      "url": "https://www.eventbrite.co.uk/o/st-alfege-church-12802228652"
+    },
+    {
+      "name": "Charlton House",
+      "area": "Charlton",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "unusual access",
+      "url": "https://www.greenwichheritage.org/events/historic-fridays-charlton-house-tours/"
+    },
+    {
+      "name": "ParkBathe",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "guided walks",
+      "url": "https://www.eventbrite.co.uk/o/parkbathe-34393467709"
+    },
+    {
+      "name": "Honor Oak Shanty Choir",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "category": "Music",
+      "specialism": "singing",
+      "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+    },
+    {
+      "name": "Lee Manor Society",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "underground spaces",
+      "url": "https://leemanorsociety.org/"
+    },
+    {
+      "name": "The Herne Tavern",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "category": "Jazz",
+      "specialism": "pub jazz",
+      "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
     }
   ],
-  "withdraw": [],
-  "report": "Six new events, led by a hot-bed growing workshop in East Dulwich, a cyberpunk talk in a Herne Hill railway arch and sewing meetups in Crofton Park's library. Honor Oak, Catford and Crystal Palace gave nothing new that could be fully confirmed.",
+  "withdraw": [
+    {
+      "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+      "venue": "Fox & Firkin",
+      "reason": "moved: the venue's page now gives Sunday 31 January, not 10 January. Keep this line until 10 January has passed, then remove it and re-verify the 31 January listing"
+    },
+    {
+      "title": "Ska Vinyl Social",
+      "venue": "Fox & Firkin",
+      "reason": "its page no longer opens and the venue's calendar for 2 January no longer lists it"
+    }
+  ],
+  "report": "Nine new events, led by a crypt tour at St Alfege Church, the Brunels' Thames Tunnel shaft and soukous star Kanda Bongo Man at the Fox & Firkin. The Prangsta party has moved to 31 January, and Ska Vinyl Social was withdrawn after disappearing from the venue's calendar. Honor Oak, Catford and Brockley gave nothing new with a confirmed date.",
   "scores": [
     {
       "title": "Bethlem History Walk: What Was Here Before?",
@@ -2234,117 +2649,247 @@
       "teens": 3,
       "why": "Visitors learn to test and mend their own broken electricals with volunteers.",
       "scoredAt": "2026-12-30"
+    },
+    {
+      "title": "Hidden Spaces Tour: Galleries and Crypt",
+      "venue": "St Alfege Church",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 3,
+      "local": 5,
+      "teens": 3,
+      "why": "It opens the burial vaults and upper galleries of the church to a small guided group.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Guided tour of the Thames Tunnel Shaft",
+      "venue": "Brunel Museum",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 2,
+      "local": 5,
+      "teens": 4,
+      "why": "Visitors stand inside the Brunels' original Tunnel Shaft, once reached only by crawling through a hatch.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Three Houses and Their Residents from Harold Road",
+      "venue": "Phoenix Community Centre",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 5,
+      "local": 5,
+      "teens": 1,
+      "why": "Some photographs from a local street-history project will be shown in public for the first time.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Stargazing for Beginners",
+      "venue": "Mycenae House",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 2,
+      "teens": 4,
+      "why": "Two evenings teach complete beginners to read the night sky without equipment.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Forest Bathing: Nature's Hidden Patterns",
+      "venue": "Dulwich Park",
+      "originality": 2,
+      "culture": 2,
+      "rarity": 3,
+      "local": 3,
+      "teens": 1,
+      "why": "",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Kanda Bongo Man",
+      "venue": "Fox & Firkin",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 5,
+      "local": 2,
+      "teens": 2,
+      "why": "The creator of kwasa kwasa brings a seven-piece soukous band to a Lewisham pub.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Tashkezar: Egyptian Psych, Baladi Funk, Cosmic Fusion",
+      "venue": "Fox & Firkin",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 5,
+      "local": 2,
+      "teens": 0,
+      "why": "A singer from Cairo's underground scene fronts a UK band mixing Arabic vocals, psych and Balkan sax.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Deptford Dub Club 10th Anniversary",
+      "venue": "Fox & Firkin",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 5,
+      "local": 5,
+      "teens": 1,
+      "why": "A home-grown dub night marks ten years with live horns and Prince Fatty on the mix.",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Cutashine Burns Night Ceilidh",
+      "venue": "Fox & Firkin",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 4,
+      "local": 2,
+      "teens": 4,
+      "why": "",
+      "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
+      "venue": "Fox & Firkin",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 5,
+      "local": 5,
+      "teens": 0,
+      "why": "The party raises money to save a New Cross costume studio that has run for nearly three decades.",
+      "scoredAt": "2026-12-31"
     }
   ],
   "searches": [
     {
-      "query": "Friends of One Tree Hill Honor Oak walk",
+      "query": "railway heritage walk Honor Oak Crystal Palace High Level line",
       "area": "Honor Oak",
       "found": 0
     },
     {
-      "query": "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-      "area": "Honor Oak",
+      "query": "Blackheath caverns Jack Cade dene hole talk",
+      "area": "Blackheath",
       "found": 0
     },
     {
-      "query": "Honor Oak SE23 pottery print workshop",
-      "area": "Honor Oak",
+      "query": "Lewisham local history society 2027 talk",
+      "area": "Lewisham",
       "found": 0
     },
     {
-      "query": "Christ Church St Saviour Honor Oak Park concert quiz film",
-      "area": "Honor Oak",
+      "query": "Greenwich Industrial History Society talk",
+      "area": "Greenwich",
       "found": 0
     },
     {
-      "query": "Stanstead Lodge Rushey Green Corbett Community Library talk",
-      "area": "Catford",
+      "query": "Severndroog Castle Eltham Palace Charlton House tour",
+      "area": "Greenwich",
       "found": 0
     },
     {
-      "query": "St Laurence Church Catford community centre dance drama craft",
-      "area": "Catford",
-      "found": 0
-    },
-    {
-      "query": "Catford bookshop author event",
-      "area": "Catford",
-      "found": 0
-    },
-    {
-      "query": "Dulwich Society Arts Society lecture",
-      "area": "East Dulwich",
-      "found": 1
-    },
-    {
-      "query": "organ recital chamber concert St Barnabas St John East Dulwich",
+      "query": "air raid shelter wartime walk East Dulwich Camberwell Peckham",
       "area": "East Dulwich",
       "found": 0
     },
     {
-      "query": "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
+      "query": "industrial archaeology group meeting south-east London Croydon",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Brockley conservation area architecture walk",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "Catford history walk Broadway Theatre backstage tour",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Morden College Blackheath Society tour",
+      "area": "Blackheath",
+      "found": 0
+    },
+    {
+      "query": "St Alfege Church crypt galleries tour tickets",
+      "area": "Greenwich",
+      "found": 1
+    },
+    {
+      "query": "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+      "area": "Deptford",
+      "found": 0
+    },
+    {
+      "query": "Brunel Museum Thames Tunnel shaft tour",
+      "area": "Rotherhithe",
+      "found": 1
+    },
+    {
+      "query": "Crossness Engines Shirley Windmill open day",
+      "area": "Greenwich",
+      "found": 0
+    },
+    {
+      "query": "Hither Green Cemetery chapel history tour",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Corbett Society Lee Manor Society ice house",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Norwood Society talk Phoenix Community Centre",
+      "area": "Crystal Palace",
+      "found": 1
+    },
+    {
+      "query": "Mycenae House local history group programme",
+      "area": "Blackheath",
+      "found": 1
+    },
+    {
+      "query": "life drawing pub East Dulwich Honor Oak",
       "area": "East Dulwich",
-      "found": 1
+      "found": 0
     },
     {
-      "query": "Brockley community garden orchard wassail",
+      "query": "bell ringing tower handbells beginners Lewisham Camberwell",
+      "area": "Camberwell",
+      "found": 0
+    },
+    {
+      "query": "Catford film club community cinema",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "volunteer-run film night Brockley Deptford",
       "area": "Brockley",
       "found": 0
     },
     {
-      "query": "Crofton Park Library Brockley Social Club St Peter event",
-      "area": "Brockley",
-      "found": 2
-    },
-    {
-      "query": "Friends of Brockley and Ladywell Cemeteries tour",
-      "area": "Brockley",
+      "query": "Peckham Coal Line Old Waiting Room station history",
+      "area": "Peckham",
       "found": 0
     },
     {
-      "query": "science philosophy talk in a pub Brockley Catford East Dulwich",
-      "area": "Herne Hill",
-      "found": 1
-    },
-    {
-      "query": "Crystal Palace Subway Museum Foundation talk tour",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Friends of Crystal Palace Dinosaurs tour",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "mending basketry weaving workshop SE19",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Herne Hill Peckham Norwood Sydenham Society talk",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "model railway toy fair board games day Dulwich Beckenham Catford",
-      "area": "Beckenham",
-      "found": 0
-    },
-    {
-      "query": "bird walk tree walk Sydenham Hill Wood Peckham Rye",
+      "query": "forest bathing Peckham Dulwich history tour",
       "area": "Dulwich",
-      "found": 0
+      "found": 1
     },
     {
-      "query": "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-      "area": "Forest Hill",
+      "query": "Fox and Firkin ska vinyl night",
+      "area": "Lewisham",
+      "found": 5
+    },
+    {
+      "query": "Honor Oak Shanty Choir folk singing",
+      "area": "Honor Oak",
       "found": 0
     }
   ]
