@@ -1,24 +1,24 @@
 {
   "days": {
-    "2026-12-30": {
+    "2026-12-31": {
       "hyperlocal": {
-        "date": "2026-12-30",
-        "specialism": "Neighbourhood intelligence",
+        "date": "2026-12-31",
+        "specialism": "Heritage, hidden history and unusual access",
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
           "Catford community arts workshop by venue name",
-          "residents' society talk: Honor Oak",
-          "community centre programme: Catford",
-          "church hall event: East Dulwich",
-          "allotment or community garden open day: Brockley",
-          "residents' society talk: Blackheath"
+          "railway or industrial archaeology walk: Honor Oak",
+          "cemetery or chapel opening: Catford",
+          "underground space or air raid shelter visit: East Dulwich",
+          "architect-led walk: Brockley",
+          "railway or industrial archaeology walk: Crofton Park"
         ],
         "harvestThese": [
           {
@@ -47,82 +47,82 @@
             "url": "https://www.rivoliballroom.com/upcoming-events"
           },
           {
-            "name": "Crofton Park and Honor Oak Park community groups",
-            "area": "Crofton Park",
+            "name": "Lee Manor Society",
+            "area": "Lewisham",
+            "url": "https://leemanorsociety.org/"
+          },
+          {
+            "name": "Sydenham Hill Wood",
+            "area": "Sydenham",
             "url": "find the official page"
           },
           {
-            "name": "Norwood Forum",
-            "area": "West Norwood",
-            "url": "https://norwoodforum.org/events"
-          },
-          {
-            "name": "Nunhead Library",
-            "area": "Nunhead",
-            "url": "find the official page"
+            "name": "Blackheath Morris Men",
+            "area": "Blackheath",
+            "url": "https://www.blackheathmorris.com/"
           }
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Sydenham Society",
-            "area": "Sydenham",
-            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -133,36 +133,39 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       },
       "arts": {
-        "date": "2026-12-30",
-        "specialism": "Independent artists, studios and makers",
+        "date": "2026-12-31",
+        "specialism": "Alternative comedy, theatre and experimental performance",
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
           "Catford community arts workshop by venue name",
-          "artist-run gallery opening: Honor Oak",
-          "open studio weekend: Catford",
-          "natural dyeing, weaving or lace: East Dulwich",
-          "artist-led walk: Brockley",
-          "artist-run gallery opening: Blackheath"
+          "Edinburgh preview: Honor Oak",
+          "scratch night: Catford",
+          "puppetry or object theatre: East Dulwich",
+          "live podcast or improvised show: Brockley",
+          "Edinburgh preview: Crofton Park"
         ],
         "harvestThese": [
           {
@@ -189,6 +192,790 @@
             "name": "The Rivoli Ballroom",
             "area": "Crofton Park",
             "url": "https://www.rivoliballroom.com/upcoming-events"
+          },
+          {
+            "name": "The Forest Improv Comedy",
+            "area": "Forest Hill",
+            "url": "https://www.tickettailor.com/events/theforest"
+          },
+          {
+            "name": "Jack Studio Theatre",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "Up the Creek programme",
+            "area": "Greenwich",
+            "url": "https://up-the-creek.com/whats-on.php"
+          }
+        ],
+        "neverVisited": [
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      },
+      "requests": {
+        "date": "2026-12-31",
+        "specialism": null,
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "neverVisited": [
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      }
+    },
+    "2027-01-01": {
+      "hyperlocal": {
+        "date": "2027-01-01",
+        "specialism": "Teenage and family adventures",
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "startingIdeas": [
+          "East Dulwich pub quiz folk session or life drawing by venue name",
+          "Catford community arts workshop by venue name",
+          "teen maker or coding workshop: Honor Oak",
+          "astronomy evening: Catford",
+          "bouldering, skate or BMX session for beginners: East Dulwich",
+          "game design, comics or animation workshop: Brockley",
+          "teen maker or coding workshop: Crofton Park"
+        ],
+        "harvestThese": [
+          {
+            "name": "The Rivoli Ballroom",
+            "area": "Crofton Park",
+            "url": "https://www.rivoliballroom.com/upcoming-events"
+          },
+          {
+            "name": "Catford Mews community listings",
+            "area": "Catford",
+            "url": "https://castlecatford.com"
+          },
+          {
+            "name": "East Dulwich Picturehouse",
+            "area": "East Dulwich",
+            "url": "https://www.picturehouses.com/cinema/9/information"
+          },
+          {
+            "name": "Jazzlive at the Crypt",
+            "area": "Camberwell",
+            "url": "https://wegottickets.com/location/802"
+          },
+          {
+            "name": "Portico Gallery",
+            "area": "West Norwood",
+            "url": "https://www.theportico.uk/events"
+          },
+          {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "Lee Manor Society",
+            "area": "Lewisham",
+            "url": "https://leemanorsociety.org/"
+          },
+          {
+            "name": "Norwood Forum",
+            "area": "West Norwood",
+            "url": "https://norwoodforum.org/events"
+          }
+        ],
+        "neverVisited": [
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      },
+      "arts": {
+        "date": "2027-01-01",
+        "specialism": "Unusual music and independent film",
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "startingIdeas": [
+          "East Dulwich pub quiz folk session or life drawing by venue name",
+          "Catford community arts workshop by venue name",
+          "live-scored silent film: Honor Oak",
+          "listening session or sound art: Catford",
+          "short film night with film-makers: East Dulwich",
+          "early music in a church: Brockley",
+          "live-scored silent film: Crofton Park"
+        ],
+        "harvestThese": [
+          {
+            "name": "The Rivoli Ballroom",
+            "area": "Crofton Park",
+            "url": "https://www.rivoliballroom.com/upcoming-events"
+          },
+          {
+            "name": "Catford Mews community listings",
+            "area": "Catford",
+            "url": "https://castlecatford.com"
+          },
+          {
+            "name": "East Dulwich Picturehouse",
+            "area": "East Dulwich",
+            "url": "https://www.picturehouses.com/cinema/9/information"
+          },
+          {
+            "name": "Jazzlive at the Crypt",
+            "area": "Camberwell",
+            "url": "https://wegottickets.com/location/802"
+          },
+          {
+            "name": "Portico Gallery",
+            "area": "West Norwood",
+            "url": "https://www.theportico.uk/events"
+          },
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Deptford Cinema community screenings",
+            "area": "Deptford",
+            "url": "find the official page"
+          }
+        ],
+        "neverVisited": [
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "The Forest Improv Comedy",
+            "area": "Forest Hill",
+            "url": "https://www.tickettailor.com/events/theforest"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      },
+      "requests": {
+        "date": "2027-01-01",
+        "specialism": null,
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "neverVisited": [
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      }
+    },
+    "2027-01-02": {
+      "hyperlocal": {
+        "date": "2027-01-02",
+        "specialism": "Marketplace, community and newsletter intelligence",
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "startingIdeas": [
+          "East Dulwich pub quiz folk session or life drawing by venue name",
+          "Catford community arts workshop by venue name",
+          "zine fair: Honor Oak",
+          "repair café or tool library: Catford",
+          "local newsletter events January: East Dulwich",
+          "record, book or plant swap: Brockley",
+          "zine fair: Crofton Park"
+        ],
+        "harvestThese": [
+          {
+            "name": "The Rivoli Ballroom",
+            "area": "Crofton Park",
+            "url": "https://www.rivoliballroom.com/upcoming-events"
+          },
+          {
+            "name": "Catford Mews community listings",
+            "area": "Catford",
+            "url": "https://castlecatford.com"
+          },
+          {
+            "name": "East Dulwich Picturehouse",
+            "area": "East Dulwich",
+            "url": "https://www.picturehouses.com/cinema/9/information"
+          },
+          {
+            "name": "Jazzlive at the Crypt",
+            "area": "Camberwell",
+            "url": "https://wegottickets.com/location/802"
+          },
+          {
+            "name": "Portico Gallery",
+            "area": "West Norwood",
+            "url": "https://www.theportico.uk/events"
+          },
+          {
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          },
+          {
+            "name": "Charlotte Grierson weaving workshops",
+            "area": "Deptford",
+            "url": "https://www.charlottegrierson.com/workshops"
+          },
+          {
+            "name": "Deptford X",
+            "area": "Deptford",
+            "url": "find the official page"
+          }
+        ],
+        "neverVisited": [
+          {
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
+          },
+          {
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+          },
+          {
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
+          }
+        ],
+        "recentSearchesDontRepeat": [
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
+        ],
+        "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
+          "Dulwich Society Arts Society lecture",
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
+        ],
+        "bestSources": [
+          "Creekside Discovery Centre",
+          "Something Good Workshops",
+          "Bell House",
+          "Goldsmiths events calendar",
+          "Bethlem Museum of the Mind",
+          "Fox & Firkin"
+        ],
+        "lessons": [
+          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
+          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
+          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
+          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
+          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
+          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
+        ],
+        "missing": {
+          "emptyAreas": [
+            "Brockley"
+          ],
+          "categories": [
+            "Film"
+          ]
+        },
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
+        ],
+        "recheck": [],
+        "checkOpeningDays": [],
+        "preferences": []
+      },
+      "arts": {
+        "date": "2027-01-02",
+        "specialism": "Independent artists, studios and makers",
+        "neighbourhoods": [
+          "Honor Oak",
+          "Catford",
+          "East Dulwich",
+          "Brockley",
+          "Crofton Park"
+        ],
+        "startingIdeas": [
+          "East Dulwich pub quiz folk session or life drawing by venue name",
+          "Catford community arts workshop by venue name",
+          "open studio weekend: Honor Oak",
+          "natural dyeing, weaving or lace: Catford",
+          "artist-led walk: East Dulwich",
+          "experimental printmaking or lithography: Brockley",
+          "open studio weekend: Crofton Park"
+        ],
+        "harvestThese": [
+          {
+            "name": "The Rivoli Ballroom",
+            "area": "Crofton Park",
+            "url": "https://www.rivoliballroom.com/upcoming-events"
+          },
+          {
+            "name": "Catford Mews community listings",
+            "area": "Catford",
+            "url": "https://castlecatford.com"
+          },
+          {
+            "name": "East Dulwich Picturehouse",
+            "area": "East Dulwich",
+            "url": "https://www.picturehouses.com/cinema/9/information"
+          },
+          {
+            "name": "Jazzlive at the Crypt",
+            "area": "Camberwell",
+            "url": "https://wegottickets.com/location/802"
+          },
+          {
+            "name": "Portico Gallery",
+            "area": "West Norwood",
+            "url": "https://www.theportico.uk/events"
           },
           {
             "name": "Charlotte Grierson weaving workshops",
@@ -208,65 +995,65 @@
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Sydenham Society",
-            "area": "Sydenham",
-            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -277,89 +1064,92 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       },
       "requests": {
-        "date": "2026-12-30",
+        "date": "2027-01-02",
         "specialism": null,
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Sydenham Society",
-            "area": "Sydenham",
-            "url": "https://sydenhamsociety.com/events/?page=1&period=future"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -370,38 +1160,41 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       }
     },
-    "2026-12-31": {
+    "2027-01-03": {
       "hyperlocal": {
-        "date": "2026-12-31",
-        "specialism": "Heritage, hidden history and unusual access",
+        "date": "2027-01-03",
+        "specialism": "Neighbourhood intelligence",
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
           "Catford community arts workshop by venue name",
-          "railway or industrial archaeology walk: Honor Oak",
-          "cemetery or chapel opening: Catford",
-          "underground space or air raid shelter visit: East Dulwich",
-          "architect-led walk: Brockley",
-          "railway or industrial archaeology walk: Blackheath"
+          "community centre programme: Honor Oak",
+          "church hall event: Catford",
+          "allotment or community garden open day: East Dulwich",
+          "tenants' hall workshop: Brockley",
+          "community centre programme: Crofton Park"
         ],
         "harvestThese": [
           {
@@ -430,82 +1223,82 @@
             "url": "https://www.theportico.uk/events"
           },
           {
-            "name": "Dulwich Park Friends",
-            "area": "Dulwich",
+            "name": "Crofton Park and Honor Oak Park community groups",
+            "area": "Crofton Park",
             "url": "find the official page"
           },
           {
-            "name": "Lewisham History Society",
-            "area": "Lewisham",
-            "url": "find the official page"
-          },
-          {
-            "name": "South London Botanical Institute",
+            "name": "Norwood Forum",
             "area": "West Norwood",
-            "url": "https://www.slbi.org.uk/events/"
+            "url": "https://norwoodforum.org/events"
+          },
+          {
+            "name": "Nunhead Library",
+            "area": "Nunhead",
+            "url": "find the official page"
           }
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -516,36 +1309,39 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       },
       "arts": {
-        "date": "2026-12-31",
+        "date": "2027-01-03",
         "specialism": "Alternative comedy, theatre and experimental performance",
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "startingIdeas": [
           "East Dulwich pub quiz folk session or life drawing by venue name",
           "Catford community arts workshop by venue name",
-          "Edinburgh preview: Honor Oak",
-          "scratch night: Catford",
-          "puppetry or object theatre: East Dulwich",
-          "live podcast or improvised show: Brockley",
-          "Edinburgh preview: Blackheath"
+          "scratch night: Honor Oak",
+          "puppetry or object theatre: Catford",
+          "live podcast or improvised show: East Dulwich",
+          "spoken word or storytelling night: Brockley",
+          "scratch night: Crofton Park"
         ],
         "harvestThese": [
           {
@@ -579,9 +1375,9 @@
             "url": "https://www.tickettailor.com/events/theforest"
           },
           {
-            "name": "Up the Creek programme",
-            "area": "Greenwich",
-            "url": "https://up-the-creek.com/whats-on.php"
+            "name": "Jack Studio Theatre",
+            "area": "Crofton Park",
+            "url": "find the official page"
           },
           {
             "name": "Broadway Theatre Catford",
@@ -591,65 +1387,65 @@
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
+            "name": "Crofton Park Library",
+            "area": "Crofton Park",
+            "url": "find the official page"
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -660,328 +1456,41 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       },
       "requests": {
-        "date": "2026-12-31",
+        "date": "2027-01-03",
         "specialism": null,
         "neighbourhoods": [
           "Honor Oak",
           "Catford",
           "East Dulwich",
           "Brockley",
-          "Blackheath"
+          "Crofton Park"
         ],
         "neverVisited": [
           {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
+            "name": "Honor Oak Shanty Choir",
+            "area": "Honor Oak",
+            "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/"
           },
           {
-            "name": "Southwark Presents",
-            "area": "Peckham",
-            "url": "https://www.southwark.gov.uk/southwark-presents"
-          },
-          {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
-        "checkOpeningDays": [],
-        "preferences": []
-      }
-    },
-    "2027-01-01": {
-      "hyperlocal": {
-        "date": "2027-01-01",
-        "specialism": "Teenage and family adventures",
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "startingIdeas": [
-          "East Dulwich pub quiz folk session or life drawing by venue name",
-          "Catford community arts workshop by venue name",
-          "teen maker or coding workshop: Honor Oak",
-          "astronomy evening: Catford",
-          "bouldering, skate or BMX session for beginners: East Dulwich",
-          "game design, comics or animation workshop: Brockley",
-          "teen maker or coding workshop: Blackheath"
-        ],
-        "harvestThese": [
-          {
-            "name": "The Rivoli Ballroom",
-            "area": "Crofton Park",
-            "url": "https://www.rivoliballroom.com/upcoming-events"
-          },
-          {
-            "name": "Catford Mews community listings",
-            "area": "Catford",
-            "url": "https://castlecatford.com"
-          },
-          {
-            "name": "East Dulwich Picturehouse",
-            "area": "East Dulwich",
-            "url": "https://www.picturehouses.com/cinema/9/information"
-          },
-          {
-            "name": "Jazzlive at the Crypt",
-            "area": "Camberwell",
-            "url": "https://wegottickets.com/location/802"
-          },
-          {
-            "name": "Portico Gallery",
-            "area": "West Norwood",
-            "url": "https://www.theportico.uk/events"
-          },
-          {
-            "name": "Crofton Park and Honor Oak Park community groups",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          },
-          {
-            "name": "Dulwich Park Friends",
-            "area": "Dulwich",
-            "url": "find the official page"
-          },
-          {
-            "name": "Lewisham History Society",
-            "area": "Lewisham",
-            "url": "find the official page"
-          }
-        ],
-        "neverVisited": [
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
-        "checkOpeningDays": [],
-        "preferences": []
-      },
-      "arts": {
-        "date": "2027-01-01",
-        "specialism": "Unusual music and independent film",
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "startingIdeas": [
-          "East Dulwich pub quiz folk session or life drawing by venue name",
-          "Catford community arts workshop by venue name",
-          "live-scored silent film: Honor Oak",
-          "listening session or sound art: Catford",
-          "short film night with film-makers: East Dulwich",
-          "early music in a church: Brockley",
-          "live-scored silent film: Blackheath"
-        ],
-        "harvestThese": [
-          {
-            "name": "The Rivoli Ballroom",
-            "area": "Crofton Park",
-            "url": "https://www.rivoliballroom.com/upcoming-events"
-          },
-          {
-            "name": "Catford Mews community listings",
-            "area": "Catford",
-            "url": "https://castlecatford.com"
-          },
-          {
-            "name": "East Dulwich Picturehouse",
-            "area": "East Dulwich",
-            "url": "https://www.picturehouses.com/cinema/9/information"
-          },
-          {
-            "name": "Jazzlive at the Crypt",
-            "area": "Camberwell",
-            "url": "https://wegottickets.com/location/802"
-          },
-          {
-            "name": "Portico Gallery",
-            "area": "West Norwood",
-            "url": "https://www.theportico.uk/events"
-          },
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Deptford Cinema community screenings",
-            "area": "Deptford",
-            "url": "find the official page"
-          },
-          {
-            "name": "Matchstick Piehouse community programme",
-            "area": "Deptford",
-            "url": "find the official page"
-          }
-        ],
-        "neverVisited": [
-          {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
+            "name": "The Herne Tavern",
+            "area": "Honor Oak",
+            "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
           },
           {
             "name": "Crofton Park Library",
@@ -990,49 +1499,49 @@
           }
         ],
         "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
+          "railway heritage walk Honor Oak Crystal Palace High Level line",
+          "Blackheath caverns Jack Cade dene hole talk",
+          "Lewisham local history society 2027 talk",
+          "Greenwich Industrial History Society talk",
+          "Severndroog Castle Eltham Palace Charlton House tour",
+          "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+          "industrial archaeology group meeting south-east London Croydon",
+          "Brockley conservation area architecture walk",
+          "Catford history walk Broadway Theatre backstage tour",
+          "Morden College Blackheath Society tour",
+          "St Alfege Church crypt galleries tour tickets",
+          "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Crossness Engines Shirley Windmill open day",
+          "Hither Green Cemetery chapel history tour",
+          "Corbett Society Lee Manor Society ice house",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "life drawing pub East Dulwich Honor Oak",
+          "bell ringing tower handbells beginners Lewisham Camberwell",
+          "Catford film club community cinema",
+          "volunteer-run film night Brockley Deptford",
+          "Peckham Coal Line Old Waiting Room station history",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night"
         ],
         "searchesThatWorked": [
+          "St Alfege Church crypt galleries tour tickets",
+          "Brunel Museum Thames Tunnel shaft tour",
+          "Norwood Society talk Phoenix Community Centre",
+          "Mycenae House local history group programme",
+          "forest bathing Peckham Dulwich history tour",
+          "Fox and Firkin ska vinyl night",
           "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
+          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford"
         ],
         "bestSources": [
           "Creekside Discovery Centre",
           "Something Good Workshops",
           "Bell House",
+          "Goldsmiths events calendar",
           "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
+          "Fox & Firkin"
         ],
         "lessons": [
           "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
@@ -1043,491 +1552,18 @@
           "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
         ],
         "missing": {
-          "emptyAreas": [],
+          "emptyAreas": [
+            "Brockley"
+          ],
           "categories": [
             "Film"
           ]
         },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
+        "scoreThese": [
+          "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+          "Southside Players: Shakespeare in Love"
         ],
-        "checkOpeningDays": [],
-        "preferences": []
-      },
-      "requests": {
-        "date": "2027-01-01",
-        "specialism": null,
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "neverVisited": [
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Bell House",
-            "area": "Dulwich",
-            "url": "https://www.bellhouse.co.uk/events"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
-        "checkOpeningDays": [],
-        "preferences": []
-      }
-    },
-    "2027-01-02": {
-      "hyperlocal": {
-        "date": "2027-01-02",
-        "specialism": "Marketplace, community and newsletter intelligence",
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "startingIdeas": [
-          "East Dulwich pub quiz folk session or life drawing by venue name",
-          "Catford community arts workshop by venue name",
-          "zine fair: Honor Oak",
-          "repair café or tool library: Catford",
-          "local newsletter events January: East Dulwich",
-          "record, book or plant swap: Brockley",
-          "zine fair: Blackheath"
-        ],
-        "harvestThese": [
-          {
-            "name": "The Rivoli Ballroom",
-            "area": "Crofton Park",
-            "url": "https://www.rivoliballroom.com/upcoming-events"
-          },
-          {
-            "name": "Catford Mews community listings",
-            "area": "Catford",
-            "url": "https://castlecatford.com"
-          },
-          {
-            "name": "East Dulwich Picturehouse",
-            "area": "East Dulwich",
-            "url": "https://www.picturehouses.com/cinema/9/information"
-          },
-          {
-            "name": "Jazzlive at the Crypt",
-            "area": "Camberwell",
-            "url": "https://wegottickets.com/location/802"
-          },
-          {
-            "name": "Portico Gallery",
-            "area": "West Norwood",
-            "url": "https://www.theportico.uk/events"
-          },
-          {
-            "name": "Charlotte Grierson weaving workshops",
-            "area": "Deptford",
-            "url": "https://www.charlottegrierson.com/workshops"
-          },
-          {
-            "name": "Crofton Park and Honor Oak Park community groups",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          },
-          {
-            "name": "Deptford X",
-            "area": "Deptford",
-            "url": "find the official page"
-          }
-        ],
-        "neverVisited": [
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
-          },
-          {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
-        "checkOpeningDays": [],
-        "preferences": []
-      },
-      "arts": {
-        "date": "2027-01-02",
-        "specialism": "Independent artists, studios and makers",
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "startingIdeas": [
-          "East Dulwich pub quiz folk session or life drawing by venue name",
-          "Catford community arts workshop by venue name",
-          "open studio weekend: Honor Oak",
-          "natural dyeing, weaving or lace: Catford",
-          "artist-led walk: East Dulwich",
-          "experimental printmaking or lithography: Brockley",
-          "open studio weekend: Blackheath"
-        ],
-        "harvestThese": [
-          {
-            "name": "The Rivoli Ballroom",
-            "area": "Crofton Park",
-            "url": "https://www.rivoliballroom.com/upcoming-events"
-          },
-          {
-            "name": "Catford Mews community listings",
-            "area": "Catford",
-            "url": "https://castlecatford.com"
-          },
-          {
-            "name": "East Dulwich Picturehouse",
-            "area": "East Dulwich",
-            "url": "https://www.picturehouses.com/cinema/9/information"
-          },
-          {
-            "name": "Jazzlive at the Crypt",
-            "area": "Camberwell",
-            "url": "https://wegottickets.com/location/802"
-          },
-          {
-            "name": "Portico Gallery",
-            "area": "West Norwood",
-            "url": "https://www.theportico.uk/events"
-          },
-          {
-            "name": "Charlotte Grierson weaving workshops",
-            "area": "Deptford",
-            "url": "https://www.charlottegrierson.com/workshops"
-          },
-          {
-            "name": "Deptford X",
-            "area": "Deptford",
-            "url": "find the official page"
-          },
-          {
-            "name": "Dulwich Festival",
-            "area": "Dulwich",
-            "url": "find the official page"
-          }
-        ],
-        "neverVisited": [
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
-          },
-          {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
-        "checkOpeningDays": [],
-        "preferences": []
-      },
-      "requests": {
-        "date": "2027-01-02",
-        "specialism": null,
-        "neighbourhoods": [
-          "Honor Oak",
-          "Catford",
-          "East Dulwich",
-          "Brockley",
-          "Blackheath"
-        ],
-        "neverVisited": [
-          {
-            "name": "Mycenae House",
-            "area": "Blackheath",
-            "url": "https://wegottickets.com/location/13865"
-          },
-          {
-            "name": "Sydenham Hill Wood",
-            "area": "Sydenham",
-            "url": "find the official page"
-          },
-          {
-            "name": "Crofton Park Library",
-            "area": "Crofton Park",
-            "url": "find the official page"
-          }
-        ],
-        "recentSearchesDontRepeat": [
-          "Friends of One Tree Hill Honor Oak walk",
-          "astronomy geology beekeeping horticultural society Forest Hill Honor Oak",
-          "Honor Oak SE23 pottery print workshop",
-          "Christ Church St Saviour Honor Oak Park concert quiz film",
-          "Stanstead Lodge Rushey Green Corbett Community Library talk",
-          "St Laurence Church Catford community centre dance drama craft",
-          "Catford bookshop author event",
-          "Dulwich Society Arts Society lecture",
-          "organ recital chamber concert St Barnabas St John East Dulwich",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Brockley community garden orchard wassail",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "Friends of Brockley and Ladywell Cemeteries tour",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "Crystal Palace Subway Museum Foundation talk tour",
-          "Friends of Crystal Palace Dinosaurs tour",
-          "mending basketry weaving workshop SE19",
-          "Herne Hill Peckham Norwood Sydenham Society talk",
-          "storytelling folk tales for adults Crystal Palace Brockley Nunhead",
-          "model railway toy fair board games day Dulwich Beckenham Catford",
-          "bird walk tree walk Sydenham Hill Wood Peckham Rye",
-          "Burns Night ceilidh Catford Brockley Forest Hill Herne Hill",
-          "natural dyeing or weaving workshop East Dulwich",
-          "Catford artist studios exhibition private view",
-          "stained glass, mosaic or enamelling workshop Brockley Honor Oak Lewisham"
-        ],
-        "searchesThatWorked": [
-          "Dulwich Society Arts Society lecture",
-          "clothes swap seed swap terrarium workshop Honor Oak Brockley Catford",
-          "Crofton Park Library Brockley Social Club St Peter event",
-          "science philosophy talk in a pub Brockley Catford East Dulwich",
-          "artist-run gallery Lewisham New Cross exhibition opening",
-          "Cockpit Deptford craft studio workshop",
-          "gallery Peckham Camberwell solo show opens January",
-          "folk session singaround pub East Dulwich"
-        ],
-        "bestSources": [
-          "Creekside Discovery Centre",
-          "Something Good Workshops",
-          "Bell House",
-          "Bethlem Museum of the Mind",
-          "Fox & Firkin",
-          "SET Social"
-        ],
-        "lessons": [
-          "The source was known, but its calendar was dismissed because the headline show was elsewhere → Open each community venue's full calendar and read the small regular gatherings too (trying)",
-          "Both venues were on the register, but without a web address and with no recorded visit. 73 of 146 sources had never been recorded as searched → Each daily run opens at least three register sources that have never been visited, and sends back their web address (trying)",
-          "Each organiser was already known and had been visited, but not everything on its programme was listed → When an organiser's own page has no dates, open its ticket page, such as Eventbrite, before recording nothing (proposed)",
-          "The researcher who found an event also awarded the badge, and it was worth more than everything else together → The badge is now worked out from scores and needs a written reason (trying)",
-          "Runs followed sources that already had good web pages → Each run is given the five weakest neighbourhoods (trying)",
-          "What's-on searches return the same well-indexed venues → Search by technique, community or place, and record each search so it isn't repeated (trying)"
-        ],
-        "missing": {
-          "emptyAreas": [],
-          "categories": [
-            "Film"
-          ]
-        },
-        "scoreThese": [],
-        "recheck": [
-          "Ska Vinyl Social"
-        ],
+        "recheck": [],
         "checkOpeningDays": [],
         "preferences": []
       }

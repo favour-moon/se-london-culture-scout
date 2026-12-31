@@ -3,6 +3,174 @@
   "source": "Andys_SE_London_Culture_Scout_7-29_Nov_2026.pdf and follow-up comedy searches",
   "pastEvents": [
     {
+      "date": "2026-12-30",
+      "title": "A Christmas Carol",
+      "venue": "Jack Studio Theatre",
+      "area": "Brockley",
+      "category": "Theatre",
+      "price": "£18 / £16 concessions",
+      "url": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+      "description": "Dickens in an intimate local theatre. Final three days of the run.",
+      "note": "10+. Haze, loud sounds and occasional flashing lights. Availability not stated.",
+      "family": true,
+      "featured": true,
+      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+      "id": "2026-12-08-a-christmas-carol",
+      "endDate": "2026-12-30",
+      "verifiedAt": "2026-12-26",
+      "newThisEdition": false,
+      "hiddenGem": false,
+      "minAge": 10,
+      "verdict": "A smaller-scale production worth seeking out.",
+      "linkStatus": "details",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "15:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "19:30"
+        }
+      ],
+      "extraOpenDates": [
+        "2026-12-30"
+      ],
+      "imageUrl": "https://brockleyjack.co.uk/wp-content/uploads/2026/10/a-christmas-carol-v4.png",
+      "imageAlt": "A Christmas Carol — organiser’s promotional image",
+      "imageKind": "event",
+      "imageCaption": "Official event artwork",
+      "imageCredit": "Jack Studio Theatre",
+      "imageSourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+      "imageVerifiedAt": "2026-11-18",
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 3,
+        "rarity": 2,
+        "local": 3,
+        "teens": 3,
+        "why": ""
+      },
+      "sessionsComplete": true
+    },
+    {
+      "title": "Peckham Chess Club",
+      "category": "Oddities",
+      "date": "2026-12-30",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "18:00",
+          "endTime": "23:00"
+        }
+      ],
+      "price": "Free",
+      "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+      "sourceUrl": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
+      "description": "A free, casual weekly chess night for complete beginners and tougher players alike. Drop in, get a drink and find a board.",
+      "venue": "SET Social",
+      "area": "Peckham",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
+      "recurring": true,
+      "endDate": "2026-12-30",
+      "id": "scout-1998282db5720289",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 1,
+        "local": 4,
+        "teens": 3,
+        "why": ""
+      }
+    },
+    {
+      "title": "Peter and the Test Tube Babies",
+      "category": "Music",
+      "date": "2026-12-30",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "18:00"
+        }
+      ],
+      "price": "£15 plus £1.50 booking fee",
+      "url": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+      "sourceUrl": "https://pit.live/events/peter-and-the-test-tube-babies-6",
+      "description": "A between-the-years night with the long-running English punk band, in a pub venue known for punk and hardcore.",
+      "venue": "New Cross Inn",
+      "area": "New Cross",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "family": false,
+      "note": "Age guidance not stated. Check with the venue before bringing under-18s. Support acts not named.",
+      "endDate": "2026-12-30",
+      "id": "scout-fbfebb21710dbb27",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": false,
+      "editorial": {
+        "originality": 2,
+        "culture": 2,
+        "rarity": 3,
+        "local": 2,
+        "teens": 1,
+        "why": ""
+      }
+    },
+    {
+      "title": "Pre-NYE House Party with DJ Carly Foxx",
+      "date": "2026-12-30",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "description": "Disco, soul, pop and guilty pleasures, with requests taken, the night before New Year’s Eve.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
+      "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
+      "price": "From £11",
+      "note": "Over 18s only; ID may be required.",
+      "verifiedAt": "2026-12-30",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "minAge": 18,
+      "id": "scout-fec80e371ce740cf",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 1,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-29",
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "startTime": "19:30"
+        }
+      ],
+      "endDate": "2026-12-30"
+    },
+    {
       "id": "2026-12-29-the-filthy-six-a-filthy-soul-christmas",
       "date": "2026-12-29",
       "title": "The Filthy Six — A Filthy Soul Christmas",

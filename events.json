@@ -1,7 +1,7 @@
 {
-  "issue": "30 December 2026 · SE London Culture Scout",
-  "range": "30 December 2026 – 19 January 2027",
-  "notice": "Rolling 21-day catalogue compiled 30 December. 109 unique productions; 12 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
+  "issue": "31 December 2026 · SE London Culture Scout",
+  "range": "31 December 2026 – 20 January 2027",
+  "notice": "Rolling 21-day catalogue compiled 31 December. 109 unique productions; 13 hidden gems among 20 editor picks. Older entries retain their original verification dates. Check organiser for opening days, ticket availability and ages. Not every local source is machine-readable.",
   "events": [
     {
       "title": "British Wildlife Photography Awards",
@@ -614,66 +614,10 @@
       ]
     },
     {
-      "date": "2026-12-30",
-      "title": "A Christmas Carol",
-      "venue": "Jack Studio Theatre",
-      "area": "Brockley",
-      "category": "Theatre",
-      "price": "£18 / £16 concessions",
-      "url": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
-      "description": "Dickens in an intimate local theatre. Final three days of the run.",
-      "note": "10+. Haze, loud sounds and occasional flashing lights. Availability not stated.",
-      "family": true,
-      "featured": true,
-      "sourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
-      "id": "2026-12-08-a-christmas-carol",
-      "endDate": "2026-12-30",
-      "verifiedAt": "2026-12-26",
-      "newThisEdition": false,
-      "hiddenGem": false,
-      "minAge": 10,
-      "verdict": "A smaller-scale production worth seeking out.",
-      "linkStatus": "details",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "15:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "19:30"
-        }
-      ],
-      "extraOpenDates": [
-        "2026-12-30"
-      ],
-      "imageUrl": "https://brockleyjack.co.uk/wp-content/uploads/2026/10/a-christmas-carol-v4.png",
-      "imageAlt": "A Christmas Carol — organiser’s promotional image",
-      "imageKind": "event",
-      "imageCaption": "Official event artwork",
-      "imageCredit": "Jack Studio Theatre",
-      "imageSourceUrl": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
-      "imageVerifiedAt": "2026-11-18",
-      "editorRank": null,
-      "editorial": {
-        "originality": 1,
-        "culture": 3,
-        "rarity": 2,
-        "local": 3,
-        "teens": 3,
-        "why": ""
-      },
-      "sessionsComplete": true
-    },
-    {
       "title": "Cinderella",
       "category": "Theatre",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "13:00"
-        },
         {
           "date": "2026-12-31",
           "startTime": "13:00"
@@ -710,7 +654,7 @@
     {
       "id": "scout-jack-and-the-beanstalk",
       "title": "Jack and the Beanstalk",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "endDate": "2027-01-10",
       "venue": "Greenwich Theatre",
       "area": "Greenwich",
@@ -736,14 +680,6 @@
       "linkVerifiedAt": "2026-11-21",
       "editorRank": null,
       "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "14:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "19:00"
-        },
         {
           "date": "2026-12-31",
           "startTime": "11:30"
@@ -798,164 +734,6 @@
         "teens": 2,
         "why": ""
       }
-    },
-    {
-      "title": "Peckham Chess Club",
-      "category": "Oddities",
-      "date": "2026-12-30",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "18:00",
-          "endTime": "23:00"
-        }
-      ],
-      "price": "Free",
-      "url": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
-      "sourceUrl": "https://setspace.uk/event/peckham-chess-club/2026-12-30/",
-      "description": "A free, casual weekly chess night for complete beginners and tougher players alike. Drop in, get a drink and find a board.",
-      "venue": "SET Social",
-      "area": "Peckham",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "family": false,
-      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
-      "recurring": true,
-      "endDate": "2026-12-30",
-      "id": "scout-1998282db5720289",
-      "imageKind": "category",
-      "hiddenGem": false,
-      "editorRank": null,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false,
-      "editorial": {
-        "originality": 2,
-        "culture": 2,
-        "rarity": 1,
-        "local": 4,
-        "teens": 3,
-        "why": ""
-      }
-    },
-    {
-      "title": "Peter and the Test Tube Babies",
-      "category": "Music",
-      "date": "2026-12-30",
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "18:00"
-        }
-      ],
-      "price": "£15 plus £1.50 booking fee",
-      "url": "https://pit.live/events/peter-and-the-test-tube-babies-6",
-      "sourceUrl": "https://pit.live/events/peter-and-the-test-tube-babies-6",
-      "description": "A between-the-years night with the long-running English punk band, in a pub venue known for punk and hardcore.",
-      "venue": "New Cross Inn",
-      "area": "New Cross",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "family": false,
-      "note": "Age guidance not stated. Check with the venue before bringing under-18s. Support acts not named.",
-      "endDate": "2026-12-30",
-      "id": "scout-fbfebb21710dbb27",
-      "imageKind": "category",
-      "hiddenGem": false,
-      "editorRank": null,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false,
-      "editorial": {
-        "originality": 2,
-        "culture": 2,
-        "rarity": 3,
-        "local": 2,
-        "teens": 1,
-        "why": ""
-      }
-    },
-    {
-      "title": "Pre-NYE House Party with DJ Carly Foxx",
-      "date": "2026-12-30",
-      "venue": "The Rivoli Ballroom",
-      "area": "Crofton Park",
-      "category": "Music",
-      "description": "Disco, soul, pop and guilty pleasures, with requests taken, the night before New Year’s Eve.",
-      "url": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
-      "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/pre-nye-house-party-with-dj-carly-foxx?t=tickets",
-      "price": "From £11",
-      "note": "Over 18s only; ID may be required.",
-      "verifiedAt": "2026-12-30",
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "harvest",
-      "minAge": 18,
-      "id": "scout-fec80e371ce740cf",
-      "hiddenGem": false,
-      "editorial": {
-        "originality": 1,
-        "culture": 1,
-        "rarity": 3,
-        "local": 3,
-        "teens": 0,
-        "why": ""
-      },
-      "editorRank": null,
-      "addedAt": "2026-12-29",
-      "newThisEdition": false,
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "startTime": "19:30"
-        }
-      ],
-      "endDate": "2026-12-30"
-    },
-    {
-      "title": "The Big Cheese",
-      "date": "2026-12-30",
-      "venue": "Golden Goose Theatre",
-      "area": "Camberwell",
-      "category": "Comedy",
-      "description": "A failed artist living with her mother gets a trial shift at a posh cheese shop, and the day spirals into farce.",
-      "url": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
-      "sourceUrl": "https://www.goldengoosetheatre.co.uk/whatson/the-big-cheese",
-      "price": "Check organiser",
-      "note": "Returns after Lambeth Fringe. Themes include alcoholism. Start times and age guidance not stated on the theatre's page.",
-      "verifiedAt": "2026-12-29",
-      "featured": false,
-      "family": false,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "harvest",
-      "sessionsComplete": true,
-      "sessions": [
-        {
-          "date": "2026-12-30"
-        },
-        {
-          "date": "2027-01-31"
-        }
-      ],
-      "endDate": "2027-01-31",
-      "id": "scout-08caa82c8d1ba2b0",
-      "hiddenGem": false,
-      "editorial": {
-        "originality": 3,
-        "culture": 3,
-        "rarity": 3,
-        "local": 3,
-        "teens": 1,
-        "why": "A Lambeth Fringe farce about one disastrous trial shift in a cheese shop."
-      },
-      "editorRank": 20,
-      "addedAt": "2026-12-28",
-      "newThisEdition": false
     },
     {
       "id": "2026-12-31-the-band-who-fell-to-earth",
@@ -1199,7 +977,7 @@
       "sourceUrl": "https://www.friendsofbrockwellpark.org/events/event-one-cgjxf-wys5c-63z6s-r4pha",
       "price": "Price not stated",
       "note": "No booking. Everyone welcome and you can leave when you like. Meet at the Clock Tower near Brockwell Hall; ends at the Herne Hill Gate. Age guidance not stated.",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-31",
       "featured": true,
       "family": true,
       "linkStatus": "details",
@@ -1368,33 +1146,33 @@
       "newThisEdition": false
     },
     {
-      "title": "Ska Vinyl Social",
-      "category": "Music",
-      "date": "2027-01-02",
+      "title": "Forest Bathing: Nature's Hidden Patterns",
+      "date": "2027-01-03",
+      "venue": "Dulwich Park",
+      "area": "Dulwich",
+      "category": "Oddities",
+      "description": "A slow, silent guided walk with ParkBathe that uses all the senses to look for natural patterns in the park.",
+      "url": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-dulwich-park-tickets-2005499993467",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/forest-bathing-natures-hidden-patterns-in-dulwich-park-tickets-2005499993467",
+      "price": "Check organiser",
+      "note": "Book on Eventbrite and check the exact meeting point there. Age guidance not stated.",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
       "sessions": [
         {
-          "date": "2027-01-02",
-          "startTime": "21:10"
+          "date": "2027-01-03",
+          "startTime": "11:00",
+          "endTime": "12:30"
         }
       ],
-      "price": "£5 to £8 plus booking fee",
-      "url": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
-      "sourceUrl": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/",
-      "description": "DJ Lessons, co-founder of the Crates R Us record shop, marks 20 years behind the decks with a night of vinyl.",
-      "venue": "Fox & Firkin",
-      "area": "Lewisham",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "family": false,
-      "note": "Age guidance not stated. Check with the venue before bringing under-18s.",
-      "endDate": "2027-01-02",
-      "id": "scout-da31a0ed50388e88",
-      "imageKind": "category",
+      "endDate": "2027-01-03",
+      "id": "scout-c3e61d1149883a83",
       "hiddenGem": false,
-      "editorRank": null,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false,
       "editorial": {
         "originality": 2,
         "culture": 2,
@@ -1402,7 +1180,10 @@
         "local": 3,
         "teens": 1,
         "why": ""
-      }
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
     },
     {
       "title": "The Victorian Grave: Walking Tour",
@@ -2057,9 +1838,9 @@
         "teens": 4,
         "why": "Visitors help finish a city of three-metre cardboard structures that stands for only four days."
       },
-      "editorRank": 8,
+      "editorRank": 9,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Kawandi Quilt Workshop",
@@ -2232,7 +2013,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Dreamweavers: Citadel",
@@ -2507,7 +2288,7 @@
         "teens": 5,
         "why": "Amateur astronomers set up telescopes on the open heath at night and share them with anyone who turns up."
       },
-      "editorRank": null,
+      "editorRank": 19,
       "addedAt": "2026-12-28",
       "newThisEdition": false,
       "sessions": [
@@ -2597,6 +2378,82 @@
         "teens": 3,
         "why": ""
       }
+    },
+    {
+      "title": "Guided tour of the Thames Tunnel Shaft",
+      "date": "2027-01-09",
+      "venue": "Brunel Museum",
+      "area": "Rotherhithe",
+      "category": "Heritage",
+      "description": "A 45-minute guided tour of the museum that goes into the great shaft from which the Brunels dug the Thames Tunnel.",
+      "url": "https://thebrunelmuseum.com/events/event/open-weekends-at-the-brunel-museum/",
+      "sourceUrl": "https://thebrunelmuseum.com/events/event/open-weekends-at-the-brunel-museum/",
+      "price": "£10; £7 concessions; £2.50 for SE16 and SE8 residents; under-16s free",
+      "note": "Recommended for ages 11 and over. Prebook a 12.30 weekend slot; tours depend on volunteer guides and can be cancelled at short notice. The shaft is reached by stairs.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-10",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-16",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-17",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-24",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-30",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        },
+        {
+          "date": "2027-01-31",
+          "startTime": "12:30",
+          "endTime": "13:15"
+        }
+      ],
+      "recurring": true,
+      "endDate": "2027-01-31",
+      "id": "scout-6652f2760119acf2",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 2,
+        "local": 5,
+        "teens": 4,
+        "why": "Visitors stand inside the Brunels' original Tunnel Shaft, once reached only by crawling through a hatch."
+      },
+      "editorRank": 20,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
     },
     {
       "title": "January Jumpstart",
@@ -2723,8 +2580,6 @@
       "description": "Spend a day at a loom that is ready to go, learning the basic weaves and making your own piece with weaver Charlotte Grierson.",
       "note": "Also runs on 27 February, 20 March and 17 April. Age guidance not stated.",
       "date": "2027-01-09",
-      "startTime": "10:00",
-      "endTime": "16:00",
       "sourceUrl": "https://www.charlottegrierson.com/workshops/p/weaving-workshop-for-beginners",
       "verifiedAt": "2026-12-30",
       "featured": false,
@@ -2746,7 +2601,15 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        }
+      ],
+      "endDate": "2027-01-09"
     },
     {
       "title": "BSL Tour: Kang Seung Lee",
@@ -2805,7 +2668,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-6df84fdeac6aa5bc",
-      "editorRank": 12,
+      "editorRank": 10,
       "addedAt": "2026-12-26",
       "newThisEdition": false,
       "sessions": [
@@ -2898,46 +2761,6 @@
         "teens": 2,
         "why": ""
       }
-    },
-    {
-      "title": "Prangsta Fundraiser: The Almighty Dress-Up Party",
-      "category": "Oddities",
-      "date": "2027-01-10",
-      "sessions": [
-        {
-          "date": "2027-01-10",
-          "startTime": "19:00",
-          "endTime": "01:00"
-        }
-      ],
-      "price": "£8–£20 plus booking fee",
-      "url": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
-      "sourceUrl": "https://foxfirkin.com/event/10-01-2026-prangsta-fundraiser-the-almighty-dress-up-party/",
-      "description": "DJs and serious dressing up to help save Prangsta, the New Cross costume studio, which may close without the money. All ticket sales go to the appeal.",
-      "venue": "Fox & Firkin",
-      "area": "Lewisham",
-      "linkStatus": "details",
-      "verifiedAt": "2026-12-26",
-      "foundBy": "discovery",
-      "family": false,
-      "note": "18+. Runs until 1am. Prangsta also hires out costumes.",
-      "minAge": 18,
-      "featured": true,
-      "endDate": "2027-01-10",
-      "id": "scout-19424cc170c947e5",
-      "imageKind": "category",
-      "hiddenGem": true,
-      "editorial": {
-        "originality": 4,
-        "culture": 3,
-        "rarity": 5,
-        "local": 5,
-        "teens": 0,
-        "why": "A one-night dress-up party to save a New Cross costume studio that may close."
-      },
-      "editorRank": 10,
-      "addedAt": "2026-12-26",
-      "newThisEdition": false
     },
     {
       "title": "The Goose Is Out! Singaround",
@@ -3768,7 +3591,7 @@
       "sourceUrl": "https://www.bellhouse.co.uk/events/2027/1/14/what-the-hell-is-humanism",
       "price": "From £5 (£5.60 online)",
       "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": false,
       "featured": false,
       "family": false,
@@ -3826,7 +3649,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-14",
@@ -4127,7 +3950,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
       "price": "From £11",
       "note": "18+. ID may be required. Runs until midnight.",
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -4156,6 +3979,46 @@
         }
       ],
       "endDate": "2027-01-15"
+    },
+    {
+      "title": "Kanda Bongo Man",
+      "date": "2027-01-15",
+      "venue": "Fox & Firkin",
+      "area": "Lewisham",
+      "category": "Music",
+      "description": "The Congolese star who created kwasa kwasa and helped shape modern soukous plays a Lewisham pub with a seven-piece band, singing in Lingala and French.",
+      "url": "https://foxfirkin.com/event/kanda-bongo-man-15th-january-2027/",
+      "sourceUrl": "https://foxfirkin.com/event/kanda-bongo-man-15th-january-2027/",
+      "price": "£17.50 plus 10% booking fee",
+      "note": "First release sold out; second release was on sale when checked. Age guidance not stated; check before bringing under-18s.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "startTime": "19:00",
+          "endTime": "23:00"
+        }
+      ],
+      "endDate": "2027-01-15",
+      "id": "scout-e40a105d919c602f",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 3,
+        "culture": 4,
+        "rarity": 5,
+        "local": 2,
+        "teens": 2,
+        "why": "The creator of kwasa kwasa brings a seven-piece soukous band to a Lewisham pub."
+      },
+      "editorRank": 12,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
     },
     {
       "title": "Olga Twighlight: Transformation Vol. 1",
@@ -4206,7 +4069,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Phil Coy: Red House",
@@ -4221,11 +4084,6 @@
       "endDate": "2027-02-20",
       "startTime": "12:00",
       "endTime": "18:00",
-      "openDays": [
-        4,
-        5,
-        6
-      ],
       "sourceUrl": "https://thisisarcade.art/exhibition/phil-coy-red-house/",
       "verifiedAt": "2026-12-30",
       "family": false,
@@ -4244,6 +4102,14 @@
         "teens": 3,
         "why": "Satellite pictures of San Francisco Bay play a slowed-down Hendrix solo, pixel by pixel."
       },
+      "editorRank": null,
+      "addedAt": "2026-12-30",
+      "newThisEdition": false,
+      "openDays": [
+        4,
+        5,
+        6
+      ],
       "ownHours": {
         "openDays": [
           4,
@@ -4251,10 +4117,7 @@
           6
         ]
       },
-      "closedDates": [],
-      "editorRank": null,
-      "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "closedDates": []
     },
     {
       "title": "Bethlem History Walk: What Was Here Before?",
@@ -4331,7 +4194,7 @@
         "teens": 0,
         "why": ""
       },
-      "editorRank": 19,
+      "editorRank": null,
       "addedAt": "2026-12-28",
       "newThisEdition": false
     },
@@ -4372,6 +4235,46 @@
       "editorRank": null,
       "addedAt": "2026-12-27",
       "newThisEdition": false
+    },
+    {
+      "title": "Hidden Spaces Tour: Galleries and Crypt",
+      "date": "2027-01-16",
+      "venue": "St Alfege Church",
+      "area": "Greenwich",
+      "category": "Heritage",
+      "description": "A small guided group goes down into the burial vaults beneath Greenwich's parish church, then up to the galleries for a close view of its suspended ceiling.",
+      "url": "https://www.eventbrite.co.uk/e/hidden-spaces-tours-of-st-alfege-church-galleries-crypt-tickets-219897478277",
+      "sourceUrl": "https://www.eventbrite.co.uk/o/st-alfege-church-12802228652",
+      "price": "About £9 plus booking fee; check organiser",
+      "note": "Booking essential; no refunds. Steep stairs and some bending, so not suitable for limited mobility. More dates are on the booking page. Age guidance not stated.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "startTime": "11:45"
+        }
+      ],
+      "recurring": true,
+      "endDate": "2027-01-16",
+      "id": "scout-972a3defea04fc0a",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 3,
+        "local": 5,
+        "teens": 3,
+        "why": "It opens the burial vaults and upper galleries of the church to a small guided group."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
     },
     {
       "title": "Ikebana Flower Arranging Inspired by Hokusai",
@@ -4457,7 +4360,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Legacy of Qawwali feat. Chand Ali Khan",
@@ -4715,7 +4618,7 @@
       "sourceUrl": "https://www.nunheadcemetery.org.uk/visit/guided-tours",
       "price": "Free (donation suggested)",
       "note": "Age guidance not stated. Meet at the Linden Grove entrance, in front of the FONC cabin. No booking; a £3 donation is suggested.",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": false,
       "featured": true,
       "family": true,
@@ -4723,7 +4626,7 @@
       "origin": "editorial",
       "imageKind": "category",
       "id": "scout-03b2ad91c4587088",
-      "editorRank": 9,
+      "editorRank": 8,
       "addedAt": "2026-12-28",
       "newThisEdition": false,
       "sessions": [
@@ -4803,7 +4706,7 @@
       "id": "scout-7a683eae5645ffe8",
       "editorRank": 13,
       "addedAt": "2026-12-30",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-19",
@@ -4852,7 +4755,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "sessions": [
         {
           "date": "2027-01-19",
@@ -4911,7 +4814,7 @@
       },
       "editorRank": null,
       "addedAt": "2026-12-30",
-      "newThisEdition": true
+      "newThisEdition": false
     },
     {
       "title": "Ghost Light",
@@ -4959,7 +4862,7 @@
       "id": "scout-dbd93eda5ae0b871",
       "editorRank": 7,
       "addedAt": "2026-12-30",
-      "newThisEdition": true,
+      "newThisEdition": false,
       "editorial": {
         "originality": 4,
         "culture": 4,
@@ -4968,6 +4871,108 @@
         "teens": 4,
         "why": "An 1865 ghost story lit almost entirely by hand-held lanterns."
       }
+    },
+    {
+      "title": "Goldsmiths Textile Collection Drop-In",
+      "date": "2027-01-20",
+      "venue": "Constance Howard Gallery",
+      "area": "Deptford",
+      "category": "Art",
+      "description": "The curator brings out highlights from a collection of more than 4,000 textiles, with time to meet other enthusiasts.",
+      "url": "https://www.gold.ac.uk/calendar/?id=16399",
+      "sourceUrl": "https://www.gold.ac.uk/calendar/?id=16399",
+      "price": "Free",
+      "note": "Open to all; the page says no booking is needed. In the basement of Deptford Town Hall, New Cross Road. Age guidance not stated.",
+      "verifiedAt": "2026-12-29",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "id": "scout-15fbc8314f8295c5",
+      "hiddenGem": true,
+      "editorial": {
+        "originality": 4,
+        "culture": 4,
+        "rarity": 3,
+        "local": 4,
+        "teens": 3,
+        "why": "The curator shows highlights from a university collection of more than 4,000 textiles."
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
+    },
+    {
+      "title": "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+      "date": "2027-01-20",
+      "venue": "Blackheath Halls",
+      "area": "Blackheath",
+      "category": "Jazz",
+      "description": "Two conservatoire big bands in one evening, directed by Winston Rollins and Calum Gourlay.",
+      "url": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
+      "sourceUrl": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
+      "price": "£10 / £5",
+      "note": "Age guidance not stated.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": false,
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "startTime": "19:00",
+      "id": "scout-d63a576672059530",
+      "editorRank": null,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
+    },
+    {
+      "title": "Southside Players: Shakespeare in Love",
+      "date": "2027-01-20",
+      "venue": "South London Theatre",
+      "area": "West Norwood",
+      "category": "Theatre",
+      "description": "A blocked young Will Shakespeare, a disguise and a forbidden romance, played in a Victorian fire station.",
+      "url": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
+      "sourceUrl": "https://www.southlondontheatre.co.uk/event/southside-players-present-shakespeare-in-love/",
+      "price": "£17 / £15 concessions",
+      "note": "11+. 2 hours 15 minutes with interval. Saturday starts at 6pm.",
+      "verifiedAt": "2026-12-26",
+      "hiddenGem": false,
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "minAge": 11,
+      "sessions": [
+        {
+          "date": "2027-01-20",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-22",
+          "startTime": "19:30"
+        },
+        {
+          "date": "2027-01-23",
+          "startTime": "18:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "endDate": "2027-01-23",
+      "id": "scout-292b8dd4b8a6b700",
+      "editorRank": null,
+      "addedAt": "2026-12-31",
+      "newThisEdition": true
     }
   ],
   "venues": {
@@ -5680,6 +5685,27 @@
         -0.03637
       ],
       "address": "375 Brockley Road, London SE4 2AG"
+    },
+    "Brunel Museum": {
+      "coordinates": [
+        51.5016,
+        -0.053
+      ],
+      "address": "Brunel Museum, Railway Avenue, London SE16 4LF",
+      "hours": {
+        "checkedAt": "2026-12-31",
+        "closedDates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "extraOpenDates": [],
+        "openDays": [
+          0,
+          5,
+          6
+        ]
+      }
     }
   },
   "editorPicks": [
@@ -5690,20 +5716,20 @@
     "scout-4df8d7b66884b688",
     "scout-3934332f968c9a17",
     "scout-dbd93eda5ae0b871",
-    "scout-949652afd9975b08",
     "scout-03b2ad91c4587088",
-    "scout-19424cc170c947e5",
-    "scout-f78e1ebd49b0bee7",
+    "scout-949652afd9975b08",
     "scout-6df84fdeac6aa5bc",
+    "scout-f78e1ebd49b0bee7",
+    "scout-e40a105d919c602f",
     "scout-7a683eae5645ffe8",
     "scout-89f75286693eac5a",
     "scout-ea6be63ca7032f55",
     "scout-0ff98b6bbac92eed",
     "scout-87d0ccffbe58d833",
     "scout-9346f8f792427a10",
-    "scout-38e55052703c711a",
-    "scout-08caa82c8d1ba2b0"
+    "scout-f19e147d15cc8cbd",
+    "scout-6652f2760119acf2"
   ],
-  "updatedAt": "2026-12-30",
-  "compiledAt": "2026-12-30T08:39:52.015054+00:00"
+  "updatedAt": "2026-12-31",
+  "compiledAt": "2026-12-31T07:44:54.088748+00:00"
 }

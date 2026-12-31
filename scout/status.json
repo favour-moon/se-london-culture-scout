@@ -1,69 +1,73 @@
 {
-  "updated": "2026-12-30",
-  "windowEnd": "2027-01-19",
+  "updated": "2026-12-31",
+  "windowEnd": "2027-01-20",
   "catalogueCount": 109,
-  "newCount": 11,
-  "filteredInputRecords": 50,
+  "newCount": 7,
+  "filteredInputRecords": 63,
   "top20Count": 20,
-  "top20HiddenGems": 12,
+  "top20HiddenGems": 13,
   "qualityTargetMet": true,
   "measures": {
     "checkedEvents": 109,
-    "quirkyPicks": 12,
+    "quirkyPicks": 13,
     "establishedPicks": 2,
-    "areasCovered": 18,
-    "emptyAreas": [],
-    "venues": 57,
+    "areasCovered": 17,
+    "emptyAreas": [
+      "Brockley"
+    ],
+    "venues": 59,
     "biggestVenueShare": 0.07,
     "categories": 8,
-    "foundByDiscovery": 0.78,
-    "newSourcesThisWeek": 45,
+    "foundByDiscovery": 0.81,
+    "newSourcesThisWeek": 53,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
+      "Southside Players: Shakespeare in Love"
+    ],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
-    "updateDaysThisWeek": 5
+    "updateDaysThisWeek": 6
   },
   "areas": {
     "Forest Hill": 4,
-    "Dulwich": 12,
-    "Greenwich": 14,
+    "Dulwich": 13,
+    "Greenwich": 15,
     "Beckenham": 4,
-    "Peckham": 8,
+    "Peckham": 7,
     "Catford": 2,
-    "Camberwell": 7,
+    "Camberwell": 6,
     "Sydenham": 4,
-    "Brockley": 1,
-    "New Cross": 1,
-    "Crofton Park": 8,
     "Ladywell": 2,
-    "Deptford": 15,
+    "Deptford": 16,
     "Crystal Palace": 3,
     "Herne Hill": 1,
-    "Lewisham": 7,
-    "West Norwood": 4,
+    "West Norwood": 5,
+    "Lewisham": 6,
     "Honor Oak": 1,
     "Nunhead": 4,
-    "Blackheath": 2,
+    "Crofton Park": 7,
+    "Blackheath": 3,
+    "Rotherhithe": 1,
     "Bankside": 1,
     "East Dulwich": 3,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 36,
-    "Oddities": 18,
+    "Art": 37,
+    "Oddities": 17,
     "Theatre": 14,
-    "Music": 20,
-    "Comedy": 6,
-    "Heritage": 10,
+    "Music": 18,
+    "Heritage": 12,
     "Film": 1,
-    "Jazz": 4
+    "Jazz": 5,
+    "Comedy": 5
   },
   "health": [
     {
       "worker": "claude-hyperlocal",
-      "lastRun": "2026-12-30",
+      "lastRun": "2026-12-31",
       "by": "claude",
       "overdue": false
     },
@@ -81,15 +85,10 @@
     }
   ],
   "batchProblems": [],
-  "brokenLinks": [
-    {
-      "title": "Ska Vinyl Social",
-      "url": "https://foxfirkin.com/event/ska-vinyl-social-2nd-january-2027/"
-    }
-  ],
+  "brokenLinks": [],
   "staleListings": [],
   "hoursToCheck": [],
-  "withdrawn": 2,
+  "withdrawn": 4,
   "sources": [
     {
       "name": "Creekside Discovery Centre",
@@ -115,7 +114,7 @@
       "area": "Camberwell",
       "worker": "makers",
       "url": "https://www.southlondongallery.org/whats-on/",
-      "pages": 9,
+      "pages": 10,
       "events": 0,
       "status": "no eligible structured events; editorial search needed"
     },
@@ -673,7 +672,7 @@
       "name": "Dulwich Park Friends",
       "area": "Dulwich",
       "worker": "heritage",
-      "url": "",
+      "url": "https://dulwichparkfriends.org.uk/events/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -835,7 +834,7 @@
       "name": "Lewisham History Society",
       "area": "Lewisham",
       "worker": "heritage",
-      "url": "",
+      "url": "https://www.lewishamlocalhistorysociety.org.uk/programme",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1624,6 +1623,78 @@
       "status": "manual research"
     },
     {
+      "name": "Brunel Museum",
+      "area": "Rotherhithe",
+      "worker": "hyperlocal",
+      "url": "https://thebrunelmuseum.com/visiting-us/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Stargazing for Beginners",
+      "area": "Blackheath",
+      "worker": "hyperlocal",
+      "url": "https://www.stargazingforbeginners.co.uk",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "St Alfege Church tours",
+      "area": "Greenwich",
+      "worker": "hyperlocal",
+      "url": "https://www.eventbrite.co.uk/o/st-alfege-church-12802228652",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Charlton House",
+      "area": "Charlton",
+      "worker": "hyperlocal",
+      "url": "https://www.greenwichheritage.org/events/historic-fridays-charlton-house-tours/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "ParkBathe",
+      "area": "Dulwich",
+      "worker": "hyperlocal",
+      "url": "https://www.eventbrite.co.uk/o/parkbathe-34393467709",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Honor Oak Shanty Choir",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "url": "https://www.wearelewisham.com/organisations/honoroakshantychoir/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Lee Manor Society",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "url": "https://leemanorsociety.org/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "The Herne Tavern",
+      "area": "Honor Oak",
+      "worker": "hyperlocal",
+      "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1856,129 +1927,123 @@
     },
     {
       "worker": "claude-hyperlocal",
-      "researchedAt": "2026-12-30",
-      "count": 44,
-      "report": "Six new events, led by a hot-bed growing workshop in East Dulwich, a cyberpunk talk in a Herne Hill railway arch and sewing meetups in Crofton Park's library. Honor Oak, Catford and Crystal Palace gave nothing new that could be fully confirmed.",
+      "researchedAt": "2026-12-31",
+      "count": 54,
+      "report": "Nine new events, led by a crypt tour at St Alfege Church, the Brunels' Thames Tunnel shaft and soukous star Kanda Bongo Man at the Fox & Firkin. The Prangsta party has moved to 31 January, and Ska Vinyl Social was withdrawn after disappearing from the venue's calendar. Honor Oak, Catford and Brockley gave nothing new with a confirmed date.",
       "coverage": [
         {
           "area": "Crofton Park",
           "source": "The Rivoli Ballroom",
           "outcome": "found",
-          "result": "three listed January nights reconfirmed; two February nights fall just beyond five weeks"
+          "result": "listed January nights reconfirmed; February nights fall just beyond five weeks"
         },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "no official events page found"
+          "result": "new cinema has announced no events or opening date"
         },
         {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "routine film programme and children's club only"
+          "result": "Werwulf Q&A broadcast on 7 January is advertised but has no showtime to confirm"
         },
         {
           "area": "Camberwell",
           "source": "Jazzlive at the Crypt",
           "outcome": "nothing",
-          "result": "only the already-listed 8 January concert"
+          "result": "only the already listed 8 January concert"
         },
         {
           "area": "West Norwood",
           "source": "Portico Gallery",
-          "outcome": "found",
-          "result": "official page found; Burns ceilidh on 29 January"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Crystal Palace Food Market",
-          "outcome": "nothing",
-          "result": "no official page or dated event found"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Library",
-          "outcome": "nothing",
-          "result": "official page has regular clubs without dates"
-        },
-        {
-          "area": "Camberwell",
-          "source": "Camberwell Library",
-          "outcome": "nothing",
-          "result": "official page has regular clubs only"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Friends of Crystal Palace Dinosaurs",
           "outcome": "failed",
-          "result": "home page has no events; the events page would not open"
+          "result": "site could not be read"
         },
         {
-          "area": "Sydenham",
-          "source": "Sydenham Library",
+          "area": "Dulwich",
+          "source": "Dulwich Park Friends",
           "outcome": "nothing",
-          "result": "ticket page checked; everything in range is already listed"
+          "result": "official page found; nothing dated before spring"
         },
         {
-          "area": "Sydenham",
-          "source": "The Dolphin",
+          "area": "Lewisham",
+          "source": "Lewisham History Society",
+          "outcome": "failed",
+          "result": "official page found but could not be read; meets last Thursdays in Catford"
+        },
+        {
+          "area": "West Norwood",
+          "source": "South London Botanical Institute",
           "outcome": "nothing",
-          "result": "official site opened; no dated events shown"
+          "result": "says there are no upcoming events"
+        },
+        {
+          "area": "Blackheath",
+          "source": "Mycenae House",
+          "outcome": "found",
+          "result": "stargazing course; Burns Night already listed"
+        },
+        {
+          "area": "Peckham",
+          "source": "Southwark Presents",
+          "outcome": "nothing",
+          "result": "first page of a very long listing shows only 31 December and recurring sessions"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Bell House",
+          "outcome": "nothing",
+          "result": "events page stops at December; January talk reconfirmed on its ticket page"
         },
         {
           "area": "Lewisham",
           "source": "Fox & Firkin",
-          "outcome": "failed",
-          "result": "Ska Vinyl Social page would not open for a recheck"
+          "outcome": "found",
+          "result": "four new nights; one party moved date and one night has gone from the calendar"
         },
         {
-          "area": "Dulwich",
-          "source": "The Arts Society Dulwich",
+          "area": "Nunhead",
+          "source": "Friends of Nunhead Cemetery",
           "outcome": "found",
-          "result": "one January lecture open to guests"
+          "result": "both January tours reconfirmed"
         },
         {
           "area": "Crystal Palace",
           "source": "Norwood Society",
-          "outcome": "nothing",
-          "result": "21 January talk on Harold Road houses found, but its venue is not stated and the booking page would not open"
-        },
-        {
-          "area": "Dulwich",
-          "source": "London Wildlife Trust",
-          "outcome": "nothing",
-          "result": "31 January folklore walk is for named local addresses only"
-        },
-        {
-          "area": "Brockley",
-          "source": "Friends of Brockley and Ladywell Cemeteries",
-          "outcome": "nothing",
-          "result": "no 2027 tours posted yet"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "Make Mee Studio",
           "outcome": "found",
-          "result": "sewing meetup and a bra-altering workshop"
+          "result": "one January talk"
         },
         {
-          "area": "East Dulwich",
-          "source": "South London Urban Growers",
-          "outcome": "found",
-          "result": "one January workshop"
-        },
-        {
-          "area": "Herne Hill",
-          "source": "Pints of Knowledge",
-          "outcome": "found",
-          "result": "one bookable talk; 11 and 18 January are sold out"
-        },
-        {
-          "area": "East Dulwich",
-          "source": "St John's East Dulwich",
+          "area": "Blackheath",
+          "source": "Blackheath Society",
           "outcome": "nothing",
-          "result": "2027 recitals begin in May; January music list would not open"
+          "result": "January talk is online only"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Greenwich Historical Society",
+          "outcome": "nothing",
+          "result": "no 2027 programme on the pages read"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Lewisham Libraries",
+          "outcome": "nothing",
+          "result": "January events already listed; reading group is online only"
+        },
+        {
+          "area": "Greenwich",
+          "source": "St Alfege Church tours",
+          "outcome": "found",
+          "result": "crypt tour on 16 January"
+        },
+        {
+          "area": "Charlton",
+          "source": "Charlton House",
+          "outcome": "nothing",
+          "result": "Friday tours advertised but no January date confirmed"
         }
       ]
     },

@@ -465,7 +465,7 @@
     "scout-c17eccfac319aeb7": {
       "source": "Bell House",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2026-12-31",
       "distinctive": false,
       "foundBy": null
     },
@@ -731,7 +731,7 @@
     "scout-03b2ad91c4587088": {
       "source": "Friends of Nunhead Cemetery",
       "firstSeen": "2026-12-28",
-      "checked": "2026-12-25",
+      "checked": "2026-12-31",
       "distinctive": false,
       "foundBy": null
     },
@@ -752,7 +752,7 @@
     "scout-81b933f21e4b8cb0": {
       "source": "Friends of Brockwell Park",
       "firstSeen": "2026-12-28",
-      "checked": "2026-12-28",
+      "checked": "2026-12-31",
       "distinctive": true,
       "foundBy": "discovery"
     },
@@ -850,7 +850,7 @@
     "scout-43ea43d737f70e42": {
       "source": "The Rivoli Ballroom",
       "firstSeen": "2026-12-29",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "distinctive": false,
       "foundBy": "harvest"
     },
@@ -965,6 +965,55 @@
       "checked": "2026-12-23",
       "distinctive": false,
       "foundBy": "discovery"
+    },
+    "scout-c3e61d1149883a83": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-6652f2760119acf2": {
+      "source": "Brunel Museum",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-e40a105d919c602f": {
+      "source": "Fox & Firkin",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-972a3defea04fc0a": {
+      "source": null,
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-31",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-15fbc8314f8295c5": {
+      "source": "Goldsmiths events calendar",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-29",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-d63a576672059530": {
+      "source": "Blackheath Halls",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-292b8dd4b8a6b700": {
+      "source": "South London Theatre",
+      "firstSeen": "2026-12-31",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
     }
   },
   "sources": {
@@ -1037,10 +1086,10 @@
       "area": "Lewisham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
-      "lastSuccess": "2026-12-26",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": "2026-12-30",
-      "verified": 15,
+      "verified": 16,
       "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1053,7 +1102,7 @@
       "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1089,7 +1138,7 @@
       "area": "Lewisham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": "2026-12-28",
       "verified": 0,
@@ -1102,7 +1151,7 @@
       "area": "Peckham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1154,8 +1203,8 @@
       "area": "Dulwich",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": "2026-12-27",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 8,
       "distinctive": 2,
@@ -1170,7 +1219,7 @@
       "lastSearched": "2026-12-28",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 3,
+      "verified": 4,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1362,7 +1411,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1544,8 +1593,8 @@
       "area": "Crofton Park",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
-      "lastSuccess": "2026-12-30",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -1557,8 +1606,8 @@
       "area": "Nunhead",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 2,
       "distinctive": 0,
@@ -1713,7 +1762,7 @@
       "area": "East Dulwich",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1804,7 +1853,7 @@
       "area": "Dulwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1817,7 +1866,7 @@
       "area": "Camberwell",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 2,
@@ -2038,9 +2087,9 @@
       "area": "Lewisham",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2026-12-31",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2116,7 +2165,7 @@
       "area": "Greenwich",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 0,
@@ -2142,7 +2191,7 @@
       "area": "Blackheath",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2363,8 +2412,8 @@
       "area": "West Norwood",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
-      "lastSuccess": null,
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": "2026-12-29",
       "verified": 0,
       "distinctive": 0,
@@ -2415,9 +2464,9 @@
       "area": "West Norwood",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2026-12-31",
       "lastSuccess": "2026-12-30",
-      "lastFailed": null,
+      "lastFailed": "2026-12-31",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2717,8 +2766,8 @@
       "lastSearched": "2026-12-29",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
-      "verified": 1,
-      "distinctive": 1,
+      "verified": 2,
+      "distinctive": 2,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2974,7 +3023,7 @@
       "area": "West Norwood",
       "specialism": "hidden history",
       "firstSeen": "2026-12-27",
-      "lastSearched": null,
+      "lastSearched": "2026-12-31",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3001,7 +3050,7 @@
       "specialism": "neighbourhood intelligence",
       "firstSeen": "2026-12-28",
       "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 1,
@@ -3039,8 +3088,8 @@
       "area": "Blackheath",
       "specialism": "community",
       "firstSeen": "2026-12-29",
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -3170,6 +3219,110 @@
       "specialism": "music",
       "firstSeen": "2026-12-30",
       "lastSearched": "2026-12-30",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Brunel Museum": {
+      "area": "Rotherhithe",
+      "specialism": "industrial heritage",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": "2026-12-31",
+      "lastFailed": null,
+      "verified": 1,
+      "distinctive": 1,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Stargazing for Beginners": {
+      "area": "Blackheath",
+      "specialism": "astronomy",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "St Alfege Church tours": {
+      "area": "Greenwich",
+      "specialism": "unusual access",
+      "firstSeen": "2026-12-31",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": "2026-12-31",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Charlton House": {
+      "area": "Charlton",
+      "specialism": "unusual access",
+      "firstSeen": "2026-12-31",
+      "lastSearched": "2026-12-31",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "ParkBathe": {
+      "area": "Dulwich",
+      "specialism": "guided walks",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Honor Oak Shanty Choir": {
+      "area": "Honor Oak",
+      "specialism": "singing",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Lee Manor Society": {
+      "area": "Lewisham",
+      "specialism": "underground spaces",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "The Herne Tavern": {
+      "area": "Honor Oak",
+      "specialism": "pub jazz",
+      "firstSeen": "2026-12-31",
+      "lastSearched": null,
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -4452,27 +4605,183 @@
       "area": "East Dulwich",
       "last": "2026-12-30",
       "found": 0
+    },
+    "railway heritage walk honor oak crystal palace high level line": {
+      "query": "railway heritage walk Honor Oak Crystal Palace High Level line",
+      "area": "Honor Oak",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "blackheath caverns jack cade dene hole talk": {
+      "query": "Blackheath caverns Jack Cade dene hole talk",
+      "area": "Blackheath",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "lewisham local history society 2027 talk": {
+      "query": "Lewisham local history society 2027 talk",
+      "area": "Lewisham",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "greenwich industrial history society talk": {
+      "query": "Greenwich Industrial History Society talk",
+      "area": "Greenwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "severndroog castle eltham palace charlton house tour": {
+      "query": "Severndroog Castle Eltham Palace Charlton House tour",
+      "area": "Greenwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "air raid shelter wartime walk east dulwich camberwell peckham": {
+      "query": "air raid shelter wartime walk East Dulwich Camberwell Peckham",
+      "area": "East Dulwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "industrial archaeology group meeting south east london croydon": {
+      "query": "industrial archaeology group meeting south-east London Croydon",
+      "area": "Crystal Palace",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "brockley conservation area architecture walk": {
+      "query": "Brockley conservation area architecture walk",
+      "area": "Brockley",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "catford history walk broadway theatre backstage tour": {
+      "query": "Catford history walk Broadway Theatre backstage tour",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "morden college blackheath society tour": {
+      "query": "Morden College Blackheath Society tour",
+      "area": "Blackheath",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "st alfege church crypt galleries tour tickets": {
+      "query": "St Alfege Church crypt galleries tour tickets",
+      "area": "Greenwich",
+      "last": "2026-12-31",
+      "found": 1
+    },
+    "thames foreshore mudlarking walk greenwich deptford rotherhithe": {
+      "query": "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+      "area": "Deptford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "brunel museum thames tunnel shaft tour": {
+      "query": "Brunel Museum Thames Tunnel shaft tour",
+      "area": null,
+      "last": "2026-12-31",
+      "found": 1
+    },
+    "crossness engines shirley windmill open day": {
+      "query": "Crossness Engines Shirley Windmill open day",
+      "area": "Greenwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "hither green cemetery chapel history tour": {
+      "query": "Hither Green Cemetery chapel history tour",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "corbett society lee manor society ice house": {
+      "query": "Corbett Society Lee Manor Society ice house",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "norwood society talk phoenix community centre": {
+      "query": "Norwood Society talk Phoenix Community Centre",
+      "area": "Crystal Palace",
+      "last": "2026-12-31",
+      "found": 1
+    },
+    "mycenae house local history group programme": {
+      "query": "Mycenae House local history group programme",
+      "area": "Blackheath",
+      "last": "2026-12-31",
+      "found": 1
+    },
+    "life drawing pub east dulwich honor oak": {
+      "query": "life drawing pub East Dulwich Honor Oak",
+      "area": "East Dulwich",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "bell ringing tower handbells beginners lewisham camberwell": {
+      "query": "bell ringing tower handbells beginners Lewisham Camberwell",
+      "area": "Camberwell",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "catford film club community cinema": {
+      "query": "Catford film club community cinema",
+      "area": "Catford",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "volunteer run film night brockley deptford": {
+      "query": "volunteer-run film night Brockley Deptford",
+      "area": "Brockley",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "peckham coal line old waiting room station history": {
+      "query": "Peckham Coal Line Old Waiting Room station history",
+      "area": "Peckham",
+      "last": "2026-12-31",
+      "found": 0
+    },
+    "forest bathing peckham dulwich history tour": {
+      "query": "forest bathing Peckham Dulwich history tour",
+      "area": "Dulwich",
+      "last": "2026-12-31",
+      "found": 1
+    },
+    "fox and firkin ska vinyl night": {
+      "query": "Fox and Firkin ska vinyl night",
+      "area": "Lewisham",
+      "last": "2026-12-31",
+      "found": 5
+    },
+    "honor oak shanty choir folk singing": {
+      "query": "Honor Oak Shanty Choir folk singing",
+      "area": "Honor Oak",
+      "last": "2026-12-31",
+      "found": 0
     }
   },
   "areas": {
-    "Honor Oak": "2026-12-30",
-    "Catford": "2026-12-30",
-    "Peckham": "2026-12-30",
-    "East Dulwich": "2026-12-30",
+    "Honor Oak": "2026-12-31",
+    "Catford": "2026-12-31",
+    "Peckham": "2026-12-31",
+    "East Dulwich": "2026-12-31",
     "Beckenham": "2026-12-30",
-    "Deptford": "2026-12-30",
-    "Blackheath": "2026-12-29",
-    "Crystal Palace": "2026-12-30",
-    "Dulwich": "2026-12-30",
+    "Deptford": "2026-12-31",
+    "Blackheath": "2026-12-31",
+    "Crystal Palace": "2026-12-31",
+    "Dulwich": "2026-12-31",
     "West Norwood": "2026-12-28",
     "Forest Hill": "2026-12-30",
-    "Brockley": "2026-12-30",
+    "Brockley": "2026-12-31",
     "Crofton Park": "2026-12-28",
     "Nunhead": "2026-12-29",
-    "Camberwell": "2026-12-30",
+    "Camberwell": "2026-12-31",
     "Sydenham": "2026-12-29",
-    "Greenwich": "2026-12-28",
-    "Lewisham": "2026-12-30"
+    "Greenwich": "2026-12-31",
+    "Lewisham": "2026-12-31"
   },
   "audits": {
     "2026-12-28": {
@@ -4676,6 +4985,21 @@
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,
       "updateDaysThisWeek": 5
+    },
+    "2026-12-31": {
+      "checkedEvents": 109,
+      "quirkyPicks": 13,
+      "establishedPicks": 2,
+      "areasCovered": 17,
+      "venues": 59,
+      "biggestVenueShare": 0.07,
+      "categories": 8,
+      "foundByDiscovery": 0.81,
+      "newSourcesThisWeek": 53,
+      "possibleDuplicates": 0,
+      "estimatedRecall": 0.75,
+      "auditErrorRate": 0.11,
+      "updateDaysThisWeek": 6
     }
   }
 }
