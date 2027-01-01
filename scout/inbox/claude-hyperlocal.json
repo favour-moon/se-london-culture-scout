@@ -1,120 +1,102 @@
 {
   "worker": "claude-hyperlocal",
-  "researchedAt": "2026-12-31",
+  "researchedAt": "2027-01-01",
   "coverage": [
     {
       "area": "Crofton Park",
       "source": "The Rivoli Ballroom",
       "outcome": "found",
-      "result": "listed January nights reconfirmed; February nights fall just beyond five weeks"
+      "result": "Reggae at the Rivoli on 5 February added; listed January nights still on the calendar"
     },
     {
       "area": "Catford",
       "source": "Catford Mews community listings",
       "outcome": "nothing",
-      "result": "new cinema has announced no events or opening date"
+      "result": "cinema still has no confirmed opening date or events"
     },
     {
       "area": "East Dulwich",
       "source": "East Dulwich Picturehouse",
       "outcome": "nothing",
-      "result": "Werwulf Q&A broadcast on 7 January is advertised but has no showtime to confirm"
+      "result": "Werwulf Q&A broadcast on 7 January still has no showtime; kids' club is for younger children"
     },
     {
       "area": "Camberwell",
       "source": "Jazzlive at the Crypt",
       "outcome": "nothing",
-      "result": "only the already listed 8 January concert"
+      "result": "only Dreamweavers on 8 January, already listed"
     },
     {
       "area": "West Norwood",
       "source": "Portico Gallery",
-      "outcome": "failed",
-      "result": "site could not be read"
+      "outcome": "nothing",
+      "result": "Burns Ceilidh on 29 January already listed"
     },
     {
-      "area": "Dulwich",
-      "source": "Dulwich Park Friends",
+      "area": "Crofton Park",
+      "source": "Crofton Park and Honor Oak Park community groups",
       "outcome": "nothing",
-      "result": "official page found; nothing dated before spring"
+      "result": "no single official page; Crofton Park History meets on first Saturdays but the library is closed until 3 January and the next is 6 February"
     },
     {
       "area": "Lewisham",
-      "source": "Lewisham History Society",
-      "outcome": "failed",
-      "result": "official page found but could not be read; meets last Thursdays in Catford"
+      "source": "Lee Manor Society",
+      "outcome": "nothing",
+      "result": "events page says none upcoming"
     },
     {
       "area": "West Norwood",
-      "source": "South London Botanical Institute",
+      "source": "Norwood Forum",
       "outcome": "nothing",
-      "result": "says there are no upcoming events"
+      "result": "one online talk and a women's forest bathing walk on 30 January with no time given"
     },
     {
-      "area": "Blackheath",
-      "source": "Mycenae House",
+      "area": "Deptford",
+      "source": "Home Deptford",
+      "outcome": "nothing",
+      "result": "no official page found"
+    },
+    {
+      "area": "Deptford",
+      "source": "Deptford X",
+      "outcome": "nothing",
+      "result": "official page found; no 2027 dates"
+    },
+    {
+      "area": "Deptford",
+      "source": "Deptford Cinema community screenings",
+      "outcome": "nothing",
+      "result": "official page found; pop-up screenings but none listed"
+    },
+    {
+      "area": "Forest Hill",
+      "source": "Horniman Museum and Gardens",
       "outcome": "found",
-      "result": "stargazing course; Burns Night already listed"
+      "result": "Nature Gallery reopening and January kora performance added"
     },
     {
-      "area": "Peckham",
-      "source": "Southwark Presents",
-      "outcome": "nothing",
-      "result": "first page of a very long listing shows only 31 December and recurring sessions"
+      "area": "Deptford",
+      "source": "The Albany",
+      "outcome": "found",
+      "result": "DJing workshops for ages 11 to 24 and the Deptford Lounge chess club"
+    },
+    {
+      "area": "Rotherhithe",
+      "source": "Brunel Museum",
+      "outcome": "found",
+      "result": "Presents from the Thames Tunnel display"
     },
     {
       "area": "Dulwich",
-      "source": "Bell House",
+      "source": "London Wildlife Trust",
       "outcome": "nothing",
-      "result": "events page stops at December; January talk reconfirmed on its ticket page"
+      "result": "only the wassail on 9 January, already listed"
     },
     {
-      "area": "Lewisham",
-      "source": "Fox & Firkin",
-      "outcome": "found",
-      "result": "four new nights; one party moved date and one night has gone from the calendar"
-    },
-    {
-      "area": "Nunhead",
-      "source": "Friends of Nunhead Cemetery",
-      "outcome": "found",
-      "result": "both January tours reconfirmed"
-    },
-    {
-      "area": "Crystal Palace",
-      "source": "Norwood Society",
-      "outcome": "found",
-      "result": "one January talk"
-    },
-    {
-      "area": "Blackheath",
-      "source": "Blackheath Society",
+      "area": "Sydenham",
+      "source": "Sydenham Library",
       "outcome": "nothing",
-      "result": "January talk is online only"
-    },
-    {
-      "area": "Greenwich",
-      "source": "Greenwich Historical Society",
-      "outcome": "nothing",
-      "result": "no 2027 programme on the pages read"
-    },
-    {
-      "area": "Lewisham",
-      "source": "Lewisham Libraries",
-      "outcome": "nothing",
-      "result": "January events already listed; reading group is online only"
-    },
-    {
-      "area": "Greenwich",
-      "source": "St Alfege Church tours",
-      "outcome": "found",
-      "result": "crypt tour on 16 January"
-    },
-    {
-      "area": "Charlton",
-      "source": "Charlton House",
-      "outcome": "nothing",
-      "result": "Friday tours advertised but no January date confirmed"
+      "result": "Calico ticket page checked; all January events already listed"
     }
   ],
   "events": [
@@ -1438,6 +1420,145 @@
       ],
       "sessionsComplete": true,
       "minAge": 18
+    },
+    {
+      "title": "Nature Gallery reopening day",
+      "date": "2027-02-05",
+      "venue": "Horniman Museum and Gardens",
+      "area": "Forest Hill",
+      "category": "Heritage",
+      "description": "The walrus is back: the first public day of the rebuilt Nature Gallery, with over 2,300 objects, a ceiling projection and sections made with local schools.",
+      "url": "https://www.horniman.ac.uk/event/nature-gallery/",
+      "sourceUrl": "https://www.horniman.ac.uk/event/nature-gallery/",
+      "price": "Free",
+      "note": "For everyone. The gallery stays open daily after this first day. Booking is not mentioned. A separate £100 fundraising party is held the evening before.",
+      "verifiedAt": "2026-12-31",
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "10:00",
+      "endTime": "17:30"
+    },
+    {
+      "title": "Hear It Live! Kora with Kadialy Kouyaté",
+      "date": "2027-01-14",
+      "venue": "Horniman Museum and Gardens",
+      "area": "Forest Hill",
+      "category": "Music",
+      "description": "Kora player and singer Kadialy Kouyaté performs among the museum's instruments, part of its monthly live music series.",
+      "url": "https://www.horniman.ac.uk/event/hear-it-live/",
+      "sourceUrl": "https://www.horniman.ac.uk/event/hear-it-live/",
+      "price": "Free",
+      "note": "For children and adults. Drop in, no booking. Meet at Gallery Square, lower ground floor.",
+      "verifiedAt": "2026-12-09",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "15:30"
+    },
+    {
+      "title": "DJing workshops at Come As You Are",
+      "date": "2027-01-26",
+      "venue": "The Albany",
+      "area": "Deptford",
+      "category": "Music",
+      "description": "Learn beat matching, EQ, mixing and how to build a set on professional equipment, in three free sessions led by Monique.",
+      "url": "https://www.thealbany.org.uk/events/caya-creative-workshops",
+      "sourceUrl": "https://www.thealbany.org.uk/events/caya-creative-workshops",
+      "price": "Free",
+      "note": "Ages 11 to 24 only. Come to all three Tuesdays: 26 January, 2 and 9 February. Sign up to the Come As You Are youth programme first, then register. End time not stated.",
+      "verifiedAt": "2027-01-01",
+      "featured": true,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "minAge": 11,
+      "sessions": [
+        {
+          "date": "2027-01-26",
+          "startTime": "16:00"
+        },
+        {
+          "date": "2027-02-02",
+          "startTime": "16:00"
+        },
+        {
+          "date": "2027-02-09",
+          "startTime": "16:00"
+        }
+      ],
+      "sessionsComplete": true
+    },
+    {
+      "title": "Chess Club at Deptford Lounge",
+      "date": "2027-01-12",
+      "venue": "Deptford Lounge",
+      "area": "Deptford",
+      "category": "Oddities",
+      "description": "Casual chess for beginners and experts, with tips from the organisers and clocks for anyone who wants a sharper game.",
+      "url": "https://www.thealbany.org.uk/events/chess-club",
+      "sourceUrl": "https://www.thealbany.org.uk/events/chess-club",
+      "price": "Free",
+      "note": "All ages. Second Tuesday of every month. End time not stated.",
+      "verifiedAt": "2027-01-01",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "17:00",
+      "recurring": true
+    },
+    {
+      "title": "Presents from the Thames Tunnel",
+      "date": "2027-01-01",
+      "venue": "Brunel Museum",
+      "area": "Rotherhithe",
+      "category": "Heritage",
+      "description": "Souvenirs sold to the first visitors to the Thames Tunnel, from cheap keepsakes to luxuries and Victorian optical toys, from Gill Howard's collection.",
+      "url": "https://thebrunelmuseum.com/events/event/presents-from-the-thames-tunnel/",
+      "sourceUrl": "https://thebrunelmuseum.com/events/event/presents-from-the-thames-tunnel/",
+      "price": "£10; £7 concessions; £2.50 for SE16 and SE8 residents; under-16s free",
+      "note": "Included with museum admission. Age guidance not stated. Reopens Friday 8 January, then Fridays to Sundays, 10.30am to 3.30pm (last entry 3pm).",
+      "verifiedAt": "2027-01-01",
+      "featured": false,
+      "family": true,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "endDate": "2027-04-26"
+    },
+    {
+      "title": "Reggae at the Rivoli",
+      "date": "2027-02-05",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "description": "DJ Keith Lawrence plays ska, rocksteady and reggae on vinyl in the listed ballroom.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/reggae-at-the-rivoli-11",
+      "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/reggae-at-the-rivoli-11",
+      "price": "From £12.10",
+      "note": "18+. ID may be required.",
+      "verifiedAt": "2027-01-01",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:30",
+      "endTime": "00:00",
+      "minAge": 18
     }
   ],
   "venues": {
@@ -2227,6 +2348,62 @@
       "category": "Jazz",
       "specialism": "pub jazz",
       "url": "https://www.designmynight.com/london/pubs/honor-oak/the-herne-tavern/jazz-night-at-the-herne-tavern"
+    },
+    {
+      "name": "The Albany",
+      "area": "Deptford",
+      "worker": "hyperlocal",
+      "category": "Music",
+      "specialism": "youth arts and performance",
+      "url": "https://www.thealbany.org.uk/events"
+    },
+    {
+      "name": "Deptford X",
+      "area": "Deptford",
+      "worker": "hyperlocal",
+      "category": "Art",
+      "specialism": "visual arts festival",
+      "url": "https://deptfordx.org"
+    },
+    {
+      "name": "Deptford Cinema community screenings",
+      "area": "Deptford",
+      "worker": "hyperlocal",
+      "category": "Film",
+      "specialism": "volunteer-run pop-up cinema",
+      "url": "https://deptfordcinema.org/new-events"
+    },
+    {
+      "name": "Crofton Park History",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "category": "Heritage",
+      "specialism": "local history",
+      "url": "https://croftonparkhistory.com/news-events"
+    },
+    {
+      "name": "Crofton Park Library",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "community library calendar",
+      "url": "https://calicolibraries.com/crofton-park/"
+    },
+    {
+      "name": "Lewisham News",
+      "area": "Lewisham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "local newsletter listings",
+      "url": "https://lewishamnews.co.uk/whats-on-lewisham-this-month/"
+    },
+    {
+      "name": "Beckenham and West Wickham Model Railway Club",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "category": "Oddities",
+      "specialism": "model railways",
+      "url": "https://www.bwwmrc.co.uk/"
     }
   ],
   "withdraw": [
@@ -2241,7 +2418,7 @@
       "reason": "its page no longer opens and the venue's calendar for 2 January no longer lists it"
     }
   ],
-  "report": "Nine new events, led by a crypt tour at St Alfege Church, the Brunels' Thames Tunnel shaft and soukous star Kanda Bongo Man at the Fox & Firkin. The Prangsta party has moved to 31 January, and Ska Vinyl Social was withdrawn after disappearing from the venue's calendar. Honor Oak, Catford and Brockley gave nothing new with a confirmed date.",
+  "report": "Six new events, led by the Horniman Nature Gallery's reopening on 5 February, free DJing workshops for ages 11 to 24 at the Albany and a display of Thames Tunnel souvenirs. Honor Oak, Catford, East Dulwich and Crystal Palace gave nothing new with a confirmed date. Crofton Park History's 2 January session was left out because the library is closed.",
   "scores": [
     {
       "title": "Bethlem History Walk: What Was Here Before?",
@@ -2759,137 +2936,203 @@
       "teens": 0,
       "why": "The party raises money to save a New Cross costume studio that has run for nearly three decades.",
       "scoredAt": "2026-12-31"
+    },
+    {
+      "title": "Nature Gallery reopening day",
+      "venue": "Horniman Museum and Gardens",
+      "originality": 3,
+      "culture": 5,
+      "rarity": 5,
+      "local": 5,
+      "teens": 4,
+      "why": "The gallery and its walrus return with over 2,300 objects, parts of it made with local schools and community groups.",
+      "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "Hear It Live! Kora with Kadialy Kouyaté",
+      "venue": "Horniman Museum and Gardens",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 3,
+      "teens": 3,
+      "why": "A kora player performs free beside the museum's own collection of instruments.",
+      "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "DJing workshops at Come As You Are",
+      "venue": "The Albany",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 3,
+      "local": 4,
+      "teens": 5,
+      "why": "Three free sessions on professional DJ equipment, open only to people aged 11 to 24.",
+      "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "Chess Club at Deptford Lounge",
+      "venue": "Deptford Lounge",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 2,
+      "local": 3,
+      "teens": 4,
+      "why": "A free, all-ages club where organisers coach beginners and clocks are out for competitive players.",
+      "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "Presents from the Thames Tunnel",
+      "venue": "Brunel Museum",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 2,
+      "local": 5,
+      "teens": 3,
+      "why": "The souvenirs and optical toys on show were sold for the 1843 tunnel opening, and are displayed at the tunnel itself.",
+      "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "Reggae at the Rivoli",
+      "venue": "The Rivoli Ballroom",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 3,
+      "local": 4,
+      "teens": 0,
+      "why": "A vinyl night of ska and rocksteady in a listed ballroom.",
+      "scoredAt": "2027-01-01"
     }
   ],
   "searches": [
     {
-      "query": "railway heritage walk Honor Oak Crystal Palace High Level line",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "Blackheath caverns Jack Cade dene hole talk",
-      "area": "Blackheath",
-      "found": 0
-    },
-    {
-      "query": "Lewisham local history society 2027 talk",
-      "area": "Lewisham",
-      "found": 0
-    },
-    {
-      "query": "Greenwich Industrial History Society talk",
-      "area": "Greenwich",
-      "found": 0
-    },
-    {
-      "query": "Severndroog Castle Eltham Palace Charlton House tour",
-      "area": "Greenwich",
-      "found": 0
-    },
-    {
-      "query": "air raid shelter wartime walk East Dulwich Camberwell Peckham",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "industrial archaeology group meeting south-east London Croydon",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Brockley conservation area architecture walk",
+      "query": "teen animation or comics workshop Brockley",
       "area": "Brockley",
       "found": 0
     },
     {
-      "query": "Catford history walk Broadway Theatre backstage tour",
+      "query": "Brockley Hilly Fields January event",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "Brockley Brewery Jack Rivoli January events",
+      "area": "Brockley",
+      "found": 1
+    },
+    {
+      "query": "coding robotics maker club teenagers Honor Oak Forest Hill library",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "SE23 church hall concert fair swap workshop Honor Oak Park",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Crofton Park Honor Oak Park community group library",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "youth theatre improv workshop ages 11-16 East Dulwich",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "East Dulwich pub quiz folk session Plough Cherry Tree",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "beginners skateboarding BMX Burgess Park Peckham East Dulwich",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Catford board games Dungeons and Dragons teenagers",
       "area": "Catford",
       "found": 0
     },
     {
-      "query": "Morden College Blackheath Society tour",
-      "area": "Blackheath",
+      "query": "Catford SE6 gig workshop comedy January",
+      "area": "Catford",
       "found": 0
     },
     {
-      "query": "St Alfege Church crypt galleries tour tickets",
-      "area": "Greenwich",
-      "found": 1
+      "query": "circus aerial trapeze taster teens",
+      "area": "Catford",
+      "found": 0
     },
     {
-      "query": "Thames foreshore mudlarking walk Greenwich Deptford Rotherhithe",
+      "query": "Friends of Crystal Palace Dinosaurs tour workshop",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Crystal Palace Subway open day",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Antenna Studios Stanley Halls Overground workshop",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "Upper Norwood Library Hub film games night talk",
+      "area": "Crystal Palace",
+      "found": 0
+    },
+    {
+      "query": "bat owl night walk Sydenham Hill Wood Beckenham Place Park",
+      "area": "Sydenham",
+      "found": 0
+    },
+    {
+      "query": "night orienteering south-east London parks",
+      "area": "Dulwich",
+      "found": 0
+    },
+    {
+      "query": "South London Warlords tabletop wargames club",
+      "area": "Dulwich",
+      "found": 0
+    },
+    {
+      "query": "model railway club open day Beckenham",
+      "area": "Beckenham",
+      "found": 0
+    },
+    {
+      "query": "free film festival community cinema Peckham Deptford",
       "area": "Deptford",
       "found": 0
     },
     {
-      "query": "Brunel Museum Thames Tunnel shaft tour",
-      "area": "Rotherhithe",
-      "found": 1
-    },
-    {
-      "query": "Crossness Engines Shirley Windmill open day",
+      "query": "Global Game Jam Greenwich Goldsmiths",
       "area": "Greenwich",
       "found": 0
     },
     {
-      "query": "Hither Green Cemetery chapel history tour",
-      "area": "Catford",
-      "found": 0
+      "query": "fossil geology nocturnal evening Horniman Museum",
+      "area": "Forest Hill",
+      "found": 2
     },
     {
-      "query": "Corbett Society Lee Manor Society ice house",
-      "area": "Catford",
-      "found": 0
+      "query": "We Are Lewisham young people free workshops",
+      "area": "Deptford",
+      "found": 2
     },
     {
-      "query": "Norwood Society talk Phoenix Community Centre",
-      "area": "Crystal Palace",
+      "query": "Brunel Museum Presents from the Thames Tunnel exhibition",
+      "area": "Rotherhithe",
       "found": 1
     },
     {
-      "query": "Mycenae House local history group programme",
-      "area": "Blackheath",
-      "found": 1
-    },
-    {
-      "query": "life drawing pub East Dulwich Honor Oak",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "bell ringing tower handbells beginners Lewisham Camberwell",
-      "area": "Camberwell",
-      "found": 0
-    },
-    {
-      "query": "Catford film club community cinema",
-      "area": "Catford",
-      "found": 0
-    },
-    {
-      "query": "volunteer-run film night Brockley Deptford",
-      "area": "Brockley",
-      "found": 0
-    },
-    {
-      "query": "Peckham Coal Line Old Waiting Room station history",
-      "area": "Peckham",
-      "found": 0
-    },
-    {
-      "query": "forest bathing Peckham Dulwich history tour",
-      "area": "Dulwich",
-      "found": 1
-    },
-    {
-      "query": "Fox and Firkin ska vinyl night",
+      "query": "Lunar New Year workshop lion dance Lewisham Peckham",
       "area": "Lewisham",
-      "found": 5
-    },
-    {
-      "query": "Honor Oak Shanty Choir folk singing",
-      "area": "Honor Oak",
       "found": 0
     }
   ]
