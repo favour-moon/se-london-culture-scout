@@ -1,6 +1,6 @@
 {
  "worker": "claude-arts",
- "researchedAt": "2026-12-31",
+ "researchedAt": "2027-01-01",
  "coverage": [
   {
    "area": "Deptford",
@@ -18,25 +18,25 @@
    "area": "Forest Hill",
    "source": "The Forest Improv Comedy",
    "outcome": "found",
-   "result": "20 January"
+   "result": "20 January, the first of its 2027 dates"
   },
   {
    "area": "Nunhead",
    "source": "The Ivy House programme",
    "outcome": "found",
-   "result": "two new listings; three earlier ones rechecked"
+   "result": "two Independent Venue Week gigs added"
   },
   {
    "area": "Catford",
    "source": "Catford Mews community listings",
    "outcome": "nothing",
-   "result": "the Castle is still not open and lists no events"
+   "result": "now The Castle Catford; still not open and lists no events"
   },
   {
    "area": "East Dulwich",
    "source": "East Dulwich Picturehouse",
    "outcome": "nothing",
-   "result": "no showtime confirmed for the 7 January Werwulf Q&A broadcast"
+   "result": "mainstream releases, children's club and a live broadcast of a certificate 15 horror film with no times shown"
   },
   {
    "area": "Camberwell",
@@ -48,13 +48,13 @@
    "area": "West Norwood",
    "source": "Portico Gallery",
    "outcome": "failed",
-   "result": "site could not be read"
+   "result": "its events page returned an error"
   },
   {
    "area": "Crofton Park",
    "source": "The Rivoli Ballroom",
    "outcome": "nothing",
-   "result": "programme already covered by the Hyperlocal Scout"
+   "result": "dance nights only, all already listed for January; reggae night on 5 February noted"
   },
   {
    "area": "Crofton Park",
@@ -72,19 +72,19 @@
    "area": "Honor Oak",
    "source": "Honor Oak Shanty Choir",
    "outcome": "nothing",
-   "result": "alternate Mondays, but no January dates published and tickets off sale"
+   "result": "alternate Mondays at St Saviour's, but no dates given and tickets marked off sale"
   },
   {
    "area": "Honor Oak",
    "source": "The Herne Tavern",
    "outcome": "nothing",
-   "result": "no dated events for January"
+   "result": "jazz listing says the event has taken place; no dates"
   },
   {
    "area": "Crofton Park",
    "source": "Crofton Park Library",
    "outcome": "nothing",
-   "result": "only a past story time could be read"
+   "result": "its ticket page says nothing is planned"
   },
   {
    "area": "Forest Hill",
@@ -121,6 +121,66 @@
    "source": "The Albany and Deptford Lounge",
    "outcome": "failed",
    "result": "what's-on page could not be read"
+  },
+  {
+   "area": "Deptford",
+   "source": "Deptford Cinema community screenings",
+   "outcome": "nothing",
+   "result": "still without a venue; no screenings listed"
+  },
+  {
+   "area": "Crofton Park",
+   "source": "Crofton Park and Honor Oak Park community groups",
+   "outcome": "nothing",
+   "result": "no single official page found; St Hilda's and St Saviour's churches list no January events"
+  },
+  {
+   "area": "Greenwich",
+   "source": "Trinity Laban performances",
+   "outcome": "found",
+   "result": "two lunchtime concerts and a dance double bill added"
+  },
+  {
+   "area": "Nunhead",
+   "source": "London Short Film Festival",
+   "outcome": "nothing",
+   "result": "London Lives at The Green on 30 January is sold out"
+  },
+  {
+   "area": "Nunhead",
+   "source": "Nunhead Community Cinema",
+   "outcome": "nothing",
+   "result": "its one January screening is sold out"
+  },
+  {
+   "area": "Sydenham",
+   "source": "Sydenham Arts Film Club",
+   "outcome": "nothing",
+   "result": "last Thursday of the month, but no 2027 film named"
+  },
+  {
+   "area": "Blackheath",
+   "source": "Blackheath Halls",
+   "outcome": "nothing",
+   "result": "Burns Night is sold out; the rest is listed or participatory courses"
+  },
+  {
+   "area": "Peckham",
+   "source": "Ormside Projects",
+   "outcome": "found",
+   "result": "one audio-visual concert"
+  },
+  {
+   "area": "Deptford",
+   "source": "Deptford Folk",
+   "outcome": "nothing",
+   "result": "last Thursday of the month, but no 2027 date posted"
+  },
+  {
+   "area": "Peckham",
+   "source": "Staffordshire St",
+   "outcome": "nothing",
+   "result": "no events listed"
   }
  ],
  "events": [
@@ -443,7 +503,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "£7",
    "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-   "verifiedAt": "2026-12-30",
+   "verifiedAt": "2026-12-31",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -462,8 +522,8 @@
    "url": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
    "sourceUrl": "https://www.shortfilms.org.uk/programme/strange-beasts-and-unwanted-visitors",
    "price": "Pay what you can",
-   "note": "The festival says pay what you can; the pub's programme says £11.50. Contains graphic violence and animal cruelty. Age guidance not stated.",
-   "verifiedAt": "2026-12-29",
+   "note": "Almost full, says the festival's ticket page on 1 January. The festival says pay what you can; the pub's programme says £11.50. Contains graphic violence and animal cruelty. Age guidance not stated.",
+   "verifiedAt": "2027-01-01",
    "hiddenGem": true,
    "featured": true,
    "family": false,
@@ -483,7 +543,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "Free",
    "note": "Listed on the venue programme; no separate event page found.",
-   "verifiedAt": "2026-12-30",
+   "verifiedAt": "2026-12-31",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -604,9 +664,9 @@
    "description": "Two conservatoire big bands in one evening, directed by Winston Rollins and Calum Gourlay.",
    "url": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
    "sourceUrl": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
-   "price": "£10 / £5",
+   "price": "£10, £5 concessions",
    "note": "Age guidance not stated.",
-   "verifiedAt": "2026-12-26",
+   "verifiedAt": "2027-01-01",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -626,7 +686,7 @@
    "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concert-carducci-string-quartet/",
    "price": "Free",
    "note": "No ticket required. Listed as a lunchtime concert but starts at 3pm. Age guidance not stated.",
-   "verifiedAt": "2026-12-25",
+   "verifiedAt": "2027-01-01",
    "hiddenGem": true,
    "featured": true,
    "family": false,
@@ -666,7 +726,7 @@
    "sourceUrl": "https://wegottickets.com/f/29069",
    "price": "£13.20 online / £14 on the door",
    "note": "18+. Doors 7pm. Cash or bank transfer only on the door.",
-   "verifiedAt": "2026-12-26",
+   "verifiedAt": "2026-12-31",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -688,7 +748,7 @@
    "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
    "price": "£7",
    "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-   "verifiedAt": "2026-12-30",
+   "verifiedAt": "2026-12-31",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -708,7 +768,7 @@
    "sourceUrl": "https://www.bellhouse.co.uk/events/2027/01/24/court-connections",
    "price": "£18.60",
    "note": "Age guidance not stated.",
-   "verifiedAt": "2026-12-29",
+   "verifiedAt": "2027-01-01",
    "hiddenGem": true,
    "featured": false,
    "family": false,
@@ -1632,7 +1692,7 @@
    "sourceUrl": "https://www.tickettailor.com/events/pitchblend/2555225",
    "price": "Workshop £8–£15; feast £38–£60; both £40–£70",
    "note": "Workshop 6.30pm to 7.30pm, feast 8pm to 10pm; book either or both. No singing experience needed. Youth tickets for ages 14 to 21; under-14s free with a responsible adult.",
-   "verifiedAt": "2026-12-29",
+   "verifiedAt": "2027-01-01",
    "featured": true,
    "family": true,
    "linkStatus": "details",
@@ -2075,12 +2135,12 @@
    "venue": "The Signal",
    "area": "Forest Hill",
    "category": "Comedy",
-   "description": "Three improv teams and a character comedian upstairs at a Forest Hill pub. An optional jam beforehand lets you have a go.",
+   "description": "Three improv teams and a character comedian invent the night from audience suggestions, in the room above the pub.",
    "url": "https://www.tickettailor.com/events/theforest/1615587",
    "sourceUrl": "https://www.tickettailor.com/events/theforest/1615587",
-   "price": "Pay what you want; jam £3.50",
-   "note": "Monthly. Jam 6.30pm, doors 7.50pm. Upstairs, not wheelchair accessible. Age guidance not stated.",
-   "verifiedAt": "2026-12-31",
+   "price": "Pay what you want",
+   "note": "Upstairs, with no step-free access. Improvisers can join a £3.50 jam at 18:30, free to watch. Age guidance not stated.",
+   "verifiedAt": "2027-01-01",
    "hiddenGem": false,
    "featured": false,
    "family": false,
@@ -2201,6 +2261,141 @@
    "foundBy": "harvest",
    "startTime": "19:00",
    "minAge": 11
+  },
+  {
+   "title": "Clay Kin: Dan Nicholls, Julian Sartorius & Lou Zon",
+   "date": "2027-01-27",
+   "venue": "Ormside Projects",
+   "area": "Peckham",
+   "category": "Music",
+   "description": "Live drums set off sampled keyboards while an artist makes the visuals on the spot, with an installation in the room.",
+   "url": "https://ra.co/events/2614817",
+   "sourceUrl": "https://ra.co/events/2614817",
+   "price": "£10–£18",
+   "note": "A warehouse venue off the Old Kent Road. Age guidance not stated.",
+   "startTime": "19:30",
+   "verifiedAt": "2027-01-01",
+   "featured": true,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "endTime": "22:30"
+  },
+  {
+   "title": "Lunchtime Concert: Baroque Chamber Collective",
+   "date": "2027-01-26",
+   "venue": "Old Royal Naval College Chapel",
+   "area": "Greenwich",
+   "category": "Music",
+   "description": "Students play Bach, Handel and Vivaldi in the Old Royal Naval College chapel, beside a new piece by Trinity Laban composer Charlie Geday.",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/",
+   "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/",
+   "price": "Free",
+   "note": "No ticket required. Age guidance not stated.",
+   "startTime": "13:05",
+   "verifiedAt": "2027-01-01",
+   "featured": false,
+   "family": true,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "Lunchtime Concert: Trinity Laban Harp Department",
+   "date": "2027-01-28",
+   "venue": "St Alfege Church",
+   "area": "Greenwich",
+   "category": "Music",
+   "description": "A whole department of harpists, in a programme chosen by Head of Harp Gabriella Dall'Olio, in Hawksmoor's church.",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/",
+   "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/",
+   "price": "Free",
+   "note": "No ticket required. Age guidance not stated.",
+   "startTime": "13:05",
+   "verifiedAt": "2027-01-01",
+   "featured": false,
+   "family": true,
+   "linkStatus": "programme",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery"
+  },
+  {
+   "title": "BA3 Contemporary Dance: Commissioned Works",
+   "date": "2027-02-04",
+   "venue": "Laban Theatre",
+   "area": "Deptford",
+   "category": "Theatre",
+   "description": "Final-year dancers perform two new commissions, by Rhys Dennis and hip-hop choreographer Poppy Tremlett.",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-commissioned-works-3/",
+   "sourceUrl": "https://www.trinitylaban.ac.uk/whats-on/ba3-contemporary-dance-commissioned-works-3/",
+   "price": "See ticket page",
+   "note": "Ages 11 and over. Friday's separate show is made for primary-school children. Price not stated on the page.",
+   "startTime": "15:30",
+   "verifiedAt": "2027-01-01",
+   "featured": false,
+   "family": true,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "minAge": 11,
+   "sessions": [
+    {
+     "date": "2027-02-04",
+     "startTime": "15:30"
+    },
+    {
+     "date": "2027-02-04",
+     "startTime": "19:30"
+    }
+   ],
+   "sessionsComplete": true
+  },
+  {
+   "title": "Tiberius b + piglet",
+   "date": "2027-01-28",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Tooting-born Tiberius b's pop, with piglet, whose latest mixtape is built from old tape recordings of the songwriter's grandfathers.",
+   "url": "https://gel.now/events/1520",
+   "sourceUrl": "https://gel.now/events/1520",
+   "price": "£12",
+   "note": "Part of Independent Venue Week. Age guidance not stated.",
+   "startTime": "19:30",
+   "verifiedAt": "2026-12-31",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "endTime": "23:00"
+  },
+  {
+   "title": "Wilshaw + Odina + Jackson Roy",
+   "date": "2027-01-27",
+   "venue": "The Ivy House",
+   "area": "Nunhead",
+   "category": "Music",
+   "description": "Wilshaw plays in the round, turning home-recorded songs into a full band set, with Catalan songwriter Odina.",
+   "url": "https://gel.now/events/1519",
+   "sourceUrl": "https://gel.now/events/1519",
+   "price": "£9",
+   "note": "Part of Independent Venue Week. Age guidance not stated.",
+   "startTime": "19:30",
+   "verifiedAt": "2026-12-31",
+   "featured": false,
+   "family": false,
+   "linkStatus": "details",
+   "origin": "editorial",
+   "imageKind": "category",
+   "foundBy": "discovery",
+   "endTime": "23:00"
   }
  ],
  "venues": {
@@ -2359,6 +2554,9 @@
   },
   "The Signal": {
    "address": "The Signal, 7 Devonshire Road, London SE23 3HE"
+  },
+  "Ormside Projects": {
+   "address": "Ormside Projects, 32 Ormside Street, London SE15 1TR"
   }
  },
  "newSources": [
@@ -2775,9 +2973,44 @@
   {
    "name": "Crofton Park Library",
    "area": "Crofton Park",
-   "category": "Heritage",
-   "specialism": "library events",
-   "url": "https://libraries.lewisham.gov.uk/events"
+   "category": "Oddities",
+   "specialism": "community library events",
+   "url": "https://www.eventbrite.co.uk/o/crofton-park-community-library-24508300545"
+  },
+  {
+   "name": "Deptford Cinema community screenings",
+   "area": "Deptford",
+   "category": "Film",
+   "specialism": "volunteer-run cinema",
+   "url": "https://deptfordcinema.org/"
+  },
+  {
+   "name": "Ormside Projects",
+   "area": "Peckham",
+   "category": "Music",
+   "specialism": "experimental and electronic music",
+   "url": "https://gel.now/venues/2"
+  },
+  {
+   "name": "Deptford Folk",
+   "area": "Deptford",
+   "category": "Music",
+   "specialism": "monthly folk night with floor spots",
+   "url": "https://deptfordfolknight.com/where-are-we/"
+  },
+  {
+   "name": "New Cross & Deptford Free Film Festival",
+   "area": "Deptford",
+   "category": "Film",
+   "specialism": "volunteer-run film festival, 23 April to 2 May 2027",
+   "url": "https://freefilmfestivals.org/filmfestival/new-cross-deptford/"
+  },
+  {
+   "name": "Trinity Laban lunchtime concerts",
+   "area": "Greenwich",
+   "category": "Music",
+   "specialism": "free student concerts",
+   "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/"
   }
  ],
  "withdraw": [
@@ -2792,7 +3025,7 @@
    "reason": "no 26 December show on the venue's own programme, which resumes on 31 December"
   }
  ],
- "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park.",
+ "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park. Seven new events from music and performance, led by a one-off concert near the Old Kent Road where drums, samples and visuals are all made live. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park, and Nunhead's free short-film night is already sold out.",
  "scores": [
   {
    "title": "Anselm Kiefer: the power of materials",
@@ -3249,12 +3482,12 @@
    "title": "The Forest Improv Comedy",
    "venue": "The Signal",
    "originality": 2,
-   "culture": 2,
+   "culture": 3,
    "rarity": 2,
    "local": 4,
-   "teens": 1,
-   "why": "Three improv teams above a local pub, with a jam anyone can join first.",
-   "scoredAt": "2026-12-31"
+   "teens": 3,
+   "why": "Monthly improv above a pub, with a jam that anyone can watch beforehand.",
+   "scoredAt": "2027-01-01"
   },
   {
    "title": "Scummy Mummies: On The Edge (work in progress)",
@@ -3305,22 +3538,88 @@
    "venue": "South London Theatre",
    "originality": 2,
    "culture": 3,
-   "rarity": 3,
+   "rarity": 4,
    "local": 4,
-   "teens": 4,
-   "why": "A local company plays a comedy about theatre-making inside a Victorian fire station.",
-   "scoredAt": "2026-12-31"
+   "teens": 3,
+   "why": "The play is staged in a Victorian fire station.",
+   "scoredAt": "2027-01-01"
   },
   {
    "title": "Jazz Ensembles Double Bill: Trinity Laban Big Band & Duke Ellington Band",
    "venue": "Blackheath Halls",
+   "originality": 2,
+   "culture": 4,
+   "rarity": 4,
+   "local": 4,
+   "teens": 3,
+   "why": "Two conservatoire big bands share one bill, led by Winston Rollins and Calum Gourlay.",
+   "scoredAt": "2027-01-01"
+  },
+  {
+   "title": "Clay Kin: Dan Nicholls, Julian Sartorius & Lou Zon",
+   "venue": "Ormside Projects",
+   "originality": 4,
+   "culture": 4,
+   "rarity": 5,
+   "local": 3,
+   "teens": 3,
+   "scoredAt": "2027-01-01",
+   "why": "Acoustic drums, keyboard-triggered samples and visuals are all made in real time, with an installation by a Goldsmiths visual anthropologist."
+  },
+  {
+   "title": "Lunchtime Concert: Baroque Chamber Collective",
+   "venue": "Old Royal Naval College Chapel",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 5,
+   "local": 4,
+   "teens": 2,
+   "scoredAt": "2027-01-01",
+   "why": "Bach, Handel and Vivaldi share the programme with a new work by a Trinity Laban composer."
+  },
+  {
+   "title": "Lunchtime Concert: Trinity Laban Harp Department",
+   "venue": "St Alfege Church",
    "originality": 3,
    "culture": 4,
    "rarity": 4,
    "local": 3,
+   "teens": 2,
+   "scoredAt": "2027-01-01",
+   "why": "A concert for harps alone, chosen by the conservatoire's Head of Harp."
+  },
+  {
+   "title": "BA3 Contemporary Dance: Commissioned Works",
+   "venue": "Laban Theatre",
+   "originality": 3,
+   "culture": 4,
+   "rarity": 4,
+   "local": 4,
+   "teens": 4,
+   "scoredAt": "2027-01-01",
+   "why": "Final-year dancers perform new commissions by a hip-hop choreographer and a movement director."
+  },
+  {
+   "title": "Tiberius b + piglet",
+   "venue": "The Ivy House",
+   "originality": 3,
+   "culture": 3,
+   "rarity": 4,
+   "local": 2,
    "teens": 3,
-   "why": "Two student big bands, one devoted to Ellington, share a single evening.",
-   "scoredAt": "2026-12-31"
+   "scoredAt": "2027-01-01",
+   "why": "piglet's mixtape is one continuous piece built from archive tapes of the songwriter's grandfathers."
+  },
+  {
+   "title": "Wilshaw + Odina + Jackson Roy",
+   "venue": "The Ivy House",
+   "originality": 2,
+   "culture": 3,
+   "rarity": 4,
+   "local": 2,
+   "teens": 2,
+   "scoredAt": "2027-01-01",
+   "why": "The headliner performs in the round."
   }
  ],
  "searches": [
@@ -3402,6 +3701,116 @@
   {
    "query": "pub comedy cabaret Crofton Park Honor Oak Catford",
    "area": "Crofton Park",
+   "found": 0
+  },
+  {
+   "query": "live piano silent film Honor Oak Forest Hill Crofton Park church",
+   "area": "Honor Oak",
+   "found": 0
+  },
+  {
+   "query": "free improvisation concert series Brockley Lewisham",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "shape-note Sacred Harp singing south-east London",
+   "area": "Lewisham",
+   "found": 0
+  },
+  {
+   "query": "baroque viol harpsichord church Brockley Camberwell Dulwich",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "deep listening sound art Catford",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "short film night film-makers East Dulwich Peckham",
+   "area": "East Dulwich",
+   "found": 0
+  },
+  {
+   "query": "London Short Film Festival 2027 south-east London venues",
+   "area": "Nunhead",
+   "found": 0
+  },
+  {
+   "query": "folk harmony singing workshop Honor Oak Crofton Park",
+   "area": "Crofton Park",
+   "found": 0
+  },
+  {
+   "query": "gamelan kora oud concert Peckham Deptford New Cross",
+   "area": "Peckham",
+   "found": 0
+  },
+  {
+   "query": "16mm experimental film artist-run cinema Deptford Peckham",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "modular synth jam electronic music workshop Lewisham Catford",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "St Hilda's St Mary Magdalen St Peter's Brockley church concert",
+   "area": "Brockley",
+   "found": 0
+  },
+  {
+   "query": "experimental music night Peckham Ormside Matchstick Piehouse",
+   "area": "Peckham",
+   "found": 1
+  },
+  {
+   "query": "klezmer Balkan flamenco fado Nunhead Camberwell Peckham",
+   "area": "Nunhead",
+   "found": 0
+  },
+  {
+   "query": "organ recital West Dulwich South Dulwich churches",
+   "area": "Dulwich",
+   "found": 0
+  },
+  {
+   "query": "Goldsmiths electronic music studios concert",
+   "area": "Lewisham",
+   "found": 0
+  },
+  {
+   "query": "Trinity Laban free lunchtime concert chapel St Alfege",
+   "area": "Greenwich",
+   "found": 3
+  },
+  {
+   "query": "Sister Midnight Catford venue gig",
+   "area": "Catford",
+   "found": 0
+  },
+  {
+   "query": "Pyrotechnists Arms Nunhead live music",
+   "area": "Nunhead",
+   "found": 0
+  },
+  {
+   "query": "Brockley Social Club film or music night",
+   "area": "Brockley",
+   "found": 2
+  },
+  {
+   "query": "Deptford Folk night Endeavour",
+   "area": "Deptford",
+   "found": 0
+  },
+  {
+   "query": "East Dulwich Tavern first Wednesday jazz",
+   "area": "East Dulwich",
    "found": 0
   }
  ]

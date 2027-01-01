@@ -3,7 +3,7 @@
   "windowEnd": "2027-01-21",
   "catalogueCount": 120,
   "newCount": 7,
-  "filteredInputRecords": 63,
+  "filteredInputRecords": 67,
   "top20Count": 20,
   "top20HiddenGems": 14,
   "qualityTargetMet": true,
@@ -19,7 +19,7 @@
     "biggestVenueShare": 0.07,
     "categories": 8,
     "foundByDiscovery": 0.79,
-    "newSourcesThisWeek": 57,
+    "newSourcesThisWeek": 61,
     "possibleDuplicates": 0,
     "notScored": [
       "Roller Disco"
@@ -72,7 +72,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2026-12-31",
+      "lastRun": "2027-01-01",
       "by": "claude",
       "overdue": false
     },
@@ -478,7 +478,7 @@
       "name": "Crofton Park Library",
       "area": "Crofton Park",
       "worker": "hyperlocal",
-      "url": "https://libraries.lewisham.gov.uk/events",
+      "url": "https://www.eventbrite.co.uk/o/crofton-park-community-library-24508300545",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -793,7 +793,7 @@
       "name": "Deptford Cinema community screenings",
       "area": "Deptford",
       "worker": "performance",
-      "url": "https://deptfordcinema.org/new-events",
+      "url": "https://deptfordcinema.org/",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1429,6 +1429,42 @@
       "status": "manual research"
     },
     {
+      "name": "Ormside Projects",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://gel.now/venues/2",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Deptford Folk",
+      "area": "Deptford",
+      "worker": "claude",
+      "url": "https://deptfordfolknight.com/where-are-we/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "New Cross & Deptford Free Film Festival",
+      "area": "Deptford",
+      "worker": "claude",
+      "url": "https://freefilmfestivals.org/filmfestival/new-cross-deptford/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Trinity Laban lunchtime concerts",
+      "area": "Greenwich",
+      "worker": "claude",
+      "url": "https://www.trinitylaban.ac.uk/whats-on/lunchtime-concerts/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1801,9 +1837,9 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2026-12-31",
-      "count": 73,
-      "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park.",
+      "researchedAt": "2027-01-01",
+      "count": 79,
+      "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park. Seven new events from music and performance, led by a one-off concert near the Old Kent Road where drums, samples and visuals are all made live. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park, and Nunhead's free short-film night is already sold out.",
       "coverage": [
         {
           "area": "Deptford",
@@ -1821,25 +1857,25 @@
           "area": "Forest Hill",
           "source": "The Forest Improv Comedy",
           "outcome": "found",
-          "result": "20 January"
+          "result": "20 January, the first of its 2027 dates"
         },
         {
           "area": "Nunhead",
           "source": "The Ivy House programme",
           "outcome": "found",
-          "result": "two new listings; three earlier ones rechecked"
+          "result": "two Independent Venue Week gigs added"
         },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "the Castle is still not open and lists no events"
+          "result": "now The Castle Catford; still not open and lists no events"
         },
         {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "no showtime confirmed for the 7 January Werwulf Q&A broadcast"
+          "result": "mainstream releases, children's club and a live broadcast of a certificate 15 horror film with no times shown"
         },
         {
           "area": "Camberwell",
@@ -1851,13 +1887,13 @@
           "area": "West Norwood",
           "source": "Portico Gallery",
           "outcome": "failed",
-          "result": "site could not be read"
+          "result": "its events page returned an error"
         },
         {
           "area": "Crofton Park",
           "source": "The Rivoli Ballroom",
           "outcome": "nothing",
-          "result": "programme already covered by the Hyperlocal Scout"
+          "result": "dance nights only, all already listed for January; reggae night on 5 February noted"
         },
         {
           "area": "Crofton Park",
@@ -1875,19 +1911,19 @@
           "area": "Honor Oak",
           "source": "Honor Oak Shanty Choir",
           "outcome": "nothing",
-          "result": "alternate Mondays, but no January dates published and tickets off sale"
+          "result": "alternate Mondays at St Saviour's, but no dates given and tickets marked off sale"
         },
         {
           "area": "Honor Oak",
           "source": "The Herne Tavern",
           "outcome": "nothing",
-          "result": "no dated events for January"
+          "result": "jazz listing says the event has taken place; no dates"
         },
         {
           "area": "Crofton Park",
           "source": "Crofton Park Library",
           "outcome": "nothing",
-          "result": "only a past story time could be read"
+          "result": "its ticket page says nothing is planned"
         },
         {
           "area": "Forest Hill",
@@ -1924,6 +1960,66 @@
           "source": "The Albany and Deptford Lounge",
           "outcome": "failed",
           "result": "what's-on page could not be read"
+        },
+        {
+          "area": "Deptford",
+          "source": "Deptford Cinema community screenings",
+          "outcome": "nothing",
+          "result": "still without a venue; no screenings listed"
+        },
+        {
+          "area": "Crofton Park",
+          "source": "Crofton Park and Honor Oak Park community groups",
+          "outcome": "nothing",
+          "result": "no single official page found; St Hilda's and St Saviour's churches list no January events"
+        },
+        {
+          "area": "Greenwich",
+          "source": "Trinity Laban performances",
+          "outcome": "found",
+          "result": "two lunchtime concerts and a dance double bill added"
+        },
+        {
+          "area": "Nunhead",
+          "source": "London Short Film Festival",
+          "outcome": "nothing",
+          "result": "London Lives at The Green on 30 January is sold out"
+        },
+        {
+          "area": "Nunhead",
+          "source": "Nunhead Community Cinema",
+          "outcome": "nothing",
+          "result": "its one January screening is sold out"
+        },
+        {
+          "area": "Sydenham",
+          "source": "Sydenham Arts Film Club",
+          "outcome": "nothing",
+          "result": "last Thursday of the month, but no 2027 film named"
+        },
+        {
+          "area": "Blackheath",
+          "source": "Blackheath Halls",
+          "outcome": "nothing",
+          "result": "Burns Night is sold out; the rest is listed or participatory courses"
+        },
+        {
+          "area": "Peckham",
+          "source": "Ormside Projects",
+          "outcome": "found",
+          "result": "one audio-visual concert"
+        },
+        {
+          "area": "Deptford",
+          "source": "Deptford Folk",
+          "outcome": "nothing",
+          "result": "last Thursday of the month, but no 2027 date posted"
+        },
+        {
+          "area": "Peckham",
+          "source": "Staffordshire St",
+          "outcome": "nothing",
+          "result": "no events listed"
         }
       ]
     },

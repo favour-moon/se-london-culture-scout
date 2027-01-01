@@ -416,7 +416,7 @@
     "scout-cf85b788aca40aa2": {
       "source": "The Ivy House",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "distinctive": true,
       "foundBy": null
     },
@@ -878,7 +878,7 @@
     "scout-6fd2718bdf2f0704": {
       "source": null,
       "firstSeen": "2026-12-29",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "distinctive": true,
       "foundBy": "discovery"
     },
@@ -1004,7 +1004,7 @@
     "scout-d63a576672059530": {
       "source": "Blackheath Halls",
       "firstSeen": "2026-12-31",
-      "checked": "2026-12-26",
+      "checked": "2027-01-01",
       "distinctive": false,
       "foundBy": null
     },
@@ -1053,7 +1053,7 @@
     "scout-8455c1783927be59": {
       "source": "The Signal",
       "firstSeen": "2026-12-31",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "distinctive": false,
       "foundBy": "harvest"
     },
@@ -1190,8 +1190,8 @@
       "area": "Blackheath",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -1307,7 +1307,7 @@
       "area": "West Norwood",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 4,
@@ -1320,7 +1320,7 @@
       "area": "Crofton Park",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 4,
@@ -1451,7 +1451,7 @@
       "specialism": "Music",
       "firstSeen": null,
       "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-31",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -1463,7 +1463,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -1658,7 +1658,7 @@
       "area": "Crofton Park",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-30",
       "lastFailed": null,
       "verified": 1,
@@ -2100,8 +2100,8 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2557,7 +2557,7 @@
       "firstSeen": null,
       "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-30",
-      "lastFailed": "2026-12-31",
+      "lastFailed": "2027-01-01",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2581,8 +2581,8 @@
       "area": "Nunhead",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2620,8 +2620,8 @@
       "area": "Peckham",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2646,9 +2646,9 @@
       "area": "Deptford",
       "specialism": "Theatre",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-28",
-      "lastFailed": "2026-12-31",
+      "lastFailed": "2027-01-01",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -2659,8 +2659,8 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-26",
-      "lastSuccess": null,
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2672,7 +2672,7 @@
       "area": "Greenwich",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2698,7 +2698,7 @@
       "area": "Nunhead",
       "specialism": "Film",
       "firstSeen": null,
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 0,
@@ -2711,7 +2711,7 @@
       "area": "Beckenham",
       "specialism": "Comedy",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-27",
       "lastFailed": null,
       "verified": 0,
@@ -2815,8 +2815,8 @@
       "area": "Forest Hill",
       "specialism": "improvised comedy",
       "firstSeen": "2026-12-28",
-      "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2828,7 +2828,7 @@
       "area": "Brockley",
       "specialism": "stand-up in a brewery taproom",
       "firstSeen": "2026-12-28",
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2841,7 +2841,7 @@
       "area": "Sydenham",
       "specialism": "community cinema",
       "firstSeen": "2026-12-28",
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2893,7 +2893,7 @@
       "area": "Peckham",
       "specialism": "artist film club",
       "firstSeen": "2026-12-29",
-      "lastSearched": "2026-12-29",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2906,7 +2906,7 @@
       "area": "Nunhead",
       "specialism": "community cinema",
       "firstSeen": "2026-12-29",
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3010,9 +3010,9 @@
       "area": "Forest Hill",
       "specialism": "professional comedians trying new material",
       "firstSeen": "2026-12-31",
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
-      "lastFailed": "2026-12-31",
+      "lastFailed": "2027-01-01",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -3023,7 +3023,59 @@
       "area": "Honor Oak",
       "specialism": "drop-in sea shanties",
       "firstSeen": "2026-12-31",
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Ormside Projects": {
+      "area": "Peckham",
+      "specialism": "experimental and electronic music",
+      "firstSeen": "2027-01-01",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Deptford Folk": {
+      "area": "Deptford",
+      "specialism": "monthly folk night with floor spots",
+      "firstSeen": "2027-01-01",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "New Cross & Deptford Free Film Festival": {
+      "area": "Deptford",
+      "specialism": "volunteer-run film festival, 23 April to 2 May 2027",
+      "firstSeen": "2027-01-01",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Trinity Laban lunchtime concerts": {
+      "area": "Greenwich",
+      "specialism": "free student concerts",
+      "firstSeen": "2027-01-01",
+      "lastSearched": null,
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3439,7 +3491,7 @@
       "area": "Honor Oak",
       "specialism": "pub jazz",
       "firstSeen": "2026-12-31",
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -4908,97 +4960,97 @@
     "scratch night new writing catford lewisham": {
       "query": "scratch night new writing Catford Lewisham",
       "area": "Catford",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "comedy work in progress preview pub honor oak crofton park brockley": {
       "query": "comedy work in progress preview pub Honor Oak Crofton Park Brockley",
       "area": "Honor Oak",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "puppetry object theatre east dulwich peckham": {
       "query": "puppetry object theatre East Dulwich Peckham",
       "area": "East Dulwich",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "live podcast or improvised show brockley new cross deptford": {
       "query": "live podcast or improvised show Brockley New Cross Deptford",
       "area": "Brockley",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "honor oak shanty choir wassail": {
       "query": "Honor Oak Shanty Choir wassail",
       "area": "Honor Oak",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "adult storytelling folk tales forest hill sydenham east dulwich": {
       "query": "adult storytelling folk tales Forest Hill Sydenham East Dulwich",
       "area": "Forest Hill",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "clown cabaret alternative performance peckham camberwell deptford": {
       "query": "clown cabaret alternative performance Peckham Camberwell Deptford",
       "area": "Deptford",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "piehouse co op deptford events": {
       "query": "Piehouse Co-op Deptford events",
       "area": "Deptford",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 4
     },
     "drag burlesque variety cabaret lewisham forest hill crystal palace": {
       "query": "drag burlesque variety cabaret Lewisham Forest Hill Crystal Palace",
       "area": "Forest Hill",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "amateur drama play reading brockley ladywell telegraph hill": {
       "query": "amateur drama play reading Brockley Ladywell Telegraph Hill",
       "area": "Brockley",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "good ship comedy honor oak west norwood herne hill": {
       "query": "Good Ship Comedy Honor Oak West Norwood Herne Hill",
       "area": "Honor Oak",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "community cinema screening brockley new cross hither green": {
       "query": "community cinema screening Brockley New Cross Hither Green",
       "area": "Brockley",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "silent film live score short film night peckham camberwell deptford": {
       "query": "silent film live score short film night Peckham Camberwell Deptford",
       "area": "Peckham",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "live art performance night artist run peckham new cross": {
       "query": "live art performance night artist-run Peckham New Cross",
       "area": "Peckham",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "improv or clown workshop beginners honor oak brockley catford": {
       "query": "improv or clown workshop beginners Honor Oak Brockley Catford",
       "area": "Catford",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "pub comedy cabaret crofton park honor oak catford": {
       "query": "pub comedy cabaret Crofton Park Honor Oak Catford",
       "area": "Crofton Park",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "found": 0
     },
     "teen animation or comics workshop brockley": {
@@ -5156,12 +5208,144 @@
       "area": "Lewisham",
       "last": "2027-01-01",
       "found": 0
+    },
+    "live piano silent film honor oak forest hill crofton park church": {
+      "query": "live piano silent film Honor Oak Forest Hill Crofton Park church",
+      "area": "Honor Oak",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "free improvisation concert series brockley lewisham": {
+      "query": "free improvisation concert series Brockley Lewisham",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "shape note sacred harp singing south east london": {
+      "query": "shape-note Sacred Harp singing south-east London",
+      "area": "Lewisham",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "baroque viol harpsichord church brockley camberwell dulwich": {
+      "query": "baroque viol harpsichord church Brockley Camberwell Dulwich",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "deep listening sound art catford": {
+      "query": "deep listening sound art Catford",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "short film night film makers east dulwich peckham": {
+      "query": "short film night film-makers East Dulwich Peckham",
+      "area": "East Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "london short film festival 2027 south east london venues": {
+      "query": "London Short Film Festival 2027 south-east London venues",
+      "area": "Nunhead",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "folk harmony singing workshop honor oak crofton park": {
+      "query": "folk harmony singing workshop Honor Oak Crofton Park",
+      "area": "Crofton Park",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "gamelan kora oud concert peckham deptford new cross": {
+      "query": "gamelan kora oud concert Peckham Deptford New Cross",
+      "area": "Peckham",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "16mm experimental film artist run cinema deptford peckham": {
+      "query": "16mm experimental film artist-run cinema Deptford Peckham",
+      "area": "Deptford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "modular synth jam electronic music workshop lewisham catford": {
+      "query": "modular synth jam electronic music workshop Lewisham Catford",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "st hilda s st mary magdalen st peter s brockley church concert": {
+      "query": "St Hilda's St Mary Magdalen St Peter's Brockley church concert",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "experimental music night peckham ormside matchstick piehouse": {
+      "query": "experimental music night Peckham Ormside Matchstick Piehouse",
+      "area": "Peckham",
+      "last": "2027-01-01",
+      "found": 1
+    },
+    "klezmer balkan flamenco fado nunhead camberwell peckham": {
+      "query": "klezmer Balkan flamenco fado Nunhead Camberwell Peckham",
+      "area": "Nunhead",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "organ recital west dulwich south dulwich churches": {
+      "query": "organ recital West Dulwich South Dulwich churches",
+      "area": "Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "goldsmiths electronic music studios concert": {
+      "query": "Goldsmiths electronic music studios concert",
+      "area": "Lewisham",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "trinity laban free lunchtime concert chapel st alfege": {
+      "query": "Trinity Laban free lunchtime concert chapel St Alfege",
+      "area": "Greenwich",
+      "last": "2027-01-01",
+      "found": 3
+    },
+    "sister midnight catford venue gig": {
+      "query": "Sister Midnight Catford venue gig",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "pyrotechnists arms nunhead live music": {
+      "query": "Pyrotechnists Arms Nunhead live music",
+      "area": "Nunhead",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "brockley social club film or music night": {
+      "query": "Brockley Social Club film or music night",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 2
+    },
+    "deptford folk night endeavour": {
+      "query": "Deptford Folk night Endeavour",
+      "area": "Deptford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "east dulwich tavern first wednesday jazz": {
+      "query": "East Dulwich Tavern first Wednesday jazz",
+      "area": "East Dulwich",
+      "last": "2027-01-01",
+      "found": 0
     }
   },
   "areas": {
     "Honor Oak": "2027-01-01",
     "Catford": "2027-01-01",
-    "Peckham": "2026-12-31",
+    "Peckham": "2027-01-01",
     "East Dulwich": "2027-01-01",
     "Beckenham": "2027-01-01",
     "Deptford": "2027-01-01",
@@ -5171,8 +5355,8 @@
     "West Norwood": "2026-12-28",
     "Forest Hill": "2027-01-01",
     "Brockley": "2027-01-01",
-    "Crofton Park": "2026-12-31",
-    "Nunhead": "2026-12-29",
+    "Crofton Park": "2027-01-01",
+    "Nunhead": "2027-01-01",
     "Camberwell": "2026-12-31",
     "Sydenham": "2027-01-01",
     "Greenwich": "2027-01-01",
@@ -5405,7 +5589,7 @@
       "biggestVenueShare": 0.07,
       "categories": 8,
       "foundByDiscovery": 0.79,
-      "newSourcesThisWeek": 57,
+      "newSourcesThisWeek": 61,
       "possibleDuplicates": 0,
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,

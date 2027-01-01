@@ -835,6 +835,9 @@
         "teens": 3,
         "why": "The souvenirs and optical toys on show were sold for the 1843 tunnel opening, and are displayed at the tunnel itself."
       },
+      "editorRank": 16,
+      "addedAt": "2027-01-01",
+      "newThisEdition": true,
       "ownHours": {},
       "openDays": [
         0,
@@ -845,10 +848,7 @@
         "2027-01-01",
         "2027-01-02",
         "2027-01-03"
-      ],
-      "editorRank": 16,
-      "addedAt": "2027-01-01",
-      "newThisEdition": true
+      ]
     },
     {
       "title": "Winter Wild Flower Hunt",
@@ -3055,7 +3055,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "17:00",
       "recurring": true,
       "id": "scout-1747e496e0f146e6",
       "hiddenGem": false,
@@ -3069,7 +3068,14 @@
       },
       "editorRank": null,
       "addedAt": "2027-01-01",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "startTime": "17:00"
+        }
+      ],
+      "endDate": "2027-01-12"
     },
     {
       "title": "Dead End",
@@ -3133,7 +3139,7 @@
       "sourceUrl": "https://www.tickettailor.com/events/pitchblend/2555225",
       "price": "Workshop £8–£15; feast £38–£60; both £40–£70",
       "note": "Workshop 6.30pm to 7.30pm, feast 8pm to 10pm; book either or both. No singing experience needed. Youth tickets for ages 14 to 21; under-14s free with a responsible adult.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2027-01-01",
       "featured": true,
       "family": true,
       "linkStatus": "details",
@@ -3173,7 +3179,7 @@
       "sourceUrl": "https://www.ivyhousenunhead.com/whats-on",
       "price": "£7",
       "note": "Listed on the venue programme; no separate event page found. Age guidance not stated.",
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "hiddenGem": true,
       "featured": false,
       "family": false,
@@ -3874,7 +3880,6 @@
       "origin": "editorial",
       "imageKind": "category",
       "foundBy": "discovery",
-      "startTime": "15:30",
       "id": "scout-4488d1772f1fbfa6",
       "hiddenGem": false,
       "editorial": {
@@ -3887,7 +3892,14 @@
       },
       "editorRank": null,
       "addedAt": "2027-01-01",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "startTime": "15:30"
+        }
+      ],
+      "endDate": "2027-01-14"
     },
     {
       "title": "Hokusai and the Art of Transformation",
@@ -5168,9 +5180,9 @@
       "description": "Two conservatoire big bands in one evening, directed by Winston Rollins and Calum Gourlay.",
       "url": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
       "sourceUrl": "https://www.blackheathhalls.com/whats-on/trinity-laban-jazz-ensembles-double-bill/",
-      "price": "£10 / £5",
+      "price": "£10, £5 concessions",
       "note": "Age guidance not stated.",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2027-01-01",
       "hiddenGem": false,
       "featured": false,
       "family": false,
@@ -5189,12 +5201,12 @@
       ],
       "endDate": "2027-01-20",
       "editorial": {
-        "originality": 3,
+        "originality": 2,
         "culture": 4,
         "rarity": 4,
-        "local": 3,
+        "local": 4,
         "teens": 3,
-        "why": "Two student big bands, one devoted to Ellington, share a single evening."
+        "why": "Two conservatoire big bands share one bill, led by Winston Rollins and Calum Gourlay."
       }
     },
     {
@@ -5243,10 +5255,10 @@
       "editorial": {
         "originality": 2,
         "culture": 3,
-        "rarity": 3,
+        "rarity": 4,
         "local": 4,
-        "teens": 4,
-        "why": "A local company plays a comedy about theatre-making inside a Victorian fire station."
+        "teens": 3,
+        "why": "The play is staged in a Victorian fire station."
       }
     },
     {
@@ -5255,12 +5267,12 @@
       "venue": "The Signal",
       "area": "Forest Hill",
       "category": "Comedy",
-      "description": "Three improv teams and a character comedian upstairs at a Forest Hill pub. An optional jam beforehand lets you have a go.",
+      "description": "Three improv teams and a character comedian invent the night from audience suggestions, in the room above the pub.",
       "url": "https://www.tickettailor.com/events/theforest/1615587",
       "sourceUrl": "https://www.tickettailor.com/events/theforest/1615587",
-      "price": "Pay what you want; jam £3.50",
-      "note": "Monthly. Jam 6.30pm, doors 7.50pm. Upstairs, not wheelchair accessible. Age guidance not stated.",
-      "verifiedAt": "2026-12-31",
+      "price": "Pay what you want",
+      "note": "Upstairs, with no step-free access. Improvisers can join a £3.50 jam at 18:30, free to watch. Age guidance not stated.",
+      "verifiedAt": "2027-01-01",
       "hiddenGem": false,
       "featured": false,
       "family": false,
@@ -5272,11 +5284,11 @@
       "id": "scout-8455c1783927be59",
       "editorial": {
         "originality": 2,
-        "culture": 2,
+        "culture": 3,
         "rarity": 2,
         "local": 4,
-        "teens": 1,
-        "why": "Three improv teams above a local pub, with a jam anyone can join first."
+        "teens": 3,
+        "why": "Monthly improv above a pub, with a jam that anyone can watch beforehand."
       },
       "editorRank": null,
       "addedAt": "2026-12-31",
@@ -5300,8 +5312,6 @@
       "description": "A ceramicist explains how Korean fairy tales, folk beliefs and superstitions become vividly coloured pots and sculptures, in a working pottery studio.",
       "note": "No booking needed. The talk lasts 30 to 60 minutes, then questions. In Copeland Park. Age guidance not stated.",
       "date": "2027-01-21",
-      "startTime": "18:30",
-      "endTime": "20:00",
       "foundBy": "harvest",
       "sourceUrl": "https://www.copelandpark.com/events/41333/jihyun-kim-the-kiln-rooms/",
       "verifiedAt": "2026-12-30",
@@ -5322,7 +5332,15 @@
       },
       "editorRank": 9,
       "addedAt": "2027-01-01",
-      "newThisEdition": true
+      "newThisEdition": true,
+      "sessions": [
+        {
+          "date": "2027-01-21",
+          "startTime": "18:30",
+          "endTime": "20:00"
+        }
+      ],
+      "endDate": "2027-01-21"
     },
     {
       "title": "Pace and Degrees of Differentiation",
@@ -6246,5 +6264,5 @@
     "scout-0ff98b6bbac92eed"
   ],
   "updatedAt": "2027-01-01",
-  "compiledAt": "2027-01-01T07:43:40.257819+00:00"
+  "compiledAt": "2027-01-01T08:40:01.693115+00:00"
 }
