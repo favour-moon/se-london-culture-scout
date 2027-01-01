@@ -1056,6 +1056,55 @@
       "checked": "2026-12-31",
       "distinctive": false,
       "foundBy": "harvest"
+    },
+    "scout-0175111457694092": {
+      "source": "Brunel Museum",
+      "firstSeen": "2027-01-01",
+      "checked": "2027-01-01",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-1747e496e0f146e6": {
+      "source": "Deptford Lounge",
+      "firstSeen": "2027-01-01",
+      "checked": "2027-01-01",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-4488d1772f1fbfa6": {
+      "source": "Horniman Museum and Gardens",
+      "firstSeen": "2027-01-01",
+      "checked": "2026-12-09",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-6801c9bd71e8282f": {
+      "source": "The Kiln Rooms",
+      "firstSeen": "2027-01-01",
+      "checked": "2026-12-30",
+      "distinctive": true,
+      "foundBy": "harvest"
+    },
+    "scout-9c79d9ddce9e7337": {
+      "source": "APT Gallery",
+      "firstSeen": "2027-01-01",
+      "checked": "2026-12-27",
+      "distinctive": false,
+      "foundBy": "harvest"
+    },
+    "scout-89d3140e36b7cf84": {
+      "source": "Deptford Lounge",
+      "firstSeen": "2027-01-01",
+      "checked": "2026-12-26",
+      "distinctive": false,
+      "foundBy": null
+    },
+    "scout-cfc54c203d93095f": {
+      "source": null,
+      "firstSeen": "2027-01-01",
+      "checked": "2026-12-31",
+      "distinctive": false,
+      "foundBy": "discovery"
     }
   },
   "sources": {
@@ -1076,10 +1125,10 @@
       "area": "Forest Hill",
       "specialism": "Heritage",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
-      "verified": 2,
+      "verified": 3,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 1,
@@ -1453,7 +1502,7 @@
       "area": "Catford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1492,7 +1541,7 @@
       "area": "Sydenham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-25",
       "lastFailed": null,
       "verified": 3,
@@ -1622,7 +1671,7 @@
       "area": "Crofton Park",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1635,8 +1684,8 @@
       "area": "Crofton Park",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 4,
       "distinctive": 0,
@@ -1804,7 +1853,7 @@
       "area": "East Dulwich",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1908,7 +1957,7 @@
       "area": "Camberwell",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-29",
       "lastFailed": null,
       "verified": 2,
@@ -1973,8 +2022,8 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 1,
       "distinctive": 0,
@@ -1987,9 +2036,9 @@
       "specialism": "Oddities",
       "firstSeen": null,
       "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
-      "verified": 1,
+      "verified": 3,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1999,7 +2048,7 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-16",
       "lastFailed": null,
       "verified": 1,
@@ -2015,7 +2064,7 @@
       "lastSearched": "2026-12-28",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
-      "verified": 0,
+      "verified": 1,
       "distinctive": 0,
       "machineReadable": false,
       "auditCatches": 0,
@@ -2038,7 +2087,7 @@
       "area": "Deptford",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2064,7 +2113,7 @@
       "area": "Deptford",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -2506,7 +2555,7 @@
       "area": "West Norwood",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-31",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-30",
       "lastFailed": "2026-12-31",
       "verified": 0,
@@ -2910,10 +2959,10 @@
       "specialism": "ceramics talks and workshops",
       "firstSeen": "2026-12-30",
       "lastSearched": null,
-      "lastSuccess": null,
+      "lastSuccess": "2026-12-30",
       "lastFailed": null,
-      "verified": 0,
-      "distinctive": 0,
+      "verified": 1,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2987,7 +3036,7 @@
       "area": "Dulwich",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2027-01-01",
       "lastSuccess": "2026-12-26",
       "lastFailed": null,
       "verified": 1,
@@ -3286,7 +3335,7 @@
       "area": "West Norwood",
       "specialism": "community",
       "firstSeen": "2026-12-30",
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3312,11 +3361,11 @@
       "area": "Rotherhithe",
       "specialism": "industrial heritage",
       "firstSeen": "2026-12-31",
-      "lastSearched": null,
-      "lastSuccess": "2026-12-31",
+      "lastSearched": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
-      "verified": 1,
-      "distinctive": 1,
+      "verified": 2,
+      "distinctive": 2,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -3377,7 +3426,7 @@
       "area": "Lewisham",
       "specialism": "underground spaces",
       "firstSeen": "2026-12-31",
-      "lastSearched": null,
+      "lastSearched": "2027-01-01",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3391,6 +3440,32 @@
       "specialism": "pub jazz",
       "firstSeen": "2026-12-31",
       "lastSearched": "2026-12-31",
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Crofton Park History": {
+      "area": "Crofton Park",
+      "specialism": "local history",
+      "firstSeen": "2027-01-01",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Beckenham and West Wickham Model Railway Club": {
+      "area": "Beckenham",
+      "specialism": "model railways",
+      "firstSeen": "2027-01-01",
+      "lastSearched": null,
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -4925,27 +5000,183 @@
       "area": "Crofton Park",
       "last": "2026-12-31",
       "found": 0
+    },
+    "teen animation or comics workshop brockley": {
+      "query": "teen animation or comics workshop Brockley",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "brockley hilly fields january event": {
+      "query": "Brockley Hilly Fields January event",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "brockley brewery jack rivoli january events": {
+      "query": "Brockley Brewery Jack Rivoli January events",
+      "area": "Brockley",
+      "last": "2027-01-01",
+      "found": 1
+    },
+    "coding robotics maker club teenagers honor oak forest hill library": {
+      "query": "coding robotics maker club teenagers Honor Oak Forest Hill library",
+      "area": "Honor Oak",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "se23 church hall concert fair swap workshop honor oak park": {
+      "query": "SE23 church hall concert fair swap workshop Honor Oak Park",
+      "area": "Honor Oak",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "crofton park honor oak park community group library": {
+      "query": "Crofton Park Honor Oak Park community group library",
+      "area": "Honor Oak",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "youth theatre improv workshop ages 11 16 east dulwich": {
+      "query": "youth theatre improv workshop ages 11-16 East Dulwich",
+      "area": "East Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "east dulwich pub quiz folk session plough cherry tree": {
+      "query": "East Dulwich pub quiz folk session Plough Cherry Tree",
+      "area": "East Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "beginners skateboarding bmx burgess park peckham east dulwich": {
+      "query": "beginners skateboarding BMX Burgess Park Peckham East Dulwich",
+      "area": "East Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "catford board games dungeons and dragons teenagers": {
+      "query": "Catford board games Dungeons and Dragons teenagers",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "catford se6 gig workshop comedy january": {
+      "query": "Catford SE6 gig workshop comedy January",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "circus aerial trapeze taster teens": {
+      "query": "circus aerial trapeze taster teens",
+      "area": "Catford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "friends of crystal palace dinosaurs tour workshop": {
+      "query": "Friends of Crystal Palace Dinosaurs tour workshop",
+      "area": "Crystal Palace",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "crystal palace subway open day": {
+      "query": "Crystal Palace Subway open day",
+      "area": "Crystal Palace",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "antenna studios stanley halls overground workshop": {
+      "query": "Antenna Studios Stanley Halls Overground workshop",
+      "area": "Crystal Palace",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "upper norwood library hub film games night talk": {
+      "query": "Upper Norwood Library Hub film games night talk",
+      "area": "Crystal Palace",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "bat owl night walk sydenham hill wood beckenham place park": {
+      "query": "bat owl night walk Sydenham Hill Wood Beckenham Place Park",
+      "area": "Sydenham",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "night orienteering south east london parks": {
+      "query": "night orienteering south-east London parks",
+      "area": "Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "south london warlords tabletop wargames club": {
+      "query": "South London Warlords tabletop wargames club",
+      "area": "Dulwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "model railway club open day beckenham": {
+      "query": "model railway club open day Beckenham",
+      "area": "Beckenham",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "free film festival community cinema peckham deptford": {
+      "query": "free film festival community cinema Peckham Deptford",
+      "area": "Deptford",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "global game jam greenwich goldsmiths": {
+      "query": "Global Game Jam Greenwich Goldsmiths",
+      "area": "Greenwich",
+      "last": "2027-01-01",
+      "found": 0
+    },
+    "fossil geology nocturnal evening horniman museum": {
+      "query": "fossil geology nocturnal evening Horniman Museum",
+      "area": "Forest Hill",
+      "last": "2027-01-01",
+      "found": 2
+    },
+    "we are lewisham young people free workshops": {
+      "query": "We Are Lewisham young people free workshops",
+      "area": "Deptford",
+      "last": "2027-01-01",
+      "found": 2
+    },
+    "brunel museum presents from the thames tunnel exhibition": {
+      "query": "Brunel Museum Presents from the Thames Tunnel exhibition",
+      "area": null,
+      "last": "2027-01-01",
+      "found": 1
+    },
+    "lunar new year workshop lion dance lewisham peckham": {
+      "query": "Lunar New Year workshop lion dance Lewisham Peckham",
+      "area": "Lewisham",
+      "last": "2027-01-01",
+      "found": 0
     }
   },
   "areas": {
-    "Honor Oak": "2026-12-31",
-    "Catford": "2026-12-31",
+    "Honor Oak": "2027-01-01",
+    "Catford": "2027-01-01",
     "Peckham": "2026-12-31",
-    "East Dulwich": "2026-12-31",
-    "Beckenham": "2026-12-30",
-    "Deptford": "2026-12-31",
+    "East Dulwich": "2027-01-01",
+    "Beckenham": "2027-01-01",
+    "Deptford": "2027-01-01",
     "Blackheath": "2026-12-31",
-    "Crystal Palace": "2026-12-31",
-    "Dulwich": "2026-12-31",
+    "Crystal Palace": "2027-01-01",
+    "Dulwich": "2027-01-01",
     "West Norwood": "2026-12-28",
-    "Forest Hill": "2026-12-31",
-    "Brockley": "2026-12-31",
+    "Forest Hill": "2027-01-01",
+    "Brockley": "2027-01-01",
     "Crofton Park": "2026-12-31",
     "Nunhead": "2026-12-29",
     "Camberwell": "2026-12-31",
-    "Sydenham": "2026-12-29",
-    "Greenwich": "2026-12-31",
-    "Lewisham": "2026-12-31"
+    "Sydenham": "2027-01-01",
+    "Greenwich": "2027-01-01",
+    "Lewisham": "2027-01-01"
   },
   "audits": {
     "2026-12-28": {
@@ -5164,6 +5395,21 @@
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,
       "updateDaysThisWeek": 6
+    },
+    "2027-01-01": {
+      "checkedEvents": 119,
+      "quirkyPicks": 14,
+      "establishedPicks": 3,
+      "areasCovered": 17,
+      "venues": 63,
+      "biggestVenueShare": 0.07,
+      "categories": 8,
+      "foundByDiscovery": 0.79,
+      "newSourcesThisWeek": 57,
+      "possibleDuplicates": 0,
+      "estimatedRecall": 0.75,
+      "auditErrorRate": 0.11,
+      "updateDaysThisWeek": 7
     }
   }
 }

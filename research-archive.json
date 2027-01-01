@@ -3,6 +3,82 @@
   "source": "Andys_SE_London_Culture_Scout_7-29_Nov_2026.pdf and follow-up comedy searches",
   "pastEvents": [
     {
+      "title": "Cinderella",
+      "category": "Theatre",
+      "date": "2026-12-31",
+      "sessions": [
+        {
+          "date": "2026-12-31",
+          "startTime": "13:00"
+        }
+      ],
+      "sessionsComplete": true,
+      "price": "£17 to £45.50",
+      "url": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "description": "The last week of Catford's own pantomime, with Amelle Berrabah of Sugababes.",
+      "venue": "Broadway Theatre",
+      "area": "Catford",
+      "family": true,
+      "note": "Final show 31 December. A signed and relaxed performance is listed on 30 December. Age guidance not stated.",
+      "sourceUrl": "https://www.broadwaytheatre.org.uk/events/cinderella",
+      "linkStatus": "details",
+      "verifiedAt": "2026-12-26",
+      "foundBy": "discovery",
+      "endDate": "2026-12-31",
+      "id": "scout-f66bb8935fcda970",
+      "imageKind": "category",
+      "hiddenGem": false,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 2,
+        "local": 3,
+        "teens": 2,
+        "why": ""
+      },
+      "editorRank": null,
+      "addedAt": "2026-12-26",
+      "newThisEdition": false
+    },
+    {
+      "id": "2026-12-31-the-band-who-fell-to-earth",
+      "date": "2026-12-31",
+      "endDate": "2026-12-31",
+      "title": "The Band Who Fell To Earth",
+      "venue": "Ladywell Tavern",
+      "area": "Ladywell",
+      "category": "Music",
+      "price": "Free",
+      "description": "A David Bowie tribute sees in the New Year at a local pub.",
+      "url": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+      "sourceUrl": "https://www.ladywell.pub/whatson/2026/12/31/new-years-eve-the-band-who-fell-to-earth",
+      "linkStatus": "details",
+      "note": "Open until 2am. Tables can be booked. Age guidance not stated. Check with the venue before bringing under-18s.",
+      "family": false,
+      "minAge": null,
+      "hiddenGem": false,
+      "featured": false,
+      "newThisEdition": false,
+      "verifiedAt": "2026-12-26",
+      "imageKind": "category",
+      "editorRank": null,
+      "editorial": {
+        "originality": 1,
+        "culture": 2,
+        "rarity": 3,
+        "local": 3,
+        "teens": 0,
+        "why": ""
+      },
+      "sessions": [
+        {
+          "date": "2026-12-31",
+          "startTime": "21:00"
+        }
+      ],
+      "foundBy": "harvest"
+    },
+    {
       "date": "2026-12-30",
       "title": "A Christmas Carol",
       "venue": "Jack Studio Theatre",

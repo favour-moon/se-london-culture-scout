@@ -1,70 +1,72 @@
 {
-  "updated": "2026-12-31",
-  "windowEnd": "2027-01-20",
-  "catalogueCount": 115,
-  "newCount": 13,
-  "filteredInputRecords": 60,
+  "updated": "2027-01-01",
+  "windowEnd": "2027-01-21",
+  "catalogueCount": 120,
+  "newCount": 7,
+  "filteredInputRecords": 63,
   "top20Count": 20,
-  "top20HiddenGems": 13,
+  "top20HiddenGems": 14,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 115,
-    "quirkyPicks": 13,
+    "checkedEvents": 119,
+    "quirkyPicks": 14,
     "establishedPicks": 3,
     "areasCovered": 17,
     "emptyAreas": [
       "Brockley"
     ],
-    "venues": 61,
+    "venues": 63,
     "biggestVenueShare": 0.07,
     "categories": 8,
-    "foundByDiscovery": 0.8,
-    "newSourcesThisWeek": 55,
+    "foundByDiscovery": 0.79,
+    "newSourcesThisWeek": 57,
     "possibleDuplicates": 0,
-    "notScored": [],
+    "notScored": [
+      "Roller Disco"
+    ],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
-    "updateDaysThisWeek": 6
+    "updateDaysThisWeek": 7
   },
   "areas": {
-    "Forest Hill": 5,
+    "Forest Hill": 6,
     "Dulwich": 13,
     "Greenwich": 15,
     "Beckenham": 4,
-    "Peckham": 7,
-    "Catford": 2,
+    "Peckham": 8,
+    "Catford": 1,
     "Camberwell": 6,
     "Sydenham": 4,
-    "Ladywell": 2,
-    "Deptford": 20,
-    "Crystal Palace": 3,
+    "Deptford": 23,
+    "Crystal Palace": 4,
+    "Rotherhithe": 2,
     "Herne Hill": 1,
     "West Norwood": 5,
     "Lewisham": 6,
+    "Ladywell": 1,
     "Honor Oak": 1,
     "Nunhead": 5,
     "Crofton Park": 7,
     "Blackheath": 3,
-    "Rotherhithe": 1,
     "Bankside": 1,
     "East Dulwich": 3,
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 37,
-    "Oddities": 17,
-    "Theatre": 16,
+    "Art": 39,
+    "Oddities": 19,
+    "Heritage": 14,
     "Music": 19,
-    "Heritage": 12,
     "Film": 1,
+    "Theatre": 15,
     "Jazz": 6,
     "Comedy": 7
   },
   "health": [
     {
       "worker": "claude-hyperlocal",
-      "lastRun": "2026-12-31",
+      "lastRun": "2027-01-01",
       "by": "claude",
       "overdue": false
     },
@@ -83,7 +85,12 @@
   ],
   "batchProblems": [],
   "brokenLinks": [],
-  "staleListings": [],
+  "staleListings": [
+    {
+      "title": "Hear It Live! Kora with Kadialy Kouyaté",
+      "verifiedAt": "2026-12-09"
+    }
+  ],
   "hoursToCheck": [],
   "withdrawn": 4,
   "sources": [
@@ -723,7 +730,7 @@
       "name": "The Albany",
       "area": "Deptford",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.thealbany.org.uk/events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -768,7 +775,7 @@
       "name": "Deptford X",
       "area": "Deptford",
       "worker": "makers",
-      "url": "",
+      "url": "https://deptfordx.org",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -786,7 +793,7 @@
       "name": "Deptford Cinema community screenings",
       "area": "Deptford",
       "worker": "performance",
-      "url": "",
+      "url": "https://deptfordcinema.org/new-events",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1710,6 +1717,24 @@
       "status": "manual research"
     },
     {
+      "name": "Crofton Park History",
+      "area": "Crofton Park",
+      "worker": "hyperlocal",
+      "url": "https://croftonparkhistory.com/news-events",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Beckenham and West Wickham Model Railway Club",
+      "area": "Beckenham",
+      "worker": "hyperlocal",
+      "url": "https://www.bwwmrc.co.uk/",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "Flat Time House",
       "area": "Peckham",
       "worker": "claude",
@@ -1966,123 +1991,105 @@
     },
     {
       "worker": "claude-hyperlocal",
-      "researchedAt": "2026-12-31",
-      "count": 54,
-      "report": "Nine new events, led by a crypt tour at St Alfege Church, the Brunels' Thames Tunnel shaft and soukous star Kanda Bongo Man at the Fox & Firkin. The Prangsta party has moved to 31 January, and Ska Vinyl Social was withdrawn after disappearing from the venue's calendar. Honor Oak, Catford and Brockley gave nothing new with a confirmed date.",
+      "researchedAt": "2027-01-01",
+      "count": 60,
+      "report": "Six new events, led by the Horniman Nature Gallery's reopening on 5 February, free DJing workshops for ages 11 to 24 at the Albany and a display of Thames Tunnel souvenirs. Honor Oak, Catford, East Dulwich and Crystal Palace gave nothing new with a confirmed date. Crofton Park History's 2 January session was left out because the library is closed.",
       "coverage": [
         {
           "area": "Crofton Park",
           "source": "The Rivoli Ballroom",
           "outcome": "found",
-          "result": "listed January nights reconfirmed; February nights fall just beyond five weeks"
+          "result": "Reggae at the Rivoli on 5 February added; listed January nights still on the calendar"
         },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "new cinema has announced no events or opening date"
+          "result": "cinema still has no confirmed opening date or events"
         },
         {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "Werwulf Q&A broadcast on 7 January is advertised but has no showtime to confirm"
+          "result": "Werwulf Q&A broadcast on 7 January still has no showtime; kids' club is for younger children"
         },
         {
           "area": "Camberwell",
           "source": "Jazzlive at the Crypt",
           "outcome": "nothing",
-          "result": "only the already listed 8 January concert"
+          "result": "only Dreamweavers on 8 January, already listed"
         },
         {
           "area": "West Norwood",
           "source": "Portico Gallery",
-          "outcome": "failed",
-          "result": "site could not be read"
+          "outcome": "nothing",
+          "result": "Burns Ceilidh on 29 January already listed"
         },
         {
-          "area": "Dulwich",
-          "source": "Dulwich Park Friends",
+          "area": "Crofton Park",
+          "source": "Crofton Park and Honor Oak Park community groups",
           "outcome": "nothing",
-          "result": "official page found; nothing dated before spring"
+          "result": "no single official page; Crofton Park History meets on first Saturdays but the library is closed until 3 January and the next is 6 February"
         },
         {
           "area": "Lewisham",
-          "source": "Lewisham History Society",
-          "outcome": "failed",
-          "result": "official page found but could not be read; meets last Thursdays in Catford"
+          "source": "Lee Manor Society",
+          "outcome": "nothing",
+          "result": "events page says none upcoming"
         },
         {
           "area": "West Norwood",
-          "source": "South London Botanical Institute",
+          "source": "Norwood Forum",
           "outcome": "nothing",
-          "result": "says there are no upcoming events"
+          "result": "one online talk and a women's forest bathing walk on 30 January with no time given"
         },
         {
-          "area": "Blackheath",
-          "source": "Mycenae House",
+          "area": "Deptford",
+          "source": "Home Deptford",
+          "outcome": "nothing",
+          "result": "no official page found"
+        },
+        {
+          "area": "Deptford",
+          "source": "Deptford X",
+          "outcome": "nothing",
+          "result": "official page found; no 2027 dates"
+        },
+        {
+          "area": "Deptford",
+          "source": "Deptford Cinema community screenings",
+          "outcome": "nothing",
+          "result": "official page found; pop-up screenings but none listed"
+        },
+        {
+          "area": "Forest Hill",
+          "source": "Horniman Museum and Gardens",
           "outcome": "found",
-          "result": "stargazing course; Burns Night already listed"
+          "result": "Nature Gallery reopening and January kora performance added"
         },
         {
-          "area": "Peckham",
-          "source": "Southwark Presents",
-          "outcome": "nothing",
-          "result": "first page of a very long listing shows only 31 December and recurring sessions"
+          "area": "Deptford",
+          "source": "The Albany",
+          "outcome": "found",
+          "result": "DJing workshops for ages 11 to 24 and the Deptford Lounge chess club"
+        },
+        {
+          "area": "Rotherhithe",
+          "source": "Brunel Museum",
+          "outcome": "found",
+          "result": "Presents from the Thames Tunnel display"
         },
         {
           "area": "Dulwich",
-          "source": "Bell House",
+          "source": "London Wildlife Trust",
           "outcome": "nothing",
-          "result": "events page stops at December; January talk reconfirmed on its ticket page"
+          "result": "only the wassail on 9 January, already listed"
         },
         {
-          "area": "Lewisham",
-          "source": "Fox & Firkin",
-          "outcome": "found",
-          "result": "four new nights; one party moved date and one night has gone from the calendar"
-        },
-        {
-          "area": "Nunhead",
-          "source": "Friends of Nunhead Cemetery",
-          "outcome": "found",
-          "result": "both January tours reconfirmed"
-        },
-        {
-          "area": "Crystal Palace",
-          "source": "Norwood Society",
-          "outcome": "found",
-          "result": "one January talk"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Society",
+          "area": "Sydenham",
+          "source": "Sydenham Library",
           "outcome": "nothing",
-          "result": "January talk is online only"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Greenwich Historical Society",
-          "outcome": "nothing",
-          "result": "no 2027 programme on the pages read"
-        },
-        {
-          "area": "Lewisham",
-          "source": "Lewisham Libraries",
-          "outcome": "nothing",
-          "result": "January events already listed; reading group is online only"
-        },
-        {
-          "area": "Greenwich",
-          "source": "St Alfege Church tours",
-          "outcome": "found",
-          "result": "crypt tour on 16 January"
-        },
-        {
-          "area": "Charlton",
-          "source": "Charlton House",
-          "outcome": "nothing",
-          "result": "Friday tours advertised but no January date confirmed"
+          "result": "Calico ticket page checked; all January events already listed"
         }
       ]
     },
