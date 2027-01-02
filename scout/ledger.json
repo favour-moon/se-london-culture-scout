@@ -318,7 +318,7 @@
     "scout-4df8d7b66884b688": {
       "source": "Bell House",
       "firstSeen": "2026-12-26",
-      "checked": "2026-12-26",
+      "checked": "2027-01-02",
       "distinctive": true,
       "foundBy": null
     },
@@ -1130,8 +1130,8 @@
     "scout-b435bdf931cecf5f": {
       "source": "Camberwell College of Arts public events",
       "firstSeen": "2027-01-02",
-      "checked": "2026-12-23",
-      "distinctive": false,
+      "checked": "2027-01-01",
+      "distinctive": true,
       "foundBy": null
     },
     "scout-f626c68ff2c97f95": {
@@ -1151,9 +1151,37 @@
     "scout-5d7aafe0b6fad78f": {
       "source": "Bell House",
       "firstSeen": "2027-01-02",
-      "checked": "2026-12-26",
+      "checked": "2027-01-02",
       "distinctive": false,
       "foundBy": null
+    },
+    "scout-19bc0f6dfc3ca2ca": {
+      "source": "SET Social",
+      "firstSeen": "2027-01-02",
+      "checked": "2027-01-02",
+      "distinctive": true,
+      "foundBy": "discovery"
+    },
+    "scout-4332e82a4e87ae42": {
+      "source": "The Paxton Centre",
+      "firstSeen": "2027-01-02",
+      "checked": "2027-01-02",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-331e01045808d951": {
+      "source": "The Paxton Centre",
+      "firstSeen": "2027-01-02",
+      "checked": "2027-01-02",
+      "distinctive": false,
+      "foundBy": "discovery"
+    },
+    "scout-78202617feb13aa1": {
+      "source": "Bell House",
+      "firstSeen": "2027-01-02",
+      "checked": "2027-01-02",
+      "distinctive": false,
+      "foundBy": "harvest"
     }
   },
   "sources": {
@@ -1331,10 +1359,10 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": "2026-12-26",
-      "lastSuccess": "2026-12-26",
+      "lastSuccess": "2027-01-02",
       "lastFailed": null,
-      "verified": 5,
-      "distinctive": 1,
+      "verified": 6,
+      "distinctive": 2,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -1344,9 +1372,9 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastSuccess": "2027-01-02",
       "lastFailed": null,
-      "verified": 9,
+      "verified": 10,
       "distinctive": 2,
       "machineReadable": false,
       "auditCatches": 0,
@@ -1824,7 +1852,7 @@
       "area": "Peckham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1850,8 +1878,8 @@
       "area": "Peckham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
-      "lastSuccess": "2026-12-30",
+      "lastSearched": "2027-01-02",
+      "lastSuccess": "2027-01-02",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -1863,7 +1891,7 @@
       "area": "Peckham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1876,7 +1904,7 @@
       "area": "Peckham",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -1889,8 +1917,8 @@
       "area": "Peckham",
       "specialism": "Music",
       "firstSeen": null,
-      "lastSearched": null,
-      "lastSuccess": null,
+      "lastSearched": "2027-01-02",
+      "lastSuccess": "2027-01-02",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -2059,10 +2087,10 @@
       "specialism": "Art",
       "firstSeen": null,
       "lastSearched": "2026-12-30",
-      "lastSuccess": "2026-12-23",
+      "lastSuccess": "2027-01-01",
       "lastFailed": null,
       "verified": 1,
-      "distinctive": 0,
+      "distinctive": 1,
       "machineReadable": false,
       "auditCatches": 0,
       "needsInterpreting": true
@@ -2188,7 +2216,7 @@
       "area": "Lewisham",
       "specialism": "Art",
       "firstSeen": null,
-      "lastSearched": "2026-12-30",
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": "2026-12-28",
       "verified": 0,
@@ -2773,7 +2801,7 @@
       "area": "Honor Oak",
       "specialism": "craft and art courses",
       "firstSeen": "2026-12-27",
-      "lastSearched": "2026-12-28",
+      "lastSearched": "2027-01-02",
       "lastSuccess": "2026-12-28",
       "lastFailed": null,
       "verified": 2,
@@ -3020,9 +3048,9 @@
       "area": "Deptford",
       "specialism": "handweaving",
       "firstSeen": "2026-12-30",
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
-      "lastFailed": null,
+      "lastFailed": "2027-01-02",
       "verified": 0,
       "distinctive": 0,
       "machineReadable": false,
@@ -3033,7 +3061,7 @@
       "area": "Deptford",
       "specialism": "artist-run galleries",
       "firstSeen": "2026-12-30",
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3133,6 +3161,45 @@
       "auditCatches": 0,
       "needsInterpreting": true
     },
+    "The Paxton Centre": {
+      "area": "Crystal Palace",
+      "specialism": "monthly group shows, printmaking and artist critiques; closes end of March 2027",
+      "firstSeen": "2027-01-02",
+      "lastSearched": "2027-01-02",
+      "lastSuccess": "2027-01-02",
+      "lastFailed": null,
+      "verified": 2,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "Tagore's Salon": {
+      "area": "Peckham",
+      "specialism": "literary talks on language and translation",
+      "firstSeen": "2027-01-02",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
+    "South London Women Artists": {
+      "area": "Crystal Palace",
+      "specialism": "group shows by a network of local women artists",
+      "firstSeen": "2027-01-02",
+      "lastSearched": null,
+      "lastSuccess": null,
+      "lastFailed": null,
+      "verified": 0,
+      "distinctive": 0,
+      "machineReadable": false,
+      "auditCatches": 0,
+      "needsInterpreting": true
+    },
     "London Wildlife Trust": {
       "area": "Dulwich",
       "specialism": "Oddities",
@@ -3163,8 +3230,8 @@
       "area": "Dulwich",
       "specialism": "Oddities",
       "firstSeen": null,
-      "lastSearched": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "lastSearched": "2027-01-02",
+      "lastSuccess": "2027-01-02",
       "lastFailed": null,
       "verified": 0,
       "distinctive": 0,
@@ -3332,7 +3399,7 @@
       "area": "New Cross",
       "specialism": "visual art",
       "firstSeen": "2026-12-29",
-      "lastSearched": null,
+      "lastSearched": "2027-01-02",
       "lastSuccess": null,
       "lastFailed": null,
       "verified": 0,
@@ -3707,120 +3774,6 @@
     }
   },
   "searches": {
-    "dulwich peckham lewisham local history society talk": {
-      "query": "Dulwich Peckham Lewisham local history society talk",
-      "area": "East Dulwich",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "peckham independent space workshop talk screening se15": {
-      "query": "Peckham independent space workshop talk screening SE15",
-      "area": "Peckham",
-      "last": "2026-12-26",
-      "found": 6
-    },
-    "honor oak se23 wassail talk workshop craft music church hall": {
-      "query": "Honor Oak SE23 wassail talk workshop craft music church hall",
-      "area": "Honor Oak",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "beckenham talk society theatre centre history lecture": {
-      "query": "Beckenham talk society theatre centre history lecture",
-      "area": "Beckenham",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "boxing day live music pub peckham nunhead deptford new cross lewisham": {
-      "query": "Boxing Day live music pub Peckham Nunhead Deptford New Cross Lewisham",
-      "area": "Deptford",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "boxing day guided walk morris mummers greenwich blackheath dulwich": {
-      "query": "Boxing Day guided walk morris mummers Greenwich Blackheath Dulwich",
-      "area": "Blackheath",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "boxing day pub live jazz folk vinyl crystal palace west norwood forest hill brockley": {
-      "query": "Boxing Day pub live jazz folk vinyl Crystal Palace West Norwood Forest Hill Brockley",
-      "area": "Crystal Palace",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "boxing day repertory film peckhamplex catford mews everyman crystal palace": {
-      "query": "Boxing Day repertory film Peckhamplex Catford Mews Everyman Crystal Palace",
-      "area": "Peckham",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "deptford boxing day gig matchstick piehouse bunker club buster mantis bird s nest": {
-      "query": "Deptford Boxing Day gig Matchstick Piehouse Bunker Club Buster Mantis Bird's Nest",
-      "area": "Deptford",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "crystal palace boxing day jazz comedy market walk se19": {
-      "query": "Crystal Palace Boxing Day jazz comedy market walk SE19",
-      "area": "Crystal Palace",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "dulwich peckham camberwell boxing day swim carols folk session open studio": {
-      "query": "Dulwich Peckham Camberwell Boxing Day swim carols folk session open studio",
-      "area": "Dulwich",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "west norwood streatham herne hill boxing day live jazz blues pub": {
-      "query": "West Norwood Streatham Herne Hill Boxing Day live jazz blues pub",
-      "area": "West Norwood",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "basement archive access new cross learning": {
-      "query": "Basement Archive access New Cross Learning",
-      "area": "Deptford",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "crystal palace folk club storytelling supper talk subway tour": {
-      "query": "Crystal Palace folk club storytelling supper talk subway tour",
-      "area": "Crystal Palace",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "friends of west norwood cemetery tour january": {
-      "query": "Friends of West Norwood Cemetery tour January",
-      "area": "West Norwood",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "forest hill se23 comedy night pub january": {
-      "query": "Forest Hill SE23 comedy night pub January",
-      "area": "Forest Hill",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "brockley jazz night choir film screening wassail hilly fields": {
-      "query": "Brockley jazz night choir film screening wassail Hilly Fields",
-      "area": "Brockley",
-      "last": "2026-12-26",
-      "found": 0
-    },
-    "blackheath and greenwich history society talk january": {
-      "query": "Blackheath and Greenwich history society talk January",
-      "area": "Blackheath",
-      "last": "2026-12-26",
-      "found": 1
-    },
-    "good ship comedy the honor oak": {
-      "query": "Good Ship Comedy The Honor Oak",
-      "area": "Honor Oak",
-      "last": "2026-12-26",
-      "found": 0
-    },
     "catford bridge tavern blythe hill tavern folk jazz comedy": {
       "query": "Catford Bridge Tavern Blythe Hill Tavern folk jazz comedy",
       "area": "Catford",
@@ -5506,6 +5459,120 @@
       "area": "West Norwood",
       "last": "2027-01-02",
       "found": 0
+    },
+    "natural dyeing eco print workshop catford ladywell hither green": {
+      "query": "natural dyeing eco print workshop Catford Ladywell Hither Green",
+      "area": "Catford",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "etching lithography monoprint workshop brockley studio": {
+      "query": "etching lithography monoprint workshop Brockley studio",
+      "area": "Brockley",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "stained glass mosaic basketry crystal palace artist studio": {
+      "query": "stained glass mosaic basketry Crystal Palace artist studio",
+      "area": "Crystal Palace",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "honor oak forest hill artist studio life drawing ceramics": {
+      "query": "Honor Oak Forest Hill artist studio life drawing ceramics",
+      "area": "Honor Oak",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "artist led walk sketching east dulwich peckham rye": {
+      "query": "artist-led walk sketching East Dulwich Peckham Rye",
+      "area": "East Dulwich",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "artist run gallery private view peckham deptford catford penge": {
+      "query": "artist-run gallery private view Peckham Deptford Catford Penge",
+      "area": "Peckham",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "spoon carving willow weaving paper marbling sydenham penge": {
+      "query": "spoon carving willow weaving paper marbling Sydenham Penge",
+      "area": "Sydenham",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "darkroom cyanotype pinhole peckham lewisham": {
+      "query": "darkroom cyanotype pinhole Peckham Lewisham",
+      "area": "Lewisham",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "paxton centre crystal palace life drawing": {
+      "query": "Paxton Centre Crystal Palace life drawing",
+      "area": "Crystal Palace",
+      "last": "2027-01-02",
+      "found": 4
+    },
+    "peckham arches and nutbrook studios exhibition": {
+      "query": "Peckham arches and Nutbrook Studios exhibition",
+      "area": "Peckham",
+      "last": "2027-01-02",
+      "found": 1
+    },
+    "catford artist studios printmaking ceramics": {
+      "query": "Catford artist studios printmaking ceramics",
+      "area": "Catford",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "puppet making bookbinding gilding sign painting telegraph hill brockley new cross": {
+      "query": "puppet making bookbinding gilding sign painting Telegraph Hill Brockley New Cross",
+      "area": "Brockley",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "east dulwich pottery jewellery sewing maker studio": {
+      "query": "East Dulwich pottery jewellery sewing maker studio",
+      "area": "East Dulwich",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "forest hill honor oak gallery havelock walk": {
+      "query": "Forest Hill Honor Oak gallery Havelock Walk",
+      "area": "Honor Oak",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "peckham library events january": {
+      "query": "Peckham Library events January",
+      "area": "Peckham",
+      "last": "2027-01-02",
+      "found": 1
+    },
+    "lacemakers quilters weavers guild catford lewisham bromley": {
+      "query": "lacemakers quilters weavers guild Catford Lewisham Bromley",
+      "area": "Catford",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "east dulwich artist talk painter sculptor": {
+      "query": "East Dulwich artist talk painter sculptor",
+      "area": "East Dulwich",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "catford library or pub craft night textile collage": {
+      "query": "Catford library or pub craft night textile collage",
+      "area": "Catford",
+      "last": "2027-01-02",
+      "found": 0
+    },
+    "penge printmaker potter textile artist workshop": {
+      "query": "Penge printmaker potter textile artist workshop",
+      "area": "Crystal Palace",
+      "last": "2027-01-02",
+      "found": 0
     }
   },
   "areas": {
@@ -5516,7 +5583,7 @@
     "Beckenham": "2027-01-01",
     "Deptford": "2027-01-01",
     "Blackheath": "2026-12-31",
-    "Crystal Palace": "2027-01-01",
+    "Crystal Palace": "2027-01-02",
     "Dulwich": "2027-01-01",
     "West Norwood": "2027-01-02",
     "Forest Hill": "2027-01-01",
@@ -5524,7 +5591,7 @@
     "Crofton Park": "2027-01-01",
     "Nunhead": "2027-01-01",
     "Camberwell": "2027-01-02",
-    "Sydenham": "2027-01-01",
+    "Sydenham": "2027-01-02",
     "Greenwich": "2027-01-01",
     "Lewisham": "2027-01-02"
   },
@@ -5762,15 +5829,15 @@
       "updateDaysThisWeek": 7
     },
     "2027-01-02": {
-      "checkedEvents": 124,
-      "quirkyPicks": 14,
+      "checkedEvents": 128,
+      "quirkyPicks": 15,
       "establishedPicks": 4,
       "areasCovered": 17,
-      "venues": 66,
-      "biggestVenueShare": 0.07,
+      "venues": 67,
+      "biggestVenueShare": 0.08,
       "categories": 8,
       "foundByDiscovery": 0.79,
-      "newSourcesThisWeek": 60,
+      "newSourcesThisWeek": 63,
       "possibleDuplicates": 0,
       "estimatedRecall": 0.75,
       "auditErrorRate": 0.11,

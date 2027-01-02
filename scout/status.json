@@ -1,30 +1,27 @@
 {
   "updated": "2027-01-02",
   "windowEnd": "2027-01-22",
-  "catalogueCount": 124,
-  "newCount": 7,
-  "filteredInputRecords": 73,
+  "catalogueCount": 128,
+  "newCount": 11,
+  "filteredInputRecords": 75,
   "top20Count": 20,
-  "top20HiddenGems": 14,
+  "top20HiddenGems": 15,
   "qualityTargetMet": true,
   "measures": {
-    "checkedEvents": 124,
-    "quirkyPicks": 14,
+    "checkedEvents": 128,
+    "quirkyPicks": 15,
     "establishedPicks": 4,
     "areasCovered": 17,
     "emptyAreas": [
       "Brockley"
     ],
-    "venues": 66,
-    "biggestVenueShare": 0.07,
+    "venues": 67,
+    "biggestVenueShare": 0.08,
     "categories": 8,
     "foundByDiscovery": 0.79,
-    "newSourcesThisWeek": 60,
+    "newSourcesThisWeek": 63,
     "possibleDuplicates": 0,
-    "notScored": [
-      "2000 Clouds: Luke Chin-Joseph",
-      "Visible Stitches bookbinding workshop"
-    ],
+    "notScored": [],
     "estimatedRecall": 0.75,
     "auditErrorRate": 0.11,
     "lastAudit": "2026-12-28",
@@ -32,16 +29,16 @@
   },
   "areas": {
     "Forest Hill": 6,
-    "Dulwich": 14,
+    "Dulwich": 15,
     "Greenwich": 16,
     "Beckenham": 4,
-    "Peckham": 9,
+    "Peckham": 10,
     "Catford": 1,
     "Camberwell": 7,
     "Sydenham": 4,
     "Rotherhithe": 2,
     "Deptford": 22,
-    "Crystal Palace": 3,
+    "Crystal Palace": 5,
     "West Norwood": 5,
     "Lewisham": 7,
     "Ladywell": 1,
@@ -55,9 +52,9 @@
     "Kidbrooke": 1
   },
   "categories": {
-    "Art": 41,
+    "Art": 44,
     "Oddities": 18,
-    "Heritage": 14,
+    "Heritage": 15,
     "Film": 1,
     "Theatre": 15,
     "Music": 21,
@@ -73,7 +70,7 @@
     },
     {
       "worker": "claude-arts",
-      "lastRun": "2027-01-01",
+      "lastRun": "2027-01-02",
       "by": "claude",
       "overdue": false
     },
@@ -582,7 +579,7 @@
       "name": "Peckham Library",
       "area": "Peckham",
       "worker": "hyperlocal",
-      "url": "",
+      "url": "https://www.southwark.gov.uk/culture-and-sport/libraries/find-library/peckham-library",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -600,7 +597,7 @@
       "name": "The CLF Art Lounge",
       "area": "Peckham",
       "worker": "performance",
-      "url": "",
+      "url": "https://www.eventbrite.be/o/the-clf-art-lounge-112491590361",
       "pages": 0,
       "events": 0,
       "status": "manual research"
@@ -1461,6 +1458,33 @@
       "status": "manual research"
     },
     {
+      "name": "The Paxton Centre",
+      "area": "Crystal Palace",
+      "worker": "claude",
+      "url": "https://www.thepaxtoncentre.co.uk/whats-on",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "Tagore's Salon",
+      "area": "Peckham",
+      "worker": "claude",
+      "url": "https://www.tickettailor.com/events/tagoressalon",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
+      "name": "South London Women Artists",
+      "area": "Crystal Palace",
+      "worker": "claude",
+      "url": "https://www.artrabbit.com/people/slwa/contributor",
+      "pages": 0,
+      "events": 0,
+      "status": "manual research"
+    },
+    {
       "name": "London Wildlife Trust",
       "area": "Dulwich",
       "worker": "hyperlocal",
@@ -1860,189 +1884,111 @@
   "editorialBatches": [
     {
       "worker": "claude-arts",
-      "researchedAt": "2027-01-01",
-      "count": 79,
-      "report": "Nine new events, led by a Deptford railway-arch co-op with a beginners' band jam, a clowning workshop and an act-swapping cabaret, plus Rossini in Peckham. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park. Seven new events from music and performance, led by a one-off concert near the Old Kent Road where drums, samples and visuals are all made live. Nothing new turned up in Honor Oak, Catford, East Dulwich, Brockley or Crofton Park, and Nunhead's free short-film night is already sold out.",
+      "researchedAt": "2027-01-02",
+      "count": 88,
+      "report": "Nine new events, led by a clay and glass show about breakage in Peckham and a Crystal Palace arts café, the Paxton Centre, that closes for good in March. Nothing new turned up in Honor Oak, Catford, East Dulwich or Brockley, where the class pages found were out of date.",
       "coverage": [
-        {
-          "area": "Deptford",
-          "source": "Matchstick Piehouse community programme",
-          "outcome": "found",
-          "result": "four new events; now Piehouse Co-Op. leather.head left out: sources disagree on 30 or 31 January"
-        },
-        {
-          "area": "Peckham",
-          "source": "Theatre Peckham",
-          "outcome": "found",
-          "result": "two new events; Touch Grass on 8 February is beyond the window"
-        },
-        {
-          "area": "Forest Hill",
-          "source": "The Forest Improv Comedy",
-          "outcome": "found",
-          "result": "20 January, the first of its 2027 dates"
-        },
-        {
-          "area": "Nunhead",
-          "source": "The Ivy House programme",
-          "outcome": "found",
-          "result": "two Independent Venue Week gigs added"
-        },
         {
           "area": "Catford",
           "source": "Catford Mews community listings",
           "outcome": "nothing",
-          "result": "now The Castle Catford; still not open and lists no events"
+          "result": "no events; the cinema page still describes an autumn 2026 opening"
         },
         {
           "area": "East Dulwich",
           "source": "East Dulwich Picturehouse",
           "outcome": "nothing",
-          "result": "mainstream releases, children's club and a live broadcast of a certificate 15 horror film with no times shown"
+          "result": "Werwulf with live Robert Eggers Q&A on 7 January (certificate 15) left out: no showtime given"
         },
         {
           "area": "Camberwell",
           "source": "Jazzlive at the Crypt",
           "outcome": "nothing",
-          "result": "only 8 January, already listed"
+          "result": "only Dreamweavers: Citadel, already listed"
         },
         {
           "area": "West Norwood",
           "source": "Portico Gallery",
-          "outcome": "failed",
-          "result": "its events page returned an error"
+          "outcome": "nothing",
+          "result": "only the Burns Ceilidh, already listed"
         },
         {
           "area": "Crofton Park",
           "source": "The Rivoli Ballroom",
           "outcome": "nothing",
-          "result": "dance nights only, all already listed for January; reggae night on 5 February noted"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "Jack Studio Theatre",
-          "outcome": "nothing",
-          "result": "all January and early February shows already listed"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Up the Creek programme",
-          "outcome": "nothing",
-          "result": "regular weekend and new-act nights; page only loads to 16 January"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "Honor Oak Shanty Choir",
-          "outcome": "nothing",
-          "result": "alternate Mondays at St Saviour's, but no dates given and tickets marked off sale"
-        },
-        {
-          "area": "Honor Oak",
-          "source": "The Herne Tavern",
-          "outcome": "nothing",
-          "result": "jazz listing says the event has taken place; no dates"
-        },
-        {
-          "area": "Crofton Park",
-          "source": "Crofton Park Library",
-          "outcome": "nothing",
-          "result": "its ticket page says nothing is planned"
-        },
-        {
-          "area": "Forest Hill",
-          "source": "Good Fun Comedy",
-          "outcome": "failed",
-          "result": "6 January seen on an aggregator only; its Eventbrite page could not be read"
-        },
-        {
-          "area": "Catford",
-          "source": "Broadway Theatre",
-          "outcome": "nothing",
-          "result": "no new shows until 14 February"
-        },
-        {
-          "area": "West Norwood",
-          "source": "South London Theatre",
-          "outcome": "nothing",
-          "result": "all four shows already listed"
-        },
-        {
-          "area": "Brockley",
-          "source": "Collywobblers Comedy",
-          "outcome": "nothing",
-          "result": "no south-east London nights listed"
-        },
-        {
-          "area": "Beckenham",
-          "source": "Beckenham Comedy Cabaret",
-          "outcome": "nothing",
-          "result": "29 January already listed"
+          "result": "every date in the window is already listed"
         },
         {
           "area": "Deptford",
-          "source": "The Albany and Deptford Lounge",
+          "source": "Charlotte Grierson weaving workshops",
           "outcome": "failed",
-          "result": "what's-on page could not be read"
+          "result": "own site could not be read; Cockpit pages show the next new course on 16 February, beyond the window"
         },
         {
           "area": "Deptford",
-          "source": "Deptford Cinema community screenings",
+          "source": "Enclave Projects",
           "outcome": "nothing",
-          "result": "still without a venue; no screenings listed"
+          "result": "closed for the holidays; no 2027 dates posted yet"
         },
         {
-          "area": "Crofton Park",
-          "source": "Crofton Park and Honor Oak Park community groups",
+          "area": "New Cross",
+          "source": "Goldsmiths Centre for Contemporary Art",
           "outcome": "nothing",
-          "result": "no single official page found; St Hilda's and St Saviour's churches list no January events"
-        },
-        {
-          "area": "Greenwich",
-          "source": "Trinity Laban performances",
-          "outcome": "found",
-          "result": "two lunchtime concerts and a dance double bill added"
-        },
-        {
-          "area": "Nunhead",
-          "source": "London Short Film Festival",
-          "outcome": "nothing",
-          "result": "London Lives at The Green on 30 January is sold out"
-        },
-        {
-          "area": "Nunhead",
-          "source": "Nunhead Community Cinema",
-          "outcome": "nothing",
-          "result": "its one January screening is sold out"
-        },
-        {
-          "area": "Sydenham",
-          "source": "Sydenham Arts Film Club",
-          "outcome": "nothing",
-          "result": "last Thursday of the month, but no 2027 film named"
-        },
-        {
-          "area": "Blackheath",
-          "source": "Blackheath Halls",
-          "outcome": "nothing",
-          "result": "Burns Night is sold out; the rest is listed or participatory courses"
+          "result": "closed for installation until 27 January; that show is already listed"
         },
         {
           "area": "Peckham",
-          "source": "Ormside Projects",
-          "outcome": "found",
-          "result": "one audio-visual concert"
-        },
-        {
-          "area": "Deptford",
-          "source": "Deptford Folk",
+          "source": "Peckham Library",
           "outcome": "nothing",
-          "result": "last Thursday of the month, but no 2027 date posted"
+          "result": "regular clubs only, with no dated special events"
         },
         {
           "area": "Peckham",
-          "source": "Staffordshire St",
+          "source": "Skateboarding and youth workshops",
           "outcome": "nothing",
-          "result": "no events listed"
+          "result": "no current organiser or official page found"
+        },
+        {
+          "area": "Peckham",
+          "source": "The CLF Art Lounge",
+          "outcome": "found",
+          "result": "one new event, now on the rooftop at Mountview"
+        },
+        {
+          "area": "Peckham",
+          "source": "Copeland Gallery",
+          "outcome": "found",
+          "result": "one new exhibition; two more start on 11 and 18 February"
+        },
+        {
+          "area": "Peckham",
+          "source": "Peckham Platform",
+          "outcome": "nothing",
+          "result": "no dated events"
+        },
+        {
+          "area": "Dulwich",
+          "source": "Bell House upcoming events",
+          "outcome": "found",
+          "result": "two new events"
+        },
+        {
+          "area": "Lewisham",
+          "source": "Lewisham Arthouse",
+          "outcome": "nothing",
+          "result": "class page still shows 2024 dates"
+        },
+        {
+          "area": "Honor Oak",
+          "source": "Adult Learning Lewisham",
+          "outcome": "nothing",
+          "result": "every course page opened was for 2025 or early 2026"
+        },
+        {
+          "area": "Crystal Palace",
+          "source": "The Paxton Centre",
+          "outcome": "found",
+          "result": "four new events; the centre closes at the end of March 2027"
         }
       ]
     },
