@@ -1,102 +1,132 @@
 {
   "worker": "claude-hyperlocal",
-  "researchedAt": "2027-01-01",
+  "researchedAt": "2027-01-02",
   "coverage": [
     {
       "area": "Crofton Park",
       "source": "The Rivoli Ballroom",
       "outcome": "found",
-      "result": "Reggae at the Rivoli on 5 February added; listed January nights still on the calendar"
+      "result": "Ballroom & Latin Jukebox on 6 February added; all listed nights still on the calendar"
     },
     {
       "area": "Catford",
       "source": "Catford Mews community listings",
       "outcome": "nothing",
-      "result": "cinema still has no confirmed opening date or events"
+      "result": "cinema still has no opening date or events"
     },
     {
       "area": "East Dulwich",
       "source": "East Dulwich Picturehouse",
       "outcome": "nothing",
-      "result": "Werwulf Q&A broadcast on 7 January still has no showtime; kids' club is for younger children"
+      "result": "Werwulf Q&A broadcast on 7 January still has no showtime"
     },
     {
       "area": "Camberwell",
       "source": "Jazzlive at the Crypt",
       "outcome": "nothing",
-      "result": "only Dreamweavers on 8 January, already listed"
+      "result": "only Dreamweavers: Citadel on 8 January, already listed"
     },
     {
       "area": "West Norwood",
       "source": "Portico Gallery",
-      "outcome": "nothing",
-      "result": "Burns Ceilidh on 29 January already listed"
+      "outcome": "failed",
+      "result": "site could not be read"
     },
     {
-      "area": "Crofton Park",
-      "source": "Crofton Park and Honor Oak Park community groups",
-      "outcome": "nothing",
-      "result": "no single official page; Crofton Park History meets on first Saturdays but the library is closed until 3 January and the next is 6 February"
+      "area": "West Norwood",
+      "source": "South London Makerspace",
+      "outcome": "failed",
+      "result": "official address found, but the site could not be read"
     },
     {
-      "area": "Lewisham",
-      "source": "Lee Manor Society",
+      "area": "West Norwood",
+      "source": "West Norwood Feast",
       "outcome": "nothing",
-      "result": "events page says none upcoming"
+      "result": "runs April to December; no 2027 dates yet"
+    },
+    {
+      "area": "Beckenham",
+      "source": "Beckenham and West Wickham Model Railway Club",
+      "outcome": "nothing",
+      "result": "next open day is 17 February, outside the five weeks"
+    },
+    {
+      "area": "West Norwood",
+      "source": "West Norwood Picturehouse",
+      "outcome": "nothing",
+      "result": "page shows no dated special screenings"
+    },
+    {
+      "area": "Dulwich",
+      "source": "Dulwich Festival",
+      "outcome": "nothing",
+      "result": "2027 festival is 7 to 16 May"
+    },
+    {
+      "area": "Greenwich",
+      "source": "Up the Creek",
+      "outcome": "found",
+      "result": "The Blackout, weekly interactive comedy; 16 January Jamesy & Pals is sold out"
+    },
+    {
+      "area": "Forest Hill",
+      "source": "Horniman Museum",
+      "outcome": "found",
+      "result": "kora session on 14 January confirmed at 3.30pm"
+    },
+    {
+      "area": "Nunhead",
+      "source": "The Goose Is Out!",
+      "outcome": "found",
+      "result": "Blues Night at the Ivy House on 29 January"
     },
     {
       "area": "West Norwood",
       "source": "Norwood Forum",
       "outcome": "nothing",
-      "result": "one online talk and a women's forest bathing walk on 30 January with no time given"
+      "result": "only an online talk and a nearly full walk at South Norwood Lake"
     },
     {
-      "area": "Deptford",
-      "source": "Home Deptford",
+      "area": "Crystal Palace",
+      "source": "Norwood Society",
       "outcome": "nothing",
-      "result": "no official page found"
+      "result": "21 January talk still on; next is 18 February"
     },
     {
-      "area": "Deptford",
-      "source": "Deptford X",
-      "outcome": "nothing",
-      "result": "official page found; no 2027 dates"
-    },
-    {
-      "area": "Deptford",
-      "source": "Deptford Cinema community screenings",
-      "outcome": "nothing",
-      "result": "official page found; pop-up screenings but none listed"
-    },
-    {
-      "area": "Forest Hill",
-      "source": "Horniman Museum and Gardens",
+      "area": "Herne Hill",
+      "source": "Lambeth Libraries",
       "outcome": "found",
-      "result": "Nature Gallery reopening and January kora performance added"
+      "result": "a talk at Carnegie Library and a film at Minet Library"
     },
     {
-      "area": "Deptford",
-      "source": "The Albany",
+      "area": "Catford",
+      "source": "We Are Lewisham",
       "outcome": "found",
-      "result": "DJing workshops for ages 11 to 24 and the Deptford Lounge chess club"
+      "result": "Amelia Kyazze at Catford Library on 6 February"
     },
     {
-      "area": "Rotherhithe",
-      "source": "Brunel Museum",
+      "area": "Catford",
+      "source": "Catford WI",
+      "outcome": "nothing",
+      "result": "19 January quiz does not give a venue, price or guest policy"
+    },
+    {
+      "area": "Peckham",
+      "source": "The Greyhound Peckham",
       "outcome": "found",
-      "result": "Presents from the Thames Tunnel display"
+      "result": "open decks and record fair on 21 January"
     },
     {
-      "area": "Dulwich",
-      "source": "London Wildlife Trust",
+      "area": "Brockley",
+      "source": "Brockley Society",
       "outcome": "nothing",
-      "result": "only the wassail on 9 January, already listed"
+      "result": "no 2027 events on its blog"
     },
     {
-      "area": "Sydenham",
-      "source": "Sydenham Library",
+      "area": "East Dulwich",
+      "source": "East Dulwich Forum",
       "outcome": "nothing",
-      "result": "Calico ticket page checked; all January events already listed"
+      "result": "the copy we could read was January 2026"
     }
   ],
   "events": [
@@ -475,27 +505,6 @@
       ]
     },
     {
-      "title": "Winter Wild Flower Hunt",
-      "date": "2027-01-01",
-      "venue": "Brockwell Park",
-      "area": "Herne Hill",
-      "category": "Heritage",
-      "description": "Botanist Roy Vickery's New Year's Day walk looks for plants in winter and tells the folklore and traditions attached to them. He spent more than 40 years at the Natural History Museum and wrote Vickery's Folk Flora.",
-      "url": "https://www.friendsofbrockwellpark.org/events/event-one-cgjxf-wys5c-63z6s-r4pha",
-      "sourceUrl": "https://www.friendsofbrockwellpark.org/events/event-one-cgjxf-wys5c-63z6s-r4pha",
-      "price": "Price not stated",
-      "note": "No booking. Everyone welcome and you can leave when you like. Meet at the Clock Tower near Brockwell Hall; ends at the Herne Hill Gate. Age guidance not stated.",
-      "verifiedAt": "2026-12-31",
-      "featured": true,
-      "family": true,
-      "linkStatus": "details",
-      "origin": "editorial",
-      "imageKind": "category",
-      "foundBy": "discovery",
-      "startTime": "11:00",
-      "endTime": "12:30"
-    },
-    {
       "title": "Blackheath Observing Event",
       "date": "2027-01-09",
       "venue": "Blackheath, north of Talbot Place",
@@ -568,7 +577,7 @@
       "sourceUrl": "https://www.wearelewisham.com/events/theartoflianputhestorybehindthecoloursplendourof/",
       "price": "Price not stated",
       "note": "A half-hour talk plus making time, on a Wednesday morning. Book through the page. Age guidance not stated.",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -713,7 +722,7 @@
       "sourceUrl": "https://www.wearelewisham.com/events/bringyourownvinyl-2/",
       "price": "Price not stated",
       "note": "Designed for adults. Ten playing slots, first come first served, with sign-up on arrival.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2027-01-02",
       "featured": true,
       "family": false,
       "linkStatus": "details",
@@ -734,7 +743,7 @@
       "sourceUrl": "https://www.wearelewisham.com/events/authortalkwithjaniceokohandmelpennant/",
       "price": "Price not stated",
       "note": "Book through Lewisham Libraries. Free tea and coffee. Age guidance not stated.",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -905,7 +914,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dj/boogie-down-with-dj-swerve-5?t=tickets",
       "price": "From £11",
       "note": "18+. ID may be required. Runs until midnight.",
-      "verifiedAt": "2026-12-31",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -927,7 +936,7 @@
       "sourceUrl": "https://northern-soul-at-the-rivoli-ballroom.designmynight.com/6aedbb3790d94b410c0fe21d/northern-soul-at-the-rivoli-ballroom-with-london-soul-stompers-3",
       "price": "From £14.30",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-31",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -950,7 +959,7 @@
       "sourceUrl": "https://rouges-70s-80s-disco-and-funk.designmynight.com/6aee4fe52a41fa34367168df/70s-80s-disco-at-the-rivoli-ballroom",
       "price": "From £17.60",
       "note": "18+. ID may be required. Runs until 1am.",
-      "verifiedAt": "2026-12-31",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1210,7 +1219,7 @@
       "sourceUrl": "https://www.norwoodsociety.co.uk/walks-and-talks",
       "price": "£3",
       "note": "Norwood Society talk; book on Eventbrite. Age guidance not stated.",
-      "verifiedAt": "2026-12-31",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1453,7 +1462,7 @@
       "sourceUrl": "https://www.horniman.ac.uk/event/hear-it-live/",
       "price": "Free",
       "note": "For children and adults. Drop in, no booking. Meet at Gallery Square, lower ground floor.",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": true,
       "linkStatus": "details",
@@ -1549,7 +1558,7 @@
       "sourceUrl": "https://www.designmynight.com/london/whats-on/dancing/reggae-at-the-rivoli-11",
       "price": "From £12.10",
       "note": "18+. ID may be required.",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "featured": false,
       "family": false,
       "linkStatus": "details",
@@ -1559,6 +1568,170 @@
       "startTime": "19:30",
       "endTime": "00:00",
       "minAge": 18
+    },
+    {
+      "title": "The Cinema on Jósef Boulevard: Amelia Kyazze",
+      "date": "2027-02-06",
+      "venue": "Catford Library",
+      "area": "Catford",
+      "category": "Oddities",
+      "description": "Amelia Kyazze reads from her novel set between Lewisham and Budapest, the follow-up to The Café on Manor Lane, and talks about resistance, the kindness of strangers and the power of cinema.",
+      "url": "https://www.wearelewisham.com/events/authoreventandbooksigningwithameliakyazze/",
+      "sourceUrl": "https://www.wearelewisham.com/events/authoreventandbooksigningwithameliakyazze/",
+      "price": "Free",
+      "note": "Everyone welcome; age guidance not stated. Book on Eventbrite. The booking page shows 2am, but the council listing confirms 2pm.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "14:00",
+      "endTime": "15:15"
+    },
+    {
+      "title": "Wherever the Struggle Is: Bob Newland",
+      "date": "2027-01-12",
+      "venue": "Carnegie Library",
+      "area": "Herne Hill",
+      "category": "Heritage",
+      "description": "Veteran activist Bob Newland discusses his autobiography and some sixty years of campaigning, including solidarity work with the South African liberation struggle.",
+      "url": "https://www.eventbrite.co.uk/e/wherever-the-struggle-is-with-bob-newland-tickets-2007716176129",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/wherever-the-struggle-is-with-bob-newland-tickets-2007716176129",
+      "price": "Free",
+      "note": "Age guidance not stated. Book on Eventbrite.",
+      "verifiedAt": "2027-01-02",
+      "featured": true,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "19:00",
+      "endTime": "20:30"
+    },
+    {
+      "title": "People's Emergency Briefing: film and discussion",
+      "date": "2027-01-25",
+      "venue": "Minet Library",
+      "area": "Camberwell",
+      "category": "Film",
+      "description": "A 50-minute film presented by Chris Packham on the climate and nature crisis, followed by a discussion, with refreshments from the Myatt's Fields Park Project.",
+      "url": "https://www.eventbrite.co.uk/e/film-screening-peoples-emergency-briefing-the-climate-and-nature-crisis-tickets-2006368518248",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/film-screening-peoples-emergency-briefing-the-climate-and-nature-crisis-tickets-2006368518248",
+      "price": "Free",
+      "note": "Doors 6pm, film 6.30pm, discussion 7.25pm. Age guidance not stated. Book on Eventbrite.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "18:00",
+      "endTime": "20:00"
+    },
+    {
+      "title": "Open Decks & Record Fair with Mark Shadow",
+      "date": "2027-01-21",
+      "venue": "The Greyhound",
+      "area": "Peckham",
+      "category": "Music",
+      "description": "Private sellers bring records for an all-night fair in the pub basement while anyone with vinyl can draw a 30-minute slot on the decks.",
+      "url": "https://ra.co/events/2605976",
+      "sourceUrl": "https://ra.co/events/2605976",
+      "price": "Free; optional £3 support ticket plus booking fee",
+      "note": "18+. To play, sign up on arrival and bring your own records and headphones. House, tech house, minimal, electro and garage.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "discovery",
+      "startTime": "18:00",
+      "endTime": "01:00",
+      "minAge": 18
+    },
+    {
+      "title": "Blues Night: Alan Glen & Dave Peabody and guests",
+      "date": "2027-01-29",
+      "venue": "The Ivy House",
+      "area": "Nunhead",
+      "category": "Music",
+      "description": "The Goose Is Out! brings three blues pairings to the pub ballroom: Alan Glen and Dave Peabody, Fran McGillivray and Mike Burke, and Simon Prager and Wendy Lanchin.",
+      "url": "https://wegottickets.com/f/29069",
+      "sourceUrl": "https://wegottickets.com/f/29069",
+      "price": "£13.20 including booking fee; £14 on the door",
+      "note": "18+. Doors 7pm, live music 8pm to 11pm. Part seated. Door payment is cash or bank transfer only.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "minAge": 18
+    },
+    {
+      "title": "Ballroom & Latin Jukebox with DJ Jacky Logan",
+      "date": "2027-02-06",
+      "venue": "The Rivoli Ballroom",
+      "area": "Crofton Park",
+      "category": "Music",
+      "description": "A friendly, inclusive dance night of ballroom and Latin, with Argentine tango, salsa, and traditional and modern line and sequence dances.",
+      "url": "https://www.designmynight.com/london/whats-on/dancing/jackys-jukebox-at-the-rivoli-ballroom-3?t=tickets",
+      "sourceUrl": "https://www.rivoliballroom.com/upcoming-events",
+      "price": "From £14.30 advance",
+      "note": "18+. ID may be required.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "startTime": "19:30",
+      "endTime": "00:00",
+      "minAge": 18
+    },
+    {
+      "title": "The Blackout",
+      "date": "2027-01-07",
+      "venue": "Up the Creek",
+      "area": "Greenwich",
+      "category": "Comedy",
+      "description": "Up to 20 comedians get five minutes each, and the audience decides how long every one of them lasts.",
+      "url": "https://up-the-creek.com/ticketorder.php?idOrders=13&event=THE+BLACKOUT+-+7+JANUARY+%40+Up+The+Creek",
+      "sourceUrl": "https://up-the-creek.com/whats-on.php",
+      "price": "£11; £8 students or groups of four or more, before fees",
+      "note": "18+. Doors 7pm, show 8pm. Weekly on Thursdays; the link is for 7 January and other dates are on the venue's calendar.",
+      "verifiedAt": "2027-01-02",
+      "featured": false,
+      "family": false,
+      "linkStatus": "details",
+      "origin": "editorial",
+      "imageKind": "category",
+      "foundBy": "harvest",
+      "minAge": 18,
+      "recurring": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "startTime": "20:00"
+        },
+        {
+          "date": "2027-01-14",
+          "startTime": "20:00"
+        },
+        {
+          "date": "2027-01-21",
+          "startTime": "20:00"
+        }
+      ]
     }
   ],
   "venues": {
@@ -1847,6 +2020,27 @@
         ],
         "checkedAt": "2026-12-31"
       }
+    },
+    "Carnegie Library": {
+      "coordinates": [
+        51.4607,
+        -0.09646
+      ],
+      "address": "Carnegie Library, 192 Herne Hill Road, London SE24 0DG"
+    },
+    "Minet Library": {
+      "coordinates": [
+        51.4714,
+        -0.10528
+      ],
+      "address": "Minet Library, 52 Knatchbull Road, London SE5 9QY"
+    },
+    "The Greyhound": {
+      "coordinates": [
+        51.47415,
+        -0.06857
+      ],
+      "address": "The Greyhound, 109 Peckham High Street, London SE15 5SE"
     }
   },
   "newSources": [
@@ -2404,6 +2598,62 @@
       "category": "Oddities",
       "specialism": "model railways",
       "url": "https://www.bwwmrc.co.uk/"
+    },
+    {
+      "name": "South London Makerspace",
+      "area": "West Norwood",
+      "category": "Art",
+      "specialism": "making and repair",
+      "url": "http://www.southlondonmakerspace.org/"
+    },
+    {
+      "name": "West Norwood Feast",
+      "area": "West Norwood",
+      "category": "Oddities",
+      "specialism": "community market",
+      "url": "https://westnorwoodfeast.com/whats-on/"
+    },
+    {
+      "name": "West Norwood Picturehouse",
+      "area": "West Norwood",
+      "category": "Film",
+      "specialism": "cinema",
+      "url": "https://www.picturehouses.com/cinema/24"
+    },
+    {
+      "name": "Dulwich Festival",
+      "area": "Dulwich",
+      "category": "Art",
+      "specialism": "community festival",
+      "url": "https://dulwichfestival.co.uk/visitor-information/"
+    },
+    {
+      "name": "Up the Creek",
+      "area": "Greenwich",
+      "category": "Comedy",
+      "specialism": "comedy club",
+      "url": "https://up-the-creek.com/whats-on.php"
+    },
+    {
+      "name": "Lambeth Libraries",
+      "area": "Herne Hill",
+      "category": "Heritage",
+      "specialism": "library talks and films",
+      "url": "https://www.eventbrite.co.uk/o/lambeth-libraries-17776185319"
+    },
+    {
+      "name": "The Greyhound Peckham",
+      "area": "Peckham",
+      "category": "Music",
+      "specialism": "open decks and record fairs",
+      "url": "https://ra.co/clubs/232291"
+    },
+    {
+      "name": "Catford WI",
+      "area": "Catford",
+      "category": "Oddities",
+      "specialism": "community talks",
+      "url": "https://www.catfordwi.co.uk/new-events"
     }
   ],
   "withdraw": [
@@ -2418,7 +2668,7 @@
       "reason": "its page no longer opens and the venue's calendar for 2 January no longer lists it"
     }
   ],
-  "report": "Six new events, led by the Horniman Nature Gallery's reopening on 5 February, free DJing workshops for ages 11 to 24 at the Albany and a display of Thames Tunnel souvenirs. Honor Oak, Catford, East Dulwich and Crystal Palace gave nothing new with a confirmed date. Crofton Park History's 2 January session was left out because the library is closed.",
+  "report": "Seven new events, led by anti-apartheid campaigner Bob Newland at Carnegie Library, a pub-basement record fair in Peckham and a Lewisham-Budapest novel at Catford Library. Honor Oak, Brockley, East Dulwich and West Norwood gave nothing new that could be confirmed. Brockley Brewery hosts a reading club on 4 January, left out because the organiser's page could not be opened.",
   "scores": [
     {
       "title": "Bethlem History Walk: What Was Here Before?",
@@ -3002,137 +3252,195 @@
       "teens": 0,
       "why": "A vinyl night of ska and rocksteady in a listed ballroom.",
       "scoredAt": "2027-01-01"
+    },
+    {
+      "title": "The Cinema on Jósef Boulevard: Amelia Kyazze",
+      "venue": "Catford Library",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 5,
+      "local": 4,
+      "teens": 2,
+      "why": "A novel set between Lewisham and Budapest, read by its author in a Lewisham library.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "Wherever the Struggle Is: Bob Newland",
+      "venue": "Carnegie Library",
+      "originality": 4,
+      "culture": 4,
+      "rarity": 5,
+      "local": 3,
+      "teens": 3,
+      "why": "A first-hand account of solidarity work with the South African liberation struggle, from an activist of sixty years.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "People's Emergency Briefing: film and discussion",
+      "venue": "Minet Library",
+      "originality": 2,
+      "culture": 3,
+      "rarity": 4,
+      "local": 2,
+      "teens": 3,
+      "why": "A climate briefing film shown in a neighbourhood library, with a discussion afterwards.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "Open Decks & Record Fair with Mark Shadow",
+      "venue": "The Greyhound",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 3,
+      "local": 3,
+      "teens": 0,
+      "why": "Slots on the decks are drawn from a bowl, and private sellers trade records all night in the pub basement.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "Blues Night: Alan Glen & Dave Peabody and guests",
+      "venue": "The Ivy House",
+      "originality": 3,
+      "culture": 4,
+      "rarity": 4,
+      "local": 4,
+      "teens": 0,
+      "why": "Three blues pairings share one bill in a listed pub, booked by a local folk club.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "Ballroom & Latin Jukebox with DJ Jacky Logan",
+      "venue": "The Rivoli Ballroom",
+      "originality": 3,
+      "culture": 3,
+      "rarity": 2,
+      "local": 4,
+      "teens": 0,
+      "why": "Argentine tango, line and sequence dances share the floor with standard ballroom in an inclusive night.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "The Blackout",
+      "venue": "Up the Creek",
+      "originality": 2,
+      "culture": 2,
+      "rarity": 1,
+      "local": 3,
+      "teens": 0,
+      "why": "The audience decides how long each of up to 20 comedians stays on stage.",
+      "scoredAt": "2027-01-02"
+    },
+    {
+      "title": "Roller Disco",
+      "venue": "Deptford Lounge",
+      "originality": 3,
+      "culture": 2,
+      "rarity": 3,
+      "local": 3,
+      "teens": 5,
+      "why": "An alcohol-free roller disco inside a public library building, open to all ages.",
+      "scoredAt": "2027-01-02"
     }
   ],
   "searches": [
     {
-      "query": "teen animation or comics workshop Brockley",
-      "area": "Brockley",
-      "found": 0
-    },
-    {
-      "query": "Brockley Hilly Fields January event",
-      "area": "Brockley",
-      "found": 0
-    },
-    {
-      "query": "Brockley Brewery Jack Rivoli January events",
-      "area": "Brockley",
-      "found": 1
-    },
-    {
-      "query": "coding robotics maker club teenagers Honor Oak Forest Hill library",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "SE23 church hall concert fair swap workshop Honor Oak Park",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "Crofton Park Honor Oak Park community group library",
-      "area": "Honor Oak",
-      "found": 0
-    },
-    {
-      "query": "youth theatre improv workshop ages 11-16 East Dulwich",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "East Dulwich pub quiz folk session Plough Cherry Tree",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "beginners skateboarding BMX Burgess Park Peckham East Dulwich",
-      "area": "East Dulwich",
-      "found": 0
-    },
-    {
-      "query": "Catford board games Dungeons and Dragons teenagers",
+      "query": "repair cafe Catford Lewisham January",
       "area": "Catford",
       "found": 0
     },
     {
-      "query": "Catford SE6 gig workshop comedy January",
+      "query": "zine, print or makers market West Norwood",
+      "area": "West Norwood",
+      "found": 0
+    },
+    {
+      "query": "seed swap Brockley Honor Oak Telegraph Hill Ladywell",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "East Dulwich life drawing, folk session or book swap",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Brockley Max and Brockley Society newsletter January",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "record fair, plant swap or clothes swap Honor Oak Park SE23",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Catford community arts workshop Rushey Green",
       "area": "Catford",
       "found": 0
     },
     {
-      "query": "circus aerial trapeze taster teens",
-      "area": "Catford",
+      "query": "SE22 and SE23 magazine January issue",
+      "area": "East Dulwich",
       "found": 0
     },
     {
-      "query": "Friends of Crystal Palace Dinosaurs tour workshop",
-      "area": "Crystal Palace",
+      "query": "wassail, record fair or zine night Herne Hill Camberwell Peckham",
+      "area": "Camberwell",
       "found": 0
     },
     {
-      "query": "Crystal Palace Subway open day",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Antenna Studios Stanley Halls Overground workshop",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "Upper Norwood Library Hub film games night talk",
-      "area": "Crystal Palace",
-      "found": 0
-    },
-    {
-      "query": "bat owl night walk Sydenham Hill Wood Beckenham Place Park",
-      "area": "Sydenham",
-      "found": 0
-    },
-    {
-      "query": "night orienteering south-east London parks",
-      "area": "Dulwich",
-      "found": 0
-    },
-    {
-      "query": "South London Warlords tabletop wargames club",
-      "area": "Dulwich",
-      "found": 0
-    },
-    {
-      "query": "model railway club open day Beckenham",
-      "area": "Beckenham",
-      "found": 0
-    },
-    {
-      "query": "free film festival community cinema Peckham Deptford",
-      "area": "Deptford",
-      "found": 0
-    },
-    {
-      "query": "Global Game Jam Greenwich Goldsmiths",
-      "area": "Greenwich",
-      "found": 0
-    },
-    {
-      "query": "fossil geology nocturnal evening Horniman Museum",
-      "area": "Forest Hill",
-      "found": 2
-    },
-    {
-      "query": "We Are Lewisham young people free workshops",
-      "area": "Deptford",
-      "found": 2
-    },
-    {
-      "query": "Brunel Museum Presents from the Thames Tunnel exhibition",
-      "area": "Rotherhithe",
-      "found": 1
-    },
-    {
-      "query": "Lunar New Year workshop lion dance Lewisham Peckham",
+      "query": "Lewisham community zine fair or zine workshop",
       "area": "Lewisham",
+      "found": 0
+    },
+    {
+      "query": "record fair South East London Peckham Brockley Catford",
+      "area": "Peckham",
+      "found": 1
+    },
+    {
+      "query": "Brockley SE4 workshop supper talk swap January",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "West Norwood library talk workshop swap January",
+      "area": "West Norwood",
+      "found": 2
+    },
+    {
+      "query": "Catford SE6 community quiz market swap",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "Lewisham Libraries author talks Catford Library",
+      "area": "Catford",
+      "found": 1
+    },
+    {
+      "query": "East Dulwich SE22 community talk workshop concert January",
+      "area": "East Dulwich",
+      "found": 0
+    },
+    {
+      "query": "Honor Oak SE23 workshop concert pub February",
+      "area": "Honor Oak",
+      "found": 0
+    },
+    {
+      "query": "Brockley Brewery reading club January",
+      "area": "Brockley",
+      "found": 0
+    },
+    {
+      "query": "community cinema screening Catford Brockley East Dulwich West Norwood",
+      "area": "Catford",
+      "found": 0
+    },
+    {
+      "query": "The Great North Wood West Norwood clothes swap",
+      "area": "West Norwood",
       "found": 0
     }
   ]
